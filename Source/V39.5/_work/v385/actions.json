@@ -1,0 +1,186 @@
+{
+ "38.5 B · back / back": [
+  "dataset-1_walk-back_normal_001.bvh",
+  "(0, 30)"
+ ],
+ "38.5 B · 鞠躬 / bow": [
+  "dataset-1_bow_normal_001.bvh",
+  "(24, 112)"
+ ],
+ "38.5 B · bowhappy / bowhappy": [
+  "dataset-1_bow_happy_001.bvh",
+  "(15, 106)"
+ ],
+ "38.5 B · holdwalk / holdwalk": [
+  "S0_normal_walk_0.bvh",
+  "(355, 655)"
+ ],
+ "38.5 B · 待机 / idle": [
+  "S0_normal_walk_0.bvh",
+  "(0, 180)"
+ ],
+ "38.5 B · 起身 / rise": [
+  "14_31.bvh",
+  "(714, 946)"
+ ],
+ "38.5 B · rise32 / rise32": [
+  "14_32.bvh",
+  "(560, 811)"
+ ],
+ "38.5 B · shuffle / shuffle": [
+  "shuffle_turn_in_place.bvh",
+  "(13700, 14580)"
+ ],
+ "38.5 B · 坐下 / sit": [
+  "14_31.bvh",
+  "(136, 424)"
+ ],
+ "38.5 B · sit32 / sit32": [
+  "14_32.bvh",
+  "(190, 454)"
+ ],
+ "38.5 B · 坐姿待机 / sitidle": [
+  "14_31.bvh",
+  "(427, 709)"
+ ],
+ "38.5 B · speedchange / speedchange": [
+  "Walk_Random_Speed_Transitions_Take_001.bvh",
+  "(315, 1135)"
+ ],
+ "38.5 B · startstop / startstop": [
+  "S0_normal_walk_0.bvh",
+  "(180, 950)"
+ ],
+ "38.5 B · turnleft / turnleft": [
+  "dataset-2_walk-turn-left_normal_001.bvh",
+  "(0, 101)"
+ ],
+ "38.5 B · turnright / turnright": [
+  "dataset-2_walk-turn-right_normal_001.bvh",
+  "(0, 99)"
+ ],
+ "38.5 B · 行走 / walk": [
+  "dataset-2_walk_normal_001.bvh",
+  "(46, 121)"
+ ],
+ "38.5 B · walk_end / walk_end": [
+  "S0_normal_walk_0.bvh",
+  "(650, 950)"
+ ],
+ "38.5 B · walkfeminine / walkfeminine": [
+  "dataset-2_walk_feminine_001.bvh",
+  "(52, 127)"
+ ],
+ "38.5 B · walkyouthful / walkyouthful": [
+  "dataset-2_walk_youthful_001.bvh",
+  "(40, 115)"
+ ],
+ "38.5 B · 左手挥手 / wave": [
+  "dataset-2_wave-left-hand_normal_001.bvh",
+  "(0, 80)"
+ ],
+ "38.5 B · waveboth / waveboth": [
+  "dataset-2_wave-both-hands_normal_001.bvh",
+  "(0, 200)"
+ ],
+ "38.5 B · waveclose / waveclose": [
+  "dataset-2_wave-left-hand_normal_001.bvh",
+  "(0, 196)"
+ ],
+ "38.5 B · wavefull / wavefull": [
+  "dataset-2_wave-left-hand_normal_001.bvh",
+  "(0, 196)"
+ ],
+ "38.5 C · back / back": [
+  "dataset-1_walk-back_normal_001.bvh",
+  "(0, 30)"
+ ],
+ "38.5 C · 鞠躬 / bow": [
+  "dataset-1_bow_normal_001.bvh",
+  "(24, 112)"
+ ],
+ "38.5 C · bowhappy / bowhappy": [
+  "dataset-1_bow_happy_001.bvh",
+  "(15, 106)"
+ ],
+ "38.5 C · holdwalk / holdwalk": [
+  "S0_normal_walk_0.bvh",
+  "(355, 655)"
+ ],
+ "38.5 C · 待机 / idle": [
+  "S0_normal_walk_0.bvh",
+  "(0, 180)"
+ ],
+ "38.5 C · 起身 / rise": [
+  "14_31.bvh",
+  "(714, 946)"
+ ],
+ "38.5 C · rise32 / rise32": [
+  "14_32.bvh",
+  "(560, 811)"
+ ],
+ "38.5 C · shuffle / shuffle": [
+  "shuffle_turn_in_place.bvh",
+  "(13700, 14580)"
+ ],
+ "38.5 C · 坐下 / sit": [
+  "14_31.bvh",
+  "(136, 424)"
+ ],
+ "38.5 C · sit32 / sit32": [
+  "14_32.bvh",
+  "(190, 454)"
+ ],
+ "38.5 C · 坐姿待机 / sitidle": [
+  "14_31.bvh",
+  "(427, 709)"
+ ],
+ "38.5 C · speedchange / speedchange": [
+  "Walk_Random_Speed_Transitions_Take_001.bvh",
+  "(315, 1135)"
+ ],
+ "38.5 C · startstop / startstop": [
+  "S0_normal_walk_0.bvh",
+  "(180, 950)"
+ ],
+ "38.5 C · turnleft / turnleft": [
+  "dataset-2_walk-turn-left_normal_001.bvh",
+  "(0, 101)"
+ ],
+ "38.5 C · turnright / turnright": [
+  "dataset-2_walk-turn-right_normal_001.bvh",
+  "(0, 99)"
+ ],
+ "38.5 C · 行走 / walk": [
+  "dataset-2_walk_normal_001.bvh",
+  "(46, 121)"
+ ],
+ "38.5 C · walk_end / walk_end": [
+  "S0_normal_walk_0.bvh",
+  "(650, 950)"
+ ],
+ "38.5 C · walkfeminine / walkfeminine": [
+  "dataset-2_walk_feminine_001.bvh",
+  "(52, 127)"
+ ],
+ "38.5 C · walkyouthful / walkyouthful": [
+  "dataset-2_walk_youthful_001.bvh",
+  "(40, 115)"
+ ],
+ "38.5 C · 左手挥手 / wave": [
+  "dataset-2_wave-left-hand_normal_001.bvh",
+  "(0, 80)"
+ ],
+ "38.5 C · waveboth / waveboth": [
+  "dataset-2_wave-both-hands_normal_001.bvh",
+  "(0, 200)"
+ ],
+ "38.5 C · waveclose / waveclose": [
+  "dataset-2_wave-left-hand_normal_001.bvh",
+  "(0, 196)"
+ ],
+ "38.5 C · wavefull / wavefull": [
+  "dataset-2_wave-left-hand_normal_001.bvh",
+  "(0, 196)"
+ ]
+}

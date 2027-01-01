@@ -1,0 +1,102 @@
+{
+ "790": [
+  {
+   "mesh": "31 · 连肩长袖.L",
+   "cut_pairs": 10,
+   "peak_projected_mm": 0.0,
+   "vertices": [
+    169,
+    171,
+    177
+   ]
+  }
+ ],
+ "791": [
+  {
+   "mesh": "31 · 连肩长袖.L",
+   "cut_pairs": 13,
+   "peak_projected_mm": 0.0,
+   "vertices": [
+    171,
+    176,
+    177
+   ]
+  }
+ ],
+ "792": [
+  {
+   "mesh": "31 · 连肩长袖.L",
+   "cut_pairs": 89,
+   "peak_projected_mm": 6.087600231170654,
+   "vertices": [
+    166,
+    169,
+    171,
+    176,
+    177
+   ]
+  }
+ ],
+ "793": [
+  {
+   "mesh": "31 · 连肩长袖.L",
+   "cut_pairs": 87,
+   "peak_projected_mm": 5.355500221252441,
+   "vertices": [
+    166,
+    169,
+    171,
+    176,
+    177
+   ]
+  }
+ ],
+ "794": [
+  {
+   "mesh": "31 · 连肩长袖.L",
+   "cut_pairs": 10,
+   "peak_projected_mm": 0.0,
+   "vertices": [
+    171,
+    176,
+    177
+   ]
+  }
+ ],
+ "806": [
+  {
+   "mesh": "31 · 连肩长袖.L",
+   "cut_pairs": 9,
+   "peak_projected_mm": 0.0,
+   "vertices": [
+    169,
+    171,
+    177
+   ]
+  }
+ ],
+ "807": [
+  {
+   "mesh": "31 · 连肩长袖.L",
+   "cut_pairs": 7,
+   "peak_projected_mm": 0.0,
+   "vertices": [
+    171,
+    176,
+    177
+   ]
+  }
+ ],
+ "808": [
+  {
+   "mesh": "31 · 连肩长袖.L",
+   "cut_pairs": 2,
+   "peak_projected_mm": 0.0,
+   "vertices": [
+    171,
+    176,
+    177
+   ]
+  }
+ ]
+}
