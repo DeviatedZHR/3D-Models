@@ -1,0 +1,7 @@
+00:00.641  blend            | Read blend: "D:\model\V53.6\Blender\基石少女-V53.6-体型与衣物.blend"
+04ccf8e6fd4b4c40dbbce7106dadc86e7ed424b2f15fb7538a0634edcef53643
+T1 self {'0937': 1136, '0938': 406, '0939': 1485, '0940': 1507, 'Dress': 0, '0973': 0} test pair hits 0 shorts (2.0692885891952026, 140)
+U1 self {'0937': 0, '0938': 0, '0939': 0, '0940': 0, 'Dress': 0, '0973': 0} test pair hits 0 shorts (1.4595299180633383, 140)
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
