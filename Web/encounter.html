@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>风起 ｜ 基石少女</title>
+<title>听见你 ｜ 基石少女</title>
 <style>
 *{box-sizing:border-box}body{margin:0;height:100dvh;overflow:hidden;color:#edf4ff;background:#18253e;font:14px "Microsoft YaHei UI","PingFang SC",sans-serif;user-select:none}
 #sky,canvas,#haze{position:absolute;inset:0;width:100%;height:100%}#sky{background:radial-gradient(ellipse at 27% 56%,#6798ba9e,transparent 48%),radial-gradient(ellipse at 77% 37%,#887ca490,transparent 54%),linear-gradient(174deg,#101e39 1%,#324967 38%,#778ca9 72%,#a8aabe 85%,#687e9c 100%)}#haze{background:radial-gradient(ellipse at 50% 46%,transparent 25%,#11182c40 100%),linear-gradient(0deg,#14203851,transparent 15%);pointer-events:none}
@@ -43,11 +43,17 @@ dialog::backdrop{background:#0c122454;backdrop-filter:blur(6px)}dialog h2{font:n
 @media(max-width:740px){#motion{top:auto;bottom:calc(3vh + 62px);left:50%;transform:translateX(-50%);gap:4px}#actions{flex-direction:row;grid-gap:2px;border-radius:42px;background:#14263e70;padding:2px}#actions button{white-space:nowrap;padding:0 14px;gap:0;font-size:12px;height:34px;min-height:30px}#actions button[data-next=yes]:after{right:4px}#actions i,.status{display:none}#dock button{padding:0 10px;gap:3px}#dock button svg{width:17px}#speed{min-width:43px}#follow span,#enable span,#wind span{display:none}}
 @media(max-width:370px){#dock button{padding:0 7px}#actions button{padding:0 12px}}
 @media(max-height:540px){#motion{zoom:.8}.status{display:none}#actions{gap:1px}}
+#run{padding:3px;gap:0;background:#142644a6;box-shadow:none}
+#run button{height:32px;width:62px;font-size:12px;padding:0}
+#run button[aria-pressed=true]{background:#f4e7d0;color:#17283f;font-weight:600}
+#msg{font-size:12px}
+@media(max-width:620px){#run button{width:42px;height:26px;font-size:11px}#tools{gap:3px}#dock{max-width:100vw}#dock button{padding:0 8px}}
+@media(max-width:345px){#home{display:none}#actions button{padding:0 10px}#dock button{padding:0 6px}}
 </style>
 </head>
 <body>
 <div id="sky"></div><canvas id="dust"></canvas><div id="haze"></div><canvas id="stage" aria-label="基石少女三维互动场景"></canvas>
-<header><svg viewBox="0 0 40 54" fill="none" stroke="currentColor"><path d="M19 4 32 26 19 50 6 26Z"/><path d="M19 9Q20 25 38 26Q20 28 19 45Q17 28 1 26Q17 25 19 9" fill="currentColor" stroke="none"/><path d="M30 9h8m-4-4v8"/></svg><div><h1>基石少女</h1><small>MOTION &nbsp; / &nbsp; 63</small></div></header>
+<header><svg viewBox="0 0 40 54" fill="none" stroke="currentColor"><path d="M19 4 32 26 19 50 6 26Z"/><path d="M19 9Q20 25 38 26Q20 28 19 45Q17 28 1 26Q17 25 19 9" fill="currentColor" stroke="none"/><path d="M30 9h8m-4-4v8"/></svg><div><h1>基石少女</h1><small>LISTEN &nbsp; / &nbsp; 64</small></div></header>
 <div id="loading">正在载入角色与动作<progress value="0" max="47"></progress></div>
 <nav id="dock" hidden aria-label="动作与镜头">
 <button id="full" aria-pressed="true">全身</button><button id="face" aria-pressed="false">近景</button><hr>
@@ -56,9 +62,9 @@ dialog::backdrop{background:#0c122454;backdrop-filter:blur(6px)}dialog h2{font:n
 <button id="follow" aria-label="视线跟随" title="视线跟随" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.3"/></svg><span>跟随</span></button>
 <hr><button id="speed" title="切换动作速度">1×</button><button id="pause" aria-label="暂停" title="暂停（空格）"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.4"/></svg></button>
 </nav>
-<div id="tools"><button id="home" title="镜头复位" aria-label="镜头复位"><svg viewBox="0 0 24 24"><path d="M3.5 11a8.5 8.5 0 1 1 2.8 7.4M3.5 4.6V11H10"/></svg></button><button id="help" title="操作说明" aria-label="操作说明"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.5" stroke-width="2"/></svg></button></div>
+<div id="tools"><nav id="run" aria-label="表演模式"><button id="partner" aria-pressed="true">陪伴</button><button id="auto" aria-pressed="false">连播</button></nav><button id="home" title="镜头复位" aria-label="镜头复位"><svg viewBox="0 0 24 24"><path d="M3.5 11a8.5 8.5 0 1 1 2.8 7.4M3.5 4.6V11H10"/></svg></button><button id="help" title="操作说明" aria-label="操作说明"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.5" stroke-width="2"/></svg></button></div>
 <section id="motion" hidden><div class="status"><b></b><span id="mode">实时解算</span></div><div id="actions"></div></section><div id="msg" hidden>拖动环视　·　滚轮缩放</div>
-<dialog><button id="close" aria-label="关闭">×</button><h2>风起</h2><p>点选动作，角色会在当前手势结束后接上下一段。拖动环视，滚轮缩放，双击复位。鼠标移近时她会看向你。</p><p>用空格停住身体，切换风力，观察发梢、腰羽和裙摆的回弹。关闭「物理」可查看原始绑定。速度键只改变动捕速度，物理仍按真实时间推进。</p><p>V63 · 本机非商业预览<br>动作来自 Bandai Namco Research 和 HOLD，经截取与重定向。© 2022 Bandai Namco Research Inc. All Rights Reserved. CC BY-NC 4.0<br>HOLD · RAI Institute / Boston Dynamics · CC BY 4.0<br>Three.js · MIT　详细署名随本页收录。</p></dialog>
+<dialog><button id="close" aria-label="关闭">×</button><h2>听见你</h2><p>陪伴模式下，她招手后会安静等候。指针移近时她会看向你，点她可以再次打招呼。连播会依次展示五段动作，短暂休息后再开始。你也可以随时选动作，她会在收势时接上。拖动环视，滚轮缩放，双击复位。</p><p>用空格停住身体，切换风力，观察发梢、腰羽和裙摆的回弹。关闭「物理」可查看原始绑定。速度键只改变动捕速度，物理仍按真实时间推进。</p><p>V64 · 本机非商业预览<br>动作来自 Bandai Namco Research 和 HOLD，经截取与重定向。© 2022 Bandai Namco Research Inc. All Rights Reserved. CC BY-NC 4.0<br>HOLD · RAI Institute / Boston Dynamics · CC BY 4.0<br>Three.js · MIT　详细署名随本页收录。</p></dialog>
 <script>
 const $=q=>document.querySelector(q);
 $('#help').onclick=()=>$('dialog').showModal();$('#close').onclick=()=>$('dialog').close();

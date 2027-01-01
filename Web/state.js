@@ -21,7 +21,7 @@ function makeState63(meta,mesh,poses){
   if(right[3*i]||right[3*i+1]||up[3*i+2])irises.push(3*i)
  }
  function sample(f0,f1=f0,mix=0){
-  let i=Math.floor(f0),j=Math.min(p.pose.length-1,i+1),t=f0-i,l=Math.floor(f1),m=Math.min(p.pose.length-1,l+1),z=f1-l;
+  let i=Math.floor(f0),j=i+1===p.pose.length?p.clips[p.clips.length-1].start:i+1,t=f0-i,l=Math.floor(f1),m=Math.min(p.pose.length-1,l+1),z=f1-l;
   const A=i*n,B=j*n,C=l*n,D=m*n,a=(1-t)*(1-mix),b=t*(1-mix),c=(1-z)*mix,d=z*mix;
   for(let k=0;k<9;k++)info[k]=p.pose[i][k]*a+p.pose[j][k]*b+p.pose[l][k]*c+p.pose[m][k]*d;
   let ia=a/p.scale,ib=b/p.scale,ic=c/p.scale,id=d/p.scale;

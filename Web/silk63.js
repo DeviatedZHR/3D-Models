@@ -1,4 +1,4 @@
-/* V63 / fixed-root silk. SI units. Input is the fitted pose, without secondary motion.
+/* V64 / fixed-root silk. SI units. Input is the fitted pose, without secondary motion.
    An implicit two-mass spring per ribbon responds to the accelerating clasp and wind.
    A moving contact frame separates overlapping ribbons and the hip chain. */
 function makeSilk63(parts,rest,tri){
@@ -71,8 +71,11 @@ function makeSilk63(parts,rest,tri){
   for(let j=0;j<3;j++){
    if(reset){n.v[j]=n.d[j]=0;continue}
    const w=g.freq*(k<1?1.32:1),f=force[j]*g.gain*k;
-   n.v[j]=(n.v[j]+h*(f-w*w*n.d[j]))/(1+h*1.32*w+h*h*w*w);
    let limit=k*[.009,.011,.0024][j]*g.gain;
+   const e=Math.max(0,(Math.abs(n.d[j])/limit-.64)/.36);
+   // Mild progressive tension preserves a free low-force response.
+   const kv=w*w*(1+.85*e*e);
+   n.v[j]=(n.v[j]+h*(f-kv*n.d[j]))/(1+h*(1.18+e*.81)*w+h*h*kv);
    n.d[j]=clip(n.d[j]+h*n.v[j],j===1?-.00036*k:-limit,limit);
    if(Math.abs(n.d[j])>=limit&&n.d[j]*n.v[j]>0)n.v[j]=0;
   }
@@ -108,7 +111,7 @@ function makeSilk63(parts,rest,tri){
     }
    }
    if(lift>0)contacts++;
-   g.lift=clip(Math.max(lift,reset?0:g.lift*Math.exp(-h*22)),0,.024);
+   g.lift=clip(Math.max(lift,reset?0:g.lift+(lift-g.lift)*(1-Math.exp(-h*13))),0,.024);
    for(let i=0;i<g.n;i++){
     const id=g.lo+3*i;const a=g.m[i],b=g.t[i],w=g.bend[i];if(w<1e-6)continue;
     let dx=a*m[0]+b*t[0],dy=a*m[1]+b*t[1]+w*g.lift,dz=a*m[2]+b*t[2];

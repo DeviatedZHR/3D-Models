@@ -25,7 +25,7 @@ function makeMount63(parts,rest,tri){
   if(rest[j+1]<-.019||rest[j+2]<.909||rest[j+2]>1.177)continue;
   coat.push(j,k,l)
  }
- let last=[0,0],pos=new Float32Array(rest.length),wires=[];
+ let last=[0,0],velocity=[0,0],pos=new Float32Array(rest.length),wires=[];
  for(let i=0;i<tri.length;i+=3){
   let a=tri[i],b=tri[i+1],c=tri[i+2];if(side[a]<0||side[b]<0||side[c]<0)continue;
   wires.push([a*3,b*3,c*3,side[a]])
@@ -67,7 +67,12 @@ function makeMount63(parts,rest,tri){
    }
   }
   for(let s=0;s<2;s++){
-   let u=last[s]=Math.min(.036,Math.max(total[s],reset?0:last[s]*Math.exp(-8*h)));
+   // Track the surface rather than responding to each switch of the
+   // extremal triangle. Keep the projection floor inside the 2.3 mm reserve.
+   const need=Math.min(.036,total[s]),w=need>last[s]?54:26;
+   velocity[s]=reset?0:(velocity[s]+h*w*w*(need-last[s]))/(1+1.85*h*w+h*h*w*w);
+   const trial=last[s]+h*velocity[s],u=last[s]=reset?need:Math.min(.036,Math.max(0,need-.0013,trial));
+   if(u>trial)velocity[s]=Math.max(velocity[s],0)
    for(let j of groups[s]){let d=weight[j]*u;x[3*j]-=ay*d;x[3*j+1]+=ax*d}
   }
   return {contacts:count,maxMM:1000*Math.max(...last)}

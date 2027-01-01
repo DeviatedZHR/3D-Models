@@ -1,4 +1,4 @@
-/* V63: constrained displacement field for the layered skirt. SI units.
+/* V64: constrained displacement field for the layered skirt. SI units.
  * Posed stretch and bend, XPBD compliance (Macklin et al.) and unilateral
  * contact. Adapted from the project's adapt_proxy61 and B1 body topology.
  * Anchors and collision geometry are reconstructed at each call. No clip ids.
@@ -199,6 +199,10 @@ function makeDress63(parts,rest,tri=null){
       }
     }
   }
+  // Apply inertial damping to the render cage in displacement space.
+  // Retain the complete contact projection afterwards. The independent
+  // state avoids feeding pose quantization back into the elastic links.
+  const render=vec(D),midpoint=vec(D),prediction=vec(D);
   const zero=[0,0,0];
   function step(x,dt,wind=zero,reset=false){
     stats.contacts=stats.preMM=stats.maxMM=stats.penetrationMM=stats.correctionMM=0;
@@ -206,7 +210,7 @@ function makeDress63(parts,rest,tri=null){
       const j=anchors[i];src[i*3]=x[j];src[i*3+1]=x[j+1];src[i*3+2]=x[j+2];
     }
     if(reset||!init||dt>.15||!(dt>=0)){
-      init=true;old.set(src);delta.fill(0);vel.fill(0);anchorVel.fill(0);anchorAcc.fill(0);dt=0;
+      init=true;old.set(src);delta.fill(0);vel.fill(0);anchorVel.fill(0);anchorAcc.fill(0);render.fill(0);midpoint.fill(0);dt=0;
     }
     legs(x);
     // Bilateral thigh support immobilises the yoke progressively, keeping
@@ -264,6 +268,12 @@ function makeDress63(parts,rest,tri=null){
       }
     }
     old.set(src);
+    prediction.set(delta);
+    const blend=1-Math.exp(-45*dt);
+    for(let k=row;k<D;k++){
+      midpoint[k]+=blend*(delta[k]-midpoint[k]);
+      delta[k]=render[k]+blend*(midpoint[k]-render[k]);
+    }
     prev.set(delta);
     stats.preMM=contact(x,false);
     if(stats.preMM>.005){
@@ -299,6 +309,9 @@ function makeDress63(parts,rest,tri=null){
     }
     if(tri)liningSkin(x);
     stats.maxMM=1000*Math.sqrt(peak);
+    render.set(delta);
+    for(let i=row;i<D;i++)delta[i]=prediction[i]+(render[i]-prev[i]);
+    limits();
     return stats;
   }
   return {step};

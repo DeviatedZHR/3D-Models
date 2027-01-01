@@ -1,4 +1,4 @@
-基石少女 V63 · 风起
+基石少女 V64 · 听见你
 仅供个人本机非商业学习和预览。动作截取及统一重定向，按姿势驱动衣料，二次运动由浏览器实时计算。
 Bandai Namco Research Motiondataset · CC BY-NC 4.0
 © 2022 Bandai Namco Research Inc. All Rights Reserved.
@@ -21,3 +21,9 @@ pixiv, three-vrm-springbone
 https://github.com/pixiv/three-vrm/blob/dev/packages/three-vrm-springbone/src/VRMSpringBoneJoint.ts
 Macklin, Müller, Chentanez. XPBD, Position-Based Simulation of Compliant Constrained Dynamics (2016).
 本地端的求解器为独立实现。
+交互节奏参考
+AIRI · VRM 眨眼、注视中的细微眼跳
+https://github.com/moeru-ai/airi/blob/main/packages/stage-ui-three/src/composables/vrm/animation.ts
+TalkingHead · 分离空闲、关注和手势
+https://github.com/met4citizen/TalkingHead
+V64 在已有动作上增补了全身支撑、手部与视线控制。倾听使用本工程角色的表情和骨架，实时交互代码独立实现。

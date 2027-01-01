@@ -1,4 +1,4 @@
-/* V63. All length and time computations are in m and s. No motion names or frame numbers.
+/* V64. All length and time computations are in m and s. No motion names or frame numbers.
    The moving reference is the dressed pose before secondary motion. The state lives
    in world coordinates. Kinematic contact shapes are refitted after each pose update. */
 function makeSecondary63(parts,rest) {
@@ -60,7 +60,7 @@ function makeSecondary63(parts,rest) {
  let strands=cells.map((c,i)=>{
   if(c.some(l=>!l.length))return null;
   let [root,mid,tip]=c.map(node);
-  let g={type:'hair',nodes:[root,mid,tip],root,mid,tip,hz:19.2+.55*(i%3),ratio:.65,limit:.0105,inertia:.42,wind:.58,contacts:0};
+  let g={type:'hair',nodes:[root,mid,tip],root,mid,tip,hz:17.7+.65*(i%3),ratio:.58,limit:.0105,inertia:.53,wind:.49,contacts:0};
   groups.push(g);return g
  });
  const fallback={mid:{d:vec()},tip:{d:vec()}};
@@ -69,11 +69,15 @@ function makeSecondary63(parts,rest) {
   const keys=Object.keys(map).filter(k=>+k>=lo&&+k<=hi);
   const t=(x,y,z)=>Math.hypot(x-side*.088,y-.057,z-1.089);
   let L=0;each(keys,(i,x,y,z)=>L=Math.max(L,t(x,y,z)));
-  let g=chain('wing',keys,(x,y,z)=>s((t(x,y,z)-.044)/(L-.044)),up?12.6:10.4,.51,up?.032:.040,.52,1.15);
+  let g=chain('wing',keys,(x,y,z)=>s((t(x,y,z)-.044)/(L-.044)),up?12.1:10.8,up?.55:.50,up?.032:.040,.59,.92);
   g.side=side;g.upper=up
  }
  function predict(n,g,h,wind,reset,fraction){
   const w=g.hz*(fraction<1?1.32:1),d=n.d;
+  // Increase resistance progressively before a range limit. This leaves
+  // the first part of the response free without a flat plateau at full travel.
+  const reach=len(d)/(g.limit*fraction),knee=Math.max(0,(reach-.58)/.42);
+  const gain=knee*knee*.87,loss=knee*.46;
   for(let j=0;j<3;j++){
    const velocity=reset?0:(n.p[j]-n.last[j])/h;
    const smooth=reset?0:n.moving[j]+(velocity-n.moving[j])*(1-Math.exp(-21*h));
@@ -83,7 +87,7 @@ function makeSecondary63(parts,rest) {
    // Damped implicit spring relative to its animated support.
    let F=wind[j]*g.wind-(acc+.82*smooth)*g.inertia;
    if(j===2)F*=.54;
-   n.v[j]=(n.v[j]+h*(F*fraction-w*w*d[j]))/(1+h*2*g.ratio*w+h*h*w*w);
+   n.v[j]=(n.v[j]+h*(F*fraction-w*w*d[j]*(1+gain)))/(1+h*2*(g.ratio+loss)*w+h*h*w*w*(1+gain));
    d[j]+=n.v[j]*h;
   }
   n.lambda=0;cap(d,g.limit*fraction);
@@ -111,10 +115,11 @@ function makeSecondary63(parts,rest) {
  // head neighbourhood. It catches thin corners missed by a capsule.
  const surface=select(['0937','0938','0939','0943','0954','0958'],(x,y,z)=>z>1.256);
  const grid=new Int32Array(32*32),next=new Int32Array(surface.length),rise=new Float64Array(num),lift=new Float64Array(num);
+ const release=new Float64Array(num),softLine=new Float64Array(num);
  const locks=[];each(hair,(i,x,y,z)=>{if(z<1.537)locks.push([i,(Math.atan2(y-.016,x)/6.28318530718+1)*num,s((1.537-z)/.104)])});
  const xi=q=>Math.floor(q*62.5)+16;
  function collar(x,stat,h,reset){
-  grid.fill(-1);rise.fill(0);
+  grid.fill(-1);rise.fill(0);softLine.fill(0);
   let highest=-100;
   for(let k=0;k<surface.length;k++){
    let i=surface[k];if(x[i+2]<neck[2]-.12)continue;
@@ -124,22 +129,35 @@ function makeSecondary63(parts,rest) {
   }
   for(let k=0;k<locks.length;k++){
    const e=locks[k],i=e[0],z=x[i+2];
-   if(z>highest+.009)continue;
+   if(z>highest+.013)continue;
    const X=x[i],Y=x[i+1],a=xi(X-neck[0]),b=xi(Y-neck[1]);
-   if(a<1||b<1||a>30||b>30)continue;
-   let d=0;
-   for(let j=a-1;j<=a+1;j++)for(let l=b-1;l<=b+1;l++){
+   if(a<2||b<2||a>29||b>29)continue;
+   let d=0,q=0;
+   for(let j=a-2;j<=a+2;j++)for(let l=b-2;l<=b+2;l++){
     for(let m=grid[j*32+l];m>=0;m=next[m]){
      let v=surface[m],dx=x[v]-X,dy=x[v+1]-Y,r=dx*dx+dy*dy;
-     if(r<.00024)d=Math.max(d,x[v+2]+.0065-z-48*r)
+     if(r<.00024)d=Math.max(d,x[v+2]+.0065-z-48*r);
+     if(r<.00081)q=Math.max(q,x[v+2]+.009-z-16*r)
     }
    }
+   if(q>.000001){let a=Math.floor(e[1])%num;q=Math.min(.026,q/Math.max(.42,e[2]));
+    softLine[a]=Math.max(softLine[a],q);softLine[(a+1)%num]=Math.max(softLine[(a+1)%num],q)}
    if(d>.000001){stat.contacts++;let a=Math.floor(e[1])%num;d=Math.min(.029,d/Math.max(.42,e[2]));
     rise[a]=Math.max(rise[a],d);rise[(a+1)%num]=Math.max(rise[(a+1)%num],d)}
   }
   for(let j=0;j<num;j++){
    const target=Math.max(rise[j],.47*rise[(j+1)%num],.47*rise[(j+num-1)%num]);
-   lift[j]=Math.max(reset?0:lift[j]*Math.exp(-15*h),target);
+   // The wide field previews the approach of a shoulder. The narrow field
+   // remains the geometric lower bound as the cloth reaches the strand.
+   let guide=Math.max(target,.72*softLine[j],.33*softLine[(j+1)%num],.33*softLine[(j+num-1)%num]);
+   if(reset){release[j]=0;lift[j]=target}
+   else{
+    const w=guide>lift[j]?54:24;
+    release[j]=(release[j]+h*w*w*(guide-lift[j]))/(1+1.59*h*w+h*h*w*w);
+    const low=Math.max(0,target-.0024),trial=lift[j]+h*release[j];
+    if(trial<low)release[j]=Math.max(.24*release[j],0);
+    lift[j]=Math.max(low,Math.min(.029,trial))
+   }
    stat.maxMM=Math.max(stat.maxMM,1000*lift[j])
   }
   for(let e of locks){let a=Math.floor(e[1]),t=e[1]-a;

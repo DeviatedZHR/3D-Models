@@ -1,7 +1,7 @@
 {
   "source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3",
-  "file": "基石少女-V63-实时互动.html",
-  "sha": "63bfa07016588f7f605873fa83e40e5b461f8efb5c2e44d075a96f1ebe3ff47e",
+  "file": "基石少女-V64-互动.html",
+  "sha": "139626bc73a427a2076e732d9f349f19a5e0337788a060c9a3b2b9c4867ae373",
   "browser": {
     "pause": true,
     "bypass": true,
@@ -11,6 +11,9 @@
     "eyes": true,
     "turn": true,
     "near": true,
+    "auto": true,
+    "companion": true,
+    "wrap": true,
     "switch": true,
     "queued": true,
     "webgl": true
@@ -22,10 +25,10 @@
       "hits": {
         "Trim/Dress": 2000
       },
-      "p50": 4.177700000000186,
-      "p95": 6.4234000000005835,
-      "peak_proxy_mm": 0.0049699031728531965,
-      "changes": 170
+      "p50": 3.185699999999997,
+      "p95": 4.436799999999494,
+      "peak_proxy_mm": 0.004994883662623462,
+      "changes": 130
     },
     "testMix": {
       "samples": 2000,
@@ -33,19 +36,30 @@
       "hits": {
         "Trim/Dress": 2000
       },
-      "p50": 4.676100000000588,
-      "p95": 8.208400000001348,
-      "peak_proxy_mm": 0.004978774372887962,
-      "changes": 170
+      "p50": 3.6621000000000095,
+      "p95": 4.542200000001685,
+      "peak_proxy_mm": 0.004988132281377733,
+      "changes": 142
+    },
+    "partner": {
+      "samples": 2000,
+      "pairs": 872,
+      "hits": {
+        "Trim/Dress": 2000
+      },
+      "p50": 3.264100000000326,
+      "p95": 4.779999999999745,
+      "peak_proxy_mm": 0.004651105048172899,
+      "changes": 129
     }
   },
   "film": {
-    "file": "基石少女-V63-风起-双机位.mp4",
-    "sha": "5ebfe187cd6fe7645ec666f86c89a7e3de6ef88f736fe9d43341af6bbf9cea6e",
-    "frames": 750,
-    "seconds": 25,
-    "meanError": 2.1488855720164612,
-    "peakError": 2.293999742798354
+    "file": "基石少女-V64-听见你-双机位.mp4",
+    "sha": "04dc24cda770ea7653f39c0be4853bbc226745e2d46dc315b56fdae9ec122f91",
+    "frames": 870,
+    "seconds": 29,
+    "meanError": 2.1378547833593493,
+    "peakError": 2.2868253600823047
   },
   "checks_ok": true
 }

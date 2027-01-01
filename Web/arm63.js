@@ -53,7 +53,7 @@ function makeArm63(parts,rest,tri){
  // instead, with its matching weld carried along the same correction.
  patch('0940','0943',1.18,1.42,.008,true);
  const pairs=new Int32Array(pair),active=new Int32Array(touch);
-  // At the narrow bridge competing normals can trap an inversion. Precompute
+ // At the narrow bridge competing normals can trap an inversion. Precompute
  // which separating directions agree with the untwisted garment.
  function restMask(i,j){
   const t=[tri[i]*3,tri[i+1]*3,tri[i+2]*3,tri[j]*3,tri[j+1]*3,tri[j+2]*3],e=[];
@@ -126,10 +126,15 @@ function makeArm63(parts,rest,tri){
  function step(xyz,dt,wind,reset){
   x=xyz;contacts=0;maxMM=0;
   const decay=reset?0:Math.exp(-Math.min(.1,Math.max(0,dt))/.032);
+  // A sewn bridge is constrained on both sides. Replaying last step's offset
+  // can hold a fold against a surface which has already moved away. Refit
+  // those vertices from the skinned input, keeping warm starts on free cloth.
+  const bridge=spans['0943'];
   let left=0;
   for(let a of changed){
    let mag=0;
-   for(let k=a;k<a+3;k++){old[k]*=decay;mag+=old[k]*old[k]}
+   const release=mate[a]||(a>=bridge[0]&&a<bridge[1])?0:decay;
+   for(let k=a;k<a+3;k++){old[k]*=release;mag+=old[k]*old[k]}
    if(mag<1e-14){dirty[a]=0;old[a]=old[a+1]=old[a+2]=0;continue}
    changed[left++]=a;x[a]+=old[a];x[a+1]+=old[a+1];x[a+2]+=old[a+2]
   }

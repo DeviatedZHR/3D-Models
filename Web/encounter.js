@@ -93,6 +93,11 @@ function pause(b){
  $('#pause').title=(b?'继续':'暂停')+'（空格）';$('#pause').setAttribute('aria-label',b?'继续':'暂停')
 }
 $('#pause').onclick=()=>pause(!opt.paused);
+function mode(auto){
+ opt.auto=auto;pressed('#partner',!auto);pressed('#auto',auto);pause(false);
+ if(auto&&play.state().key===5&&!play.state().blending)play.play(0)
+}
+$('#partner').onclick=()=>mode(false);$('#auto').onclick=()=>mode(true);
 const buttons=[];
 [0,1,3,2,4].forEach((k,i)=>{
  const b=document.createElement('button');b.innerHTML='<i>0'+(i+1)+'</i>'+p.clips[k].title+'<span></span>';b.onclick=()=>{pause(false);play.play(k);lookAt=-1e5};buttons[k]=b;$('#actions').appendChild(b)
@@ -122,6 +127,8 @@ function camera(angle,tilt,span,cx,cy,cz){
 let sh=info[2]||1.46,stats={},steps=0;
 function paint(dt){
  const state=play.state(),f=state.frame;
+ const msg=opt.enabled?(state.key===5?'倾听中':'实时解算'):'原始绑定';
+ if($('#mode').textContent!==msg)$('#mode').textContent=msg;
  const smoothDt=1-Math.exp(-10*dt);
  phi=lerp(phi,orbit,smoothDt);theta=lerp(theta,elev,smoothDt);zoom=lerp(zoom,mag,smoothDt);focus=lerp(focus,close,1-Math.exp(-6*dt));
  const wave=state.key===0?smooth((f-67)/36)-smooth((f-177)/41):0;
@@ -131,7 +138,7 @@ function paint(dt){
  const center=lerp(.829-.091*mobile-.066*margin,sh-.039-.049*wave-.04*mobile,focus);
  upload();camera(phi,theta,span,focus*(info[0]-.099*wave*Math.cos(phi)),focus*info[1],center);
  for(let k=0;k<buttons.length;k++){
-  const b=buttons[k];b.setAttribute('aria-pressed',String(state.key===k));b.dataset.next=state.next===k?'yes':'no';
+  const b=buttons[k];if(!b)continue;b.setAttribute('aria-pressed',String(state.key===k));b.dataset.next=state.next===k?'yes':'no';
   b.querySelector('span').style.transform='scaleX('+(state.key===k?state.progress:0)+')'
  }
 }
@@ -167,6 +174,8 @@ if(location.hash==='#film'&&typeof record63==='function'){
   cv.dispatchEvent(new PointerEvent('pointermove',{clientX:.91*innerWidth,clientY:.55*innerHeight}));
   for(let k=0;k<16;k++)sim(1/60,performance.now());test('turn',play.state().yaw>.025);
   $('#face').click();test('near',close===1);$('#home').click();
+  $('#auto').click();test('auto',opt.auto);$('#partner').click();test('companion',!opt.auto);
+  play.seek(5,287.8);sim(1/60,performance.now());test('wrap',play.state().frame<1&&play.state().key===5);
   buttons[2].click();for(let k=0;k<39;k++)sim(1/60,performance.now());test('switch',play.state().key===2);
   buttons[3].click();test('queued',play.state().next===3);
   key='2';ff='53';v='0';a='.48'
@@ -174,7 +183,7 @@ if(location.hash==='#film'&&typeof record63==='function'){
  play.seek(+key,+ff);opt.paused=true;lookAt=-1e5;focus=+v;view(focus);theta=elev;orbit=phi=Number(a||0);
  for(let i=0;i<16;i++)sim(1/60,performance.now());paint(0);
  test('webgl',gl.getContext().getError()===0&&gl.info.render.triangles===188476&&pos.every(Number.isFinite));
- console.log('PAGE63',JSON.stringify({report,stats,frame:play.state()}))
+ console.log('PAGE64',JSON.stringify({report,stats,frame:play.state()}))
 }else requestAnimationFrame(loop)
 }
 encounter().catch(fail);
