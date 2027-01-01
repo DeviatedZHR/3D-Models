@@ -1,0 +1,31 @@
+{
+  "X": {
+    "faces": 77276,
+    "source": "【明日方舟：终末地】小刻_by_茶叶味香皂_7830062dd07c0f8e098b45c73d130c13.zip",
+    "texture_names": [
+      "textures/T_actor_sweetpie_face_01_D.png",
+      "textures/T_actor_sweetpie_iris_01_D.png",
+      "textures/T_actor_sweetpie_hair_01_D.png",
+      "textures/T_actor_sweetpie_body_01_D.png",
+      "textures/T_actor_sweetpie_cloth_01_D.png",
+      "textures/T_actor_sweetpie_cloth_02_D.png",
+      "textures/T_actor_sweetpie_hair_02_D.png"
+    ],
+    "scale_mm": 80.55805735443893,
+    "stance": "PMX rest"
+  },
+  "D": {
+    "faces": 64992,
+    "source": "【明日方舟：终末地】女管理员_无面具_by_茶叶味香皂_0d417310ca56b031ff43648c04ab4db3.zip",
+    "texture_names": [
+      "textures/T_npc_major_endminfunmasked_face_01_D.png",
+      "textures/T_npc_major_endminfunmasked_iris_01_D.png",
+      "textures/T_npc_major_endminfunmasked_hair_01_D.png",
+      "textures/T_actor_endminf_body_01_D.png",
+      "textures/T_actor_endminf_cloth_01_D.png",
+      "textures/T_actor_endminf_cloth_04_D.png"
+    ],
+    "scale_mm": 80.55806628126153,
+    "stance": "PMX rest"
+  }
+}

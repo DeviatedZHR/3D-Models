@@ -1,0 +1,244 @@
+{
+ "outer_sha256": "509de0d6cb16ff4591734707627dc3660a6c2537340ccd169a80f295f0e1bc82",
+ "source": "V52/Fit/fit-V52.npz",
+ "source_sha256": "58958e711ee40ac50161d58f7547e4dcf3257431efa4e069a43b2c9a30999894",
+ "trim_sha256": "5cbe2e877b636de6c5dfa9a466dbc6d1e5143f439ffa2a4b25d992305bbf4231",
+ "meshes": {
+  "CoatFront_A": {
+   "support": 940,
+   "count": 876,
+   "triangles": 1584,
+   "min_area_mm2": 0.18996597826480865,
+   "support_gap_min_med_max_mm": [
+    0.3072,
+    0.8738,
+    1.2194
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "CoatFront_B": {
+   "support": 940,
+   "count": 612,
+   "triangles": 1100,
+   "min_area_mm2": 0.20107531547546387,
+   "support_gap_min_med_max_mm": [
+    0.2712,
+    0.7929,
+    1.1297
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "CoatRear_A": {
+   "support": 940,
+   "count": 1524,
+   "triangles": 2772,
+   "min_area_mm2": 0.15042556822299957,
+   "support_gap_min_med_max_mm": [
+    0.2761,
+    0.894,
+    1.3005
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "CoatRear_B": {
+   "support": 940,
+   "count": 1668,
+   "triangles": 3036,
+   "min_area_mm2": 0.17096514999866486,
+   "support_gap_min_med_max_mm": [
+    0.294,
+    0.8654,
+    1.1785
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "DressArc": {
+   "support": 946,
+   "count": 1380,
+   "triangles": 2508,
+   "min_area_mm2": 0.12244295328855515,
+   "support_gap_min_med_max_mm": [
+    0.3521,
+    1.0983,
+    1.3749
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "DressDart_A": {
+   "support": 946,
+   "count": 1064,
+   "triangles": 1812,
+   "min_area_mm2": 0.24663524329662323,
+   "support_gap_min_med_max_mm": [
+    0.3094,
+    0.5511,
+    1.0353
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "DressDart_B": {
+   "support": 946,
+   "count": 1064,
+   "triangles": 1812,
+   "min_area_mm2": 0.2546398937702179,
+   "support_gap_min_med_max_mm": [
+    0.31,
+    0.5538,
+    1.0367
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "DressWaist": {
+   "support": 946,
+   "count": 825,
+   "triangles": 1480,
+   "min_area_mm2": 0.2052019238471985,
+   "support_gap_min_med_max_mm": [
+    0.3624,
+    0.6834,
+    1.0698
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "Facing_A": {
+   "support": 940,
+   "count": 1740,
+   "triangles": 3168,
+   "min_area_mm2": 0.15227261185646057,
+   "support_gap_min_med_max_mm": [
+    0.3952,
+    1.2954,
+    1.818
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "Facing_B": {
+   "support": 940,
+   "count": 1404,
+   "triangles": 2552,
+   "min_area_mm2": 0.15504762530326843,
+   "support_gap_min_med_max_mm": [
+    0.3394,
+    1.2151,
+    1.6976
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "LiningRib_A1": {
+   "support": 975,
+   "count": 255,
+   "triangles": 400,
+   "min_area_mm2": 0.8724492192268372,
+   "support_gap_min_med_max_mm": [
+    0.2766,
+    0.5354,
+    0.7087
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "LiningRib_A2": {
+   "support": 975,
+   "count": 255,
+   "triangles": 400,
+   "min_area_mm2": 0.8533617258071899,
+   "support_gap_min_med_max_mm": [
+    0.2688,
+    0.531,
+    0.7051
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "LiningRib_A3": {
+   "support": 975,
+   "count": 255,
+   "triangles": 400,
+   "min_area_mm2": 0.8471389412879944,
+   "support_gap_min_med_max_mm": [
+    0.2505,
+    0.5274,
+    0.7041
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "LiningRib_B1": {
+   "support": 975,
+   "count": 255,
+   "triangles": 400,
+   "min_area_mm2": 0.8724539279937744,
+   "support_gap_min_med_max_mm": [
+    0.2769,
+    0.5353,
+    0.7093
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "LiningRib_B2": {
+   "support": 975,
+   "count": 255,
+   "triangles": 400,
+   "min_area_mm2": 0.8533886671066284,
+   "support_gap_min_med_max_mm": [
+    0.267,
+    0.5315,
+    0.7054
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "LiningRib_B3": {
+   "support": 975,
+   "count": 255,
+   "triangles": 400,
+   "min_area_mm2": 0.8484365344047546,
+   "support_gap_min_med_max_mm": [
+    0.2507,
+    0.5285,
+    0.7023
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "Point_A": {
+   "support": 940,
+   "count": 33,
+   "triangles": 56,
+   "min_area_mm2": 0.45546919107437134,
+   "support_gap_min_med_max_mm": [
+    0.5655,
+    2.2186,
+    3.1756
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  },
+  "Point_B": {
+   "support": 940,
+   "count": 33,
+   "triangles": 56,
+   "min_area_mm2": 0.44302332401275635,
+   "support_gap_min_med_max_mm": [
+    0.5105,
+    2.0026,
+    3.167
+   ],
+   "hits": {},
+   "inward_or_degenerate": 0
+  }
+ },
+ "passes": true,
+ "triangulation": "blender"
+}

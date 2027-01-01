@@ -1,0 +1,300 @@
+{
+ "sources": {
+  "V51.2/Blender/V51.2-四组试衣.blend": "7063fac2d9b326e8a2536cbc74a15feeac04273ec3d91790c1e09565426014ab",
+  "V51.2/Temp/fit-E2.npz": "e1e495a54f655f61b70ea72c02558e3acb3f3d5e05a374f0316fd38491ff8dc8",
+  "V52/Fit/fit-V52.npz": "58958e711ee40ac50161d58f7547e4dcf3257431efa4e069a43b2c9a30999894",
+  "V52/Trim/trims.npz": "509de0d6cb16ff4591734707627dc3660a6c2537340ccd169a80f295f0e1bc82",
+  "V52/Trim/inner.npz": "5cbe2e877b636de6c5dfa9a466dbc6d1e5143f439ffa2a4b25d992305bbf4231"
+ },
+ "order": [
+  "E2",
+  "V52"
+ ],
+ "blender": "5.3.1",
+ "complete": true,
+ "changes": [
+  843,
+  935,
+  936,
+  940,
+  946,
+  952,
+  953
+ ],
+ "detail": {
+  "Facing_A": {
+   "vertices": 1740,
+   "polygons": 1584,
+   "archive": "trims.npz"
+  },
+  "Facing_B": {
+   "vertices": 1404,
+   "polygons": 1276,
+   "archive": "trims.npz"
+  },
+  "CoatFront_A": {
+   "vertices": 876,
+   "polygons": 792,
+   "archive": "trims.npz"
+  },
+  "CoatFront_B": {
+   "vertices": 612,
+   "polygons": 550,
+   "archive": "trims.npz"
+  },
+  "CoatRear_A": {
+   "vertices": 1524,
+   "polygons": 1386,
+   "archive": "trims.npz"
+  },
+  "CoatRear_B": {
+   "vertices": 1668,
+   "polygons": 1518,
+   "archive": "trims.npz"
+  },
+  "DressArc": {
+   "vertices": 1380,
+   "polygons": 1254,
+   "archive": "trims.npz"
+  },
+  "Point_A": {
+   "vertices": 33,
+   "polygons": 56,
+   "archive": "trims.npz"
+  },
+  "Point_B": {
+   "vertices": 33,
+   "polygons": 56,
+   "archive": "trims.npz"
+  },
+  "DressWaist": {
+   "vertices": 825,
+   "polygons": 740,
+   "archive": "inner.npz"
+  },
+  "DressDart_A": {
+   "vertices": 1064,
+   "polygons": 906,
+   "archive": "inner.npz"
+  },
+  "LiningRib_A1": {
+   "vertices": 255,
+   "polygons": 200,
+   "archive": "inner.npz"
+  },
+  "LiningRib_A2": {
+   "vertices": 255,
+   "polygons": 200,
+   "archive": "inner.npz"
+  },
+  "LiningRib_A3": {
+   "vertices": 255,
+   "polygons": 200,
+   "archive": "inner.npz"
+  },
+  "DressDart_B": {
+   "vertices": 1064,
+   "polygons": 906,
+   "archive": "inner.npz"
+  },
+  "LiningRib_B1": {
+   "vertices": 255,
+   "polygons": 200,
+   "archive": "inner.npz"
+  },
+  "LiningRib_B2": {
+   "vertices": 255,
+   "polygons": 200,
+   "archive": "inner.npz"
+  },
+  "LiningRib_B3": {
+   "vertices": 255,
+   "polygons": 200,
+   "archive": "inner.npz"
+  }
+ },
+ "devices": [
+  "NVIDIA GeForce RTX 4070 Laptop GPU"
+ ],
+ "camera_z_m": 0.876,
+ "pixels_per_mm": 0.6,
+ "samples": 6,
+ "prior_objects": 127,
+ "angles": [
+  0,
+  35,
+  90,
+  135,
+  180,
+  -135,
+  -90,
+  -35
+ ],
+ "waist": {
+  "method": "Front central alpha run above 127, zero-based rows 361 to 409, mean from 400 to 418 inclusive. Width in pixels.",
+  "E2": {
+   "min_px": 133,
+   "first_row": 388,
+   "mean_px_400_418": 144.737
+  },
+  "V52": {
+   "min_px": 133,
+   "first_row": 388,
+   "mean_px_400_418": 145.211
+  }
+ },
+ "qa": {
+  "0": {
+   "sha256": "5dfdf179c2aa0a5e6ee20dcb6dd6cd50c7a976b7a973bf2f1751788c01345875",
+   "bbox": [
+    [
+     110,
+     75,
+     706,
+     1084
+    ],
+    [
+     110,
+     75,
+     706,
+     1084
+    ]
+   ],
+   "E2_vs_previous_fraction": 0.003297162351677425,
+   "changed_mask_pixels": 1183
+  },
+  "35": {
+   "sha256": "488db0ed92e3b526b311d03c51c7cf19e5e90a8e5eccf5a6aaeadced1ffb84f2",
+   "bbox": [
+    [
+     166,
+     75,
+     685,
+     1084
+    ],
+    [
+     166,
+     75,
+     685,
+     1084
+    ]
+   ],
+   "E2_vs_previous_fraction": 0.003335459383724213,
+   "changed_mask_pixels": 2003
+  },
+  "90": {
+   "sha256": "39e3e74b61651ace09202c522199c4694151e969b9e443e0957e7bcf43deca93",
+   "bbox": [
+    [
+     298,
+     75,
+     573,
+     1084
+    ],
+    [
+     300,
+     75,
+     573,
+     1084
+    ]
+   ],
+   "E2_vs_previous_fraction": 0.003080606410674971,
+   "changed_mask_pixels": 1396
+  },
+  "135": {
+   "sha256": "78608f26a94ffd7e247579be38e6eec1a11f0ada694d6dd376075d1d5e8f12d3",
+   "bbox": [
+    [
+     199,
+     75,
+     680,
+     1084
+    ],
+    [
+     199,
+     75,
+     680,
+     1084
+    ]
+   ],
+   "E2_vs_previous_fraction": 0.0023437164800274597,
+   "changed_mask_pixels": 1665
+  },
+  "180": {
+   "sha256": "c9167e09e27fc16bb3420c649df4a6df736b4242fbbb9e0bfe8b56b2f493fa31",
+   "bbox": [
+    [
+     110,
+     75,
+     706,
+     1084
+    ],
+    [
+     110,
+     75,
+     706,
+     1084
+    ]
+   ],
+   "E2_vs_previous_fraction": 0.0031781241607066477,
+   "changed_mask_pixels": 1151
+  },
+  "-135": {
+   "sha256": "433f887208b35fb07c6b5ad59732f2a37f5c4508c9c6ff062621e4604533912e",
+   "bbox": [
+    [
+     136,
+     75,
+     617,
+     1084
+    ],
+    [
+     136,
+     75,
+     617,
+     1084
+    ]
+   ],
+   "E2_vs_previous_fraction": 0.0026445745743044497,
+   "changed_mask_pixels": 1567
+  },
+  "-90": {
+   "sha256": "c6ab1b697b802026b0b1783ba4b6f58b9c8d6f693d9c645777587432ef607b43",
+   "bbox": [
+    [
+     243,
+     75,
+     518,
+     1084
+    ],
+    [
+     243,
+     75,
+     516,
+     1084
+    ]
+   ],
+   "E2_vs_previous_fraction": 0.0028958094456952035,
+   "changed_mask_pixels": 1351
+  },
+  "-35": {
+   "sha256": "af5b904f192f4115f7a42ebe59fc8a1aae4fb998bac44a3a676396526fde439f",
+   "bbox": [
+    [
+     131,
+     75,
+     650,
+     1084
+    ],
+    [
+     130,
+     75,
+     650,
+     1084
+    ]
+   ],
+   "E2_vs_previous_fraction": 0.002575630100289565,
+   "changed_mask_pixels": 1709
+  }
+ }
+}

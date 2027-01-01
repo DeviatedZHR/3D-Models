@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>基石少女 · V52 八向服装对照</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192e52;--soft:#52677e;--blue:#254ba2;--line:#cad4df;--panel:#fff;--mist:#e5eaf0;--floor:#c7d5e3;--top:#e6edf3;--guide:#2e507c;--gold:#905819;color-scheme:light;background:#eff3f7;color:var(--ink);font:15px/1.55 "Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+body,h1,h2,h3,p,figure,ul{margin:0}
+body{border-top:5px solid #244888}
+main{margin:auto;width:min(100%,2020px);padding:clamp(14px,1.5vw,30px) clamp(15px,2.4vw,54px) 15px}
+button,input,select{font:inherit;color:inherit;cursor:pointer;accent-color:var(--blue);margin:0}
+button{border:1px solid transparent;padding:7px 12px;border-radius:7px;background:none;line-height:1.4;white-space:nowrap;font-size:14px}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #c8802b;outline-offset:1px}
+button:hover{background:#dde7f2}
+button[aria-pressed=true]{background:var(--ink);font-weight:650;color:#fff}
+header,.title,.toolbar,.toggle,.notes,.legend,.tags,nav,.splitbar,.splitcontrols,.pairinfo,.summary,footer,.label,.ftr,.mark{display:flex;align-items:center;flex-wrap:wrap}
+header,.toolbar,.notes,.legend,.label,.ftr,.splitbar,.pairinfo,footer,.summary{justify-content:space-between}
+header{margin-bottom:19px;gap:14px}
+.title{gap:15px;flex-wrap:nowrap}
+.mark{flex:none;background:var(--ink);flex-direction:column;align-items:center;justify-content:center;width:62px;height:68px;clip-path:polygon(0 0,100% 0,100% 83%,50% 100%,0 83%);color:white;font:700 16px Arial;letter-spacing:.055em;padding-bottom:5px}
+.mark svg{width:30px;height:30px}
+h1{font-size:clamp(24px,2vw,34px);font-weight:700;letter-spacing:.03em;line-height:1.4}
+.title p,footer{color:var(--soft);font-size:13px}
+.title p{margin-top:3px}
+nav,.toggle,.tags{gap:4px}
+#tabs{background:var(--panel);padding:4px;border:1px solid #bfccda;border-radius:12px}
+#tabs button{font-size:15px;padding:10px 16px}
+#tabs button[aria-pressed=true]{background:#274a90}
+#views{background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 6px 17px rgba(30,46,72,.045);overflow:hidden}
+.toolbar{gap:10px;padding:11px 15px;border-bottom:1px solid var(--line)}
+#angles button{padding:8px 9px}
+#angles button.arrow{font:500 25px/1 Arial;margin:0;padding:4px 9px}
+#zooms{background:#eaf0f6;padding:4px;border-radius:10px}
+#zooms button{font-size:13px}
+#zooms button[aria-pressed=true]{color:#204383;background:white;box-shadow:0 1px 3px #18273f25}
+.notes{gap:13px;padding:11px 20px;font-size:14px;color:#435a78;background:#f9fbfd}
+#tip{flex:1 1 450px}
+#op{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+#op label{cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:13px}
+#op input{width:15px;height:15px}
+#shade{border:1px solid #cbd6df;background:white;font-size:13px;padding:4px 9px;display:flex;align-items:center;gap:8px;min-width:80px;justify-content:center}
+#shade:hover{background:#eee}
+#chip{width:12px;height:12px;border-radius:50%;border:1px solid #a3b0bc;background:var(--floor)}
+body[data-tone=night]{--floor:#44536e;--top:#27364f;--guide:#c3dcff}
+body[data-tone=white]{--floor:#fff;--top:#fff}
+#plates{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:2px;background:#fff}
+.item{position:relative;min-width:0;overflow:hidden;background:#f8fafc}
+.label{padding:10px 15px;gap:4px;background:#e5edf4;border-bottom:1px solid #ced9e4;color:#233b5a}
+.lead .label{background:#244789;color:white;border-color:#244789}
+.ref .label{background:#edf1f5}
+h2{font-size:clamp(16px,1.13vw,22px);line-height:1.5;font-weight:660}
+h2 b{display:inline-block;font:700 1em Arial,sans-serif;margin-right:.6em;letter-spacing:.01em;color:#244881}
+.lead h2 b{color:#e1ebff}
+.label small{font-size:12px;color:var(--soft)}
+.lead .label small{color:#e9effd}
+.field{position:relative;overflow:hidden;background:linear-gradient(to bottom,var(--top),var(--floor))}
+.frame{position:relative;aspect-ratio:var(--ratio);margin:auto;width:min(100%,var(--wide));isolation:isolate}
+canvas{display:block;width:100%;height:100%;user-select:none;-webkit-user-select:none}
+.item .field{cursor:zoom-in}
+.full .field:after{content:"";position:absolute;bottom:2.6%;left:6%;width:88%;border-top:1px solid var(--guide);opacity:.14;pointer-events:none}
+.ftr{padding:10px 15px;gap:4px;background:#f4f7fa;border-bottom:1px solid #dee6ee;font-size:13px;color:var(--soft)}
+.ftr span{min-width:0}
+.ftr button,.splitcontrols button{font-size:13px;padding:5px 10px;color:#2a467c;border:1px solid #c3d0df;background:white}
+.ftr button:hover,.splitcontrols button:hover{background:#dfeaf5}
+.ftr button:after{content:" ›";font:14px/1 Arial}
+#dual{background:#f5f8fb;border-top:1px solid var(--line)}
+.splitbar,.pairinfo{max-width:1100px;margin:auto;padding:8px 16px;gap:8px}
+.splitbar>span{font-weight:650;min-width:160px}
+.splitbar>span:nth-of-type(2){text-align:right}
+#swap{background:white;border-color:var(--line)}
+#slideField{width:100%;display:flex;justify-content:center;position:relative}
+#slideFrame{width:min(100%,var(--split-width),720px);cursor:ew-resize;touch-action:none}
+#slideFrame canvas,#sliderLine{position:absolute;inset:0}
+#slideFrame canvas{background:linear-gradient(to bottom,var(--top),var(--floor))}
+#sliderLine{width:2px;left:50%;background:#193465;box-shadow:0 0 0 1px #ffffffbf;pointer-events:none}
+#sliderLine i{position:absolute;display:block;width:32px;height:32px;font:700 19px/32px Arial;text-align:center;font-style:normal;top:50%;left:1px;transform:translate(-50%,-50%);color:white;background:#1a3c77;border-radius:100%;box-shadow:0 0 0 2px #fff}
+.splitcontrols{justify-content:center;gap:14px;padding:10px 12px;color:#283f62;font-size:14px}
+#bar{width:min(36vw,410px)}
+#pairType button{padding:6px 12px}
+#pairType{background:#e2e9f1;border-radius:9px;padding:3px}
+.legend{font-size:13px;gap:8px;padding:12px 17px;color:#536a81}
+#key{color:#234a82;font-weight:600}
+details{margin-top:13px;background:white;border:1px solid var(--line);border-radius:12px}
+summary{font-weight:650;font-size:15px;cursor:pointer;padding:12px 18px}
+summary small{color:var(--soft);font-size:13px;padding-left:12px;font-weight:400}
+.explain{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,9fr);padding:3px 18px 17px;gap:25px}
+.explain table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}
+th,td{padding:7px 9px;border-top:1px solid #d4dfea;white-space:nowrap}
+th{background:#edf3f8}td:first-child,th:first-child{text-align:left}
+td:last-child{font-weight:600;color:#204585}
+.explain p{color:#475e78;font-size:13px;line-height:1.8;margin:2px 0 6px}
+footer{padding:15px 2px 3px;gap:6px;font-size:12px}
+#err{background:#fff2e6;color:#713815;padding:10px 12px}
+#views{--ratio:816/1116;--wide:43vh;--split-width:42vh}
+#views.big{--ratio:960/1120;--wide:51vh;--split-width:48vh}
+#views[data-mode=pair] .frame,#views[data-mode=clay] .frame{--wide:47vh}
+#views[data-mode=pair].big .frame,#views[data-mode=clay].big .frame{--wide:56vh}
+@media(min-width:1700px){
+ #tabs button{font-size:17px;padding:10px 19px}
+ #angles button,.title p,.notes,#zooms button{font-size:16px}
+ .ftr,.ftr button,.splitcontrols button,.legend,#op label,#shade,.explain p{font-size:15px}
+ .label small,footer{font-size:14px}
+}
+@media(max-width:1200px){
+ main{padding:16px 16px 10px}.mark{width:53px;height:60px}.title{gap:10px}.title p{font-size:12px}
+ #tabs button{font-size:14px;padding:9px 11px}.toolbar{gap:6px;padding:9px}
+ .label,.ftr{padding:9px 10px}.ftr{font-size:12px}.label small{font-size:11px}.ftr button{padding:5px 7px;font-size:12px}
+ #angles button{font-size:13px;padding:7px 6px}#zooms button{font-size:13px;padding:7px 9px}
+ .notes,.legend{padding:10px 13px;gap:6px;font-size:13px}#op{gap:12px}
+}
+@media(max-width:990px){
+ header,.toolbar{justify-content:center;gap:10px}header{margin-bottom:12px}
+ .label{justify-content:center;gap:0;flex-direction:column}.ftr{justify-content:center;gap:5px;flex-direction:column}
+ .explain{grid-template-columns:1fr;gap:12px}
+ .title p{text-align:center}.notes{justify-content:center;gap:8px}#tip{text-align:center;flex-basis:100%}
+ .legend{font-size:12px}.mark{height:56px;width:50px;font-size:14px}.mark svg{width:23px;height:23px}
+ #tabs{gap:3px}
+}
+@media(max-width:760px){
+ main{padding:11px 9px}header{margin-bottom:10px}
+ h1{font-size:22px}.title p{font-size:11px}.mark{width:45px;height:52px;font-size:13px}
+ #tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;gap:2px;padding:3px}
+ #tabs button{padding:9px 0;font-size:13px}
+ .toolbar{padding:7px 6px;gap:4px}
+ #angles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:1px}
+ #angles.short{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #angles button{font-size:12px;padding:7px 0}.arrow{display:none}
+ #zooms{display:grid;width:100%;grid-template-columns:repeat(4,minmax(0,1fr));padding:3px;gap:2px}
+ #zooms button{padding:6px 0;font-size:12px}
+ #plates{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:5px}#views[data-mode=four] .item.ref{order:1}
+ .label{padding:6px 4px}.label h2{font-size:15px}.label small{font-size:11px}
+ .ftr{font-size:12px;gap:5px;padding:7px 0}.ftr button{padding:5px 8px}
+ .notes{gap:8px;font-size:12px;padding:8px 10px}#op{justify-content:center}#op label,#shade{font-size:12px}#shade{padding:4px 7px}
+ .legend{font-size:12px;gap:4px;padding:9px 12px}
+ .splitbar{padding:8px 5px;gap:5px}.splitbar>span{min-width:0;font-size:12px}.splitbar>span:nth-of-type(2){text-align:right}
+ #pairType{width:100%;order:-1;justify-content:center}#pairType button{flex:1;font-size:13px}
+ .splitcontrols{padding:9px 5px;gap:7px;font-size:12px}#bar{width:min(40vw,220px)}
+ .splitcontrols button{font-size:12px;padding:6px}
+ #swap{font-size:12px;padding:6px 9px}#sliderLine i{width:28px;height:28px;font-size:17px;line-height:28px}
+ #slideFrame{width:min(100%,52vh)}#views.big #slideFrame{width:min(100%,62vh)}
+ summary{font-size:14px;padding:10px 12px}summary small{font-size:11px;padding-left:4px}
+ .explain{padding:0 8px 8px}.explain table{font-size:12px}th,td{padding:7px 5px}.explain p{font-size:12px}
+ footer{font-size:11px;line-height:1.6}
+}
+@media(max-width:500px){
+ #views[data-mode=pair] #plates,#views[data-mode=clay] #plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #tabs button{font-size:12px}.title p{font-size:11px}.title{gap:9px}.legend span:last-child{display:none}
+}
+@media(max-width:345px){
+ #tabs button{font-size:11px}.title h1{font-size:20px}.title p{font-size:10px}
+ .ftr span{font-size:11px}summary small{display:none}#angles button{font-size:11px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="title"><div class="mark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1Q18 13 29 16Q18 18 16 31Q14 18 3 16Q14 13 16 1Z" fill="#e3edff"/><path d="M16 9L19 16L16 23L13 16Z" fill="#345695"/><path d="M5 5L11 10M27 5L21 10M5 27L11 22M27 27L21 22" stroke="#c4d9fa" stroke-width="1.5"/></svg>V52</div>
+<div><h1>基石少女 · 服装重建</h1><p>E2 自然舒展　/　同一体型，八向正交对照</p></div></div>
+<nav id="tabs" aria-label="选择比较模式"></nav>
+</header>
+<noscript>请下载 HTML 文件，用支持 JavaScript 的浏览器打开。图像均已内嵌。</noscript>
+<section id="views" data-mode="four" class="full">
+<div class="toolbar"><nav id="angles" aria-label="观察角度"></nav><nav id="zooms" aria-label="对照范围"></nav></div>
+<div class="notes"><p id="tip"></p><div id="op"><label id="edgeLabel" hidden><input id="edge" type="checkbox">叠加 E2 外轮廓</label><label><input type="checkbox" id="waist">腰部对齐线</label><button id="shade" aria-label="更换画面背景"><span id="chip"></span><span id="tone">雾蓝底</span></button></div></div>
+<div id="err" role="alert" hidden></div>
+<div id="plates"></div>
+<div id="dual" hidden>
+<div class="splitbar"><span id="lt"></span><nav id="pairType" aria-label="切换滑动对照材质"></nav><button id="swap" aria-label="交换左右">交换左右 ⇄</button><span id="rt"></span></div>
+<div id="slideField" class="field"><figure class="frame" id="slideFrame"><canvas id="right"></canvas><canvas id="left"></canvas><div id="sliderLine"><i>↔</i></div></figure></div>
+<div class="splitcontrols"><span id="sl"></span><input id="bar" type="range" min="0" max="100" step=".1" value="50" aria-label="对照分隔线"><span id="sr"></span><button id="flip">整张切换</button><button id="reset">居中</button></div>
+</div>
+<div class="legend"><span id="key"></span><span>← → 换角度　·　可同步切换观察范围</span></div>
+</section>
+<details><summary>裁片与尺寸说明 <small>主外套截面　/　单位 mm</small></summary>
+<div class="explain">
+<table>
+<thead><tr><th>测量项目</th><th>原版 E2</th><th>重建 V52</th></tr></thead>
+<tbody>
+<tr><td>收腰处总宽</td><td>221.2</td><td>221.2</td></tr>
+<tr><td>收腰处前襟开口</td><td>89.2</td><td>98.7</td></tr>
+<tr><td>腰下前襟开口</td><td>132.8</td><td>148.1</td></tr>
+<tr><td>外套前摆最低点</td><td>834.2</td><td>854.1</td></tr>
+<tr><td>外套后摆最低点</td><td>851.4</td><td>818.9</td></tr>
+<tr><td>内裙最低点</td><td>772.4</td><td>772.4</td></tr>
+</tbody>
+</table>
+<div><p><strong>量测口径</strong>　收腰处取 E2 主外套高度 1159.32 mm，腰下取 1100 mm。开口量测同一截面前方左右衣襟的横向间隔。数据来自服装主体网格，独立饰边未计入。</p>
+<p><strong>看图提示</strong>　正面比较衣襟开口，转到前侧 35° 看腰侧到裙摆之间的线条，再到背面检查后摆垂坠和飘带。两个参考保留各自的站姿，以颈高对齐。着色方式有差异，只作服装和层次参考。</p>
+<p><strong>使用范围</strong>　此页展示 Blender 中的静态服装效果。18 件新饰边与原衣片未检出静态交叉。直接套用旧骨骼动作时，抽检的 9 帧均有衣体交叉。绑定校正、衣物解算与运行时效果须另行验证。</p></div>
+</div></details>
+<footer><span>基石少女原型 · 宁嗲我叫那路多　 /　 《明日方舟：终末地》参考模型 · 茶叶味香皂</span><span>静态审阅　·　个人研究　·　离线浏览</span></footer>
+</main><script>
+/*__JS__*/
+</script></body></html>

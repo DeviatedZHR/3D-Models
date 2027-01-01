@@ -1,0 +1,159 @@
+{
+  "source": "V52\\Fit\\fit-V52.npz",
+  "sha256": "58958e711ee40ac50161d58f7547e4dcf3257431efa4e069a43b2c9a30999894",
+  "panels": {
+    "DressWaist": {
+      "source": 946,
+      "vertices": 825,
+      "polygons": 740,
+      "support_offset_mm": [
+        0.38,
+        0.69,
+        1.08
+      ],
+      "length_mm": 97.20948440205244,
+      "width_mm": [
+        8.824,
+        11.908,
+        13.232
+      ],
+      "step_mm": 1.361641526789207
+    },
+    "DressDart_A": {
+      "source": 946,
+      "vertices": 1064,
+      "polygons": 906,
+      "support_offset_mm": [
+        0.33,
+        0.56,
+        1.04
+      ],
+      "length_mm": 316.828142859897,
+      "width_mm": [
+        1.312,
+        3.991,
+        4.198
+      ],
+      "step_mm": 2.15222345654376
+    },
+    "LiningRib_A1": {
+      "source": 975,
+      "vertices": 255,
+      "polygons": 200,
+      "support_offset_mm": [
+        0.28,
+        0.54,
+        0.71
+      ],
+      "length_mm": 161.4626850929546,
+      "width_mm": [
+        2.561,
+        2.572,
+        2.573
+      ],
+      "step_mm": 3.249582378043371
+    },
+    "LiningRib_A2": {
+      "source": 975,
+      "vertices": 255,
+      "polygons": 200,
+      "support_offset_mm": [
+        0.28,
+        0.54,
+        0.71
+      ],
+      "length_mm": 161.6825638399011,
+      "width_mm": [
+        2.573,
+        2.586,
+        2.595
+      ],
+      "step_mm": 3.3378279523270433
+    },
+    "LiningRib_A3": {
+      "source": 975,
+      "vertices": 255,
+      "polygons": 200,
+      "support_offset_mm": [
+        0.28,
+        0.54,
+        0.71
+      ],
+      "length_mm": 162.09413217174026,
+      "width_mm": [
+        2.566,
+        2.596,
+        2.615
+      ],
+      "step_mm": 3.463623793736511
+    },
+    "DressDart_B": {
+      "source": 946,
+      "vertices": 1064,
+      "polygons": 906,
+      "support_offset_mm": [
+        0.33,
+        0.56,
+        1.04
+      ],
+      "length_mm": 314.91616268824527,
+      "width_mm": [
+        1.311,
+        4.016,
+        4.18
+      ],
+      "step_mm": 2.108595957744633
+    },
+    "LiningRib_B1": {
+      "source": 975,
+      "vertices": 255,
+      "polygons": 200,
+      "support_offset_mm": [
+        0.28,
+        0.54,
+        0.71
+      ],
+      "length_mm": 161.45975446519068,
+      "width_mm": [
+        2.561,
+        2.572,
+        2.573
+      ],
+      "step_mm": 3.25101746450012
+    },
+    "LiningRib_B2": {
+      "source": 975,
+      "vertices": 255,
+      "polygons": 200,
+      "support_offset_mm": [
+        0.28,
+        0.54,
+        0.71
+      ],
+      "length_mm": 161.69879480978054,
+      "width_mm": [
+        2.566,
+        2.586,
+        2.595
+      ],
+      "step_mm": 3.3574970754419766
+    },
+    "LiningRib_B3": {
+      "source": 975,
+      "vertices": 255,
+      "polygons": 200,
+      "support_offset_mm": [
+        0.28,
+        0.54,
+        0.71
+      ],
+      "length_mm": 162.09983719276863,
+      "width_mm": [
+        2.568,
+        2.596,
+        2.612
+      ],
+      "step_mm": 3.4629606924930143
+    }
+  }
+}
