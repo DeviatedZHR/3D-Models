@@ -1,0 +1,110 @@
+{
+  "lids/apply": {
+    "iris_vertex_count": 258,
+    "delta_mm": [
+      3.65,
+      2.25
+    ],
+    "rest": 0.09,
+    "keys": [
+      "37 · 共同视线 X",
+      "37 · 共同视线 Z",
+      "37 · 共同视线 深度"
+    ]
+  },
+  "mouth/apply": {
+    "shape_keys": {
+      "smile": "V37 · smile · Brows & lips",
+      "joy": "V37 · joy · Brows & lips",
+      "surprise": "V37 · surprise · Brows & lips",
+      "puzzled": "V37 · puzzled · Brows & lips",
+      "focus": "V37 · focus · Brows & lips",
+      "aa": "V37 · aa · Brows & lips",
+      "ee": "V37 · ee · Brows & lips",
+      "oh": "V37 · oh · Brows & lips"
+    },
+    "bone_drivers": {
+      "ACT-JawOpen": [
+        0,
+        -2.0,
+        -1.6,
+        0,
+        0,
+        -3.6,
+        -0.9,
+        -2.3
+      ],
+      "ACT-LipControlTop": [
+        0,
+        -1.65,
+        -1.1,
+        0,
+        0,
+        -1.6,
+        -0.95,
+        -1.2
+      ],
+      "ACT-LipControlBottom": [
+        0,
+        -5.15,
+        -3.6,
+        0,
+        0,
+        -6.6,
+        -2.15,
+        -4.25
+      ]
+    },
+    "brow_count": 82,
+    "mouth_count": 634,
+    "Palate": 106,
+    "Tongue": 132,
+    "Enamel": 122,
+    "Lower enamel": 108
+  },
+  "light/apply": {
+    "head_frame": "37 · 头部光照基准",
+    "node_group": "37 · 头部光向",
+    "material": "34 · 肌肤 · 软分界",
+    "properties": [
+      "HeadLightX",
+      "HeadLightY",
+      "HeadLightZ"
+    ],
+    "light_driver_count": 15,
+    "A_light": [
+      -0.5295472741127014,
+      -0.35872551798820496,
+      0.7686973810195923
+    ]
+  },
+  "iris": {
+    "specular": "37 · 琉璃与琥珀 · 睑影与镜点",
+    "lashSlots": [
+      0,
+      1,
+      2,
+      6
+    ]
+  },
+  "action": "37 · 头颈 · 保留 1–385 原绑定测试",
+  "markers": {
+    "401": "自然",
+    "415": "视线先行",
+    "422": "眨眼",
+    "440": "微笑",
+    "467": "开心",
+    "474": "笑眼",
+    "498": "惊讶",
+    "522": "疑惑",
+    "543": "认真",
+    "557": "垂眸闭眼",
+    "575": "复睁",
+    "584": "啊",
+    "592": "咿",
+    "601": "哦",
+    "630": "主光左",
+    "648": "主光右",
+    "664": "复位"
+  }
+}

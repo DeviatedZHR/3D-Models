@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>基石少女 · V37 表情验收</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0c1421;color:#f1f4fc;font:16px/1.75 'Microsoft YaHei UI',sans-serif}main{max-width:1170px;margin:auto;padding:30px 3vw 80px}header{border-top:3px solid #8de1d3;padding-top:21px}h1,h2{margin:.18em 0;letter-spacing:.04em}h2{margin-top:2em}p{color:#b3c2d8;margin:8px 0 18px}a,small,b{color:#94e2d8}a{text-underline-offset:5px}video,img{display:block;width:100%;height:auto;background:#34455c}video{max-height:78vh;background:#081019}button{background:#1f3046;color:white;border:1px solid #4c5c75;border-radius:20px;padding:.55em 1.15em;cursor:pointer;font:inherit;font-size:14px}button:hover,button:focus{color:#112736;background:#a2e6d9}.bar{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.ab{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ab img{margin:8px 0}figure{margin:0}figcaption{margin:4px 0;color:#bdcde0}hr{border:0;border-top:1px solid #395068;margin-top:40px}small{letter-spacing:.16em}@media(max-width:600px){main{padding:18px 12px}.grid{gap:4px}body{font-size:14px}}</style>
+<main><header><small>KEYSTONE　/　FACIAL PERFORMANCE　　37</small><h1>基石少女 · 目光与表情</h1><p>连续实渲 · 24 fps · 11 秒　　<a href="master.blend">master.blend</a>　 <a href="README.txt">控制说明</a>　 <a href="QA/performance.csv">逐帧记录</a></p></header>
+<video id="movie" src="motion.mp4" preload="metadata" controls playsinline></video>
+<div class="bar" id="chapters"></div>
+<p>点击标签跳到指定帧，按播放继续。演示由同一个 01 场景逐帧渲染，包含真实的视线、头颈、口型和光向插值。网页播放预渲染视频。</p>
+<h2>新旧同机位</h2><div id="angles" class="bar"></div>
+<div class="ab"><div><b>V36</b><img id="old" src="views/old/f401.png"></div><div><b>V37</b><img id="cur" src="views/final/f401.png"></div></div>
+<p>锁定五官基准和上睑形状，轻合量可独立归零。颊面跟随头部局部光向，瞳面镜点随主光与双眼视线调整。<a href="plates/angles.png">查看完整角度</a>　<a href="views/final/full.png">标准站姿</a></p>
+<h2>斜侧合唇 · 自然眨眼</h2>
+<p>同一微笑和视线，镜头偏航 −24°、俯角 6°。上睑主导闭合，前两张可沿内外眼角观察虹膜遮挡。</p>
+<div class="grid"><figure><img src="views/probe/rest.png"><figcaption>放松</figcaption></figure><figure><img src="views/probe/mid.png"><figcaption>半闭</figcaption></figure><figure><img src="views/probe/closed.png"><figcaption>合唇闭眼</figcaption></figure></div>
+<h2>分解检查</h2><p>点击图打开原始分辨率。原视频仅作造型参考，镜头、景别与动作不同。</p>
+<a href="plates/blink.jpg"><img loading="lazy" src="plates/blink.jpg"></a><br><a href="plates/light.jpg"><img loading="lazy" src="plates/light.jpg"></a><br><a href="plates/expressions.jpg"><img loading="lazy" src="plates/expressions.jpg"></a>
+<h2>斜侧口型</h2><div class="grid"><figure><img loading="lazy" src="views/probe/aa.png"><figcaption>啊 · AA</figcaption></figure><figure><img loading="lazy" src="views/probe/ee.png"><figcaption>咿 · EE</figcaption></figure><figure><img loading="lazy" src="views/probe/oh.png"><figcaption>哦 · OH</figcaption></figure></div>
+<p>圆唇和张口从侧面看仍偏棱角，齿列露出较少。眉形的变化也会被银发遮住一部分。</p>
+<hr><p>本次保留 V36 衣装和绑定。对 264 帧的眼周区域进行三类表面两两相交检查，未发现交点。检测不包含全身衣料或所有可能的表情组合。<a href="QA/qa.json">检测明细</a></p><p>服装来源为宁嗲我叫那路多《白毛少女》。仅供个人本地学习，禁止转载、商用、模型训练。 <a href="README_使用说明.txt">原作者说明</a></p>
+</main>
+<script>const el=id=>document.getElementById(id);function button(id,title,fn){const b=document.createElement('button');b.textContent=title;b.onclick=fn;el(id).append(b)}
+for(const [f,l] of [[401,'放松'],[415,'视线'],[420,'半闭'],[440,'微笑'],[474,'笑眼'],[498,'惊讶'],[522,'疑惑'],[543,'认真'],[558,'闭眼'],[584,'啊'],[592,'咿'],[601,'哦'],[630,'左光'],[648,'右光']])button('chapters',l+' · '+f,()=>{const m=el('movie');m.pause();m.currentTime=(f-401+.2)/24})
+for (const [k,t]of [['a-90','−90°'],['a-45','−45°'],['f401','正面'],['e401','双眼'],['a45','+45°'],['a90','+90°']])button('angles',t,()=>{el('old').src='views/old/'+k+'.png';el('cur').src='views/final/'+k+'.png'})
+</script></html>
