@@ -1,0 +1,18 @@
+{
+ "result": "REBUILD_MAPPING_OR_PHYSICS",
+ "baseline": "e83a4d037aebe74788c8f7ecf15f50b2056dfbf11f9594661ff9b6e32e8f870f",
+ "candidate": "a26c1900b22e8845f7dd01ad047d450840f43dffa44e0a6d436643a8fb1e23fb",
+ "skeleton_changed": false,
+ "missing_action_owners": [],
+ "affected_cached_objects": [
+  "47 · 连续基础身体"
+ ],
+ "changed_objects": {
+  "47 · 连续基础身体": [
+   "shapes"
+  ]
+ },
+ "changed_packed_images": [],
+ "external_images": [],
+ "scope": "Stored main-scene mesh, UV, shape, rest skeleton, modifier names and flags, group weights, slots, packed image bytes. Shader node parameters, defaults, custom normals, constraints and gameplay semantics require separate visual review."
+}

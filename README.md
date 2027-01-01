@@ -1,20 +1,20 @@
-# 基石少女 · V50.1　几何与绑定修复候选，未放行
+# 基石少女 · V51　体型选型
 
-当前标签为 **V50.1**，按现存历史顺序补录。各版能力见 [版本索引](版本索引.md)。
+当前标签为 **V51**，按现存历史顺序补录。各版能力见 [版本索引](版本索引.md)。
 
 在 Windows 上双击「恢复版本.cmd」并输入版本号，或运行以下命令。恢复会校验每个文件，在仓库旁的 Restored 中新建独立目录。已有文件和当前检出分支保持不变。脚本需要 Python 3.12、Git 与 Git LFS。
 
-    python -B -X utf8 history.py V50.1 --fetch
+    python -B -X utf8 history.py V51 --fetch
 
 从 GitHub 新克隆时请保留完整历史与标签。只有本机缺少所选版的大文件时，带 --fetch 才会从 origin 下载。使用 --verify 仅核验，使用 --models 仅还原 Blender 文件。列出本地标签可用 --list。新目录为工作副本，需另行保存新修改。
 
-## 候选模型
+## 含 Blender 模型
 
-包含独立物理研究资料。原有验收结论保持不变。
+保留模型和相关制作资料。原始验收包、试算和渲染缓存另存于原工作区。
 
-恢复后建议先查看 V50.1/Blender/master.blend。
+恢复后建议先查看 V51/Blender/V51-体型对照与调节.blend。
 
 | 模型文件 | SHA-256 前 16 位 |
 |---|---|
-| V50.1/Blender/game.blend | 97ec1428fcc4e91b |
-| V50.1/Blender/master.blend | e567d5f8fbef429f |
+| V51/Blender/V51-体型对照与调节.blend | 876c582fa4893964 |
+| V51/Blender/V51-四组灰模.blend | 49b18f67d01e7b8a |

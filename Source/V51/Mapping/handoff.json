@@ -1,0 +1,123 @@
+{
+ "project": "V51",
+ "status": "STATIC STUDY ONLY / WAITING FOR SELECTION",
+ "baseline": "V48",
+ "body": "V49/0972",
+ "coat_comparison": "V50.1-G1 display only",
+ "mapping": "Body only. 1:1 master, game, KFB7 and physics control vertex order. Use role-specific triangle arrays.",
+ "edits": "Three default-off body shapes. No rig, wardrobe, weights, topology, UV or motion edits.",
+ "sources": {
+  "master": {
+   "path": "V49/Edits/V51/master.blend",
+   "sha256": "e83a4d037aebe74788c8f7ecf15f50b2056dfbf11f9594661ff9b6e32e8f870f",
+   "vertex_count": 18319,
+   "rest_hash": "9fef43500225edf597cdaa2d5ceeb457a72282c52dfab9e253899bfc0ce1aff5"
+  },
+  "game": {
+   "path": "V49/Model/Blender/game.blend",
+   "sha256": "b20f166a55fc17569a1973e521b802e6f29e530c5a52d83b01934642c74acd6d",
+   "vertex_count": 18319,
+   "rest_hash": "9fef43500225edf597cdaa2d5ceeb457a72282c52dfab9e253899bfc0ce1aff5"
+  },
+  "g1": {
+   "path": "V50.1/Blender/game.blend",
+   "sha256": "97ec1428fcc4e91b20853650487f8b831af60dc6a0ab6ef374e194c991e18fab",
+   "vertex_count": 18319,
+   "rest_hash": "9fef43500225edf597cdaa2d5ceeb457a72282c52dfab9e253899bfc0ce1aff5"
+  }
+ },
+ "rig": "9790aa283f8801adbf3b36c44af8ab06d6c1b6f95f8088d892a96366ac7dc1dc",
+ "clips": {
+  "back.bin": "49748e3ec1d2743b34533c9f8964b7fe0ed3879c21eff8a7f64dcd734882a20c",
+  "bend.bin": "00c4105c61f09e10ca2c3a6afbca5fc5772e1089dc5ce767abc6d7bafccd02e3",
+  "both.bin": "3447f9a052ea1d08c330018394070669de96b3995c36ad1f9612d59f1ab7f331",
+  "chair.bin": "39bc99bd63fd3daf51c3cfddc2e3bc5ef51f4d111992dcc0c34a66b3df473247",
+  "guide.bin": "98dd91b43b18d09c1a8999e588701b85144c414b9705d700090f0de3ff8c81d7",
+  "happy.bin": "f3d2b772a21cbf803e230bf9a21bebfc94db61e9bc38073d6d94e93bcb5843ab",
+  "left.bin": "b7f4b2918e1419e2c1e6c0f9d9c3a46be947237348df1ebd0d14dd1170360fa4",
+  "legacy.bin": "253242183226640b93bc3d7deddb9fbc73560471a918d03ca2ae5ab7574f8482",
+  "lift.bin": "5441aa37636ab27e67cf07bab73223e95ed3d8ebab2fc05f1c1f69d26d26f9cb",
+  "overhead.bin": "d86d9dd1a050f168d0cbea977029787f8b1b8ebb856b80b40d117b150725f01f",
+  "pivot.bin": "ed01d1288043dbb84f9b91fae6cf8adf36ff5761233dd33d02772958a161ce68",
+  "reach.bin": "dbca7ed59dad376bc46a774f1e125870f154485ce8e0e00c4b3ec1f509591d0c",
+  "right.bin": "a5df4a1210de8295d47b3443c66fdeb2c262f335062cea2358e2792f0afa6fbd",
+  "rise.bin": "0ace783aab7349ffba77c766b13e832241912f252e19980a76b32d1bb689c739",
+  "seat.bin": "e6d62f643c033ed958a63d4a0b9abb994657b37681da69aa881e05f50ff36f09",
+  "soft.bin": "40dd9d13deeb1927478f3856fc4355d111b7ff2ac0a3424bb996b6a2f34009a2",
+  "speed.bin": "3f01d31367f060e87d7d37dd946fad91a4efdcea6e8f3b91c6731ba05392d2d7",
+  "squat.bin": "862fb2c641eae7fb3870b639f81e829c6f4e42e90eac5b4af1a6d981f09e394b",
+  "twist.bin": "b94c11c51619d84e4534d04ae112d8ed85119d5a4cbc68ea815427af628699aa",
+  "wrist.bin": "035bd2b2196bd4c7e6d110c733d4ace5482b732cd9325fe7e318370d6971843e",
+  "young.bin": "101caba88e4a3b182d1123e82ef760d5e27dc16e6afc3b4073162f700761f030"
+ },
+ "ui": {
+  "master": {
+   "source": {
+    "path": "V49/Edits/V51/master.blend",
+    "sha256": "e83a4d037aebe74788c8f7ecf15f50b2056dfbf11f9594661ff9b6e32e8f870f",
+    "vertex_count": 18319,
+    "rest_hash": "9fef43500225edf597cdaa2d5ceeb457a72282c52dfab9e253899bfc0ce1aff5"
+   },
+   "model_sha256": "a26c1900b22e8845f7dd01ad047d450840f43dffa44e0a6d436643a8fb1e23fb",
+   "neutral_body": "47 · 连续基础身体",
+   "rest_evaluation_without_modifiers": {
+    "A": {
+     "error_mm": 4.6566128730773926e-07,
+     "shape": "V51 A · 轻盈",
+     "mesh_sha256": "6fd68e5bafa5c9054ff05a06f9f01b54386871a41fe52ee8fca78245f826b525"
+    },
+    "B": {
+     "error_mm": 1.862645149230957e-06,
+     "shape": "V51 B · 均衡",
+     "mesh_sha256": "e7f0455363198cc15495d05709676b892646ded871d537b4b3084a35fa8d2dc9"
+    },
+    "C": {
+     "error_mm": 9.313225746154785e-07,
+     "shape": "V51 C · 充实",
+     "mesh_sha256": "13cce1c1613a029f4c907c1e25f1f164cb5a670a28bdee0a3261d671fa5a0bf9"
+    }
+   }
+  },
+  "game": {
+   "source": {
+    "path": "V49/Model/Blender/game.blend",
+    "sha256": "b20f166a55fc17569a1973e521b802e6f29e530c5a52d83b01934642c74acd6d",
+    "vertex_count": 18319,
+    "rest_hash": "9fef43500225edf597cdaa2d5ceeb457a72282c52dfab9e253899bfc0ce1aff5"
+   },
+   "model_sha256": "2116b5977a63c317e149faec8c292428cc329734528469a3f4ffa48edde5fd5c",
+   "neutral_body": "Game_0972",
+   "rest_evaluation_without_modifiers": {
+    "A": {
+     "error_mm": 4.6566128730773926e-07,
+     "shape": "V51 A · 轻盈",
+     "mesh_sha256": "6fd68e5bafa5c9054ff05a06f9f01b54386871a41fe52ee8fca78245f826b525"
+    },
+    "B": {
+     "error_mm": 1.862645149230957e-06,
+     "shape": "V51 B · 均衡",
+     "mesh_sha256": "e7f0455363198cc15495d05709676b892646ded871d537b4b3084a35fa8d2dc9"
+    },
+    "C": {
+     "error_mm": 9.313225746154785e-07,
+     "shape": "V51 C · 充实",
+     "mesh_sha256": "13cce1c1613a029f4c907c1e25f1f164cb5a670a28bdee0a3261d671fa5a0bf9"
+    }
+   }
+  }
+ },
+ "exports": {
+  "body-A.npz": "f4991e8ebd4c5e04f6248aead1bb8cbebf66f266fbed157337395c01e305bb79",
+  "body-B.npz": "8aa6fcb0664b968b532baf117bce075926743ed400fafce3363b6a06741f5dcc",
+  "body-C.npz": "02e4fd1956933391bdc18e48f515a6c6f3f3aa7d355545bef11f56f9fbad1214",
+  "body-index.npz": "3c3e11a8f27ff9f3eaf46b8a83ac8c23b249c343965b7493fedc8415a7508d23"
+ },
+ "do_not_reuse": [
+  "V48 and V49 body, shorts, cloth displacement / normal tables, attachment and collision calibrations",
+  "V50 and V50.1 poses, seam/contact and garment corrections including 0943, 0974, 0975",
+  "Any old replay as a production master; old KFB7, GLB, Fit and frame streams as V51 output"
+ ],
+ "M": "static body only; no design selection",
+ "C": "not certified",
+ "R": "not run; no switch"
+}

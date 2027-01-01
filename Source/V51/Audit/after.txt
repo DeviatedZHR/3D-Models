@@ -1,0 +1,28 @@
+工作区 42.06 GiB   所在卷可用 156.52 GiB   ZIP 55 份
+各目录逻辑大小（GiB）
+V48 6.54   V50 6.11   V47 5.24   _work 4.59   (root) 4.07   V46 2.64   V44 2.56   V45 2.51   V42 1.54   3D角色网页 1.36   V49 1.04   V43 1.03   V41 0.92   V51 0.57   V50.1 0.56   工程管理 0.31   References 0.30   PhysicsResearch 0.15
+在制副本及暂存（MiB）
+  V49/Edits  375.81
+  V49/Temp  0.77
+  V50/Temp  4294.88
+  V51/Temp  305.71
+
+基准 full   共 18960 项   本轮读取 SHA-256 18960 项   内容异常 0 项
+另验 V48 独立互动测试归档，相符。
+原清单 18960 项，_work 已移除 0 项。逐项还原并核验，可恢复 1328 项，测试缓存 630 项。
+unexpected 1958 ['_work/v34/review.html', '_work/v34/web/check.html', '_work/v34/web/edge-test/Crashpad/metadata', '_work/v34/web/edge-test/Crashpad/settings.dat', '_work/v34/web/edge-test/Crashpad/throttle_store.dat', '_work/v34/web/edge-test/Default/Affiliation Database', '_work/v34/web/edge-test/Default/Affiliation Database-journal', '_work/v34/web/edge-test/Default/AutofillAiModelCache/LOCK', '_work/v34/web/edge-test/Default/AutofillAiModelCache/LOG', '_work/v34/web/edge-test/Default/AutofillAiModelCache/LOG.old', '_work/v34/web/edge-test/Default/AutofillStrikeDatabase/LOCK', '_work/v34/web/edge-test/Default/AutofillStrikeDatabase/LOG']
+V49   156 骨   366 Fit   21 轨 / 2611 帧   物理 82 包   网页 130 项
+旧版受控网格不含 0943 接条，单独核对接缝、保护范围与导出。
+
+V50 在制副本   自报版本 V50   同内容 336 项，286.7 MiB（不可按重复项删除）
+沿用验收文件 70 项   多硬链接 0 项   骨架与原动作文件变化 0 项
+Motion/Clips/full.gz 骨流和 Fit 权重一致，0947 形变向量改动 446 条。仍须核对缓存。
+Motion/Clips/motion.gz 骨流和 Fit 权重一致，0947 形变向量改动 446 条。仍须核对缓存。
+衣片静态接口相符   0943 拆点 208 → 489   接缝 203 组 / 231 对   Game_0974, Game_0975
+仅检查数据对应关系。结构、动态接触与最终回归由各工作区分别验收。
+解算记录 Temp/final50/report.json record_matches 2611 帧
+ · 物理依赖有变更，不能凭旧缓存判定兼容
+ · 临时试算仅作对照，不计为发布验收
+本次不批准、切换或覆盖任何版本。
+
+有项目需要复核。只读检查，不自动清理。
