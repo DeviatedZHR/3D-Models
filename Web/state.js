@@ -48,9 +48,11 @@ function makeState63(meta,mesh,poses){
    }
   }
  }
+ const panels=makePanels66(parts,rest,tri);
  const palm=makePalm65(parts,rest,tri);
  const inner=makeInner65(parts,rest);
- const drape=kneeDrape65(parts,rest);
+ const drape=makeFabric66(parts,rest,tri);
+ const thickness=makeThickness66(parts,rest,tri);
  const tipContact=makeTip65(parts,rest);
  let report;
  function step(h,wind,reset=false,enabled=true){
@@ -60,7 +62,7 @@ function makeState63(meta,mesh,poses){
   report=secondary.step(pos,h,wind,reset);report.dress=sk;report.mount=mount.step(pos,h,wind,reset);
   const tH=performance.now();if(g)report.arm=g;
   if(silk)report.silk=silk.step(pos,h,wind,reset);
-  report.drapeMM=1000*drape(pos);inner(pos);report.settleDeg=palm(pos,h,reset);report.tipMM=tipContact(pos,h,reset);
+  report.drapeMM=1000*drape(pos,h,reset);inner(pos);report.thicknessMM=thickness(pos,h,reset);report.panelMM=panels(pos,h,reset);report.settleDeg=palm(pos,h,reset);report.tipMM=tipContact(pos,h,reset);
   const tS=performance.now();report.ms=tS-t;report.armMS=tA-t;report.dressMS=tD-tA;report.secondaryMS=tH-tD;report.silkMS=tS-tH;
   return report
  }
@@ -69,50 +71,6 @@ function makeState63(meta,mesh,poses){
 function gust63(t,a=1){
  return [a*(2.8*Math.sin(t*1.87)+1.1*Math.sin(3.3*t+.6)),a*(-1.65+1.8*Math.sin(4.3*t)),a*(.32+.91*Math.sin(t*2.6))]
 }
-
-// A continuous garment field rolls all dress layers over the same two knee supports.
-// No clip or frame information. Neutral when standing or taking an ordinary stride.
-function kneeDrape65(parts,rest){
- const knees=[[],[]],hips=[[],[]],cloth=[];
- for(const [name,a,b] of parts){
-  if(name.startsWith('K2 / 0972')){
-   for(let j=a*3;j<b*3;j+=3){
-    const x=rest[j],z=rest[j+2],side=x>0?1:0;
-    if(Math.abs(x)>.165)continue;
-    if(Math.abs(z-.553)<.03)knees[side].push(j);
-    if(Math.abs(z-.885)<.036)hips[side].push(j)
-   }
-  }
-  if(/^(?:B1 |S1 |K2 \/ (?:0940|Cascade|Middle|Turn|0953))/.test(name)){
-   for(let j=a*3;j<b*3;j+=3)if(rest[j+2]<1.08)cloth.push(j)
-  }
- }
- const smooth=t=>(t=Math.min(1,Math.max(0,t)),t*t*(3-2*t));
- const avg=(a,g,k)=>{let r=0;for(let i of g)r+=a[i+k];return r/g.length};
- return (v)=>{
-  const ky=knees.map(g=>-avg(v,g,1)),kz=knees.map(g=>avg(v,g,2));
-  const active=Math.min(...hips.map((g,i)=>smooth((ky[i]+avg(v,g,1)-.147)/.115)*smooth((.27-(avg(v,g,2)-kz[i]))/.16)));
-  if(active<.0001)return 0;
-  let peak=0;
-  for(const j of cloth){
-   const x=v[j],y=-v[j+1],z=v[j+2];
-   if(y<.17)continue;
-   const w=smooth(.5+x/.27),off=smooth((Math.abs(x)-.111)/.101);
-   const cy=ky[0]+(ky[1]-ky[0])*w,cz=kz[0]+(kz[1]-kz[0])*w;
-   const start=cy-.041-.03*off,arc=y-start;
-   if(arc<=0||z>cz+.34)continue;
-   const g=active*(1-smooth((z-cz-.19)/.15)),radius=.138;
-   const theta=Math.min(arc/radius,1.04+.115*off),a=Math.sin(theta),b=Math.cos(theta);
-   const tail=arc-radius*theta,d=z-(cz+.133);
-   const fall=.020*smooth((y-.20)/.173);
-   const dy=start+(radius+d)*a+tail*b-y;
-   const dz=(radius+d)*(b-1)-tail*a-fall;
-   v[j+1]-=g*dy;v[j+2]+=g*dz;peak=Math.max(peak,-g*dz)
-  }
-  return peak
- }
-}
-
 
 // Unilateral cloth-on-cloth clearance after the final support pose.
 function makeTip65(parts,rest){

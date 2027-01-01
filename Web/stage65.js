@@ -83,7 +83,7 @@ function stage65(T,scene,play,engine,p){
   chair.visible=h>.001;
   if(chair.visible){
    const a=u.key===5?u.anchor:u.inAnchor;
-   const [x,y]=rel(a,r,seat.x||0,seat.y||.354);
+   const [x,y]=rel(a,r,seat.x||0,seat.y||.278);
    chair.position.set(x,y,0);chair.rotation.z=a[2]-r[2];
    for(const m of [gold,cloth,dark,trim])m.opacity=h
   }

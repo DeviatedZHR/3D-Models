@@ -61,13 +61,14 @@ function makePalm65(parts,rest,tri){
    const py=mean(v,elbow[k],1),pz=mean(v,elbow[k],2);
    const initial=distance(v,k,0,py,pz);
    const centred=sat((.227-Math.abs(mean(v,tip[k],0)))/.096);
-   const w=seat*centred*sat((.082-initial)/.046)*sat((-mean(v,tip[k],1)-.215)/.099);
-   let lo=0,hi=.107;
-   if(w>0||turn[k]>.00001)for(let n=0;n<7;n++){
+   const w=seat*centred*sat((.111-initial)/.059)*sat((-mean(v,tip[k],1)-.215)/.099);
+   let lo=initial<.0035&&seat>.1?-.044:0,hi=.252;
+   if(w>0||lo<0||Math.abs(turn[k])>.00001)for(let n=0;n<7;n++){
     const m=(lo+hi)*.5;
     if(distance(v,k,m,py,pz)>.0049)lo=m;else hi=m
    }
-   const a=turn[k]=reset?lo*w:Math.min(lo,turn[k]+(lo*w-turn[k])*(1-Math.exp(-10*dt)));
+   const target=lo<0?lo:lo*w;
+   const a=turn[k]=reset?target:Math.min(lo,turn[k]+(target-turn[k])*(1-Math.exp(-12*dt)));
    if(!a)continue;
    const c=Math.cos(a),d=Math.sin(a),list=arms[k];
    for(let j=0;j<list.length;j+=2){

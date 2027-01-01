@@ -1,5 +1,5 @@
 // One continuously advancing pose clock per active clip. No recorded cloth state.
-function player63(p,engine,order=[1,2,3,4,5,6]){
+function player63(p,engine,order=[5,1,2,3,4,6]){
  const ease=x=>(x=Math.max(0,Math.min(1,x)),x*x*x*(10+x*(6*x-15)));
  const clamp=(x,l)=>Math.max(-l,Math.min(l,x)),clips=p.clips,idle=6;
  const opts={enabled:true,wind:true,speed:1,paused:false,follow:true,look:[0,0,0],air:0,auto:true};

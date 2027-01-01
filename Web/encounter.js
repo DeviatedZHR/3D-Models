@@ -87,11 +87,11 @@ function pause(b){
 $('#pause').onclick=()=>pause(!opt.paused);
 function mode(auto){
  opt.auto=auto;pressed('#partner',!auto);pressed('#auto',auto);pause(false);
- if(auto&&play.state().key===6&&!play.state().blending)play.play(1)
+ if(auto&&play.state().key===6&&!play.state().blending)play.play(5)
 }
 $('#partner').onclick=()=>mode(false);$('#auto').onclick=()=>mode(true);
 const buttons=[];
-[1,2,3,4,5].forEach((k,i)=>{
+[5,1,2,3,4].forEach((k,i)=>{
  const b=document.createElement('button');b.innerHTML='<i>0'+(i+1)+'</i>'+p.clips[k].title+'<span></span>';b.onclick=()=>{pause(false);play.play(k);lookAt=-1e5};buttons[k]=b;$('#actions').appendChild(b)
 });
 $('#wind').onclick=()=>{opt.wind=!opt.wind;pressed('#wind',opt.wind)};
@@ -186,7 +186,7 @@ if(location.hash==='#film'&&typeof record63==='function'){
  play.seek(+key,+ff);opt.paused=true;lookAt=-1e5;focus=+v;view(focus);theta=elev;orbit=phi=Number(a||0);
  for(let i=0;i<16;i++)sim(1/60,performance.now());paint(0);
  test('webgl',gl.getContext().getError()===0&&gl.info.render.triangles>=188476&&pos.every(Number.isFinite));
- console.log('PAGE65',JSON.stringify({report,stats,frame:play.state()}))
+ console.log('PAGE66',JSON.stringify({report,stats,frame:play.state()}))
 }else requestAnimationFrame(loop)
 }
 encounter().catch(fail);

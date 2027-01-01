@@ -26,7 +26,7 @@ shader=shader.replace('c=base*shade*(.994+thread)','c=base*shade*vec3(.81,.785,.
 shader=shader.replace('c*=mix(.948,1.,side);','c*=mix(.912,1.,side); c*=mix(vec3(1.),vec3(.76,.63,.66),smoothstep(1.411,1.466,original.z)*smoothstep(-.034,-.019,original.y));')
 shader=shader.replace('c+=rim*vec3(.024,.014,.026);','c+=rim*vec3(.024,.014,.026); c*=1.-vec3(.007,.023,.03)*bell(original.z-1.50,1700.);')
 license+='\n'+load(tools/'credits.txt')
-modules=['palm65','inner65','state','secondary','mount','dress63','silk63','arm63','playback','stage65','encounter']
+modules=['palm65','inner65','cloth66','panels66','thickness66','state','secondary','mount','dress63','silk63','arm63','playback','stage65','encounter']
 code='\n'.join(load(tools/(f+'.js'))for f in modules)
 pre,post=load(tools/'encounter.html').split('<!--bundle-->')
 with out.open('xb') as fp:

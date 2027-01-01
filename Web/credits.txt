@@ -1,4 +1,4 @@
-基石少女 V65 · 拾光
+基石少女 V66 · 风栖
 仅供个人本机非商业学习和预览。动作截取及统一重定向，按姿势驱动衣料，二次运动由浏览器实时计算。
 Bandai Namco Research Motiondataset · CC BY-NC 4.0
 © 2022 Bandai Namco Research Inc. All Rights Reserved.
@@ -17,6 +17,8 @@ https://mocap.cs.cmu.edu/
 落座 · https://github.com/una-dinosauria/cmu-mocap/blob/master/data/013/13_05.bvh
 
 五段动作经选段、重采样和适配本角色比例的重定向。交谈、抱臂和取物使用角色双脚支撑，取物以光点作提示。转身保留世界位移，坐起按 P1 座面校准并缩短静坐段。
+
+V66 使用 13 条固定布料线反算共享变形，配合网格边长约束、大腿支撑和侧片间隙检测。座凳平面高度 0.513 m，中心前移至局部 y=0.278 m。
 
 技术参考
 VRM Consortium, VRMC_springBone 1.0
