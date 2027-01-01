@@ -1,0 +1,124 @@
+{
+ "sha256": "74c768fd4a21b1f565d4085349bf089ce5460cf424f82b0f9d9b8e18a8f6ac33",
+ "atlas": "R0937",
+ "measurement": "Per frame lapel nominal yarn space edge length / current physical edge length, area-weighted quantiles p0,1,5,50,95,99,100. Extremes are single edges. UV remains fixed as physical cloth bends.",
+ "frames": [
+  {
+   "frame": 0,
+   "edge_scale_by_area": [
+    0.770962,
+    0.840772,
+    0.903163,
+    0.999423,
+    1.111826,
+    1.167276,
+    1.390621
+   ],
+   "area_pct_any_edge_half_or_double": 0.0
+  },
+  {
+   "frame": 3,
+   "edge_scale_by_area": [
+    0.780934,
+    0.838012,
+    0.900199,
+    0.997788,
+    1.108739,
+    1.138557,
+    1.29457
+   ],
+   "area_pct_any_edge_half_or_double": 0.0
+  },
+  {
+   "frame": 25,
+   "edge_scale_by_area": [
+    0.515358,
+    0.545878,
+    0.682409,
+    0.947012,
+    1.176585,
+    1.37588,
+    1.88324
+   ],
+   "area_pct_any_edge_half_or_double": 0.0
+  },
+  {
+   "frame": 37,
+   "edge_scale_by_area": [
+    0.509698,
+    0.533307,
+    0.602788,
+    0.927482,
+    1.206359,
+    1.448613,
+    1.883243
+   ],
+   "area_pct_any_edge_half_or_double": 0.0
+  },
+  {
+   "frame": 130,
+   "edge_scale_by_area": [
+    0.50428,
+    0.516043,
+    0.586527,
+    0.921994,
+    1.209928,
+    1.421163,
+    1.894949
+   ],
+   "area_pct_any_edge_half_or_double": 0.0
+  },
+  {
+   "frame": 150,
+   "edge_scale_by_area": [
+    0.515358,
+    0.53056,
+    0.599714,
+    0.943862,
+    1.214435,
+    1.490203,
+    1.892694
+   ],
+   "area_pct_any_edge_half_or_double": 0.0
+  },
+  {
+   "frame": 160,
+   "edge_scale_by_area": [
+    0.650296,
+    0.766873,
+    0.831485,
+    0.990669,
+    1.110907,
+    1.163347,
+    1.325521
+   ],
+   "area_pct_any_edge_half_or_double": 0.0
+  },
+  {
+   "frame": 165,
+   "edge_scale_by_area": [
+    0.715124,
+    0.829452,
+    0.880694,
+    0.993388,
+    1.107788,
+    1.137804,
+    1.26085
+   ],
+   "area_pct_any_edge_half_or_double": 0.0
+  },
+  {
+   "frame": 171,
+   "edge_scale_by_area": [
+    0.783901,
+    0.844379,
+    0.905493,
+    1.0,
+    1.109571,
+    1.1355,
+    1.268597
+   ],
+   "area_pct_any_edge_half_or_double": 0.0
+  }
+ ]
+}

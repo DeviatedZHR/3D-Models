@@ -1,0 +1,298 @@
+{
+ "sha256": "74c768fd4a21b1f565d4085349bf089ce5460cf424f82b0f9d9b8e18a8f6ac33",
+ "measurement": "Added loops only: nominal yarn millimetres / physical edge length, area weighted quantiles 0,1,5,50,95,99,100; seam uses the corresponding evaluated sleeve index for each of 21 terminal loop vertices.",
+ "folds": {
+  "0941": [
+   {
+    "frame": 0,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.830712,
+     0.892002,
+     0.915477,
+     0.999998,
+     1.180866,
+     1.18087,
+     1.212894
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 1.862645149230957e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 3,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.830713,
+     0.892,
+     0.915472,
+     0.999998,
+     1.180865,
+     1.180868,
+     1.212894
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 3.725290298461914e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 25,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.830712,
+     0.891998,
+     0.915477,
+     0.999998,
+     1.180863,
+     1.180868,
+     1.212892
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 1.862645149230957e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 37,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.830712,
+     0.892002,
+     0.915472,
+     0.999999,
+     1.180866,
+     1.180868,
+     1.212895
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 3.725290298461914e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 130,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.830714,
+     0.892001,
+     0.915475,
+     0.999998,
+     1.180866,
+     1.18087,
+     1.212895
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 0.0,
+    "nonpositive": 0
+   },
+   {
+    "frame": 150,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.830714,
+     0.892002,
+     0.915476,
+     0.999997,
+     1.180865,
+     1.180871,
+     1.212896
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 0.0,
+    "nonpositive": 0
+   },
+   {
+    "frame": 160,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.830713,
+     0.892002,
+     0.915477,
+     0.999999,
+     1.180866,
+     1.180869,
+     1.212895
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 0.0,
+    "nonpositive": 0
+   },
+   {
+    "frame": 165,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.830713,
+     0.892002,
+     0.915475,
+     0.999998,
+     1.180866,
+     1.180869,
+     1.212894
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 1.862645149230957e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 171,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.830712,
+     0.892001,
+     0.915473,
+     1.0,
+     1.180866,
+     1.180866,
+     1.212893
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 3.725290298461914e-06,
+    "nonpositive": 0
+   }
+  ],
+  "0942": [
+   {
+    "frame": 0,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.843722,
+     0.843979,
+     0.890023,
+     0.999999,
+     1.110194,
+     1.171883,
+     1.197075
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 3.725290298461914e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 3,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.843721,
+     0.843978,
+     0.890023,
+     0.999999,
+     1.110194,
+     1.171883,
+     1.197076
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 3.725290298461914e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 25,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.843721,
+     0.843979,
+     0.890022,
+     0.999999,
+     1.110194,
+     1.171883,
+     1.197077
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 3.725290298461914e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 37,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.843724,
+     0.843979,
+     0.890021,
+     0.999999,
+     1.110192,
+     1.171883,
+     1.197074
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 3.725290298461914e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 130,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.843727,
+     0.843978,
+     0.890023,
+     0.999998,
+     1.110193,
+     1.171881,
+     1.197072
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 0.0,
+    "nonpositive": 0
+   },
+   {
+    "frame": 150,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.843719,
+     0.843979,
+     0.890021,
+     0.999997,
+     1.110195,
+     1.171882,
+     1.197075
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 0.0,
+    "nonpositive": 0
+   },
+   {
+    "frame": 160,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.843721,
+     0.843978,
+     0.890021,
+     0.999999,
+     1.110193,
+     1.171883,
+     1.197074
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 0.0,
+    "nonpositive": 0
+   },
+   {
+    "frame": 165,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.843722,
+     0.843979,
+     0.890021,
+     0.999999,
+     1.110193,
+     1.171883,
+     1.197075
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 3.725290298461914e-06,
+    "nonpositive": 0
+   },
+   {
+    "frame": 171,
+    "triangles": 203,
+    "grain_scale_by_area": [
+     0.843723,
+     0.84398,
+     0.89002,
+     1.0,
+     1.110191,
+     1.171883,
+     1.197074
+    ],
+    "area_pct_any_edge_half_or_double": 0.0,
+    "seam_max_mm": 3.725290298461914e-06,
+    "nonpositive": 0
+   }
+  ]
+ }
+}

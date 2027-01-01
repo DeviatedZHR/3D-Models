@@ -1,0 +1,79 @@
+{
+  "scope": "F000\u2013F171. Edge lengths divided by same edge at own F171. 87 monitored edges include pinned 138\u2013142. 86 edges with at least one free endpoint. Earlier project and new revision use their respective R0937 and H0937 atlases. Neutral changes include the later hood fitting. Excess is the fraction of area whose reference triangle contains an edge with UV over physical length outside [0.5,2].",
+  "pre_guard": {
+    "hash": "e2fcb1407f86405d448f13da5d75cd06605627ff7a6fd10ed38489c553256664",
+    "atlas": "R0937",
+    "bad_pct_F130": 5.73868133292472,
+    "bad_pct_max": 5.73868133292472,
+    "uv_over_length": [
+      0.3251503697338404,
+      2.489059625928767
+    ],
+    "controls": {
+      "count": 87,
+      "peak": 3.0519737697872937,
+      "peak_frame": 26,
+      "peak_edge": [
+        352,
+        395
+      ],
+      "F037_P95": 2.451738556142224,
+      "F026_352_395": 3.0519737697872937,
+      "F026_352_395_mm": 3.584933509821452,
+      "F171_352_395_mm": 1.1746278900920248
+    },
+    "actual": {
+      "count": 86,
+      "peak": 3.0519737697872937,
+      "peak_frame": 26,
+      "peak_edge": [
+        352,
+        395
+      ],
+      "F037_P95": 2.453773092391684,
+      "F026_352_395": 3.0519737697872937,
+      "F026_352_395_mm": 3.584933509821452,
+      "F171_352_395_mm": 1.1746278900920248
+    },
+    "max_delta": 0.0,
+    "F171_delta": 0.0
+  },
+  "guard": {
+    "hash": "970a598f1b8d496f57ce32c66181f416b4092ac0b9371781ff233a03883abdce",
+    "atlas": "H0937",
+    "bad_pct_F130": 0.0,
+    "bad_pct_max": 0.0,
+    "uv_over_length": [
+      0.508993180926274,
+      1.9813893041720818
+    ],
+    "controls": {
+      "count": 87,
+      "peak": 2.4503363696827654,
+      "peak_frame": 29,
+      "peak_edge": [
+        352,
+        395
+      ],
+      "F037_P95": 1.8422557482211324,
+      "F026_352_395": 2.44505049077382,
+      "F026_352_395_mm": 1.7607391670861336,
+      "F171_352_395_mm": 0.7201238476383722
+    },
+    "actual": {
+      "count": 86,
+      "peak": 2.4503363696827654,
+      "peak_frame": 29,
+      "peak_edge": [
+        352,
+        395
+      ],
+      "F037_P95": 1.842321494522668,
+      "F026_352_395": 2.44505049077382,
+      "F026_352_395_mm": 1.7607391670861336,
+      "F171_352_395_mm": 0.7201238476383722
+    },
+    "max_delta": 24.255080551636972,
+    "F171_delta": 24.255042469389654
+  }
+}

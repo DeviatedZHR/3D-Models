@@ -1,0 +1,109 @@
+{
+  "baseline": "V54.1-B1",
+  "revision": "头颈修正",
+  "promoted_at": "2026-12-30T18:20:22+08:00",
+  "paths_relative_to": "D:/model",
+  "model": {
+    "path": "基石少女-V54.1-定档/基石少女-V54.1-B1-定档.blend",
+    "sha256": "be37dcd5673c6bdc0bbd2a1a2195b368d92d036457f1513fcec6c71698d436a7",
+    "bytes": 168058004,
+    "trial": "B1",
+    "scene": "01　B1 · 织纹、翻领与星饰",
+    "comparison": "A1",
+    "frames": [
+      0,
+      171
+    ],
+    "fps": 24
+  },
+  "rollback": {
+    "zip": "基石少女-V54.1-定档/基石少女-V54.1-双工程存档.zip",
+    "zip_sha256": "a168a2139a016371ee5a59aabb04b361dbc588e58b66d28068b8baf5524478a4",
+    "member": "基石少女-V54.1-B1-定档.blend",
+    "sha256": "a49042451d397c69163b17d47b7404322108ee8a2443cafb876eb9e635326fb1",
+    "pre_seal_sha256": "970a598f1b8d496f57ce32c66181f416b4092ac0b9371781ff233a03883abdce"
+  },
+  "web": {
+    "index": "3D角色网页/基石少女-V54.1-互动测试/网页/index.html",
+    "url": "http://127.0.0.1:8654/",
+    "package_sha256": "1d6910e9b59ddba8d9c40fc7357de8bcf0d1e8cae5e5e969666d923490cf14aa",
+    "manifest": "3D角色网页/基石少女-V54.1-互动测试/web_files.json",
+    "source_sha256": "be37dcd5673c6bdc0bbd2a1a2195b368d92d036457f1513fcec6c71698d436a7",
+    "launcher": "3D角色网页/基石少女-V54.1-互动测试/启动头颈修正预览.cmd",
+    "distribution": "unpacked 21 files, rebuild ZIP via preview.py --zip",
+    "http_self_test": 21,
+    "browser": "in-app loopback timed out, WebGL display not confirmed"
+  },
+  "modeling": {
+    "source": "model.path",
+    "do_not_resave": true,
+    "face": "0010",
+    "neck": "0009",
+    "body": "0972",
+    "jaw_index": "KS541_JawIndex",
+    "index_base_on_attribute": 1,
+    "pairs": "3D角色网页/基石少女-V54.1-互动测试/neck/map.json"
+  },
+  "physics": {
+    "source": "model.path",
+    "scene": "B1",
+    "export": "python -B -X utf8 工程管理/current541.py --export NEW_DIR",
+    "sample_unit": "m",
+    "cache_key": "be37dcd5673c6bdc0bbd2a1a2195b368d92d036457f1513fcec6c71698d436a7",
+    "stale": [
+      "0009 neck topology and normals",
+      "0010 ear-root positions",
+      "dependent neck contact mappings and cached geometry",
+      "previous web export"
+    ],
+    "excluded": [
+      "OpenCloth541 side-skirt experiment"
+    ],
+    "solver_run": false
+  },
+  "handoff": "基石少女-V54.1-定档/README.md",
+  "audit_directory": "工程管理/V54.1-B1-头颈修正",
+  "integrity": {
+    "工程管理/current541.py": "113b987ff86f2ee6515b7b56ad28c906a0975382e98f1c7126466592ce420157",
+    "3D角色网页/基石少女-V54.1-互动测试/preview.py": "f4f5411ba2dd413070ae6e4f709d5459f0aee261e95bb366e1b2f86cbdea6eb2",
+    "3D角色网页/基石少女-V54.1-互动测试/web_files.json": "0ea128370d0fec1930efbb6461027e85741e164bf750f0432443878be3b41d8c",
+    "3D角色网页/基石少女-V54.1-互动测试/启动头颈修正预览.cmd": "beac873192ef66dff5cc0028fc03e5e569a00f796c1d02023f83ee1bef26b398",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/body.py": "4a727cf32638482c35d96e889651a1646bb630a5888311c6172ba77411ef57df",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/collar.py": "eea9c2691924705fa26ad8d4fa74a17efbd971dddc5d2917dbd32c372b9a596d",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/compare.py": "3d6793cf3424a7c74aa6d26d5c8583430dacf32e310e9ca72d53b18b7f92d15e",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/extract.py": "753dfe051f79754341278f488ff89e8bad1ef571d2e78e12880742ae40f1a3c0",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/map.json": "f0ffc00cd48f64a6b4d35dd4bab0c1b343e29f0bb7970a4b382fe20e886065cf",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/retest.py": "cd60df815addf9d59d67b8a38550234b844da45b4bf83d1128b19f635bd9a741",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/ridgeIsolated.py": "a97990020edef3f5b8dddbc465b338079f58fd4cdad9a75bd4633310da85bafe",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/seam_sweep.py": "394b0087f6bc9d258dc91c6191aa1a95f76c90d2308d4b5d4d58413e98ed06d1",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/seams.json": "2ea635de33445a1c91d0bf605aed9cf0c581d5c890756d5ba6ca4797fc363c4f",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/verify.py": "e10f545f1592b7ccd9f6391b5019bc53db6c602384011301dbdfc06680f7adc5",
+    "3D角色网页/基石少女-V54.1-互动测试/neck/verify_web.cjs": "07f0f02adca481d107f45838d3bce414ab5d42617e9f750fe17d266985021988",
+    "工程管理/V54.1-B1-头颈修正/body.json": "3a6e4beb8faf4271dfb1cb22aaed702ef800d2b5f2221506fdeb2b006d606602",
+    "工程管理/V54.1-B1-头颈修正/collar.json": "74ccf536db5df4966864d117562f43c0aa420117840b673e0b90478e778d948f",
+    "工程管理/V54.1-B1-头颈修正/compare.json": "c654a7aef0dc40439d016444e070a0b6ef701d9104fe1e506a3af0eff2aaa864",
+    "工程管理/V54.1-B1-头颈修正/isolated.json": "e88b43b61a1305a8ea04186630195794658ae9c6479a0628536f16b68ea3adde",
+    "工程管理/V54.1-B1-头颈修正/rays.json": "5b16a024f3af24a244d3957090c26380472a68fc8e42bb995549e1ddbc703bba",
+    "工程管理/V54.1-B1-头颈修正/seams.json": "948dbd586ee8fd98a52caad3863022f6f245f5886c0cf2424ecb4c8815ac72f7",
+    "工程管理/V54.1-B1-头颈修正/web.json": "94ee8f72eea2bafdd9eff1fc439242464e934616694b433dccf14fe651b2bdee",
+    "工程管理/V54.1-B1-头颈修正/F037.png": "848c5d7710eda3d074aa4eca315e014c3e66759426b2cf8120aa259da67370ba",
+    "工程管理/V54.1-B1-头颈修正/render_repeat.json": "9e77b4edd1c55b95e8c426b72ad1b55774908b9fb922693fddf0e0754f82bd4f",
+    "工程管理/V54.1-B1-头颈修正/installation.json": "523601664180543e6340ad36465192fb1ba80484d98d3a0ed399a6920862b370",
+    "工程管理/V54.1-B1-头颈修正/previous-entries.zip": "21b9cbcc30ac707e4178903bc3af529c89f423cf4cee314ca9c553fc9b99d090",
+    "工程管理/V54.1-B1-头颈修正/entries.json": "6ff054269da02edbd53124d05f86831ba345b34027b1437091a3cc7497f01756",
+    "工程管理/V54.1-B1-头颈修正/space.py": "a4ff63b4a05b15e2515c4a2729e998c435235a2a48fc1c058e3fdb33b7a7860c",
+    "基石少女-V54.1-定档/README.md": "9614754e443a4b2b45b4c19f5361cab80d0924cd9229a451d0a6d6b941244de2",
+    "PhysicsResearch/当前定档.md": "ef61397aaebf1c3299a6018bba46def523d3c445e4587197a8a4328f8a8d6992"
+  },
+  "scope": {
+    "M": "B1 anatomy, seams, shape keys and protected geometry checked",
+    "C": "collar only, no new solver run",
+    "R": "F000-171 and each individual face key. No full historical motion library rerun. Browser GPU unconfirmed."
+  },
+  "additional_sources": {
+    "modeling_notes": "基石少女-V54.1-定档/README.md",
+    "physics_notes": "PhysicsResearch/当前定档.md",
+    "web_root": "3D角色网页/基石少女-V54.1-互动测试/网页",
+    "historic_metrics_keep": "V54.1/Temp/sealed/metrics.json"
+  }
+}

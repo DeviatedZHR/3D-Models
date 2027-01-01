@@ -1,0 +1,1101 @@
+{
+ "sha": "3d0d5d537f8fc971c87e258656eb6e042293d3c53a0ac4b4ee38c924100e0196",
+ "variant": "try1",
+ "mode": "temporary modifier over prior readback",
+ "indexing": "0937 evaluated vertex IDs, 0-based. F171, all xyz in mm. Unweighted visible pixel statistics. Distances Euclidean from 0937 points to nearest 0972 mesh, never ray thickness. Diagnostic distance bins only, no compliance test.",
+ "stats": "min, p5, median, p95, max. Horizontal widths count visible classified points on each nonempty screen row at pixel centers. Hair and all other visible mesh occlusion retained. Chord lengths are geometric pre-occlusion.",
+ "bands": {
+  "inner": [
+   129,
+   133,
+   138,
+   142,
+   146,
+   151,
+   839
+  ],
+  "adjacent": [
+   132,
+   137,
+   141,
+   145,
+   149,
+   833,
+   837
+  ],
+  "return_lip": [
+   139,
+   143,
+   147,
+   150,
+   158,
+   838,
+   840
+  ]
+ },
+ "vertices": {
+  "129": {
+   "xyz": [
+    -56.849,
+    -90.479,
+    1329.63
+   ],
+   "distance_mm": 7.131503169864807,
+   "nearest_xyz": [
+    -55.798,
+    -86.946,
+    1323.525
+   ]
+  },
+  "133": {
+   "xyz": [
+    -70.546,
+    -64.303,
+    1339.813
+   ],
+   "distance_mm": 4.88334920732103,
+   "nearest_xyz": [
+    -68.658,
+    -61.31,
+    1336.447
+   ]
+  },
+  "138": {
+   "xyz": [
+    -78.924,
+    -41.456,
+    1349.407
+   ],
+   "distance_mm": 1.494154918127155,
+   "nearest_xyz": [
+    -78.253,
+    -40.389,
+    1348.605
+   ]
+  },
+  "142": {
+   "xyz": [
+    -89.535,
+    -30.042,
+    1355.889
+   ],
+   "distance_mm": 1.5927934546226805,
+   "nearest_xyz": [
+    -88.727,
+    -28.886,
+    1355.149
+   ]
+  },
+  "146": {
+   "xyz": [
+    -102.136,
+    -22.455,
+    1361.422
+   ],
+   "distance_mm": 2.507498699875399,
+   "nearest_xyz": [
+    -101.393,
+    -20.304,
+    1360.368
+   ]
+  },
+  "151": {
+   "xyz": [
+    -111.755,
+    -24.79,
+    1370.915
+   ],
+   "distance_mm": 11.941625972686293,
+   "nearest_xyz": [
+    -106.931,
+    -14.478,
+    1367.311
+   ]
+  },
+  "839": {
+   "xyz": [
+    -128.148,
+    -18.444,
+    1373.38
+   ],
+   "distance_mm": 15.811889729697121,
+   "nearest_xyz": [
+    -119.872,
+    -6.57,
+    1367.015
+   ]
+  },
+  "132": {
+   "xyz": [
+    -56.718,
+    -91.421,
+    1332.118
+   ],
+   "distance_mm": 9.709149257320552,
+   "nearest_xyz": [
+    -55.288,
+    -86.61,
+    1323.807
+   ]
+  },
+  "137": {
+   "xyz": [
+    -72.857,
+    -67.299,
+    1341.057
+   ],
+   "distance_mm": 8.470505580715464,
+   "nearest_xyz": [
+    -69.583,
+    -62.108,
+    1335.219
+   ]
+  },
+  "141": {
+   "xyz": [
+    -81.087,
+    -47.468,
+    1349.314
+   ],
+   "distance_mm": 6.235109723570817,
+   "nearest_xyz": [
+    -77.575,
+    -43.76,
+    1345.737
+   ]
+  },
+  "145": {
+   "xyz": [
+    -92.699,
+    -36.165,
+    1355.365
+   ],
+   "distance_mm": 7.584950576015686,
+   "nearest_xyz": [
+    -88.539,
+    -30.623,
+    1352.28
+   ]
+  },
+  "149": {
+   "xyz": [
+    -103.684,
+    -27.453,
+    1360.407
+   ],
+   "distance_mm": 6.969906648178998,
+   "nearest_xyz": [
+    -100.566,
+    -21.53,
+    1358.462
+   ]
+  },
+  "833": {
+   "xyz": [
+    -113.157,
+    -27.187,
+    1372.237
+   ],
+   "distance_mm": 14.977383013951215,
+   "nearest_xyz": [
+    -107.107,
+    -14.254,
+    1367.715
+   ]
+  },
+  "837": {
+   "xyz": [
+    -128.015,
+    -21.734,
+    1373.095
+   ],
+   "distance_mm": 18.108587661541897,
+   "nearest_xyz": [
+    -119.033,
+    -8.006,
+    1365.426
+   ]
+  },
+  "139": {
+   "xyz": [
+    -56.772,
+    -91.435,
+    1336.196
+   ],
+   "distance_mm": 13.215275726586412,
+   "nearest_xyz": [
+    -54.824,
+    -84.888,
+    1324.883
+   ]
+  },
+  "143": {
+   "xyz": [
+    -72.023,
+    -77.246,
+    1343.073
+   ],
+   "distance_mm": 15.633206810214746,
+   "nearest_xyz": [
+    -65.979,
+    -67.665,
+    1332.299
+   ]
+  },
+  "147": {
+   "xyz": [
+    -85.944,
+    -64.272,
+    1349.489
+   ],
+   "distance_mm": 19.064258942827657,
+   "nearest_xyz": [
+    -75.207,
+    -52.934,
+    1338.552
+   ]
+  },
+  "150": {
+   "xyz": [
+    -99.941,
+    -55.958,
+    1358.338
+   ],
+   "distance_mm": 27.227838660997627,
+   "nearest_xyz": [
+    -85.009,
+    -36.063,
+    1347.266
+   ]
+  },
+  "158": {
+   "xyz": [
+    -108.411,
+    -47.068,
+    1366.284
+   ],
+   "distance_mm": 27.410205124435368,
+   "nearest_xyz": [
+    -96.53,
+    -23.903,
+    1357.709
+   ]
+  },
+  "838": {
+   "xyz": [
+    -112.215,
+    -28.104,
+    1368.85
+   ],
+   "distance_mm": 14.26159537922687,
+   "nearest_xyz": [
+    -105.265,
+    -16.523,
+    1364.272
+   ]
+  },
+  "840": {
+   "xyz": [
+    -128.83,
+    -22.379,
+    1372.37
+   ],
+   "distance_mm": 18.719172059654262,
+   "nearest_xyz": [
+    -118.812,
+    -8.385,
+    1365.007
+   ]
+  }
+ },
+ "strips": {
+  "central_inner_mm": [
+   1.4942,
+   1.5139,
+   2.5075,
+   10.53,
+   11.9416
+  ],
+  "central_adjacent_mm": [
+   6.2351,
+   6.3821,
+   7.585,
+   13.676,
+   14.9774
+  ],
+  "central_return_lip_mm": [
+   14.2616,
+   14.5359,
+   19.0643,
+   27.3737,
+   27.4102
+  ]
+ },
+ "chords_xyz_mm": [
+  3.984,
+  6.39,
+  6.912,
+  5.33,
+  3.076
+ ],
+ "views": {
+  "opening": {
+   "az": 39,
+   "el": 40,
+   "pixel_mm": 0.443,
+   "source_polygon": [
+    [
+     266,
+     227
+    ],
+    [
+     283,
+     203
+    ],
+    [
+     305,
+     220
+    ],
+    [
+     322,
+     247
+    ],
+    [
+     339,
+     275
+    ],
+    [
+     340,
+     310
+    ],
+    [
+     325,
+     350
+    ],
+    [
+     311,
+     393
+    ],
+    [
+     305,
+     407
+    ],
+    [
+     291,
+     380
+    ],
+    [
+     258,
+     325
+    ],
+    [
+     248,
+     301
+    ],
+    [
+     254,
+     268
+    ]
+   ],
+   "fixed_roi_first_hit": {
+    "0937": 11339
+   },
+   "fixed_roi_after_0937_removed": {
+    "0940": 499,
+    "Facing": 7670,
+    "0972": 2094,
+    "Dress": 5,
+    "0939": 1071
+   },
+   "tracked_roi_material": {
+    "count": 11339,
+    "nearest_mm": [
+     1.7879,
+     2.5718,
+     6.1014,
+     14.3721,
+     23.0721
+    ],
+    "near_5_count": 3794,
+    "far_10_count": 2058,
+    "far_20_count": 52,
+    "near_5_mm": [
+     1.7879,
+     2.1148,
+     3.6959,
+     4.8817,
+     4.9994
+    ],
+    "far_5_mm": [
+     5.0007,
+     5.232,
+     7.2034,
+     15.073,
+     23.0721
+    ],
+    "tangent_angle_deg": [
+     24.5745,
+     25.5951,
+     27.056,
+     38.4234,
+     39.6373
+    ],
+    "nearest_tangent_sample": {
+     "uv0": [
+      252,
+      311
+     ],
+     "xyz": [
+      -95.199,
+      -53.049,
+      1355.722
+     ],
+     "nearest_skin_xyz": [
+      -82.463,
+      -40.766,
+      1343.709
+     ],
+     "mm": 21.386,
+     "angle": 24.575
+    },
+    "retessellated_samples": 0
+   },
+   "traced_roi_0937": {
+    "count": 11339,
+    "screen_area_mm2": 2225.2674,
+    "nearest_skin_mm": [
+     2.97,
+     6.3709,
+     21.2912,
+     38.6082,
+     42.8155
+    ],
+    "distance_le_3_count": 1,
+    "distance_le_5_count": 267,
+    "distance_gt_10_count": 9747,
+    "distance_gt_20_count": 6192,
+    "near_le_5_mm_distribution": [
+     2.97,
+     3.1693,
+     4.1937,
+     4.9069,
+     4.9972
+    ],
+    "far_gt_5_mm_distribution": [
+     5.0016,
+     7.301,
+     21.6414,
+     38.6694,
+     42.8155
+    ],
+    "row_width_px": [
+     1.0,
+     7.2,
+     58.0,
+     92.0,
+     93.0
+    ],
+    "row_width_mm": [
+     0.443,
+     3.1896,
+     25.694,
+     40.756,
+     41.199
+    ],
+    "row_count": 205,
+    "widest_row_uv": [
+     248,
+     299,
+     340
+    ]
+   },
+   "inner_strip": {
+    "count": 1871,
+    "screen_area_mm2": 367.1819,
+    "nearest_skin_mm": [
+     1.5363,
+     2.2978,
+     5.6776,
+     10.0137,
+     14.736
+    ],
+    "distance_le_3_count": 232,
+    "distance_le_5_count": 735,
+    "distance_gt_10_count": 96,
+    "distance_gt_20_count": 0,
+    "near_le_5_mm_distribution": [
+     1.5363,
+     1.9027,
+     3.5867,
+     4.8591,
+     4.9972
+    ],
+    "far_gt_5_mm_distribution": [
+     5.0016,
+     5.1983,
+     6.8048,
+     11.9024,
+     14.736
+    ],
+    "row_width_px": [
+     1.0,
+     2.0,
+     10.0,
+     15.0,
+     16.0
+    ],
+    "row_width_mm": [
+     0.443,
+     0.886,
+     4.43,
+     6.645,
+     7.088
+    ],
+    "row_count": 199,
+    "widest_row_uv": [
+     327,
+     274,
+     342
+    ]
+   },
+   "through_return_lip": {
+    "count": 6240,
+    "screen_area_mm2": 1224.5938,
+    "nearest_skin_mm": [
+     1.5363,
+     3.3707,
+     11.929,
+     23.8551,
+     27.952
+    ],
+    "distance_le_3_count": 232,
+    "distance_le_5_count": 735,
+    "distance_gt_10_count": 3771,
+    "distance_gt_20_count": 865,
+    "near_le_5_mm_distribution": [
+     1.5363,
+     1.9027,
+     3.5867,
+     4.8591,
+     4.9972
+    ],
+    "far_gt_5_mm_distribution": [
+     5.0016,
+     5.9086,
+     12.9274,
+     24.2163,
+     27.952
+    ],
+    "row_width_px": [
+     1.0,
+     2.0,
+     30.0,
+     56.0,
+     57.0
+    ],
+    "row_width_mm": [
+     0.443,
+     0.886,
+     13.29,
+     24.808,
+     25.251
+    ],
+    "row_count": 209,
+    "widest_row_uv": [
+     287,
+     284,
+     343
+    ]
+   },
+   "proj_chords_px": [
+    {
+     "indices": [
+      133,
+      137
+     ],
+     "length_px": 8.36,
+     "inner_uv": [
+      327.0,
+      358.4
+     ],
+     "outer_uv": [
+      318.7,
+      357.5
+     ],
+     "nearest_skin_normal_view_dot": 0.62147
+    },
+    {
+     "indices": [
+      138,
+      141
+     ],
+     "length_px": 13.3,
+     "inner_uv": [
+      344.8,
+      308.4
+     ],
+     "outer_uv": [
+      332.4,
+      313.3
+     ],
+     "nearest_skin_normal_view_dot": 0.43201
+    },
+    {
+     "indices": [
+      142,
+      145
+     ],
+     "length_px": 15.08,
+     "inner_uv": [
+      342.4,
+      274.6
+     ],
+     "outer_uv": [
+      328.1,
+      279.5
+     ],
+     "nearest_skin_normal_view_dot": 0.43201
+    },
+    {
+     "indices": [
+      146,
+      149
+     ],
+     "length_px": 11.49,
+     "inner_uv": [
+      331.0,
+      245.0
+     ],
+     "outer_uv": [
+      321.2,
+      251.0
+     ],
+     "nearest_skin_normal_view_dot": 0.63793
+    },
+    {
+     "indices": [
+      151,
+      833
+     ],
+     "length_px": 5.93,
+     "inner_uv": [
+      310.9,
+      222.4
+     ],
+     "outer_uv": [
+      305.0,
+      221.5
+     ],
+     "nearest_skin_normal_view_dot": 0.51338
+    }
+   ],
+   "inner_nearest_tangency": [
+    {
+     "vertex": 138,
+     "gap_mm": 1.494154918127155,
+     "skin_normal_view_dot": 0.432009,
+     "uv": [
+      344.8,
+      308.4
+     ]
+    },
+    {
+     "vertex": 145,
+     "gap_mm": 7.584950576015686,
+     "skin_normal_view_dot": 0.432009,
+     "uv": [
+      328.1,
+      279.5
+     ]
+    }
+   ]
+  },
+  "opening2": {
+   "az": 58,
+   "el": 43,
+   "pixel_mm": 0.27,
+   "source_polygon": [
+    [
+     399,
+     264
+    ],
+    [
+     422,
+     222
+    ],
+    [
+     451,
+     183
+    ],
+    [
+     467,
+     172
+    ],
+    [
+     485,
+     206
+    ],
+    [
+     507,
+     216
+    ],
+    [
+     520,
+     159
+    ],
+    [
+     541,
+     157
+    ],
+    [
+     557,
+     205
+    ],
+    [
+     560,
+     264
+    ],
+    [
+     544,
+     316
+    ],
+    [
+     495,
+     386
+    ],
+    [
+     457,
+     441
+    ],
+    [
+     414,
+     507
+    ],
+    [
+     423,
+     430
+    ],
+    [
+     409,
+     344
+    ]
+   ],
+   "fixed_roi_first_hit": {
+    "0937": 30507,
+    "Facing": 59,
+    "0939": 94,
+    "Other": 200
+   },
+   "fixed_roi_after_0937_removed": {
+    "0940": 2048,
+    "Facing": 6805,
+    "0972": 4390,
+    "Dress": 482,
+    "0939": 16935,
+    "Other": 200
+   },
+   "tracked_roi_material": {
+    "count": 30507,
+    "nearest_mm": [
+     1.7359,
+     2.4729,
+     5.8287,
+     11.427,
+     20.879
+    ],
+    "near_5_count": 11229,
+    "far_10_count": 2643,
+    "far_20_count": 13,
+    "near_5_mm": [
+     1.7359,
+     2.0788,
+     3.6433,
+     4.8752,
+     4.9994
+    ],
+    "far_5_mm": [
+     5.0003,
+     5.2036,
+     6.9328,
+     12.2814,
+     20.879
+    ],
+    "tangent_angle_deg": [
+     12.7318,
+     12.7318,
+     14.0158,
+     27.8887,
+     43.668
+    ],
+    "nearest_tangent_sample": {
+     "uv0": [
+      549,
+      263
+     ],
+     "xyz": [
+      -90.005,
+      -30.603,
+      1355.891
+     ],
+     "nearest_skin_xyz": [
+      -88.767,
+      -28.953,
+      1354.973
+     ],
+     "mm": 2.257,
+     "angle": 12.732
+    },
+    "retessellated_samples": 0
+   },
+   "traced_roi_0937": {
+    "count": 30507,
+    "screen_area_mm2": 2223.9603,
+    "nearest_skin_mm": [
+     2.6524,
+     5.5729,
+     18.0626,
+     37.2814,
+     42.5151
+    ],
+    "distance_le_3_count": 56,
+    "distance_le_5_count": 1086,
+    "distance_gt_10_count": 24769,
+    "distance_gt_20_count": 13423,
+    "near_le_5_mm_distribution": [
+     2.6524,
+     2.9945,
+     4.1506,
+     4.9212,
+     4.9986
+    ],
+    "far_gt_5_mm_distribution": [
+     5.0004,
+     6.7836,
+     18.5702,
+     37.4074,
+     42.5151
+    ],
+    "row_width_px": [
+     1.0,
+     9.45,
+     90.0,
+     157.0,
+     161.0
+    ],
+    "row_width_mm": [
+     0.27,
+     2.5515,
+     24.3,
+     42.39,
+     43.47
+    ],
+    "row_count": 350,
+    "widest_row_uv": [
+     399,
+     264,
+     560
+    ]
+   },
+   "inner_strip": {
+    "count": 5554,
+    "screen_area_mm2": 404.8866,
+    "nearest_skin_mm": [
+     1.5086,
+     2.3405,
+     5.8091,
+     10.5106,
+     14.9021
+    ],
+    "distance_le_3_count": 652,
+    "distance_le_5_count": 2078,
+    "distance_gt_10_count": 314,
+    "distance_gt_20_count": 0,
+    "near_le_5_mm_distribution": [
+     1.5086,
+     1.9131,
+     3.6152,
+     4.8736,
+     4.9988
+    ],
+    "far_gt_5_mm_distribution": [
+     5.0004,
+     5.2151,
+     6.9022,
+     12.1264,
+     14.9021
+    ],
+    "row_width_px": [
+     1.0,
+     6.0,
+     18.0,
+     24.0,
+     25.0
+    ],
+    "row_width_mm": [
+     0.27,
+     1.62,
+     4.86,
+     6.48,
+     6.75
+    ],
+    "row_count": 338,
+    "widest_row_uv": [
+     541,
+     259,
+     565
+    ]
+   },
+   "through_return_lip": {
+    "count": 18900,
+    "screen_area_mm2": 1377.81,
+    "nearest_skin_mm": [
+     1.5086,
+     3.4697,
+     11.9068,
+     23.965,
+     27.9269
+    ],
+    "distance_le_3_count": 652,
+    "distance_le_5_count": 2078,
+    "distance_gt_10_count": 11522,
+    "distance_gt_20_count": 2432,
+    "near_le_5_mm_distribution": [
+     1.5086,
+     1.9131,
+     3.6152,
+     4.8736,
+     4.9988
+    ],
+    "far_gt_5_mm_distribution": [
+     5.0004,
+     5.9692,
+     12.7839,
+     24.2757,
+     27.9269
+    ],
+    "row_width_px": [
+     1.0,
+     4.0,
+     52.0,
+     98.0,
+     101.0
+    ],
+    "row_width_mm": [
+     0.27,
+     1.08,
+     14.04,
+     26.46,
+     27.27
+    ],
+    "row_count": 365,
+    "widest_row_uv": [
+     465,
+     261,
+     565
+    ]
+   },
+   "proj_chords_px": [
+    {
+     "indices": [
+      133,
+      137
+     ],
+     "length_px": 14.6,
+     "inner_uv": [
+      494.7,
+      392.6
+     ],
+     "outer_uv": [
+      480.8,
+      388.3
+     ],
+     "nearest_skin_normal_view_dot": 0.46776
+    },
+    {
+     "indices": [
+      138,
+      141
+     ],
+     "length_px": 23.42,
+     "inner_uv": [
+      550.0,
+      318.1
+     ],
+     "outer_uv": [
+      526.9,
+      321.7
+     ],
+     "nearest_skin_normal_view_dot": 0.22039
+    },
+    {
+     "indices": [
+      142,
+      145
+     ],
+     "length_px": 25.6,
+     "inner_uv": [
+      565.1,
+      262.5
+     ],
+     "outer_uv": [
+      539.6,
+      265.4
+     ],
+     "nearest_skin_normal_view_dot": 0.22039
+    },
+    {
+     "indices": [
+      146,
+      149
+     ],
+     "length_px": 19.71,
+     "inner_uv": [
+      564.2,
+      210.4
+     ],
+     "outer_uv": [
+      545.4,
+      216.5
+     ],
+     "nearest_skin_normal_view_dot": 0.43528
+    },
+    {
+     "indices": [
+      151,
+      833
+     ],
+     "length_px": 10.82,
+     "inner_uv": [
+      538.0,
+      167.2
+     ],
+     "outer_uv": [
+      527.7,
+      163.8
+     ],
+     "nearest_skin_normal_view_dot": 0.29
+    }
+   ],
+   "inner_nearest_tangency": [
+    {
+     "vertex": 138,
+     "gap_mm": 1.494154918127155,
+     "skin_normal_view_dot": 0.220387,
+     "uv": [
+      550.0,
+      318.1
+     ]
+    },
+    {
+     "vertex": 145,
+     "gap_mm": 7.584950576015686,
+     "skin_normal_view_dot": 0.220387,
+     "uv": [
+      539.6,
+      265.4
+     ]
+    }
+   ]
+  }
+ }
+}

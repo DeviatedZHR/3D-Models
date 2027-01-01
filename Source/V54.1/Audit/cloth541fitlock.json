@@ -1,0 +1,18 @@
+{
+ "sha256": "970a598f1b8d496f57ce32c66181f416b4092ac0b9371781ff233a03883abdce",
+ "reference": "3c665ed7e23fa72e79b96a0a2b00c170cace97d4d8394be0206df388f5a7d662",
+ "objects": [
+  "0937",
+  "0940",
+  "0943"
+ ],
+ "layers": 14,
+ "unchanged_checks": 84,
+ "changed": [
+  "sheen",
+  "weave"
+ ],
+ "sheen_changed_vertices": 72,
+ "grain_changed_corners": 51,
+ "method": "Original mesh positions and loop indices, all UV maps, material diffuse colors, packed image bytes and unlinked color socket defaults compared to the immediately prior saved file. Two layer changes checked against the static payloads."
+}

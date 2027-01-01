@@ -1,0 +1,98 @@
+{
+ "sha256": "3d0d5d537f8fc971c87e258656eb6e042293d3c53a0ac4b4ee38c924100e0196",
+ "atlas": "R0937",
+ "measurement": "Per frame lapel nominal yarn space edge length / current physical edge length, area-weighted quantiles p0,1,5,50,95,99,100. Extremes are single edges. UV remains fixed as physical cloth bends.",
+ "frames": [
+  {
+   "frame": 0,
+   "edge_scale_by_area": [
+    0.256155,
+    0.842221,
+    0.909948,
+    0.997397,
+    1.106801,
+    1.167923,
+    1.940742
+   ],
+   "area_pct_any_edge_half_or_double": 0.231669
+  },
+  {
+   "frame": 37,
+   "edge_scale_by_area": [
+    0.254235,
+    0.426358,
+    0.6115,
+    0.923222,
+    1.204022,
+    1.412911,
+    2.041225
+   ],
+   "area_pct_any_edge_half_or_double": 3.208007
+  },
+  {
+   "frame": 130,
+   "edge_scale_by_area": [
+    0.28429,
+    0.453544,
+    0.563578,
+    0.921994,
+    1.179409,
+    1.41013,
+    2.17972
+   ],
+   "area_pct_any_edge_half_or_double": 6.313496
+  },
+  {
+   "frame": 150,
+   "edge_scale_by_area": [
+    0.278891,
+    0.518708,
+    0.59335,
+    0.9449,
+    1.20302,
+    1.487,
+    2.104368
+   ],
+   "area_pct_any_edge_half_or_double": 1.486627
+  },
+  {
+   "frame": 160,
+   "edge_scale_by_area": [
+    0.256826,
+    0.765115,
+    0.828594,
+    0.984854,
+    1.107148,
+    1.158921,
+    1.770539
+   ],
+   "area_pct_any_edge_half_or_double": 0.230128
+  },
+  {
+   "frame": 165,
+   "edge_scale_by_area": [
+    0.253842,
+    0.829482,
+    0.885209,
+    0.98638,
+    1.106382,
+    1.123963,
+    1.756819
+   ],
+   "area_pct_any_edge_half_or_double": 0.240932
+  },
+  {
+   "frame": 171,
+   "edge_scale_by_area": [
+    0.253858,
+    0.842612,
+    0.909879,
+    0.999999,
+    1.106616,
+    1.117911,
+    1.755117
+   ],
+   "area_pct_any_edge_half_or_double": 0.232225
+  }
+ ]
+}

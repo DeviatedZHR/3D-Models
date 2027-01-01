@@ -1,0 +1,35 @@
+{
+ "A1": {
+  "all_peak": 1.6714270427117952,
+  "F037_peak": 1.566676265324149,
+  "F037_p95": 1.342650188297575,
+  "F037_p50": 1.0266518518992325
+ },
+ "prediction": {
+  "all_peak": 1.6655886035714276,
+  "F037_peak": 1.5646712188592773,
+  "F037_p95": 1.3252054641734188,
+  "F037_p50": 1.026240904580299
+ },
+ "scope": "Tested as an isolated module over A1. Outer lapel 0937. Edges incident to a vertex displaced over 0.002 mm during the 172-frame sequence, both neutral lengths above 1 mm. Relative denominator per version at F171. Triangulation fixed at A1 F171.",
+ "edges": 517,
+ "changed": 155,
+ "max_solver_difference_mm": 0.0001060318948020722,
+ "collision_categories": [
+  "self",
+  "skin",
+  "Facing",
+  "0940",
+  "Dress",
+  "0943 joint overlap"
+ ],
+ "frame_count": 172,
+ "collision_counts": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  4224
+ ]
+}

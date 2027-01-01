@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>基石少女 V54.1 · 衣缘与织纹</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Microsoft Yahei UI",sans-serif;color:#203d51;background:#eef2f6}header{background:#122e48;color:#fefefe}header>div,main{max-width:1540px;margin:auto;padding:18px 3vw}h1{font-size:27px;margin:0 0 1px}h1 span{font-weight:400;opacity:.74;margin-left:.75em;font-size:17px}header small{font:600 13px/1.7 monospace;letter-spacing:2px;color:#81d6c7}header aside{float:right;margin-top:13px}button,select{cursor:pointer;border:1px solid #cbd9e2;border-radius:9px;padding:8px 14px;background:white;font:inherit;color:#1a4054;min-height:40px}button:focus-visible,button:hover,select:focus-visible{outline:2px solid #89b8bd}button.on,#play{background:#13766c;border-color:#13766c;color:#fff}nav,section,.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}nav{margin-bottom:13px}#refs{margin-left:auto}section{background:white;padding:10px 14px;border-radius:14px;box-shadow:0 2px 3px #0c294708}section button{padding:5px 11px;min-height:34px;border-color:transparent;background:#eef3f6;font-size:15px}#stage{display:grid;gap:12px;margin:14px auto;grid-template-columns:repeat(var(--cols,2),minmax(0,1fr))}article{background:#e1e4eb;border:1px solid #cfdae0;border-radius:15px;overflow:hidden}article div{padding:10px 14px;font-weight:bold;background:#fff;display:flex;justify-content:space-between;white-space:nowrap;gap:5px}article.b div{background:#d2ebe5;color:#14564e}article span{font-size:.9em;font-weight:400;align-self:center}img{width:100%;object-fit:contain;display:block;cursor:zoom-in}#stage.tall img{height:clamp(340px,55vh,1050px)}.row{flex:1 1 100%}input{flex:1;accent-color:#13766c;min-width:6em}output{font:700 18px monospace}footer{margin-top:16px;color:#547285;font-size:14px}article small{display:block;padding:9px 11px;font-size:14px;background:white;font-variant-numeric:tabular-nums}#note{padding:13px 17px;background:white;border-left:4px solid #239184;border-radius:4px}dialog{max-width:99vw;max-height:98vh;border:none;padding:0;background:#172d42;overflow:auto;cursor:zoom-out}dialog img{width:auto;max-width:97vw;max-height:94vh;cursor:zoom-out}dialog::backdrop{background:#071a2ee0}#sheet{width:min(740px,100%);margin:0 auto}#sheet img{height:auto}button[hidden]{display:none}
+@media(max-width:800px){body{font-size:14px}header aside{display:none}h1{font-size:21px}h1 span{font-size:13px}main{padding:11px}#stage{gap:5px;grid-template-columns:repeat(2,minmax(0,1fr))}#stage.tall img{height:auto}article div{padding:7px 8px;font-size:13px}article span{display:none}section{flex-wrap:nowrap;overflow:auto;padding:8px;gap:4px}section.motion{flex-wrap:wrap}section button{font-size:14px;white-space:nowrap}nav button,select{padding:6px 9px}nav{gap:5px}#refs{margin-left:0}article{border-radius:8px}.row{gap:5px}}
+</style>
+<header><div><aside>同机位实渲　/　__HASH__</aside><small>KEYSTONE　 ◆　 54.1</small><h1>基石少女<span>翻领、侧胸与服装复核</span></h1></div></header>
+<main>
+<nav id="modes"><button>局部特写</button><button>八向全身</button><button>动作回放</button><button>织纹与 UV</button><button id="refs" hidden>显示两个参考角色</button></nav>
+<section id="choices"></section><div id="stage"></div><div id="note"></div>
+<footer>点击画面可放大，按 Esc 退出。方向键切换，空格播放或暂停。动作采用同骨流重定向，参考角色按采样色重建。各角色使用相同的棚拍照明与正交镜头，未使用游戏原生动作或原生着色器。内搭检查单独显示体表与白裙。</footer>
+</main><dialog id="zoom"><img alt="放大查看"></dialog>
+<script>
+const measured=__STATS__,db=__DB__,D=document,$=x=>D.getElementById(x);
+const details=[
+['fit_neck_c','领口精修','F171 · 刚才反馈的视角。左为修改前的 V54.1-B1（6d1626b7），右为本轮 B1。保留翻领走向，整带沿肩胸贴肤。'],
+['fit_neck_g','领口灰模','同一角度对照内折、折顶与外缘轮廓。两侧开口弧长变化均低于 1%。'],
+['fit_side_c','侧胸修形','F171 · 以原图的胸扣和袖标对齐，斜侧 58°、俯视约 21°。检查袖标前方三角高光。'],
+['fit_side_g','侧胸剖面位置','同一机位灰模。原凸起五点至白内搭的中位距离从 24.83 mm 降至 9.74 mm。'],
+['fit_pers_g','侧胸斜光','斜前方 31°，比较胸前主片与袖根之间的过渡。'],
+['fit_right_c','反侧复核','反侧 54°，对照另一边翻领和胸侧。'],
+['fit_front_c','领型正面','保留原胸扣、露肩和蓝色卷边，左右开口弧长按同一组网格边复测。'],
+['fit_look_c','折边内侧','斜俯 58°，侧重观察折边内侧细亮线，近看仍有局部转折。'],
+['hood','后帽接缝','F171 · 斜后俯视，检查后领折边到蓝衣背部的连接。'],
+['hood2','反向看帽根','F171 · 反侧对照。领口沿白色内搭收拢，仍保留自然露肩。'],
+['backhood','正后俯视','F171 · 后领整体与白色内搭间距。'],
+['hoody','举臂后领','F037 · 检查举臂时后领和肩袖的相对位置。'],
+['ring','指环特写','F171 · 右手中指。对比蓝色珐琅和上下两圈银边的位置。'],
+['ring2','指背正视','F171 · 原指骨、原指节，检查戒指左右两边。'],
+['ring3','指环侧面','F171 · 从指侧核对内壁位置。'],
+['finger','举臂指环','F037 · 举臂时的指环与手指。'],
+['finger2','交臂指环','F130 · 侧看戒指与邻指。'],
+['finger3','坐姿指环','F160 · 坐稳时的手部。'],
+['fold','外翻袖口','F171 · 从袖身望向腕口。检查双星背后折边是否连续，以及能否透过空隙看到背景。'],
+['cross','交臂翻袖','F130 · 沿前臂看袖口内壁。观察蓝袖与折边的衔接。'],
+['lift','举臂翻袖','F037 · 同一只袖口在举臂时反向受光，白色内袖仍可从手腕出口露出。'],
+['pair','另一侧袖口','F171 · 保留悬挂金属件，比较另一侧袖边的闭合情况。'],
+['leg','裙缘下方','F171 · 低机位对照。留意画面左腿前部及外侧的短折痕，几何调整小于 0.3 mm。'],
+['side','腿部侧光','F171 · 斜侧面检查大腿高光过渡。'],
+['opening','俯视肩口','F171 · 39° / 40°。观察画面左侧，从靠近肩头处沿翻领折线看到胸扣，检查亮面是否直接落向皮肤。'],
+['opening2','内缘放大','F171 · 58° / 43°。对比折边宽度、开口内的阴影和边缘连续性。'],
+['shoulder','另一侧','F171 · 反向俯视。两侧同步调整，保留设计露肩范围。'],
+['inner','举臂袖窿','F037 · 斜后。内搭最低点提升 29.63 mm，注意新衣缘在腋前的短弧转折。'],
+['halter','内搭正面','F171 · 颈部到侧胸保持连续，原有领口宽度不变。'],
+['back','内搭背面','F171 · 肩背接线与衣缘薄化。'],
+['wrist','左袖前星','F171 · 左侧十字星的下尖与左尖已恢复。'],
+['left','右袖前星','F171 · 另一侧的星饰底面也按袖筒的活动范围调整。'],
+['front','胸腹','保留原深蓝底色与月白内搭，比较常规观看距离下的织纹强度。'],
+['raised','举臂肩袖','F037 · 比较袖根牵拉与翻领走向。'],
+['lapel','翻领折线','肩口折边单独展开，纱线方向顺着折边。'],
+['brooch','胸扣','金属饰件保留原有雕纹，注意不同曲率上的高光。'],
+['ribbon','丝带','沿带身布置细织纹，保留图案位置。'],
+['weave','深蓝人字纹','名义纱距 1.047 → 0.810 mm。'],
+['weave2','月白细缎','名义纱距 0.781 → 0.620 mm。'],
+['stitch','袖片','袖片与肩章保留原有标识，观察斜向反光。'],
+['wings','后腰','后摆、五金与羽饰层次。']];
+let mode=0,ix=0,ang=0,f=37,ref=true,handle=null;
+const names=['V54 · A1','V54.1 · B1','女管理员','小刻'],tags=['A1','B1','D','X'];
+const tabs=[...$('modes').querySelectorAll('button')].slice(0,4);
+function stop(){clearInterval(handle);handle=null;if($('play'))$('play').textContent='播放'}
+function pick(n){stop();mode=n;draw()}
+function sel(k){if(mode==0)ix=k;else if(mode==1)ang=k;else if(mode==2)f=k;show()}
+function move(k){if(mode==0)sel((ix+k+details.length)%details.length);else if(mode==1)sel((ang+k+8)%8);else if(mode==2)sel((f+k+172)%172)}
+function play(){if(handle){stop();return}handle=setInterval(()=>move(1),1000/Number($('speed').value));$('play').textContent='暂停'}
+function draw(){
+ tabs.forEach((el,i)=>{el.onclick=()=>pick(i);el.className=i==mode?'on':''});
+ let opts=$('choices'),st=$('stage'),r=$('refs');r.hidden=mode==0||mode==3;r.textContent=ref?'收起参考角色':'显示两个参考角色';r.onclick=()=>{stop();ref=!ref;draw()};
+ let count=(!r.hidden&&ref)?4:2;st.style.setProperty('--cols',count);st.className=mode==1||mode==2?'tall':'';
+ st.innerHTML=mode==3?'<div id=sheet style="grid-column:1/-1"><img alt="UV 图集与经向偏角" src="'+db.atlas+'"></div>':names.slice(0,count).map((s,i)=>'<article class="'+(i==1?'b':'')+'"><div>'+s+'<span></span></div><img alt="'+s+'">'+(mode==2?'<small></small>':'')+'</article>').join('');
+ st.querySelectorAll('img').forEach(im=>im.onclick=()=>{stop();$('zoom').querySelector('img').src=im.src;$('zoom').showModal()});
+ opts.className=mode==2?'motion':'';opts.style.display=mode==3?'none':'flex';opts.innerHTML='';
+ const choices=mode==0?details.map(x=>x[1]):mode==1?Array.from({length:8},(_,i)=>i*45+'°'):mode==2?['起点','举臂','袖片 F122','交臂','屈膝','坐稳','起身','站立']:[];
+ choices.forEach((s,i)=>{let t=D.createElement('button');t.innerText=s;t.onclick=()=>{stop();sel(+t.dataset.i)};t.dataset.i=mode==2?[0,37,122,130,150,160,165,171][i]:i;opts.append(t)});
+ if(mode==2){opts.insertAdjacentHTML('beforeend','<div class=row><button id=play>播放</button><button id=prev>−1</button><input aria-label="帧" type=range min=0 max=171 id=pos><button id=next>+1</button><output id=counter></output><select id=speed aria-label="帧率"><option value=4>4 fps</option><option value=12 selected>12 fps</option><option value=24>24 fps</option></select></div>');
+ $('prev').onclick=()=>{stop();move(-1)};$('next').onclick=()=>{stop();move(1)};$('play').onclick=play;$('speed').onchange=()=>{if(handle){stop();play()}};$('pos').oninput=e=>{stop();sel(+e.target.value)}}
+ show();
+}
+function show(){
+ let key=mode==0?details[ix][0]:mode==1?'v'+ang*45:'m'+f;
+ let label=mode==0?details[ix][1]:mode==1?ang*45+'°':'F'+String(f).padStart(3,'0');
+ $('stage').querySelectorAll('article').forEach((z,i)=>{if(mode==2){let u=measured[tags[i]][f];z.querySelector('small').textContent='P95　'+u[1].toFixed(3)+' ×　 /　'+u[3].toFixed(2)+' %'}let recent=mode==0&&key.startsWith('fit_')&&i===0;z.querySelector('div').firstChild.nodeValue=recent?'B1 · 反馈前':names[i];z.querySelector('span').textContent=label;z.querySelector('img').src=db[(recent?'old':tags[i])+'-'+key]});
+ if(mode==2){$('counter').value=label;$('pos').value=f}
+ $('choices').querySelectorAll('[data-i]').forEach(t=>t.className=+t.dataset.i==[ix,ang,f][mode]?'on':'');
+ $('note').textContent=mode==0?details[ix][2]:mode==1?'F171　以角色正面为 0°，每 45° 一档。所有机位采用相同视野。':mode==2&&f==122?'F122 · 此帧两侧蓝袖织纹尺度超限面积最高，分别为 0.549% 和 0.719%。下方数值为外衣前片的拉伸指标。':mode==2?'F000–171　下方依次为外衣前片边长比 P95 和至少有一条边伸长超过 20% 的面积占比。以各自 F171 为基准，裁片范围与款式有差异。':'图中是局部织纹信号的相位测试。另做了同光照镜头横移实渲，结果见验收报告。';
+}
+$('zoom').onclick=()=>$('zoom').close();D.onkeydown=e=>{if($('zoom').open||['SELECT','INPUT'].includes(e.target.tagName))return;if(e.key=='ArrowLeft'||e.key=='ArrowRight'){e.preventDefault();stop();move(e.key=='ArrowLeft'?-1:1)}if(e.key==' '&&mode==2){e.preventDefault();play()}};draw();
+</script></html>

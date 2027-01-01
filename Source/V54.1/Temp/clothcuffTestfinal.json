@@ -1,0 +1,315 @@
+{
+ "Dress": {
+  "atlas_tag": "Dress",
+  "uv_pixels_mm": 1.0771484375,
+  "chart_count": 122,
+  "pitch_mm": 0.62,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 3.8464165186269383e-10
+ },
+ "0940": {
+  "atlas_tag": "0940",
+  "uv_pixels_mm": 1.2685546875,
+  "chart_count": 64,
+  "pitch_mm": 0.81,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 5.261311741833197e-08
+ },
+ "0938": {
+  "atlas_tag": "0938",
+  "uv_pixels_mm": 1.6845703125,
+  "chart_count": 36,
+  "pitch_mm": 0.81,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 1.7169726866939072e-06
+ },
+ "0939": {
+  "atlas_tag": "0939",
+  "uv_pixels_mm": 1.75390625,
+  "chart_count": 37,
+  "pitch_mm": 0.81,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 2.023485320634677e-06
+ },
+ "0935": {
+  "atlas_tag": "0935",
+  "uv_pixels_mm": 4.0419921875,
+  "chart_count": 10,
+  "pitch_mm": 0.595,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 2.262226640503684e-05
+ },
+ "0936": {
+  "atlas_tag": "0936",
+  "uv_pixels_mm": 4.3935546875,
+  "chart_count": 8,
+  "pitch_mm": 0.595,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 2.3362028727991202e-05
+ },
+ "0941": {
+  "atlas_tag": "CF0941",
+  "uv_pixels_mm": 1.9599609375,
+  "chart_count": 17,
+  "pitch_mm": 0.81,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 2.278134794586606e-06
+ },
+ "0942": {
+  "atlas_tag": "CF0942",
+  "uv_pixels_mm": 2.19921875,
+  "chart_count": 15,
+  "pitch_mm": 0.81,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 4.667885793452342e-07
+ },
+ "0937": {
+  "atlas_tag": "R0937",
+  "uv_pixels_mm": 1.0595703125,
+  "chart_count": 48,
+  "pitch_mm": 0.595,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": false,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 1.5554776844339813e-07
+ },
+ "0948": {
+  "atlas_tag": "0948",
+  "uv_pixels_mm": 3.5498046875,
+  "chart_count": 10,
+  "pitch_mm": 0.5,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 3.800483952064171e-06
+ },
+ "0949": {
+  "atlas_tag": "0949",
+  "uv_pixels_mm": 3.5087890625,
+  "chart_count": 11,
+  "pitch_mm": 0.5,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 7.3950440153680574e-06
+ },
+ "0950": {
+  "atlas_tag": "0950",
+  "uv_pixels_mm": 3.6142578125,
+  "chart_count": 12,
+  "pitch_mm": 0.5,
+  "driver": [
+   [
+    640,
+    1.8,
+    0.35555556416511536
+   ],
+   [
+    2186,
+    1.8,
+    1.2144445180892944
+   ],
+   [
+    1024,
+    0.146,
+    7.013698577880859
+   ]
+  ],
+  "grain_field": true,
+  "frame_max_nonpositive": 0,
+  "frame_minimum_area": 2.123555630603735e-06
+ },
+ "sha256": "74c768fd4a21b1f565d4085349bf089ce5460cf424f82b0f9d9b8e18a8f6ac33"
+}

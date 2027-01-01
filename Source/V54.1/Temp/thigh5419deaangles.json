@@ -1,0 +1,14 @@
+{
+ "sha256": "9dea762cdac9d8588552be0c2bed675c9ef0c7486e855af3505dafb4c861c800",
+ "p95_deg": [
+  [
+   1.4390103386427158,
+   2.1908326980597073
+  ],
+  [
+   0.42551951060457927,
+   0.15150838991854085
+  ]
+ ],
+ "scope": "F171 low front approximate reprojection. Pixels x=[232,267) and [331,380), y=[275,305). Pixel against normalized normal mid-chord \u00b18 vertical pixels. Both versions must contain all 3 pixels. Isolated mesh. Columns lateral then frontal, rows before and after."
+}

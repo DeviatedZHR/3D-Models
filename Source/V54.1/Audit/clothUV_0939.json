@@ -1,0 +1,17 @@
+{
+  "charts": 37,
+  "previous": 121,
+  "pixel_per_mm": 1.75390625,
+  "uv_area": 0.33767907723906665,
+  "smallest": 2.023485320634677e-06,
+  "intersections": 0,
+  "size": 1024,
+  "min_box_spacing": 12,
+  "triangles": 2113,
+  "subpixel": 0,
+  "axis": [
+    0.405,
+    0.055,
+    0.913
+  ]
+}

@@ -1,0 +1,559 @@
+{
+ "zips": {
+  "V50/Delivery/基石少女-V50-Blender双版与动作库.zip": {
+   "size": 349785142,
+   "match": true,
+   "sha256": "6e60ea929b19a67d9e53c828f090bfa8f9ff1fe89ec0d8b2762b162ea760c0d3"
+  },
+  "V50/Delivery/基石少女-V50-网页与重算工程.zip": {
+   "size": 374016589,
+   "match": true,
+   "sha256": "f3341fbe6f4d938bd1f463fa7170cda899f2dca46785693b283471958298034e"
+  },
+  "V50.1/Delivery/基石少女-V50.1-绑定差量与实渲复核.zip": {
+   "size": 17088619,
+   "match": true,
+   "sha256": "665c6abdecb718423a66ca37329b2222420d54f76558d67abb7c7e9f78ddf912"
+  },
+  "V51/Delivery/基石少女-V51-可调灰模.zip": {
+   "size": 20295741,
+   "match": true,
+   "sha256": "820d382a8e3b30c355af4d68ed0c0cfe2e4a58c9ba9d3374f235380aef35c90f"
+  },
+  "V51.1/Delivery/基石少女-V51.1-三套试衣与分层工程.zip": {
+   "size": 20480040,
+   "match": true,
+   "sha256": "392c8d73bd189d3309cdfa30691c2ee3184c501564b229e856eeacb95a383b6c"
+  },
+  "V51.2/Delivery/基石少女-V51.2-试衣工程与核验.zip": {
+   "size": 92738043,
+   "match": true,
+   "sha256": "ed519644b8c0ff6de4781a9666ba7df5479bbbe9308897b3728e791fd6405739"
+  },
+  "V52/Delivery/基石少女-V52-服装重建工程.zip": {
+   "size": 76255490,
+   "match": true,
+   "sha256": "0387334f3b9987f6137fd2da0942862de9e7f48f662f033ecf3723a18aa3b393"
+  },
+  "V52.1/Delivery/基石少女-V52.1-服装重建与肩宽工程.zip": {
+   "size": 90313114,
+   "match": true,
+   "sha256": "7da23a89eb724e63e89efdd3b72052cbdace16c3ebdc25775d353fabdd1b0808"
+  },
+  "V52.2/Delivery/基石少女-V52.2-服装与体态工程.zip": {
+   "size": 102864978,
+   "match": true,
+   "sha256": "82e90143c085243ab599968d5540d461beb620ae541f9f365865f1a3482d5a4e"
+  },
+  "V52.3/Delivery/基石少女-V52.3-服装与体态工程.zip": {
+   "size": 171405458,
+   "match": true,
+   "sha256": "d8bb862f32447881d6f8bf6fe80b8a4734f360ffa269a792dd68a8621a99eadb"
+  },
+  "V52.4/Delivery/基石少女-V52.4-胸扣与飘带工程.zip": {
+   "size": 175931911,
+   "match": true,
+   "sha256": "fcc7c238a4d373129a6872aa93ef45006687c73b94f734eb1ea4fe876b80a7c7"
+  },
+  "V52.5/Delivery/基石少女-V52.5-H2.1工程.zip": {
+   "size": 177505967,
+   "match": true,
+   "sha256": "61478b6739e9fccd0a34cfffbc59014b49605ba44a3d03ae24df44796ab265a7"
+  },
+  "V52.6/Delivery/基石少女-V52.6-胸扣与贴合工程.zip": {
+   "size": 207177309,
+   "match": true,
+   "sha256": "bba131c21fac2cf212527e7f37a03e18ac5a68b9d3fe9274041cbf1ab374d91e"
+  },
+  "V52.7/Delivery/基石少女-V52.7-胸扣与衣层工程.zip": {
+   "size": 295473361,
+   "match": true,
+   "sha256": "1cad7c8504f4b51d89a502fde03ea14fabca34fe36b865e7a635b62942da4f59"
+  },
+  "V52.8/Delivery/基石少女-V52.8-胸扣弧度与厚度工程.zip": {
+   "size": 278153812,
+   "match": true,
+   "sha256": "4b201364d68d8411ff181d24bb5882f08ae900b9bbe144968ffcd6de82c5029e"
+  },
+  "V52.9/Delivery/基石少女-V52.9-Blender工程.zip": {
+   "size": 324840678,
+   "match": true,
+   "sha256": "8e9519c8c6b0873db6227ee5d4431541931c2b0d48c956d58b8a761fc4502c6c"
+  },
+  "V52.10/Delivery/基石少女-V52.10-Blender选型工程.zip": {
+   "size": 257332164,
+   "match": true,
+   "sha256": "0e1a8abed2780a769f1367dbb98c3b0ed98e3f07824a7a98fcb02f00a044498b"
+  },
+  "V52.11/Delivery/基石少女-V52.11-Blender试装工程.zip": {
+   "size": 318506565,
+   "match": true,
+   "sha256": "3b2b7fc68b090d3a694547e1eebfdfb613b0fcb499acde3ed2671136de8b6a70"
+  },
+  "V52.12/Delivery/基石少女-V52.12-检测与复建.zip": {
+   "size": 287457,
+   "match": true,
+   "sha256": "6a5992a5714e886e96493e781e8ec16ddfb030fab8ea9b0a0cfafdb6fcec9268"
+  },
+  "V52.13/Delivery/基石少女-V52.13-检测与复建.zip": {
+   "size": 268540,
+   "match": true,
+   "sha256": "49a78e375b2be417c443d0a1d5b3019b769200fab87a567cf98de8c06f00bbf8"
+  },
+  "V52.14/Delivery/基石少女-V52.14-工程与预览工具.zip": {
+   "size": 138976620,
+   "match": true,
+   "sha256": "a7d3f8c77ac3c81065cc4de7f3c6d26c0c53416696cf27de6eaaf5de07310750"
+  },
+  "V52.15/Delivery/基石少女-V52.15-工程与预览工具.zip": {
+   "size": 156920638,
+   "match": true,
+   "sha256": "9a6935a46c513ac6578c619b34514684b777d0d86f392d6a7011a24d2ba90a89"
+  },
+  "V52.16/Delivery/基石少女-V52.16-工程与预览工具.zip": {
+   "size": 173353855,
+   "match": true,
+   "sha256": "5e23f0a219deefc2145ca2c918c8dd52ec58a165bac71c754c225d6c0bf13a2e"
+  },
+  "V53/Delivery/基石少女-V53-工程与预览工具.zip": {
+   "size": 194376772,
+   "match": true,
+   "sha256": "864f7de720c2a6728901327d05a309f4ca2ab86a3a37ef95de38c75386083284"
+  },
+  "V53.1/Delivery/基石少女-V53.1-工程与预览工具.zip": {
+   "size": 161487155,
+   "match": true,
+   "sha256": "d077c9dda108b13836bb213abd1376ca7f5c2327b6427f8fcbdf56d7f840e1bc"
+  },
+  "V53.2/Delivery/基石少女-V53.2-工程与预览工具.zip": {
+   "size": 178116276,
+   "match": true,
+   "sha256": "4b9f541115125f7b5c3f06a64d087d2d47ab2c7ba8ef024e9cea32e5ddcc3b0c"
+  },
+  "V53.3/Delivery/基石少女-V53.3-工程与预览工具.zip": {
+   "size": 293350171,
+   "match": true,
+   "sha256": "3f144daf30e3b80039a8bb1d4139ec217f1fb06ba83a88325a2cfd5914ae845c"
+  },
+  "V53.4/Delivery/基石少女-V53.4-补面数据与校验.zip": {
+   "size": 834424,
+   "match": true,
+   "sha256": "8ed3958644389b379b4068d7f7feb930cfccc9fcbd0d9ef1a8deab1ed08826fa"
+  },
+  "V53.5/Delivery/基石少女-V53.5-复核与预览包.zip": {
+   "size": 18361879,
+   "match": true,
+   "sha256": "2add648359f9b179f1a3b43335d52ab6e27ac77074e90ca66e925a26475cd77e"
+  },
+  "V53.6/Delivery/基石少女-V53.6-MCP与复核.zip": {
+   "size": 38104160,
+   "match": true,
+   "sha256": "24f13434174e90b74d8eb5a781e7e23ac9d818502b8143f373835d26970debbb"
+  },
+  "V53.7/Delivery/基石少女-V53.7-MCP与复核.zip": {
+   "size": 53221056,
+   "match": true,
+   "sha256": "177a40a8a73197d7aae41e9e89938590fb9c9e68a52c074e3c52281ecef3c25a"
+  },
+  "V53.8/Delivery/基石少女-V53.8-MCP与复核.zip": {
+   "size": 39900674,
+   "match": true,
+   "sha256": "d5711e0eb33522deedca2d5e9d430e07e06409a7d955576dc186f11b224110b0"
+  },
+  "V53.9/Delivery/基石少女-V53.9-MCP与复核.zip": {
+   "size": 36677182,
+   "match": true,
+   "sha256": "1b967c261edbfc54ee57f5e0b44b831288c52f13f1ae3c7985e5e7b6c7361c80"
+  },
+  "工程管理/Milestones-20261230/01-V50.1-V51.2.zip": {
+   "size": 991819678,
+   "match": true,
+   "sha256": "82d5671830eb116814518b2813b1b5ceedb638cd7a3f47efd9536977cd103c50"
+  },
+  "工程管理/Milestones-20261230/02-V52.12-V52.13.zip": {
+   "size": 250977590,
+   "match": true,
+   "sha256": "0dc3cd3d9e0c734fc9449e33d071bfae012d03a926cd38ef4a961675d1454468"
+  },
+  "工程管理/Milestones-20261230/03-V53.3-V53.6.zip": {
+   "size": 175517782,
+   "match": true,
+   "sha256": "809d12b0b127f29fd92630ebf8c95aba3532884b1e2746264a7210965a1577dd"
+  },
+  "工程管理/Milestones-20261230/04-V53.7-V53.9.zip": {
+   "size": 584775832,
+   "match": true,
+   "sha256": "ddd1500c28dc7b5c3b1cefc0acf50c7a9625cfe8ee6fdb4b7874e5f1ad1fcef9"
+  }
+ },
+ "models": {
+  "V50/Model/Blender/game.blend": {
+   "size": 59594801,
+   "archive": "V50/Delivery/基石少女-V50-Blender双版与动作库.zip",
+   "member": "V50/Model/Blender/game.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "a94b106ef84e12f54412fdbc9e60b67ba67e7f9a0b7daacfa7f9d141056b5eef"
+  },
+  "V50/Model/Blender/master.blend": {
+   "size": 196021808,
+   "archive": "V50/Delivery/基石少女-V50-Blender双版与动作库.zip",
+   "member": "V50/Model/Blender/master.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "6383a1fcf09023379f5924f65ca348c94186fa173b2c5858b86b7148e0c510b1"
+  },
+  "V50/Motion/Blender/game-actions.blend": {
+   "size": 32681701,
+   "archive": "V50/Delivery/基石少女-V50-Blender双版与动作库.zip",
+   "member": "V50/Motion/Blender/game-actions.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "6bf5eb5a0a533c2157ca6b2027dd8b33bbda5820f4cf8ecb4718998ca70d3fd4"
+  },
+  "V50/Motion/Blender/master-actions.blend": {
+   "size": 61477031,
+   "archive": "V50/Delivery/基石少女-V50-Blender双版与动作库.zip",
+   "member": "V50/Motion/Blender/master-actions.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "5be09dc47ab3f85abec8feee90322e8e1bdd60b7d76b90a0ede5cbd0cefec43f"
+  },
+  "V51/Blender/V51-体型对照与调节.blend": {
+   "size": 15872603,
+   "archive": "V51/Delivery/基石少女-V51-可调灰模.zip",
+   "member": "V51-体型对照与调节.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "876c582fa4893964cae6052bf810ca7904e0f108f86ab8066d4b4a6ac48e4620"
+  },
+  "V51.1/Blender/V51.1-三套试衣.blend": {
+   "size": 9696340,
+   "archive": "V51.1/Delivery/基石少女-V51.1-三套试衣与分层工程.zip",
+   "member": "V51.1-三套试衣.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "b8055028e679ec44833d591d52616f1bb2676d88f186c2306e206afe3e9e7bb5"
+  },
+  "V51.2/Blender/V51.2-四组试衣.blend": {
+   "size": 14516930,
+   "archive": "V51.2/Delivery/基石少女-V51.2-试衣工程与核验.zip",
+   "member": "V51.2/Blender/V51.2-四组试衣.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "7063fac2d9b326e8a2536cbc74a15feeac04273ec3d91790c1e09565426014ab"
+  },
+  "V51.2/Editable/game.blend": {
+   "size": 60633585,
+   "archive": "V51.2/Delivery/基石少女-V51.2-试衣工程与核验.zip",
+   "member": "V51.2/Editable/game.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "d29aca14461c2a79121e83ad96b9e1762fbc7ed44f7a0dd9c5b78c56f83456cc"
+  },
+  "V52/Blender/V52-基石少女.blend": {
+   "size": 61231631,
+   "archive": "V52/Delivery/基石少女-V52-服装重建工程.zip",
+   "member": "V52/Blender/V52-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "8b3f5b3545ec21c8f3cfcd8a0d2d267eb0b49def34b7ab5f4ed59f75d4b85e6d"
+  },
+  "V52.1/Blender/V52.1-基石少女.blend": {
+   "size": 65337834,
+   "archive": "V52.1/Delivery/基石少女-V52.1-服装重建与肩宽工程.zip",
+   "member": "V52.1/Blender/V52.1-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "a746ae566a0fe952ed6e36e2abb1726aa1a7f36ca5f59da1cf0033ee3da93ccb"
+  },
+  "V52.2/Blender/V52.2-基石少女.blend": {
+   "size": 82184082,
+   "archive": "V52.2/Delivery/基石少女-V52.2-服装与体态工程.zip",
+   "member": "V52.2/Blender/V52.2-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "3fded6bd52ccfcd5a7f6f070f1e5b26d00faf81ec8bae584b4216c1f5872a764"
+  },
+  "V52.3/Blender/V52.3-基石少女.blend": {
+   "size": 124216518,
+   "archive": "V52.3/Delivery/基石少女-V52.3-服装与体态工程.zip",
+   "member": "V52.3/Blender/V52.3-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "077b52fd241f49657aede7b87209242012f9c06b272c157a09b21205cb75546d"
+  },
+  "V52.4/Blender/V52.4-基石少女.blend": {
+   "size": 126826584,
+   "archive": "V52.4/Delivery/基石少女-V52.4-胸扣与飘带工程.zip",
+   "member": "V52.4/Blender/V52.4-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "0d49a0da8cceae3657826435d9d63300537287fb01cfd8ba65aa08b1d969cb98"
+  },
+  "V52.5/Blender/V52.5-基石少女.blend": {
+   "size": 131827132,
+   "archive": "V52.5/Delivery/基石少女-V52.5-H2.1工程.zip",
+   "member": "V52.5/Blender/V52.5-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "3df329dc80f52b976a2628d7eeb7798d9818ffa48bf31cb3d7733e96db3a26be"
+  },
+  "V52.6/Blender/V52.6-基石少女.blend": {
+   "size": 135158847,
+   "archive": "V52.6/Delivery/基石少女-V52.6-胸扣与贴合工程.zip",
+   "member": "V52.6/Blender/V52.6-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "43e0e411f272efa87b06eb21108c3d36c8ebbff4158e5b6dc52c6f7125717417"
+  },
+  "V52.7/Blender/V52.7-基石少女.blend": {
+   "size": 194633485,
+   "archive": "V52.7/Delivery/基石少女-V52.7-胸扣与衣层工程.zip",
+   "member": "V52.7/Blender/V52.7-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "7a95e317038bc18f4c635e41ecfdce848d5ff452374f586a7428294c6f27675e"
+  },
+  "V52.8/Blender/V52.8-基石少女.blend": {
+   "size": 174018452,
+   "archive": "V52.8/Delivery/基石少女-V52.8-胸扣弧度与厚度工程.zip",
+   "member": "V52.8/Blender/V52.8-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "c0b13ee23daabe2c8ddb3419c2395238e9a2ef1ca7c9aca524247cb15c22929c"
+  },
+  "V52.9/Blender/V52.9-基石少女.blend": {
+   "size": 213887887,
+   "archive": "V52.9/Delivery/基石少女-V52.9-Blender工程.zip",
+   "member": "V52.9/Blender/V52.9-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "d4d63075ae19e845b537c045bbfecdb21f75ec6e31bc7f0d76918a3381b78a9d"
+  },
+  "V52.10/Blender/V52.10-基石少女.blend": {
+   "size": 203070435,
+   "archive": "V52.10/Delivery/基石少女-V52.10-Blender选型工程.zip",
+   "member": "V52.10/Blender/V52.10-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "e38e7498b8a9b7dac3fbd3582bcb57a70c8846126a5c286db38d53fd8977e5db"
+  },
+  "V52.11/Blender/V52.11-基石少女.blend": {
+   "size": 205730257,
+   "archive": "V52.11/Delivery/基石少女-V52.11-Blender试装工程.zip",
+   "member": "V52.11/Blender/V52.11-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "fd492f6bed4bd91db93e96a1f30c246046ca30b92833a0241bb2425f5b8a4f42"
+  },
+  "V52.14/Blender/V52.14-基石少女.blend": {
+   "size": 95336976,
+   "archive": "V52.14/Delivery/基石少女-V52.14-工程与预览工具.zip",
+   "member": "Blender/V52.14-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "ef2aa7d757562332f3fc62f3796c65f5c1dfe609cfe8d2f75cfe00555a1d1c38"
+  },
+  "V52.15/Blender/V52.15-基石少女.blend": {
+   "size": 95072891,
+   "archive": "V52.15/Delivery/基石少女-V52.15-工程与预览工具.zip",
+   "member": "Blender/V52.15-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "ff573f3c5420ac5be628afb35a3df2557cca639c62af6e3e7086fa98d4260451"
+  },
+  "V52.16/Blender/V52.16-基石少女.blend": {
+   "size": 95342809,
+   "archive": "V52.16/Delivery/基石少女-V52.16-工程与预览工具.zip",
+   "member": "Blender/V52.16-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "81158451edca3afeaa4930e76786cec45306a9deb1f43f98f393587fa8f93eee"
+  },
+  "V53/Blender/V53-基石少女.blend": {
+   "size": 96069542,
+   "archive": "V53/Delivery/基石少女-V53-工程与预览工具.zip",
+   "member": "Blender/V53-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "e744b4c86727f08b7bd6ede51e0d91d0a660d750109200c4c9587f4d00cd3567"
+  },
+  "V53.1/Blender/V53.1-基石少女.blend": {
+   "size": 71210024,
+   "archive": "V53.1/Delivery/基石少女-V53.1-工程与预览工具.zip",
+   "member": "Blender/V53.1-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "3943c56dbc51b267497df680078a44595e3a921945146e88c53760f2310e2541"
+  },
+  "V53.2/Blender/V53.2-基石少女.blend": {
+   "size": 71318474,
+   "archive": "V53.2/Delivery/基石少女-V53.2-工程与预览工具.zip",
+   "member": "Blender/V53.2-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "0d6e9386fb74101aa89b1c5431240b2b3e970f88546328c108ec441d54917df7"
+  },
+  "V53.3/Blender/V53.3-基石少女.blend": {
+   "size": 71557788,
+   "archive": "V53.3/Delivery/基石少女-V53.3-工程与预览工具.zip",
+   "member": "Blender/V53.3-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "5238dbd2b35319cb1dd1f5e376aa016ced8bfb218120ae07280642731e1c7d0d"
+  },
+  "V53.3/Blender/V54-M1-织物试样.blend": {
+   "size": 77357663,
+   "archive": "V53.3/Delivery/基石少女-V53.3-工程与预览工具.zip",
+   "member": "Blender/V54-M1-织物试样.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "eb3f91ac6b7c17e7ac01db134edb551b8aaf129fbd7f3e771000e51ebf4feb66"
+  },
+  "V53.6/Mapping/V536-MCP.blend": {
+   "size": 36861254,
+   "archive": "V53.6/Delivery/基石少女-V53.6-MCP与复核.zip",
+   "member": "Mapping/V536-MCP.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "675aa16e1c482fda9edda797e804c73c6034e3f4b73d247ad654e6c14573e9b5"
+  },
+  "V50.1/Blender/game.blend": {
+   "size": 59601464,
+   "archive": "工程管理/Milestones-20261230/01-V50.1-V51.2.zip",
+   "member": "V50.1/Blender/game.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "97ec1428fcc4e91b20853650487f8b831af60dc6a0ab6ef374e194c991e18fab"
+  },
+  "V50.1/Blender/master.blend": {
+   "size": 196018126,
+   "archive": "工程管理/Milestones-20261230/01-V50.1-V51.2.zip",
+   "member": "V50.1/Blender/master.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "e567d5f8fbef429f4c73a0b72db1ee1b57136b112a85c421f509729fe16e26ef"
+  },
+  "V51.1/Editable/game.blend": {
+   "size": 60828844,
+   "archive": "工程管理/Milestones-20261230/01-V50.1-V51.2.zip",
+   "member": "V51.1/Editable/game.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "b781f242e7ea3409e131773eb62923ae4ad5f4f023542e30fe8df7dedfe48bb7"
+  },
+  "V51.1/Editable/master.blend": {
+   "size": 198167461,
+   "archive": "工程管理/Milestones-20261230/01-V50.1-V51.2.zip",
+   "member": "V51.1/Editable/master.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "53ae15c1efcabceacbb5fd0b66b4e7058eea70f03f9fd80c868bad00ce8d0c75"
+  },
+  "V51.2/Editable/master.blend": {
+   "size": 197723229,
+   "archive": "工程管理/Milestones-20261230/01-V50.1-V51.2.zip",
+   "member": "V51.2/Editable/master.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "ae9d7a68adcefea534c0a64781b78091f690751cdbbdf598ccebc835788ddef2"
+  },
+  "V51/Blender/V51-四组灰模.blend": {
+   "size": 14424461,
+   "archive": "工程管理/Milestones-20261230/01-V50.1-V51.2.zip",
+   "member": "V51/Blender/V51-四组灰模.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "49b18f67d01e7b8a62bf3b95d0c991302c0737fe74097d6ea8bea1685f2ed344"
+  },
+  "V51/Blender/game.blend": {
+   "size": 61173089,
+   "archive": "工程管理/Milestones-20261230/01-V50.1-V51.2.zip",
+   "member": "V51/Blender/game.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "2116b5977a63c317e149faec8c292428cc329734528469a3f4ffa48edde5fd5c"
+  },
+  "V51/Blender/master.blend": {
+   "size": 197836311,
+   "archive": "工程管理/Milestones-20261230/01-V50.1-V51.2.zip",
+   "member": "V51/Blender/master.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "a26c1900b22e8845f7dd01ad047d450840f43dffa44e0a6d436643a8fb1e23fb"
+  },
+  "V52.12/Blender/V52.12-基石少女.blend": {
+   "size": 71863565,
+   "archive": "工程管理/Milestones-20261230/02-V52.12-V52.13.zip",
+   "member": "V52.12/Blender/V52.12-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "c2d8de3227b1b42dc4db10499fbb7a4f2f05614b0a6dced5799fad4c8c43fc76"
+  },
+  "V52.13/Blender/V52.13-基石少女.blend": {
+   "size": 70729142,
+   "archive": "工程管理/Milestones-20261230/02-V52.12-V52.13.zip",
+   "member": "V52.13/Blender/V52.13-基石少女.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "0e36d454c15acd8ec08a05faf7e11ddebe71659f5916e2324cfc8d8728248aa4"
+  },
+  "V53.3/ProbeX/基石少女-小刻网格试套.blend": {
+   "size": 3897302,
+   "archive": "工程管理/Milestones-20261230/03-V53.3-V53.6.zip",
+   "member": "V53.3/ProbeX/基石少女-小刻网格试套.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "89dfe827696b2010019a4742856bd9f113cfd2c7864c65061cd1ff9f4120358d"
+  },
+  "V53.4/Blender/基石少女-V53.4-原壳补全.blend": {
+   "size": 1520942,
+   "archive": "工程管理/Milestones-20261230/03-V53.3-V53.6.zip",
+   "member": "V53.4/Blender/基石少女-V53.4-原壳补全.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "80eb957abb2b461558618faba943c953d5aa882b384febe7145079305856ed8d"
+  },
+  "V53.5/Blender/基石少女-V53.5-人体与适衣.blend": {
+   "size": 71879658,
+   "archive": "工程管理/Milestones-20261230/03-V53.3-V53.6.zip",
+   "member": "V53.5/Blender/基石少女-V53.5-人体与适衣.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "fe4a823635a5322c35eed70529c4a610089699ddffb5342dc9724f3e97e81315"
+  },
+  "V53.6/Blender/基石少女-V53.6-体型与衣物.blend": {
+   "size": 72716741,
+   "archive": "工程管理/Milestones-20261230/03-V53.3-V53.6.zip",
+   "member": "V53.6/Blender/基石少女-V53.6-体型与衣物.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "04ccf8e6fd4b4c40dbbce7106dadc86e7ed424b2f15fb7538a0634edcef53643"
+  },
+  "V53.7/Blender/基石少女-V53.7-前片与骨架.blend": {
+   "size": 127185728,
+   "archive": "工程管理/Milestones-20261230/04-V53.7-V53.9.zip",
+   "member": "V53.7/Blender/基石少女-V53.7-前片与骨架.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "e6cfca401681537e0c70094b59c7cddecaa2d8acbbce7c4badcb9cf98ebb1e59"
+  },
+  "V53.8/Blender/基石少女-V53.8-衣层与屈膝.blend": {
+   "size": 111884209,
+   "archive": "工程管理/Milestones-20261230/04-V53.7-V53.9.zip",
+   "member": "V53.8/Blender/基石少女-V53.8-衣层与屈膝.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "066ccddff2a7463fdc9e02b5a698c6266a73c212bc369d4251be4a678d18849b"
+  },
+  "V53.9/Blender/基石少女-V53.9-贴身衣层与动作校准.blend": {
+   "size": 134977277,
+   "archive": "工程管理/Milestones-20261230/04-V53.7-V53.9.zip",
+   "member": "V53.9/Blender/基石少女-V53.9-贴身衣层与动作校准.blend",
+   "archived_valid": true,
+   "local_valid": true,
+   "local_sha": "1a686f20915d3cf6bee376065d7c2d5b3859773ed694b77a9c5e9a46fe5931f0"
+  }
+ }
+}

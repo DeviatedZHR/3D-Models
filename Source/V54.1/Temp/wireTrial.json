@@ -1,0 +1,3293 @@
+{
+ "hash": "970a598f1b8d496f57ce32c66181f416b4092ac0b9371781ff233a03883abdce",
+ "formal": false,
+ "source": "970a598f",
+ "point_count": 609,
+ "triangle_count": 982,
+ "edges": [
+  0.9787494702618288,
+  1.0305619771170595
+ ],
+ "frame_order": [
+  "wire to 0942",
+  "wire to 0939",
+  "wire to 0936",
+  "wire to 0956 stars",
+  "0956 stars to 0942",
+  "0955 stars to 0941",
+  "wire self, seams under 0.01mm excluded",
+  "wire to body"
+ ],
+ "frames": {
+  "171": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 95,
+   "min_vertex_to_cuff_mm": 0.4815942347049713,
+   "edge_drift_mm": 0.0
+  },
+  "37": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.481632262468338,
+   "edge_drift_mm": 0.00015540535772462505
+  },
+  "130": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161780834198,
+   "edge_drift_mm": 0.0001286381308931439
+  },
+  "160": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815923273563385,
+   "edge_drift_mm": 0.0001343035726595332
+  },
+  "122": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48159483075141907,
+   "edge_drift_mm": 0.00013231455863360608
+  },
+  "0": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48157209157943726,
+   "edge_drift_mm": 0.00019043253888550993
+  },
+  "1": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 88,
+   "min_vertex_to_cuff_mm": 0.4815967082977295,
+   "edge_drift_mm": 0.0001770630920097105
+  },
+  "21": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816024601459503,
+   "edge_drift_mm": 0.00014304468492998268
+  },
+  "20": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815726578235626,
+   "edge_drift_mm": 0.00015287145158771054
+  },
+  "38": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816285967826843,
+   "edge_drift_mm": 0.00015729170667899695
+  },
+  "52": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48158445954322815,
+   "edge_drift_mm": 0.00013059677221427535
+  },
+  "59": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816129207611084,
+   "edge_drift_mm": 0.00012484050251071466
+  },
+  "90": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "121": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48154333233833313,
+   "edge_drift_mm": 0.00012511795093850253
+  },
+  "129": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161253333091736,
+   "edge_drift_mm": 0.00013108533723160676
+  },
+  "131": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816122353076935,
+   "edge_drift_mm": 0.00014175929077353544
+  },
+  "150": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816070795059204,
+   "edge_drift_mm": 0.00015478426795656475
+  },
+  "159": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48158928751945496,
+   "edge_drift_mm": 0.00012661860149032478
+  },
+  "166": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.48160192370414734,
+   "edge_drift_mm": 0.0001447748120146919
+  },
+  "170": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 88,
+   "min_vertex_to_cuff_mm": 0.4815967082977295,
+   "edge_drift_mm": 0.0001770630920097105
+  },
+  "2": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 85,
+   "min_vertex_to_cuff_mm": 0.481613427400589,
+   "edge_drift_mm": 0.0001484156387028257
+  },
+  "3": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.48162180185317993,
+   "edge_drift_mm": 0.00020257043306770584
+  },
+  "4": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.48159298300743103,
+   "edge_drift_mm": 0.00016477237236678377
+  },
+  "5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 90,
+   "min_vertex_to_cuff_mm": 0.4816146492958069,
+   "edge_drift_mm": 0.00017947991318933987
+  },
+  "6": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816005825996399,
+   "edge_drift_mm": 0.00017675664581551231
+  },
+  "7": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816233217716217,
+   "edge_drift_mm": 0.00016330361913263758
+  },
+  "8": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815942645072937,
+   "edge_drift_mm": 0.00017605970015410755
+  },
+  "9": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161497712135315,
+   "edge_drift_mm": 0.00016216631184917674
+  },
+  "10": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48158812522888184,
+   "edge_drift_mm": 0.00015045607558761276
+  },
+  "11": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160308599472046,
+   "edge_drift_mm": 0.00015776973468017985
+  },
+  "12": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816361367702484,
+   "edge_drift_mm": 0.00015173638907350906
+  },
+  "13": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816429018974304,
+   "edge_drift_mm": 0.0001485781423919974
+  },
+  "14": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48164844512939453,
+   "edge_drift_mm": 0.00016226449468970117
+  },
+  "15": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816129207611084,
+   "edge_drift_mm": 0.00012484050251071466
+  },
+  "16": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816338121891022,
+   "edge_drift_mm": 0.00014538904843952594
+  },
+  "17": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816333055496216,
+   "edge_drift_mm": 0.00013212996503608743
+  },
+  "18": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160168528556824,
+   "edge_drift_mm": 0.00013184902340401816
+  },
+  "19": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160770535469055,
+   "edge_drift_mm": 0.0001360121338205289
+  },
+  "22": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48158445954322815,
+   "edge_drift_mm": 0.00013059677221427535
+  },
+  "23": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815490245819092,
+   "edge_drift_mm": 0.00013012652767541155
+  },
+  "24": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48166173696517944,
+   "edge_drift_mm": 0.0001601024855872879
+  },
+  "25": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816212058067322,
+   "edge_drift_mm": 0.00016609058757932615
+  },
+  "26": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816344976425171,
+   "edge_drift_mm": 0.0001463922673221596
+  },
+  "27": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815717041492462,
+   "edge_drift_mm": 0.00015076811795511347
+  },
+  "28": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816218614578247,
+   "edge_drift_mm": 0.00014706890045079746
+  },
+  "29": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160693049430847,
+   "edge_drift_mm": 0.0001574558490444744
+  },
+  "30": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161178827285767,
+   "edge_drift_mm": 0.00018458931989417948
+  },
+  "31": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.481586754322052,
+   "edge_drift_mm": 0.00017097346400518632
+  },
+  "32": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48159489035606384,
+   "edge_drift_mm": 0.00018030909737998257
+  },
+  "33": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.481600284576416,
+   "edge_drift_mm": 0.00017777003239682898
+  },
+  "34": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816458523273468,
+   "edge_drift_mm": 0.00015345894344154232
+  },
+  "35": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815964698791504,
+   "edge_drift_mm": 0.00016362341159137372
+  },
+  "36": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816285967826843,
+   "edge_drift_mm": 0.00015729170667899695
+  },
+  "39": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815964698791504,
+   "edge_drift_mm": 0.00016362341159137372
+  },
+  "40": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816458523273468,
+   "edge_drift_mm": 0.00015345894344154232
+  },
+  "41": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.481600284576416,
+   "edge_drift_mm": 0.00017777003239682898
+  },
+  "42": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48159489035606384,
+   "edge_drift_mm": 0.00018030909737998257
+  },
+  "43": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.481586754322052,
+   "edge_drift_mm": 0.00017097346400518632
+  },
+  "44": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161178827285767,
+   "edge_drift_mm": 0.00018458931989417948
+  },
+  "45": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160693049430847,
+   "edge_drift_mm": 0.0001574558490444744
+  },
+  "46": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816218614578247,
+   "edge_drift_mm": 0.00014706890045079746
+  },
+  "47": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815717041492462,
+   "edge_drift_mm": 0.00015076811795511347
+  },
+  "48": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816344976425171,
+   "edge_drift_mm": 0.0001463922673221596
+  },
+  "49": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816212058067322,
+   "edge_drift_mm": 0.00016609058757932615
+  },
+  "50": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48166173696517944,
+   "edge_drift_mm": 0.0001601024855872879
+  },
+  "51": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815490245819092,
+   "edge_drift_mm": 0.00013012652767541155
+  },
+  "53": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816024601459503,
+   "edge_drift_mm": 0.00014304468492998268
+  },
+  "54": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815726578235626,
+   "edge_drift_mm": 0.00015287145158771054
+  },
+  "55": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160770535469055,
+   "edge_drift_mm": 0.0001360121338205289
+  },
+  "56": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160168528556824,
+   "edge_drift_mm": 0.00013184902340401816
+  },
+  "57": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816333055496216,
+   "edge_drift_mm": 0.00013212996503608743
+  },
+  "58": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816338121891022,
+   "edge_drift_mm": 0.00014538904843952594
+  },
+  "60": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48164844512939453,
+   "edge_drift_mm": 0.00016226449468970117
+  },
+  "61": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816429018974304,
+   "edge_drift_mm": 0.0001485781423919974
+  },
+  "62": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816361367702484,
+   "edge_drift_mm": 0.00015173638907350906
+  },
+  "63": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160308599472046,
+   "edge_drift_mm": 0.00015776973468017985
+  },
+  "64": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48158812522888184,
+   "edge_drift_mm": 0.00015045607558761276
+  },
+  "65": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161497712135315,
+   "edge_drift_mm": 0.00016216631184917674
+  },
+  "66": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815942645072937,
+   "edge_drift_mm": 0.00017605970015410755
+  },
+  "67": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816233217716217,
+   "edge_drift_mm": 0.00016330361913263758
+  },
+  "68": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816005825996399,
+   "edge_drift_mm": 0.00017675664581551231
+  },
+  "69": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 90,
+   "min_vertex_to_cuff_mm": 0.4816146492958069,
+   "edge_drift_mm": 0.00017947991318933987
+  },
+  "70": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.48159298300743103,
+   "edge_drift_mm": 0.00016477237236678377
+  },
+  "71": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.48162180185317993,
+   "edge_drift_mm": 0.00020257043306770584
+  },
+  "72": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 85,
+   "min_vertex_to_cuff_mm": 0.481613427400589,
+   "edge_drift_mm": 0.0001484156387028257
+  },
+  "73": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 88,
+   "min_vertex_to_cuff_mm": 0.4815967082977295,
+   "edge_drift_mm": 0.0001770630920097105
+  },
+  "74": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 85,
+   "min_vertex_to_cuff_mm": 0.48160505294799805,
+   "edge_drift_mm": 0.0001648591847471792
+  },
+  "75": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.4815976321697235,
+   "edge_drift_mm": 0.0001671114915779981
+  },
+  "76": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.4816209673881531,
+   "edge_drift_mm": 0.0001634914595647352
+  },
+  "77": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.4815632700920105,
+   "edge_drift_mm": 0.00016133131442463977
+  },
+  "78": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.48154741525650024,
+   "edge_drift_mm": 0.00015850804899031345
+  },
+  "79": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 90,
+   "min_vertex_to_cuff_mm": 0.4815754294395447,
+   "edge_drift_mm": 0.00014311144609191473
+  },
+  "80": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 90,
+   "min_vertex_to_cuff_mm": 0.4816601574420929,
+   "edge_drift_mm": 0.00012679970357121206
+  },
+  "81": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 87,
+   "min_vertex_to_cuff_mm": 0.4815666377544403,
+   "edge_drift_mm": 0.00013860311401936443
+  },
+  "82": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 87,
+   "min_vertex_to_cuff_mm": 0.4816935062408447,
+   "edge_drift_mm": 0.0001240119325514044
+  },
+  "83": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816625118255615,
+   "edge_drift_mm": 0.0001701360301682442
+  },
+  "84": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "85": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "86": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "87": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "88": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "89": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "91": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "92": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "93": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "94": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "95": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "96": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "97": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "98": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "99": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "100": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "101": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816344976425171,
+   "edge_drift_mm": 0.00016315141455747195
+  },
+  "102": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 87,
+   "min_vertex_to_cuff_mm": 0.4815627932548523,
+   "edge_drift_mm": 0.0001566886658550537
+  },
+  "103": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 88,
+   "min_vertex_to_cuff_mm": 0.4817074239253998,
+   "edge_drift_mm": 0.0001411019038037864
+  },
+  "104": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 90,
+   "min_vertex_to_cuff_mm": 0.4816187024116516,
+   "edge_drift_mm": 0.00013388513683043612
+  },
+  "105": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.4815983772277832,
+   "edge_drift_mm": 0.0001593742672225673
+  },
+  "106": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.4815809726715088,
+   "edge_drift_mm": 0.00017695397140293778
+  },
+  "107": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.4815988838672638,
+   "edge_drift_mm": 0.00018631317717865414
+  },
+  "108": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 85,
+   "min_vertex_to_cuff_mm": 0.4815939664840698,
+   "edge_drift_mm": 0.0001444831488264242
+  },
+  "109": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 88,
+   "min_vertex_to_cuff_mm": 0.4815967082977295,
+   "edge_drift_mm": 0.0001770630920097105
+  },
+  "110": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48157209157943726,
+   "edge_drift_mm": 0.00019043253888550993
+  },
+  "111": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.481646865606308,
+   "edge_drift_mm": 0.00017540875943078404
+  },
+  "112": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815891981124878,
+   "edge_drift_mm": 0.00016272797831362595
+  },
+  "113": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816363751888275,
+   "edge_drift_mm": 0.00018201326189082323
+  },
+  "114": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.481609582901001,
+   "edge_drift_mm": 0.00017669608331161157
+  },
+  "115": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48163342475891113,
+   "edge_drift_mm": 0.0001851456438703991
+  },
+  "116": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816199839115143,
+   "edge_drift_mm": 0.0001645618943237892
+  },
+  "117": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815833270549774,
+   "edge_drift_mm": 0.00012323015185966568
+  },
+  "118": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816203713417053,
+   "edge_drift_mm": 0.00013696199986501512
+  },
+  "119": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48158714175224304,
+   "edge_drift_mm": 0.00014931115358729485
+  },
+  "120": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815721809864044,
+   "edge_drift_mm": 0.00013933717723935146
+  },
+  "123": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48157215118408203,
+   "edge_drift_mm": 0.00013955428019052363
+  },
+  "124": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48159998655319214,
+   "edge_drift_mm": 0.00014275181624867628
+  },
+  "125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816085994243622,
+   "edge_drift_mm": 0.00013045252939614116
+  },
+  "126": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816037714481354,
+   "edge_drift_mm": 0.00012755053428570307
+  },
+  "127": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160412907600403,
+   "edge_drift_mm": 0.0001226037678838665
+  },
+  "128": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816037118434906,
+   "edge_drift_mm": 0.0001428165353338784
+  },
+  "132": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816495180130005,
+   "edge_drift_mm": 0.00013420598120283955
+  },
+  "133": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48158496618270874,
+   "edge_drift_mm": 0.00015002614692338767
+  },
+  "134": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48163101077079773,
+   "edge_drift_mm": 0.00014763338867584963
+  },
+  "135": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816226363182068,
+   "edge_drift_mm": 0.0001475382641227263
+  },
+  "136": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161157965660095,
+   "edge_drift_mm": 0.00015835865306002006
+  },
+  "137": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816216230392456,
+   "edge_drift_mm": 0.00017861100954874587
+  },
+  "138": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161351680755615,
+   "edge_drift_mm": 0.00017126352584018179
+  },
+  "139": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160141706466675,
+   "edge_drift_mm": 0.00017398356096354206
+  },
+  "140": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48164471983909607,
+   "edge_drift_mm": 0.00017531223500366622
+  },
+  "141": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815967082977295,
+   "edge_drift_mm": 0.00014851853961683759
+  },
+  "142": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160624504089355,
+   "edge_drift_mm": 0.00017542128262437728
+  },
+  "143": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48157456517219543,
+   "edge_drift_mm": 0.00014585243234233047
+  },
+  "144": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161113262176514,
+   "edge_drift_mm": 0.00017304406088758384
+  },
+  "145": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816431701183319,
+   "edge_drift_mm": 0.0001556763858570065
+  },
+  "146": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48158809542655945,
+   "edge_drift_mm": 0.00017767259596057627
+  },
+  "147": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815963804721832,
+   "edge_drift_mm": 0.00014318308379213107
+  },
+  "148": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816049039363861,
+   "edge_drift_mm": 0.00017062176335302937
+  },
+  "149": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48160821199417114,
+   "edge_drift_mm": 0.0001373591981437272
+  },
+  "151": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48159778118133545,
+   "edge_drift_mm": 0.00013910430837604792
+  },
+  "152": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816066324710846,
+   "edge_drift_mm": 0.00013406495789958228
+  },
+  "153": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815791845321655,
+   "edge_drift_mm": 0.00013452018810689026
+  },
+  "154": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815767705440521,
+   "edge_drift_mm": 0.000133824768393076
+  },
+  "155": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4816185534000397,
+   "edge_drift_mm": 0.00012542628131528843
+  },
+  "156": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.481617271900177,
+   "edge_drift_mm": 0.00012696997778949282
+  },
+  "157": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48161447048187256,
+   "edge_drift_mm": 0.00012644742203615777
+  },
+  "158": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.48158228397369385,
+   "edge_drift_mm": 0.00012150651304043691
+  },
+  "161": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 89,
+   "min_vertex_to_cuff_mm": 0.4815850257873535,
+   "edge_drift_mm": 0.00012377772082983185
+  },
+  "162": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 87,
+   "min_vertex_to_cuff_mm": 0.4816104471683502,
+   "edge_drift_mm": 0.00013009400519559122
+  },
+  "163": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 88,
+   "min_vertex_to_cuff_mm": 0.4816352128982544,
+   "edge_drift_mm": 0.0001230288686455694
+  },
+  "164": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 90,
+   "min_vertex_to_cuff_mm": 0.481591135263443,
+   "edge_drift_mm": 0.00012819004721320582
+  },
+  "165": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 88,
+   "min_vertex_to_cuff_mm": 0.4815972149372101,
+   "edge_drift_mm": 0.00012736688822467812
+  },
+  "167": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.4816148281097412,
+   "edge_drift_mm": 0.0001498438977662886
+  },
+  "168": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 84,
+   "min_vertex_to_cuff_mm": 0.4816146194934845,
+   "edge_drift_mm": 0.00015558804528037484
+  },
+  "169": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": 85,
+   "min_vertex_to_cuff_mm": 0.4816221296787262,
+   "edge_drift_mm": 0.0001838373091151979
+  },
+  "0.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4815951883792877,
+   "edge_drift_mm": 0.0001715770917787296
+  },
+  "19.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4815991520881653,
+   "edge_drift_mm": 0.00012601659121713737
+  },
+  "20.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48156124353408813,
+   "edge_drift_mm": 0.00013026379215297368
+  },
+  "36.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48160624504089355,
+   "edge_drift_mm": 0.0001464855819499622
+  },
+  "37.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816321134567261,
+   "edge_drift_mm": 0.00019170368167831242
+  },
+  "54.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48156580328941345,
+   "edge_drift_mm": 0.00014115357270583218
+  },
+  "90.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "121.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48156166076660156,
+   "edge_drift_mm": 0.00013941391650540425
+  },
+  "122.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48157045245170593,
+   "edge_drift_mm": 0.00012492108904638144
+  },
+  "129.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4815923869609833,
+   "edge_drift_mm": 0.00013609587511309584
+  },
+  "130.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816378653049469,
+   "edge_drift_mm": 0.0001608028886970203
+  },
+  "149.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816356897354126,
+   "edge_drift_mm": 0.00014087424215958322
+  },
+  "159.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48160552978515625,
+   "edge_drift_mm": 0.00012788467319424512
+  },
+  "160.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816364645957947,
+   "edge_drift_mm": 0.00010764223739867518
+  },
+  "170.125": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48159751296043396,
+   "edge_drift_mm": 0.00017076267185167637
+  },
+  "0.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48160892724990845,
+   "edge_drift_mm": 0.00018323094188854583
+  },
+  "19.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816284477710724,
+   "edge_drift_mm": 0.00013654383887828914
+  },
+  "20.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816567599773407,
+   "edge_drift_mm": 0.00013960689473790922
+  },
+  "36.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48158103227615356,
+   "edge_drift_mm": 0.00016158786138209535
+  },
+  "37.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48158103227615356,
+   "edge_drift_mm": 0.00016158786138209535
+  },
+  "54.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816284477710724,
+   "edge_drift_mm": 0.00013654383887828914
+  },
+  "90.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "121.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4815668761730194,
+   "edge_drift_mm": 0.00012517049845151007
+  },
+  "122.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816026985645294,
+   "edge_drift_mm": 0.00013464293421394657
+  },
+  "129.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816126525402069,
+   "edge_drift_mm": 0.00014884689234895276
+  },
+  "130.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48160579800605774,
+   "edge_drift_mm": 0.00014357789122421138
+  },
+  "149.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48164093494415283,
+   "edge_drift_mm": 0.00012714145574221902
+  },
+  "159.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48163527250289917,
+   "edge_drift_mm": 0.00014295357850890866
+  },
+  "160.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48160994052886963,
+   "edge_drift_mm": 0.00011892855014394854
+  },
+  "170.5": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48158684372901917,
+   "edge_drift_mm": 0.00021658604125507352
+  },
+  "0.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48160356283187866,
+   "edge_drift_mm": 0.000193911217559517
+  },
+  "19.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48156580328941345,
+   "edge_drift_mm": 0.00014115357270583218
+  },
+  "20.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48157215118408203,
+   "edge_drift_mm": 0.00012105447861454621
+  },
+  "36.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816321134567261,
+   "edge_drift_mm": 0.00019170368167831242
+  },
+  "37.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48160624504089355,
+   "edge_drift_mm": 0.0001464855819499622
+  },
+  "54.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4815991520881653,
+   "edge_drift_mm": 0.00012601659121713737
+  },
+  "90.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816187918186188,
+   "edge_drift_mm": 0.00016072418912704833
+  },
+  "121.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4815777540206909,
+   "edge_drift_mm": 0.00016138698506251714
+  },
+  "122.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.481636106967926,
+   "edge_drift_mm": 0.0001373693043213997
+  },
+  "129.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48164427280426025,
+   "edge_drift_mm": 0.0001703839779940708
+  },
+  "130.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816049337387085,
+   "edge_drift_mm": 0.00015824677815068355
+  },
+  "149.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4815763235092163,
+   "edge_drift_mm": 0.00012901884824856324
+  },
+  "159.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48161277174949646,
+   "edge_drift_mm": 0.00011729444762664798
+  },
+  "160.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.48159104585647583,
+   "edge_drift_mm": 0.00012184993696839896
+  },
+  "170.875": {
+   "intersections": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "prior_wire_cuff": null,
+   "min_vertex_to_cuff_mm": 0.4816206395626068,
+   "edge_drift_mm": 0.00019990633996069818
+  }
+ },
+ "integer_count": 172,
+ "subframes": 45,
+ "totals": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "max_edge_drift_mm": 0.00021658604125507352,
+ "min_vertex_to_cuff_mm": 0.48154333233833313,
+ "prior_whole_frames_with_crossing": 172
+}

@@ -1,0 +1,79 @@
+{
+  "sha256": "970a598f1b8d496f57ce32c66181f416b4092ac0b9371781ff233a03883abdce",
+  "folds": {
+    "0941": {
+      "frames": 172,
+      "triangles": 203,
+      "seam_max_mm": 7.450580596923828e-06,
+      "nonpositive": 0,
+      "min_scale": 0.830707,
+      "max_scale": 1.212902,
+      "peak_outside_area_pct": 0.0
+    },
+    "0942": {
+      "frames": 172,
+      "triangles": 203,
+      "seam_max_mm": 7.450580596923828e-06,
+      "nonpositive": 0,
+      "min_scale": 0.843713,
+      "max_scale": 1.197083,
+      "peak_outside_area_pct": 0.0
+    }
+  },
+  "material_artifacts_sha256": {
+    "Audit/cloth541final.json": "9defd154749e937247dbd163cfee50309831e2d0c43f834747ed11c6b6786d24",
+    "Audit/cloth541rollframes.json": "53d2d87da4391fe1bb950749b5153fc7d3035a0a638c406796a48cf5d1918251",
+    "Audit/cloth541density.json": "d4462203349e0339640281dbb69f0d2ef193647521de3c609b6a3ec7ef7de745",
+    "Audit/cloth541roll.json": "e4d37bf5659118efd389a41b0a462906c8ac5beb2e6d81fff82155b0bb960af9",
+    "Audit/cloth541grain.json": "49786afb179981bffe29c559fedaea0bb27a11e1046a36bd2b4e0a15c7d70a2b",
+    "Audit/cloth541atlas.json": "f42d6e37a9ee068191e2ca262f1989b15347d2b18c7326dd7d5d3a2b30752099",
+    "Audit/cloth541phase.json": "3ef6b1123d5552959b1595de35e695e70efc7ed0a0bb8e69db7cd1ac65074c78",
+    "Review/cloth541-UV.png": "85b1ef5587761b4c23fae81df3db9747ff5952b3955954b2cb184c7454a7d778",
+    "Tools/roll541.npz": "08cb49e28e1ad0bb4c52bc4f96fde2aef1acb93bfc33ef39d0befd35bf7f7464",
+    "Tools/roll541guard.npz": "52b58ffd0b9aa0dbf6432b379c9d6959524467026696da631ee021c530796ac6",
+    "Temp/clothUV_R0937.npz": "127e908da3e2bafe3b53f799bdea23575ce7b8a966a81545875567ef00ddb1f6",
+    "Audit/cloth541static.json": "ab1bc01ed802b3d547ac66ca6b1918df8c5edb492530718a09b94c35c83b8f9d",
+    "Audit/cloth541footprint.json": "2e56f89090c9c3ab018c7397e44fcf5ce2aacdaf9bcbb243c50ea8b642a2b54b",
+    "Tools/foot0938.npy": "4c4ac01abce52b5ad4050ed677c08de43917b40a48555a8e7d3c6e15561905bf",
+    "Tools/foot0939.npy": "0107a87666b474c49345b7885faf63aa8c1d6ecb404f327629482b0095fa0f0a",
+    "Tools/static0938.npz": "4e8568d3514017f035999da0ea549d5f32e8ca84b9ceddabe684c39c5e0a6444",
+    "Tools/static0939.npz": "62db82fc1d579ef7b6b6231bc10139236df904c634d5e29552dbf99cbeec7a3f",
+    "Tools/static0941.npz": "2c6fa2023bbd336648317645c2944132b2b97503e7d3777d4560edc12d2d6c4a",
+    "Tools/static0942.npz": "3cf92a33896b7effa3babdd659e0ba6bc05301b6c1897395f3ccff51f209ee06",
+    "Audit/cloth541fitreview.json": "2d69135926c49f5453f8b81924a89dd8d577805a7bc0a26030f4c1350f941f5a",
+    "Tools/fitWeave.py": "12cc6986a14cc17defcb62785293a972fbd534d5eec417bad8da1f52d8596c5b",
+    "Tools/fitWeave.npz": "58dfc42bfb977456c1f3351f426ec58aeea21414c7ae3b562c7e45a884f4a3c7",
+    "Audit/cloth541fitlock.json": "dfb5b52b29963b114964e36fd41d5c6c0f17885eb54d142d6f2f96f67bbca141",
+    "Tools/fitSheen.py": "9e5750c4c6571a170668096df419eba88c4afec75d228d3419f0c8bc88ee1b26",
+    "Tools/fitSheen.npz": "89caac2c3a0fa571211c8d3fabb34febb99b8a2e2dcf3d8c526b8ab3c5b7c0f5",
+    "Audit/cloth541cuffframes.json": "57614021f6ec1543482ff9d0a6216fd0cd4f65509ae0d648a1f54ad53bbd4940",
+    "Audit/cloth541cuff.json": "4bef87b7090884d85cefc6962a168349fce311574bfeb1ee0465c39d1c74d2af",
+    "Tools/cuff541.npz": "bf0e8a8d559e6499cc724eb99208bd0414367e3ef1828d63d82daa2eacc56e0f",
+    "Temp/clothCuff_0941.npz": "939d263d59ebe2c3ceb3952e699e082af234951b2f2452325597cedfcd83c81c",
+    "Temp/clothUV_CF0941.npz": "b5d3a0b7c09b2c277282a90008036ff7b53cccf7ec65688204dc703156bc5f74",
+    "Temp/clothFlow_CF0941.npz": "78132ab83a9a275c6a33e1800eb51857c86d3ce21208d5e58f07173e359e5617",
+    "Temp/clothCuff_0942.npz": "007842140efbf9ea535c9a3b37a1036d758d1884d13ebe9ea3fdaa0f684287cb",
+    "Temp/clothUV_CF0942.npz": "05c62b32229e953c2aafe91e80793b12dbf840ec8e04b2ff012a9fe5738111cb",
+    "Temp/clothFlow_CF0942.npz": "9316aea048609c5f72cfe0c919c75f99c61fd0a71d551be1ac659e3e02d0879a",
+    "Audit/cloth541hood.json": "f7ac91a5ccf2ee93a7b429133ac6154063a8a339667fc2a33f2db0659a611fae",
+    "Temp/clothUV_H0937.npz": "f346be4a7559f14f84c41ed7ed326a8dcdee710f018eb3356c0ab4d3a4351296",
+    "Temp/clothUV_H0943.npz": "6080693f852e93f307344ca0a5d7a94d8785209c4774573ab95461f8e3f120c3",
+    "Temp/clothHoodDye.npz": "a367827921f0bc290a739a2de1a92b0fd54164fcd5a4ca3ec626ccbf2fd3473d",
+    "Tools/cloth541hood.py": "1bd33e7539a18c9f7e37ed09badb11111276f127a59f635fb38345ff1d4b35be",
+    "Tools/hood541.py": "214982ff7a3c686f2336571221fe37251d147f4599e185df3cfd01d399406763"
+  },
+  "lapel_130": {
+    "frame": 130,
+    "edge_scale_by_area": [
+      0.508993,
+      0.51794,
+      0.588217,
+      0.919193,
+      1.2021,
+      1.404123,
+      1.970745
+    ],
+    "area_pct_any_edge_half_or_double": 0.0
+  },
+  "peak_outside_area_pct": 0.0
+}
