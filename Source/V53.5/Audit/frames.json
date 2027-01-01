@@ -1,0 +1,878 @@
+{
+ "head_max_mm": 6.16072178254372e-05,
+ "scope": [
+  "0937",
+  "0938",
+  "0939",
+  "0940",
+  "0943",
+  "0959",
+  "0960",
+  "0961",
+  "0963",
+  "Dress"
+ ],
+ "f": [
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  },
+  {
+   "body_short": 0,
+   "inner_short": 0,
+   "inner_coat": 0
+  }
+ ],
+ "areas": []
+}

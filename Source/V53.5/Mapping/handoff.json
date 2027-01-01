@@ -1,0 +1,59 @@
+{
+  "release": "V53.5-T1",
+  "status": "review / V54 on hold",
+  "scene": [
+    [
+      "01",
+      "T1"
+    ],
+    [
+      "02",
+      "S1"
+    ],
+    [
+      "03",
+      "V53.4 raw"
+    ],
+    [
+      "04",
+      "T1 gray"
+    ]
+  ],
+  "files": {
+    "V53.5\\Blender\\基石少女-V53.5-人体与适衣.blend": "fe4a823635a5322c35eed70529c4a610089699ddffb5342dc9724f3e97e81315",
+    "V53.3\\Blender\\V53.3-基石少女.blend": "5238dbd2b35319cb1dd1f5e376aa016ced8bfb218120ae07280642731e1c7d0d",
+    "V53.4\\Temp\\result.npz": "bedaf33f141fd0e85d8ff7fdd514b3bc8eac8c1c2127f756d0438ed3b652393b",
+    "V53.3\\Temp\\S1.npz": "8ee6d1f563802921771e8c9dc41ae97307ee9e8b3e52b8d6ac46761184157220",
+    "V53.5\\Delivery\\基石少女-V53.5-全身与动作对比.html": "692c80fc91e756cb3b1d612ae2cda7074c7096451eea6df894b6840ed83c3deb",
+    "V53.5\\Delivery\\基石少女-V53.5-换体与腿部对照.png": "415d28173d1deefda9d44c341713be12e7cfa49a00e8051dfa90a5d8cb5a2d19"
+  },
+  "skin": "0972",
+  "shorts": "0973",
+  "armature": "S1",
+  "source_triangles": 23984,
+  "motion": [
+    1,
+    170
+  ],
+  "relaxed": 171,
+  "a_pose": 0,
+  "review_assets": 966,
+  "mcp": [
+    "gray535.glb",
+    "try535.glb",
+    "up535.glb"
+  ],
+  "prepared_inputs": {
+    "body.npy": "3dab703d9049ed3a49e12075e2f6645ac93d2658771ac102bb53008981e3f296",
+    "bones.npz": "d0fb93b7e4b895445d0e834050d0ce8b76f0468b7e2fbee87937dfc684bc593f",
+    "offset.npy": "ccabefefd269f2b7be7c645d3eb06a0cca46c688e93d5437c7a4ffb15087c327",
+    "rem.npy": "9295a4618080df759c6d5c2fb8650457e52f4efe37dcf6918954c880abb0f9af",
+    "rig.npz": "4157901ea1abac9df57f85298fa13e9ecc5c4494b340f16cb7f9572182a865dc",
+    "shortbind.npz": "d87ace25c25a8abd9e363cb805459ec557a463080bf0d81105adee5c53336be0",
+    "shorts.npz": "b4da793d1a45ffe652ce8ca3074e04ae925a7efe4c40438cde1b0eb5a85e104e",
+    "socks.npy": "be765ddea0a5e948ca3f91633e92666e583587d2a44efcb0873366e4c2fff891",
+    "gray535.glb": "06b547e8037064c8a45db05bf1c4272fbaab19357dcfdde135178333ba04ace9",
+    "try535.glb": "9f99115aa506bfa73855f479ecacd96c7f316f597c17334f8e6716fb50a54f71",
+    "up535.glb": "7193a146bb6a83e28f2f379be7bb814b54b84e1a286b6deb7760bdc8904057d8"
+  }
+}

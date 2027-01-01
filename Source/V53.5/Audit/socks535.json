@@ -1,0 +1,355 @@
+{
+  "method": "Blender BVH, static triangle-pair counts before any occlusion mask. Self counts exclude triangles sharing a vertex after 0.001mm positional weld. Skin clearance is nearest-triangle signed distance sampled at mesh vertices, edge midpoints, face centroids and three interior points per face. Ornament mount values are min, median and max nearest-sock distance in mm.",
+  "source": {
+    "body_0959": {
+      "n": 168,
+      "ncloth": 54,
+      "nbody": 110,
+      "above_110": 164,
+      "touched_cloth_triangle_z_extents_mm": [
+        41.35627365112305,
+        496.98822021484375
+      ],
+      "sampled_skin_clearance_mm_min_p05_p50_p95": [
+        -19.235635176301003,
+        -8.550524432212114,
+        4.953810945153236,
+        13.565630186349154
+      ],
+      "nsamples": 3382
+    },
+    "self_0959": {
+      "n": 0
+    },
+    "body_0960": {
+      "n": 162,
+      "ncloth": 53,
+      "nbody": 105,
+      "above_110": 162,
+      "touched_cloth_triangle_z_extents_mm": [
+        184.4943084716797,
+        496.8810729980469
+      ],
+      "sampled_skin_clearance_mm_min_p05_p50_p95": [
+        -19.24092136323452,
+        -8.624279592186213,
+        4.9357544630765915,
+        13.547916337847706
+      ],
+      "nsamples": 3375
+    },
+    "self_0960": {
+      "n": 0
+    },
+    "body_0965": {
+      "n": 14,
+      "ncloth": 11,
+      "nbody": 5,
+      "above_110": 14,
+      "touched_cloth_triangle_z_extents_mm": [
+        448.08599853515625,
+        484.5260009765625
+      ]
+    },
+    "self_0965": {
+      "n": 0
+    },
+    "mount_0965": [
+      1.0181114776059985,
+      3.097871318459511,
+      5.744274705648422
+    ],
+    "body_0966": {
+      "n": 0,
+      "ncloth": 0,
+      "nbody": 0,
+      "above_110": 0
+    },
+    "self_0966": {
+      "n": 0
+    },
+    "mount_0966": [
+      0.8047590381465852,
+      2.264841226860881,
+      4.819944966584444
+    ],
+    "body_0961": {
+      "n": 95,
+      "ncloth": 30,
+      "nbody": 66,
+      "above_110": 0,
+      "touched_cloth_triangle_z_extents_mm": [
+        39.85832977294922,
+        82.10724639892578
+      ]
+    },
+    "self_0961": {
+      "n": 59
+    },
+    "body_0962": {
+      "n": 0,
+      "ncloth": 0,
+      "nbody": 0,
+      "above_110": 0
+    },
+    "self_0962": {
+      "n": 0
+    },
+    "body_0963": {
+      "n": 98,
+      "ncloth": 31,
+      "nbody": 66,
+      "above_110": 0,
+      "touched_cloth_triangle_z_extents_mm": [
+        39.85874938964844,
+        82.05328369140625
+      ]
+    },
+    "self_0963": {
+      "n": 60
+    },
+    "body_0964": {
+      "n": 0,
+      "ncloth": 0,
+      "nbody": 0,
+      "above_110": 0
+    },
+    "self_0964": {
+      "n": 0
+    },
+    "0959_0965": {
+      "n": 0
+    },
+    "0960_0966": {
+      "n": 0
+    },
+    "0961_0959": {
+      "n": 119
+    },
+    "0963_0960": {
+      "n": 117
+    },
+    "0959_0960": {
+      "n": 0
+    },
+    "0961_0962": {
+      "n": 70
+    },
+    "0963_0964": {
+      "n": 68
+    }
+  },
+  "fitted": {
+    "body_0959": {
+      "n": 0,
+      "ncloth": 0,
+      "nbody": 0,
+      "above_110": 0,
+      "sampled_skin_clearance_mm_min_p05_p50_p95": [
+        0.769013655371964,
+        2.5264515075832605,
+        4.1724201291799545,
+        9.213721938431263
+      ],
+      "nsamples": 3382
+    },
+    "self_0959": {
+      "n": 0
+    },
+    "body_0960": {
+      "n": 0,
+      "ncloth": 0,
+      "nbody": 0,
+      "above_110": 0,
+      "sampled_skin_clearance_mm_min_p05_p50_p95": [
+        0.8522993884980679,
+        2.469801460392773,
+        4.12152661010623,
+        9.19118300080299
+      ],
+      "nsamples": 3375
+    },
+    "self_0960": {
+      "n": 0
+    },
+    "body_0965": {
+      "n": 0,
+      "ncloth": 0,
+      "nbody": 0,
+      "above_110": 0
+    },
+    "self_0965": {
+      "n": 0
+    },
+    "mount_0965": [
+      1.4083223650231957,
+      3.540143254213035,
+      6.215909495949745
+    ],
+    "body_0966": {
+      "n": 0,
+      "ncloth": 0,
+      "nbody": 0,
+      "above_110": 0
+    },
+    "self_0966": {
+      "n": 0
+    },
+    "mount_0966": [
+      0.7043101941235363,
+      2.589363604784012,
+      5.129985045641661
+    ],
+    "body_0961": {
+      "n": 94,
+      "ncloth": 30,
+      "nbody": 65,
+      "above_110": 0,
+      "touched_cloth_triangle_z_extents_mm": [
+        39.85878329410104,
+        82.10724639983019
+      ]
+    },
+    "self_0961": {
+      "n": 59
+    },
+    "body_0962": {
+      "n": 0,
+      "ncloth": 0,
+      "nbody": 0,
+      "above_110": 0
+    },
+    "self_0962": {
+      "n": 0
+    },
+    "body_0963": {
+      "n": 91,
+      "ncloth": 30,
+      "nbody": 62,
+      "above_110": 0,
+      "touched_cloth_triangle_z_extents_mm": [
+        39.85920316619272,
+        82.05328369230887
+      ]
+    },
+    "self_0963": {
+      "n": 60
+    },
+    "body_0964": {
+      "n": 0,
+      "ncloth": 0,
+      "nbody": 0,
+      "above_110": 0
+    },
+    "self_0964": {
+      "n": 0
+    },
+    "0959_0965": {
+      "n": 0
+    },
+    "0960_0966": {
+      "n": 0
+    },
+    "0961_0959": {
+      "n": 121
+    },
+    "0963_0960": {
+      "n": 115
+    },
+    "0959_0960": {
+      "n": 0
+    },
+    "0961_0962": {
+      "n": 70
+    },
+    "0963_0964": {
+      "n": 68
+    }
+  },
+  "array_sha256": "07a34df55af5754dccdbd562c2d5ac69e6a48e33df0537da579a45758cec9556",
+  "foot_visibility": {
+    "method": "Orthographic depth comparison at 2.4 px per mm, 960x840. Unmasked skin triangles entirely below Z=155 vs full footwear and both stockings, F0. Azimuth 0\u2013345 by 15 degrees, elevations -30,0,30 degrees.",
+    "views": 72,
+    "views_with_exposed_pixels": 14,
+    "maximum_exposed_pixels": 352,
+    "simulated_mask_max_vertex_z_lt_105mm": {
+      "n_masked_faces": 4628,
+      "views_with_exposed_pixels": 0,
+      "maximum_exposed_pixels": 0
+    }
+  },
+  "parts": {
+    "0959": {
+      "reversed_normals": 0,
+      "edge_ratio_min_median_max": [
+        0.883244214728343,
+        1.0032868699459998,
+        1.2491333666281386
+      ],
+      "max_displacement_mm": 22.748378870107185
+    },
+    "0960": {
+      "reversed_normals": 0,
+      "edge_ratio_min_median_max": [
+        0.8835625659448569,
+        1.0030684233214824,
+        1.2488830552364567
+      ],
+      "max_displacement_mm": 22.74790387255953
+    },
+    "0965": {
+      "reversed_normals": 0,
+      "edge_ratio_min_median_max": [
+        0.9999999999999895,
+        0.9999999999999993,
+        1.000000000000009
+      ],
+      "max_displacement_mm": 15.996474640625262
+    },
+    "0966": {
+      "reversed_normals": 0,
+      "edge_ratio_min_median_max": [
+        0.9999999999999885,
+        0.9999999999999993,
+        1.0000000000000075
+      ],
+      "max_displacement_mm": 16.878220858481498
+    },
+    "0961": {
+      "reversed_normals": 0,
+      "edge_ratio_min_median_max": [
+        0.8998752649208122,
+        1.0054266550751523,
+        1.1534962535876745
+      ],
+      "max_displacement_mm": 3.3896794440446762
+    },
+    "0962": {
+      "reversed_normals": 0,
+      "edge_ratio_min_median_max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_displacement_mm": 0.0
+    },
+    "0963": {
+      "reversed_normals": 0,
+      "edge_ratio_min_median_max": [
+        0.9153865495457781,
+        1.005444015243486,
+        1.1537466915437335
+      ],
+      "max_displacement_mm": 3.596000672817279
+    },
+    "0964": {
+      "reversed_normals": 0,
+      "edge_ratio_min_median_max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_displacement_mm": 0.0
+    }
+  }
+}

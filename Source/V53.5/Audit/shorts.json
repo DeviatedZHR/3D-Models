@@ -1,0 +1,86 @@
+{
+  "source": {
+    "character": "SweetPie",
+    "pmx_sha256": "51ac881a7b0a6d3d941699500726b6d56625da493a7fbee105718a7d7747fd53",
+    "material": "Cloth1",
+    "texture_reference": "textures/T_actor_sweetpie_cloth_01_D.png",
+    "material_triangles_halfopen": [
+      26751,
+      59980
+    ],
+    "source_faces": 1187,
+    "source_welded_points": 638,
+    "source_z": [
+      853.8291015625,
+      1038.7764892578125
+    ],
+    "return_faces_removed": 194,
+    "retained_triangles": 993,
+    "retained_welded_points": 547,
+    "topology": "Connected Cloth1 shorts panel, matched via PMX hash and all welded F000 point positions. Trim the three skin-return rims. No belt or hardware."
+  },
+  "style": "Plain fitted safety shorts. Matte pearl grey-blue, no original texture or accessories. One midpoint subdivision of the outside panel.",
+  "suggested_srgb": "#C4C9DC",
+  "units": "mm",
+  "body_sha256": "ca866d20c430c52809063cf14b9ec2a2a52dabd4f2c841cc3eb8514878e7231d",
+  "rest_audit": {
+    "vertices": 2088,
+    "faces": 3972,
+    "self_pairs": 0,
+    "body_pairs": 0,
+    "rims": [
+      {
+        "rim": "leg_X+",
+        "points": 60,
+        "zmin": 833.5788547397023,
+        "zmax": 848.3749439716067,
+        "length_mm": 556.9335101648239
+      },
+      {
+        "rim": "leg_X-",
+        "points": 60,
+        "zmin": 833.5793377727896,
+        "zmax": 848.3751962712906,
+        "length_mm": 556.9222504095117
+      },
+      {
+        "rim": "waist",
+        "points": 86,
+        "zmin": 1009.8084031867569,
+        "zmax": 1032.48101868523,
+        "length_mm": 743.8221690385345
+      }
+    ],
+    "manifold_edges": true,
+    "manifold_vertices": true,
+    "clearance_mm": {
+      "vertex_face": 3.000856491083668,
+      "body_vertex_garment_face": 2.2524354645213793,
+      "minimum": 2.159444550285634
+    },
+    "orientable": true,
+    "signed_gaps_mm_min_p05_median_p95_max": {
+      "vertex": [
+        3.000856491083668,
+        3.284983880353355,
+        3.49466378795967,
+        6.735993356466206,
+        19.719370670498378
+      ],
+      "mid_edge": [
+        2.251056763110684,
+        2.9808152075553487,
+        3.4490690892788805,
+        7.184894169985161,
+        20.177992481194828
+      ],
+      "centroid": [
+        2.4057428971963493,
+        2.9513848913371814,
+        3.427635597215345,
+        7.258579990838173,
+        20.240406789197145
+      ]
+    }
+  }
+}
