@@ -1,0 +1,1140 @@
+{
+ "notes": {
+  "regions": "F0 triangle centroid windows [material, absX0, absX1, Z0, Z1] mm, half-open. n excludes triangles <= 1e-6 mm². density per 100 cm² of summed triangle area including inner layers. slim = % with min angle below 10 degrees. edge in mm is median of all triangle-side samples. null if absent. Different accessories and missing PMX skin limit direct comparison.",
+  "parts": "PMX cloth slots 10–13 and skin slot 9. Project cloth panels, sleeve and skirt layers only, skin 0972. Hair, faces and mesh visibility are not part of regional tests.",
+  "joints": "F0, matched neck height. RMS of 12 three-dimensional landmark errors relative to the arithmetic mean of both references. No additional rigid alignment or averaging over components.",
+  "garment": "F1 vs R0. Waist max width/depth delta at five Z levels, hemMax absolute lowest vertex Z delta across layers, pointMax difference in 32 directional horizontal support distances. Sector lows measured independently."
+ },
+ "regions": {
+  "upper": [
+   "cloth",
+   0,
+   205,
+   1160,
+   1390
+  ],
+  "sleeve": [
+   "cloth",
+   205,
+   405,
+   970,
+   1340
+  ],
+  "waist": [
+   "cloth",
+   0,
+   185,
+   1010,
+   1160
+  ],
+  "skirt": [
+   "cloth",
+   0,
+   235,
+   760,
+   1010
+  ],
+  "hand": [
+   "skin",
+   410,
+   550,
+   750,
+   1100
+  ],
+  "thigh": [
+   "skin",
+   0,
+   170,
+   580,
+   760
+  ]
+ },
+ "midpoint": {
+  "shoulderL": [
+   107.8824,
+   2.0207,
+   1340.2223
+  ],
+  "shoulderR": [
+   -107.8824,
+   2.0208,
+   1340.2221
+  ],
+  "elbowL": [
+   247.3722,
+   9.6867,
+   1189.0883
+  ],
+  "elbowR": [
+   -247.372,
+   9.6855,
+   1189.0884
+  ],
+  "wristL": [
+   412.728,
+   1.1916,
+   1008.5974
+  ],
+  "wristR": [
+   -412.7281,
+   1.1921,
+   1008.5975
+  ],
+  "hipL": [
+   76.3287,
+   -2.1733,
+   952.5261
+  ],
+  "hipR": [
+   -76.3287,
+   -2.1731,
+   952.5266
+  ],
+  "kneeL": [
+   76.3285,
+   -1.7598,
+   558.994
+  ],
+  "kneeR": [
+   -76.3289,
+   -1.7596,
+   558.9944
+  ],
+  "ankleL": [
+   76.3714,
+   11.1422,
+   156.3035
+  ],
+  "ankleR": [
+   -76.3715,
+   11.1424,
+   156.3038
+  ]
+ },
+ "models": {
+  "R0": {
+   "joints": {
+    "rms": 0.0138,
+    "max": 0.0198,
+    "by": {
+     "shoulderL": 0.0198,
+     "shoulderR": 0.0197,
+     "elbowL": 0.0194,
+     "elbowR": 0.0195,
+     "wristL": 0.0191,
+     "wristR": 0.0194,
+     "hipL": 0.0,
+     "hipR": 0.0,
+     "kneeL": 0.0,
+     "kneeR": 0.0,
+     "ankleL": 0.0001,
+     "ankleR": 0.0001
+    },
+    "xyzDelta": {
+     "shoulderL": [
+      -0.0001,
+      -0.0043,
+      -0.0193
+     ],
+     "shoulderR": [
+      0.0002,
+      -0.0043,
+      -0.0192
+     ],
+     "elbowL": [
+      -0.0006,
+      -0.0043,
+      -0.0189
+     ],
+     "elbowR": [
+      0.0004,
+      -0.0045,
+      -0.0189
+     ],
+     "wristL": [
+      -0.0004,
+      -0.0043,
+      -0.0186
+     ],
+     "wristR": [
+      0.0006,
+      -0.0047,
+      -0.0188
+     ],
+     "hipL": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "hipR": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "kneeL": [
+      0.0,
+      -0.0,
+      -0.0
+     ],
+     "kneeR": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "ankleL": [
+      -0.0,
+      0.0,
+      -0.0001
+     ],
+     "ankleR": [
+      -0.0,
+      0.0,
+      -0.0001
+     ]
+    }
+   },
+   "regions": {
+    "upper": {
+     "n": 6437,
+     "degenerate": 0,
+     "density": 131.3607,
+     "slim": 19.217,
+     "edge": 13.8062,
+     "areaCm2": 4900.2473
+    },
+    "sleeve": {
+     "n": 4458,
+     "degenerate": 0,
+     "density": 144.8107,
+     "slim": 10.4531,
+     "edge": 10.2852,
+     "areaCm2": 3078.5017
+    },
+    "waist": {
+     "n": 8108,
+     "degenerate": 0,
+     "density": 204.3335,
+     "slim": 15.2072,
+     "edge": 6.0404,
+     "areaCm2": 3968.0222
+    },
+    "skirt": {
+     "n": 10776,
+     "degenerate": 0,
+     "density": 102.5106,
+     "slim": 22.4295,
+     "edge": 10.0598,
+     "areaCm2": 10512.0878
+    },
+    "hand": {
+     "n": 7195,
+     "degenerate": 0,
+     "density": 1891.831,
+     "slim": 0.0695,
+     "edge": 3.1255,
+     "areaCm2": 380.3194
+    },
+    "thigh": {
+     "n": 1080,
+     "degenerate": 0,
+     "density": 82.3254,
+     "slim": 0.0,
+     "edge": 18.9562,
+     "areaCm2": 1311.8674
+    }
+   },
+   "garment": {
+    "waistMax": 0.0,
+    "hemMax": 0.0,
+    "pointMax": 0.0,
+    "layers": {
+     "Dress": {
+      "sections": {
+       "1040": {
+        "width": 286.918,
+        "depth": 215.5783,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 243.6079,
+        "depth": 193.4865,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1090": {
+        "width": 225.4821,
+        "depth": 183.7047,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1110": {
+        "width": 209.8631,
+        "depth": 174.8233,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1130": {
+        "width": 196.8987,
+        "depth": 165.9775,
+        "dw": 0.0,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "front": {
+        "z": 778.3563,
+        "dz": 0.0
+       },
+       "frontL": {
+        "z": 772.3966,
+        "dz": 0.0
+       },
+       "left": {
+        "z": 791.4753,
+        "dz": 0.0
+       },
+       "back": {
+        "z": 783.642,
+        "dz": 0.0
+       },
+       "right": {
+        "z": 796.7094,
+        "dz": 0.0
+       },
+       "frontR": {
+        "z": 784.511,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 772.3966,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 0.0,
+      "lowestZ": 772.3966
+     },
+     "0940": {
+      "sections": {
+       "1040": {
+        "width": 348.3856,
+        "depth": 260.4642,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 299.0385,
+        "depth": 227.5983,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1090": {
+        "width": 271.8767,
+        "depth": 203.2239,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1110": {
+        "width": 251.128,
+        "depth": 191.09,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1130": {
+        "width": 236.4944,
+        "depth": 187.3352,
+        "dw": 0.0,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "frontL": {
+        "z": 827.127,
+        "dz": 0.0
+       },
+       "left": {
+        "z": 857.8932,
+        "dz": 0.0
+       },
+       "back": {
+        "z": 817.877,
+        "dz": 0.0
+       },
+       "right": {
+        "z": 838.223,
+        "dz": 0.0
+       },
+       "frontR": {
+        "z": 820.5518,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 817.877,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 0.0,
+      "lowestZ": 817.877
+     },
+     "Cascade": {
+      "sections": {
+       "1040": {
+        "width": 82.248,
+        "depth": 76.7303,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 72.9105,
+        "depth": 73.3956,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1090": {
+        "width": 64.7581,
+        "depth": 73.0388,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1110": {
+        "width": 60.216,
+        "depth": 72.6754,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1130": {
+        "width": 47.5445,
+        "depth": 47.9911,
+        "dw": 0.0,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "frontL": {
+        "z": 764.0,
+        "dz": 0.0
+       },
+       "left": {
+        "z": 814.0,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 764.0,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 0.0,
+      "lowestZ": 764.0
+     },
+     "Middle": {
+      "sections": {
+       "1040": {
+        "width": 69.2136,
+        "depth": 54.5233,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 60.7818,
+        "depth": 54.1489,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1090": {
+        "width": 41.7474,
+        "depth": 35.1434,
+        "dw": 0.0,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "frontL": {
+        "z": 877.6364,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 877.6364,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 0.0,
+      "lowestZ": 877.6364
+     },
+     "Turn": {
+      "sections": {
+       "1040": {
+        "width": 52.3431,
+        "depth": 36.4983,
+        "dw": 0.0,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 28.129,
+        "depth": 18.3871,
+        "dw": 0.0,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "frontL": {
+        "z": 956.3399,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 956.3399,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 0.0,
+      "lowestZ": 956.3399
+     }
+    }
+   }
+  },
+  "R1": {
+   "joints": {
+    "rms": 0.0138,
+    "max": 0.0198,
+    "by": {
+     "shoulderL": 0.0198,
+     "shoulderR": 0.0197,
+     "elbowL": 0.0194,
+     "elbowR": 0.0195,
+     "wristL": 0.0191,
+     "wristR": 0.0194,
+     "hipL": 0.0,
+     "hipR": 0.0,
+     "kneeL": 0.0,
+     "kneeR": 0.0,
+     "ankleL": 0.0001,
+     "ankleR": 0.0001
+    },
+    "xyzDelta": {
+     "shoulderL": [
+      -0.0001,
+      -0.0043,
+      -0.0193
+     ],
+     "shoulderR": [
+      0.0002,
+      -0.0043,
+      -0.0192
+     ],
+     "elbowL": [
+      -0.0006,
+      -0.0043,
+      -0.0189
+     ],
+     "elbowR": [
+      0.0004,
+      -0.0045,
+      -0.0189
+     ],
+     "wristL": [
+      -0.0004,
+      -0.0043,
+      -0.0186
+     ],
+     "wristR": [
+      0.0006,
+      -0.0047,
+      -0.0188
+     ],
+     "hipL": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "hipR": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "kneeL": [
+      0.0,
+      -0.0,
+      -0.0
+     ],
+     "kneeR": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "ankleL": [
+      -0.0,
+      0.0,
+      -0.0001
+     ],
+     "ankleR": [
+      -0.0,
+      0.0,
+      -0.0001
+     ]
+    }
+   },
+   "regions": {
+    "upper": {
+     "n": 6437,
+     "degenerate": 0,
+     "density": 131.3607,
+     "slim": 19.217,
+     "edge": 13.8062,
+     "areaCm2": 4900.2473
+    },
+    "sleeve": {
+     "n": 4458,
+     "degenerate": 0,
+     "density": 144.8107,
+     "slim": 10.4531,
+     "edge": 10.2852,
+     "areaCm2": 3078.5017
+    },
+    "waist": {
+     "n": 8110,
+     "degenerate": 0,
+     "density": 214.8356,
+     "slim": 16.8927,
+     "edge": 5.9378,
+     "areaCm2": 3774.9797
+    },
+    "skirt": {
+     "n": 10866,
+     "degenerate": 0,
+     "density": 104.2038,
+     "slim": 23.1548,
+     "edge": 10.0672,
+     "areaCm2": 10427.6421
+    },
+    "hand": {
+     "n": 7195,
+     "degenerate": 0,
+     "density": 1891.831,
+     "slim": 0.0695,
+     "edge": 3.1255,
+     "areaCm2": 380.3194
+    },
+    "thigh": {
+     "n": 1080,
+     "degenerate": 0,
+     "density": 82.3254,
+     "slim": 0.0,
+     "edge": 18.9562,
+     "areaCm2": 1311.8674
+    }
+   },
+   "garment": {
+    "waistMax": 38.3365,
+    "hemMax": 0.0,
+    "pointMax": 13.0,
+    "layers": {
+     "Dress": {
+      "sections": {
+       "1040": {
+        "width": 264.9307,
+        "depth": 215.5783,
+        "dw": -21.9873,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 231.9013,
+        "depth": 193.4865,
+        "dw": -11.7066,
+        "dd": 0.0
+       },
+       "1090": {
+        "width": 215.9397,
+        "depth": 183.7047,
+        "dw": -9.5424,
+        "dd": 0.0
+       },
+       "1110": {
+        "width": 204.7351,
+        "depth": 174.8233,
+        "dw": -5.128,
+        "dd": 0.0
+       },
+       "1130": {
+        "width": 195.2065,
+        "depth": 165.9775,
+        "dw": -1.6922,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "front": {
+        "z": 778.3563,
+        "dz": 0.0
+       },
+       "frontL": {
+        "z": 772.3966,
+        "dz": 0.0
+       },
+       "left": {
+        "z": 791.4753,
+        "dz": 0.0
+       },
+       "back": {
+        "z": 783.642,
+        "dz": 0.0
+       },
+       "right": {
+        "z": 796.7094,
+        "dz": 0.0
+       },
+       "frontR": {
+        "z": 784.511,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 772.3966,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 3.6653,
+      "lowestZ": 772.3966
+     },
+     "0940": {
+      "sections": {
+       "1040": {
+        "width": 310.0491,
+        "depth": 260.4642,
+        "dw": -38.3365,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 277.4115,
+        "depth": 227.5983,
+        "dw": -21.6271,
+        "dd": 0.0
+       },
+       "1090": {
+        "width": 263.4117,
+        "depth": 203.2239,
+        "dw": -8.465,
+        "dd": 0.0
+       },
+       "1110": {
+        "width": 250.0859,
+        "depth": 191.09,
+        "dw": -1.0421,
+        "dd": 0.0
+       },
+       "1130": {
+        "width": 236.4944,
+        "depth": 187.3352,
+        "dw": 0.0,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "frontL": {
+        "z": 827.127,
+        "dz": 0.0
+       },
+       "left": {
+        "z": 857.8932,
+        "dz": 0.0
+       },
+       "back": {
+        "z": 817.877,
+        "dz": 0.0
+       },
+       "right": {
+        "z": 838.223,
+        "dz": 0.0
+       },
+       "frontR": {
+        "z": 820.5518,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 817.877,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 13.0,
+      "lowestZ": 817.877
+     },
+     "Cascade": {
+      "sections": {
+       "1040": {
+        "width": 69.6501,
+        "depth": 76.7303,
+        "dw": -12.5979,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 64.8002,
+        "depth": 73.3956,
+        "dw": -8.1103,
+        "dd": 0.0
+       },
+       "1090": {
+        "width": 59.7185,
+        "depth": 73.0388,
+        "dw": -5.0396,
+        "dd": 0.0
+       },
+       "1110": {
+        "width": 57.602,
+        "depth": 72.6754,
+        "dw": -2.614,
+        "dd": 0.0
+       },
+       "1130": {
+        "width": 46.897,
+        "depth": 47.9911,
+        "dw": -0.6474,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "frontL": {
+        "z": 764.0,
+        "dz": 0.0
+       },
+       "left": {
+        "z": 814.0,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 764.0,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 2.1152,
+      "lowestZ": 764.0
+     },
+     "Middle": {
+      "sections": {
+       "1040": {
+        "width": 57.776,
+        "depth": 54.5233,
+        "dw": -11.4376,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 53.415,
+        "depth": 54.1489,
+        "dw": -7.3668,
+        "dd": 0.0
+       },
+       "1090": {
+        "width": 37.9928,
+        "depth": 35.1434,
+        "dw": -3.7546,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "frontL": {
+        "z": 877.6364,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 877.6364,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 6.569,
+      "lowestZ": 877.6364
+     },
+     "Turn": {
+      "sections": {
+       "1040": {
+        "width": 44.1831,
+        "depth": 36.4983,
+        "dw": -8.16,
+        "dd": 0.0
+       },
+       "1070": {
+        "width": 25.0526,
+        "depth": 18.3871,
+        "dw": -3.0763,
+        "dd": 0.0
+       }
+      },
+      "hem": {
+       "frontL": {
+        "z": 956.3399,
+        "dz": 0.0
+       },
+       "min": {
+        "z": 956.3399,
+        "dz": 0.0
+       }
+      },
+      "maxPoint": 5.9099,
+      "lowestZ": 956.3399
+     }
+    }
+   }
+  },
+  "D": {
+   "joints": {
+    "rms": 1.7261,
+    "max": 2.4294,
+    "by": {
+     "shoulderL": 2.4293,
+     "shoulderR": 2.4294,
+     "elbowL": 2.4293,
+     "elbowR": 2.4294,
+     "wristL": 2.4293,
+     "wristR": 2.4293,
+     "hipL": 0.0004,
+     "hipR": 0.0003,
+     "kneeL": 0.4135,
+     "kneeR": 0.4135,
+     "ankleL": 0.0,
+     "ankleR": 0.0
+    },
+    "xyzDelta": {
+     "shoulderL": [
+      0.8348,
+      -0.0004,
+      2.2814
+     ],
+     "shoulderR": [
+      -0.8347,
+      -0.0004,
+      2.2816
+     ],
+     "elbowL": [
+      0.8347,
+      -0.0004,
+      2.2814
+     ],
+     "elbowR": [
+      -0.8347,
+      -0.0004,
+      2.2815
+     ],
+     "wristL": [
+      0.8347,
+      -0.0004,
+      2.2814
+     ],
+     "wristR": [
+      -0.8348,
+      -0.0004,
+      2.2814
+     ],
+     "hipL": [
+      0.0,
+      -0.0003,
+      -0.0003
+     ],
+     "hipR": [
+      0.0,
+      -0.0003,
+      -0.0001
+     ],
+     "kneeL": [
+      0.0001,
+      0.4135,
+      0.0005
+     ],
+     "kneeR": [
+      0.0002,
+      0.4135,
+      0.0005
+     ],
+     "ankleL": [
+      0.0,
+      -0.0,
+      0.0
+     ],
+     "ankleR": [
+      -0.0,
+      -0.0,
+      0.0
+     ]
+    }
+   },
+   "regions": {
+    "upper": {
+     "n": 10550,
+     "degenerate": 0,
+     "density": 128.0971,
+     "slim": 12.1137,
+     "edge": 10.4041,
+     "areaCm2": 8235.9387
+    },
+    "sleeve": {
+     "n": 6480,
+     "degenerate": 0,
+     "density": 137.954,
+     "slim": 17.0988,
+     "edge": 6.1221,
+     "areaCm2": 4697.2181
+    },
+    "waist": {
+     "n": 4653,
+     "degenerate": 0,
+     "density": 91.5022,
+     "slim": 12.637,
+     "edge": 6.1943,
+     "areaCm2": 5085.1247
+    },
+    "skirt": {
+     "n": 3397,
+     "degenerate": 0,
+     "density": 33.1449,
+     "slim": 16.8089,
+     "edge": 26.5808,
+     "areaCm2": 10248.9518
+    },
+    "hand": {
+     "n": 4526,
+     "degenerate": 0,
+     "density": 1258.4343,
+     "slim": 0.0,
+     "edge": 3.0921,
+     "areaCm2": 359.6533
+    },
+    "thigh": {
+     "n": 0,
+     "degenerate": 0,
+     "density": null,
+     "slim": null,
+     "edge": null,
+     "areaCm2": 0.0
+    }
+   },
+   "garment": null
+  },
+  "X": {
+   "joints": {
+    "rms": 1.7261,
+    "max": 2.4294,
+    "by": {
+     "shoulderL": 2.4293,
+     "shoulderR": 2.4294,
+     "elbowL": 2.4293,
+     "elbowR": 2.4294,
+     "wristL": 2.4293,
+     "wristR": 2.4293,
+     "hipL": 0.0004,
+     "hipR": 0.0003,
+     "kneeL": 0.4135,
+     "kneeR": 0.4135,
+     "ankleL": 0.0,
+     "ankleR": 0.0
+    },
+    "xyzDelta": {
+     "shoulderL": [
+      -0.8348,
+      0.0004,
+      -2.2814
+     ],
+     "shoulderR": [
+      0.8347,
+      0.0004,
+      -2.2816
+     ],
+     "elbowL": [
+      -0.8347,
+      0.0004,
+      -2.2814
+     ],
+     "elbowR": [
+      0.8347,
+      0.0004,
+      -2.2815
+     ],
+     "wristL": [
+      -0.8347,
+      0.0004,
+      -2.2814
+     ],
+     "wristR": [
+      0.8348,
+      0.0004,
+      -2.2814
+     ],
+     "hipL": [
+      -0.0,
+      0.0003,
+      0.0003
+     ],
+     "hipR": [
+      -0.0,
+      0.0003,
+      0.0001
+     ],
+     "kneeL": [
+      -0.0001,
+      -0.4135,
+      -0.0005
+     ],
+     "kneeR": [
+      -0.0002,
+      -0.4135,
+      -0.0005
+     ],
+     "ankleL": [
+      -0.0,
+      0.0,
+      -0.0
+     ],
+     "ankleR": [
+      0.0,
+      0.0,
+      -0.0
+     ]
+    }
+   },
+   "regions": {
+    "upper": {
+     "n": 12281,
+     "degenerate": 0,
+     "density": 226.4907,
+     "slim": 22.4412,
+     "edge": 6.708,
+     "areaCm2": 5422.2972
+    },
+    "sleeve": {
+     "n": 5117,
+     "degenerate": 0,
+     "density": 150.734,
+     "slim": 20.3635,
+     "edge": 9.6737,
+     "areaCm2": 3394.7214
+    },
+    "waist": {
+     "n": 5312,
+     "degenerate": 0,
+     "density": 278.7837,
+     "slim": 27.5038,
+     "edge": 4.4637,
+     "areaCm2": 1905.4197
+    },
+    "skirt": {
+     "n": 8600,
+     "degenerate": 0,
+     "density": 170.2243,
+     "slim": 20.0,
+     "edge": 7.8745,
+     "areaCm2": 5052.1574
+    },
+    "hand": {
+     "n": 3009,
+     "degenerate": 0,
+     "density": 2901.0374,
+     "slim": 0.0,
+     "edge": 2.4817,
+     "areaCm2": 103.7215
+    },
+    "thigh": {
+     "n": 456,
+     "degenerate": 0,
+     "density": 78.1056,
+     "slim": 0.2193,
+     "edge": 18.0418,
+     "areaCm2": 583.825
+    }
+   },
+   "garment": null
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "sha256": "0d6e9386fb74101aa89b1c5431240b2b3e970f88546328c108ec441d54917df7",
+ "models": {
+  "R0": {
+   "tracked": 94683,
+   "frames": 175,
+   "error_mm": 0.0,
+   "sewn_frames": 172,
+   "sewn_error_mm": 6.103515625e-05
+  },
+  "R1": {
+   "tracked": 94683,
+   "frames": 175,
+   "error_mm": 0.0,
+   "sewn_frames": 172,
+   "sewn_error_mm": 6.103515625e-05
+  }
+ }
+}
