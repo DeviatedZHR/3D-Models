@@ -1,4 +1,4 @@
-/* V64: constrained displacement field for the layered skirt. SI units.
+/* V65: constrained displacement field for the layered skirt. SI units.
  * Posed stretch and bend, XPBD compliance (Macklin et al.) and unilateral
  * contact. Adapted from the project's adapt_proxy61 and B1 body topology.
  * Anchors and collision geometry are reconstructed at each call. No clip ids.
@@ -191,6 +191,35 @@ function makeDress63(parts,rest,tri=null){
     }
     return 1000*maxGap;
   }
+  // Keep the blue outer panel outside both dark side pleats as they
+  // spread over bent legs. Weights live on the material chart; the
+  // direction follows the current bilateral thigh axis. Free the
+  // overlapping cascade tab from the main dress at its upper fold.
+  const stagger=[],tab=[];
+  const smooth=t=>(t=sat(t),t*t*(3-2*t));
+  for(let i=ids['0940'][0];i<ids['0940'][1];i+=3){
+    const w=smooth((rest[i]-.090)/.062)*smooth((.024-rest[i+1])/.083)*smooth((1.052-rest[i+2])/.100);
+    if(w>0)stagger.push(i,w);
+  }
+  for(let i=ids.Cascade[0];i<ids.Cascade[1];i+=3){
+    const w=smooth((rest[i+2]-.995)/.06)*smooth((1.127-rest[i+2])/.04)*smooth((.135-rest[i])/.056);
+    if(w>0)tab.push(i,w);
+  }
+  function separateLaps(x,load){
+    if(load<1e-6)return;
+    const dx=limbs[3]-limbs[9],dy=limbs[4]-limbs[10],r=Math.hypot(dx,dy)||1;
+    const ax=dx/r,ay=dy/r;
+    for(let k=0;k<stagger.length;k+=2){
+      const j=stagger[k],w=load*stagger[k+1];
+      x[j]+=.016*w*ax;x[j+1]+=.016*w*ay;x[j+2]+=.003*w;
+    }
+    for(let k=0;k<tab.length;k+=2){
+      const j=tab[k],w=load*tab[k+1];
+      x[j]+=.002*w*ay;x[j+1]-=.002*w*ax;x[j+2]+=.002*w;
+    }
+    peakLap=.0163*load;
+  }
+  let peakLap=0;
   function limits(){
     for(let k=M;k<N;k++){
       let j=k*3,r=delta[j]**2+delta[j+1]**2+delta[j+2]**2,R=k<2*M?.017:.030;
@@ -203,7 +232,7 @@ function makeDress63(parts,rest,tri=null){
   // Retain the complete contact projection afterwards. The independent
   // state avoids feeding pose quantization back into the elastic links.
   const render=vec(D),midpoint=vec(D),prediction=vec(D);
-  const zero=[0,0,0];
+  const zero=[0,0,0],spinForce=vec(3);
   function step(x,dt,wind=zero,reset=false){
     stats.contacts=stats.preMM=stats.maxMM=stats.penetrationMM=stats.correctionMM=0;
     for(let i=0;i<N;i++){
@@ -224,12 +253,13 @@ function makeDress63(parts,rest,tri=null){
       // actual animated surface, including rotation and user-retimed movement.
       const mix=1-Math.exp(-25*dt);
       for(let i=row;i<D;i++){
+        if(i%3===0)rotatingFrame65(spinForce,wind,src[i]+delta[i],src[i+1]+delta[i+1],anchorVel[i]+vel[i],anchorVel[i+1]+vel[i+1]);
         const v=(src[i]-old[i])/dt,a=(v-anchorVel[i])/dt;
         anchorVel[i]=v;
         anchorAcc[i]+=mix*(Math.max(-22,Math.min(22,a))-anchorAcc[i]);
         const mr=mass[(i/3)|0];
         const air=3.4*Math.max(-.23,Math.min(.23,v));
-        force[i]=mr*(wind[i%3]*(i%3===2?.52:.81)-anchorAcc[i]*(i%3===2?.32:.72)-air);
+        force[i]=mr*(wind[i%3]*(i%3===2?.52:.81)+(spinForce[i%3]-anchorAcc[i])*(i%3===2?.32:.72)-air);
       }
       for(let s=0;s<steps;s++){
         const r=(s+1)/steps;
@@ -307,6 +337,7 @@ function makeDress63(parts,rest,tri=null){
       let i=waist[k],a=allow[k]*(x[i]-cx),b=allow[k]*(x[i+1]-cy);
       x[i]+=a;x[i+1]+=b;peak=Math.max(peak,a*a+b*b);
     }
+    peakLap=0;separateLaps(x,load);peak=Math.max(peak,peakLap*peakLap);
     if(tri)liningSkin(x);
     stats.maxMM=1000*Math.sqrt(peak);
     render.set(delta);

@@ -1,4 +1,4 @@
-/* V64 / fixed-root silk. SI units. Input is the fitted pose, without secondary motion.
+/* V65 / fixed-root silk. SI units. Input is the fitted pose, without secondary motion.
    An implicit two-mass spring per ribbon responds to the accelerating clasp and wind.
    A moving contact frame separates overlapping ribbons and the hip chain. */
 function makeSilk63(parts,rest,tri){
@@ -65,7 +65,7 @@ function makeSilk63(parts,rest,tri){
  }
  const silkBack=supports('0950',inner,(x,y,z)=>x>-.018&&z<1.266&&z>1.123);
  const chainBack=supports('0953',chain,(x,y,z)=>x>-.118&&z>1.115&&y<-.076);
- const past=vec(),speed=vec(),force=vec();
+ const past=vec(),speed=vec(),force=vec(),spinForce=vec();
  let initialized=false;
  function advance(n,g,h,k,reset){
   for(let j=0;j<3;j++){
@@ -88,6 +88,8 @@ function makeSilk63(parts,rest,tri){
    const acc=reset?0:clip((v-speed[j])/h,-10,10);past[j]=A[3][j];speed[j]=v;
    driver[j]=(wind?wind[j]:0)-.49*acc-.35*v
   }
+  rotatingFrame65(spinForce,wind,A[3][0],A[3][1],speed[0],speed[1]);
+  for(let j=0;j<2;j++)driver[j]+=.49*spinForce[j];
   force[0]=dot(l,driver)*.68;force[1]=dot(d,driver)*.67;force[2]=dot(u,driver)*.23;
   let contacts=0,maxMM=0;
   for(let index=0;index<3;index++){

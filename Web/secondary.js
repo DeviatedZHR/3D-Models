@@ -1,6 +1,17 @@
-/* V64. All length and time computations are in m and s. No motion names or frame numbers.
+/* V65. Each moving mass experiences its own acceleration in the
+   avatar's yaw frame. wind[3:5] are smoothed angular velocity/acceleration.
+   Combine the centrifugal, Euler and Coriolis terms, with smooth saturation
+   only on extreme, discontinuous motion. The caller handles root translation. */
+function rotatingFrame65(out,w,x,y,vx,vy){
+ const spin=w&&w[3]||0,alpha=w&&w[4]||0;
+ if(!spin&&!alpha){out[0]=out[1]=0;return}
+ const r=spin*spin,dx=r*x+alpha*y+2*spin*vy,dy=r*y-alpha*x-2*spin*vx;
+ const k=1/Math.sqrt(1+(dx*dx+dy*dy)/22.09);
+ out[0]=dx*k;out[1]=dy*k
+}
+/* V65. All length and time computations are in m and s. No motion names or frame numbers.
    The moving reference is the dressed pose before secondary motion. The state lives
-   in world coordinates. Kinematic contact shapes are refitted after each pose update. */
+   in the moving root frame. Kinematic contact shapes are refitted after each pose update. */
 function makeSecondary63(parts,rest) {
  const map={}, groups=[],bound=[],xyz=[0,1,2],vec=()=>[0,0,0];
  const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),s=(x)=>(x=clamp(x,0,1),x*x*(3-2*x));
@@ -72,7 +83,9 @@ function makeSecondary63(parts,rest) {
   let g=chain('wing',keys,(x,y,z)=>s((t(x,y,z)-.044)/(L-.044)),up?12.1:10.8,up?.55:.50,up?.032:.040,.59,.92);
   g.side=side;g.upper=up
  }
+ const spinForce=vec();
  function predict(n,g,h,wind,reset,fraction){
+  rotatingFrame65(spinForce,wind,n.p[0]+n.d[0],n.p[1]+n.d[1],n.moving[0]+n.v[0],n.moving[1]+n.v[1]);
   const w=g.hz*(fraction<1?1.32:1),d=n.d;
   // Increase resistance progressively before a range limit. This leaves
   // the first part of the response free without a flat plateau at full travel.
@@ -85,7 +98,7 @@ function makeSecondary63(parts,rest) {
    n.moving[j]=smooth;n.last[j]=n.p[j];n.prev[j]=d[j];
    if(reset){d[j]=n.v[j]=n.prev[j]=0;continue}
    // Damped implicit spring relative to its animated support.
-   let F=wind[j]*g.wind-(acc+.82*smooth)*g.inertia;
+   let F=wind[j]*g.wind+(spinForce[j]-acc-.82*smooth)*g.inertia;
    if(j===2)F*=.54;
    n.v[j]=(n.v[j]+h*(F*fraction-w*w*d[j]*(1+gain)))/(1+h*2*(g.ratio+loss)*w+h*h*w*w*(1+gain));
    d[j]+=n.v[j]*h;

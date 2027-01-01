@@ -1,12 +1,12 @@
 {
-  "tag": "V64",
-  "motion": "V64",
-  "output": "基石少女-V64-互动.html",
+  "tag": "V65",
+  "motion": "V65",
+  "output": "基石少女-V65-互动.html",
   "source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3",
-  "sha256": "139626bc73a427a2076e732d9f349f19a5e0337788a060c9a3b2b9c4867ae373",
-  "size": 165733472,
+  "sha256": "f0fa57ce85fd78dce952a451b08c9052cac435080d258ce95e09ebc6f0f1cc25",
+  "size": 223805729,
   "baseline": "be37dcd5673c6bdc0bbd2a1a2195b368d92d036457f1513fcec6c71698d436a7",
-  "samples": 1092,
-  "clips": 6,
+  "samples": 1406,
+  "clips": 7,
   "page_source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3"
 }

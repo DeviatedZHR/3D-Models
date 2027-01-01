@@ -44,17 +44,9 @@ const vertexShader=`
 const mat=opts=>new T.ShaderMaterial({uniforms:u,vertexShader,fragmentShader,side:T.DoubleSide,...opts});
 const mesh=new T.Mesh(g,[mat({}),mat({transparent:true,depthWrite:false,forceSinglePass:true})]);
 mesh.frustumCulled=false;scene.add(mesh);
-const ground=new T.Mesh(new T.PlaneGeometry(4,4),new T.ShaderMaterial({
- transparent:true,depthWrite:false,side:T.DoubleSide,
- vertexShader:`varying vec2 q;void main(){q=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
- fragmentShader:`varying vec2 q;
- float foot(float c){vec2 v=(q-vec2(c,-.035))*vec2(18.,7.6);return exp(-dot(v,v));}
- void main(){float r=length(q);float s=.42*foot(.076)+.42*foot(-.076)+.24*exp(-dot(q,q)*19.);
- float rim=.3*exp(-abs(r-.535)*118.)+.21*exp(-abs(r-.574)*156.);
- gl_FragColor=vec4(mix(vec3(.08,.115,.20),vec3(1.,.949,.892),step(s,rim)),max(s,rim));}`
-}));ground.position.z=-.0009;ground.renderOrder=-1;scene.add(ground);
+const stage=stage65(T,scene,play,engine,p);
 function upload(){
- normal.fill(0);
+ stage.update();normal.fill(0);
  for(let r=0;r<orig.length;r+=3){
   const i=orig[r],j=orig[r+1],k=orig[r+2],ax=pos[j]-pos[i],ay=pos[j+1]-pos[i+1],az=pos[j+2]-pos[i+2],bx=pos[k]-pos[i],by=pos[k+1]-pos[i+1],bz=pos[k+2]-pos[i+2];
   const x=ay*bz-az*by,y=az*bx-ax*bz,z=ax*by-ay*bx;
@@ -95,11 +87,11 @@ function pause(b){
 $('#pause').onclick=()=>pause(!opt.paused);
 function mode(auto){
  opt.auto=auto;pressed('#partner',!auto);pressed('#auto',auto);pause(false);
- if(auto&&play.state().key===5&&!play.state().blending)play.play(0)
+ if(auto&&play.state().key===6&&!play.state().blending)play.play(1)
 }
 $('#partner').onclick=()=>mode(false);$('#auto').onclick=()=>mode(true);
 const buttons=[];
-[0,1,3,2,4].forEach((k,i)=>{
+[1,2,3,4,5].forEach((k,i)=>{
  const b=document.createElement('button');b.innerHTML='<i>0'+(i+1)+'</i>'+p.clips[k].title+'<span></span>';b.onclick=()=>{pause(false);play.play(k);lookAt=-1e5};buttons[k]=b;$('#actions').appendChild(b)
 });
 $('#wind').onclick=()=>{opt.wind=!opt.wind;pressed('#wind',opt.wind)};
@@ -108,7 +100,7 @@ $('#enable').onclick=()=>{
  $('#mode').textContent=opt.enabled?'实时解算':'原始绑定';$('.status').classList.toggle('off',!opt.enabled)
 };
 $('#speed').onclick=()=>{opt.speed=opt.speed===1?.5:opt.speed===.5?1.5:1;$('#speed').textContent=opt.speed+'×'};
-function greeting(){buttons[0].click()}
+function greeting(){pause(false);play.play(0);lookAt=-1e5}
 addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&!$('dialog').open){e.preventDefault();pause(!opt.paused)}});
 cv.onwheel=e=>{e.preventDefault();mag=clip(mag*Math.exp(clip(e.deltaY,-200,200)*.001),.63,1.38) };
 cv.onpointerdown=e=>{if(!drag){drag={x:e.clientX,y:e.clientY,id:e.pointerId,a:orbit,b:elev};cv.setPointerCapture(e.pointerId)}};
@@ -124,10 +116,11 @@ function camera(angle,tilt,span,cx,cy,cz){
  cam.position.set(cx+radius*Math.sin(angle)*Math.cos(tilt),cy-radius*Math.cos(angle)*Math.cos(tilt),cz+radius*Math.sin(tilt));
  cam.lookAt(cx,cy,cz);gl.render(scene,cam)
 }
+let heading=0;
 let sh=info[2]||1.46,stats={},steps=0;
 function paint(dt){
  const state=play.state(),f=state.frame;
- const msg=opt.enabled?(state.key===5?'倾听中':'实时解算'):'原始绑定';
+ const msg=opt.enabled?(state.key===6?'倾听中':'实时解算'):'原始绑定';
  if($('#mode').textContent!==msg)$('#mode').textContent=msg;
  const smoothDt=1-Math.exp(-10*dt);
  phi=lerp(phi,orbit,smoothDt);theta=lerp(theta,elev,smoothDt);zoom=lerp(zoom,mag,smoothDt);focus=lerp(focus,close,1-Math.exp(-6*dt));
@@ -136,7 +129,14 @@ function paint(dt){
  const span=lerp(Math.max(2.325+.235*mobile+.27*margin,1.17/cam.aspect),Math.max(.587+.27*narrow+.29*wave+.05*margin,(.37+.36*wave)/cam.aspect),focus)*zoom;
  sh=dt?lerp(sh,info[2],1-Math.exp(-16*dt)):info[2];
  const center=lerp(.829-.091*mobile-.066*margin,sh-.039-.049*wave-.04*mobile,focus);
- upload();camera(phi,theta,span,focus*(info[0]-.099*wave*Math.cos(phi)),focus*info[1],center);
+ const yaw=state.root[2];
+ heading=dt?lerp(heading,yaw,1-Math.exp(-2.35*dt)):yaw;
+ const turn=clip((heading-yaw)*.85,-1.18,1.18);
+ const easeIn=k=>state.key===k?smooth(state.progress*5)*smooth((1-state.progress)*5):0;
+ const sitting=easeIn(5)*smooth((1.48-sh)/.34),carry=easeIn(3),arms=easeIn(2)+easeIn(1)*.58;
+ const depth=.29*sitting+.45*carry+.27*arms;
+ upload();camera(phi+turn*(1.-.62*focus),theta,span+focus*depth,
+  focus*(info[0]-.099*wave*Math.cos(phi)),focus*info[1]-.138*sitting*(1-focus),center-depth*.221*focus-.084*sitting*(1-focus));
  for(let k=0;k<buttons.length;k++){
   const b=buttons[k];if(!b)continue;b.setAttribute('aria-pressed',String(state.key===k));b.dataset.next=state.next===k?'yes':'no';
   b.querySelector('span').style.transform='scaleX('+(state.key===k?state.progress:0)+')'
@@ -175,15 +175,18 @@ if(location.hash==='#film'&&typeof record63==='function'){
   for(let k=0;k<16;k++)sim(1/60,performance.now());test('turn',play.state().yaw>.025);
   $('#face').click();test('near',close===1);$('#home').click();
   $('#auto').click();test('auto',opt.auto);$('#partner').click();test('companion',!opt.auto);
-  play.seek(5,287.8);sim(1/60,performance.now());test('wrap',play.state().frame<1&&play.state().key===5);
+  play.seek(6,287.8);sim(1/60,performance.now());test('wrap',play.state().frame<1&&play.state().key===6);
   buttons[2].click();for(let k=0;k<39;k++)sim(1/60,performance.now());test('switch',play.state().key===2);
   buttons[3].click();test('queued',play.state().next===3);
-  key='2';ff='53';v='0';a='.48'
+  play.seek(5,p.clips[5].count*.46);opt.paused=true;
+  sim(1/60,performance.now());paint(0);test('stool',gl.info.render.triangles>189000);
+  opt.paused=false;play.seek(4,0);for(let i=0;i<260;i++)sim(1/60,performance.now());test('locomotion',Math.abs(play.state().root[2])>1.6);
+  key='5';ff=String(Math.floor(p.clips[5].count*.49));v='0';a='.59'
  }
  play.seek(+key,+ff);opt.paused=true;lookAt=-1e5;focus=+v;view(focus);theta=elev;orbit=phi=Number(a||0);
  for(let i=0;i<16;i++)sim(1/60,performance.now());paint(0);
- test('webgl',gl.getContext().getError()===0&&gl.info.render.triangles===188476&&pos.every(Number.isFinite));
- console.log('PAGE64',JSON.stringify({report,stats,frame:play.state()}))
+ test('webgl',gl.getContext().getError()===0&&gl.info.render.triangles>=188476&&pos.every(Number.isFinite));
+ console.log('PAGE65',JSON.stringify({report,stats,frame:play.state()}))
 }else requestAnimationFrame(loop)
 }
 encounter().catch(fail);

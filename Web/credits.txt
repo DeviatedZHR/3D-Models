@@ -1,18 +1,22 @@
-基石少女 V64 · 听见你
+基石少女 V65 · 拾光
 仅供个人本机非商业学习和预览。动作截取及统一重定向，按姿势驱动衣料，二次运动由浏览器实时计算。
 Bandai Namco Research Motiondataset · CC BY-NC 4.0
 © 2022 Bandai Namco Research Inc. All Rights Reserved.
 https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset
 https://creativecommons.org/licenses/by-nc/4.0/
 dataset-2_wave-both-hands_normal_001.bvh
-dataset-1_guide_happy_001.bvh
-dataset-2_raise-up-both-hands_active_043.bvh
-dataset-1_bow_normal_001.bvh
 
-HOLD, RAI Institute and Boston Dynamics · CC BY 4.0
-squatting_001.bvh · 源区间 1075–1550，降采样并重定向
-https://github.com/rai-opensource/hold/tree/main/data/bvh/100_percent_scale
-https://creativecommons.org/licenses/by/4.0/
+CMU Graphics Lab Motion Capture Database · Research & educational use.
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+MotionBuilder-friendly BVH conversion by Bruce Hahne (2010). Do not separately resell the motion data.
+https://mocap.cs.cmu.edu/
+交谈 · https://github.com/una-dinosauria/cmu-mocap/blob/master/data/019/19_08.bvh
+抱臂 · https://github.com/una-dinosauria/cmu-mocap/blob/master/data/079/79_68.bvh
+取物 · https://github.com/una-dinosauria/cmu-mocap/blob/master/data/137/137_22.bvh
+转步 · https://github.com/una-dinosauria/cmu-mocap/blob/master/data/036/36_03.bvh
+落座 · https://github.com/una-dinosauria/cmu-mocap/blob/master/data/013/13_05.bvh
+
+五段动作经选段、重采样和适配本角色比例的重定向。交谈、抱臂和取物使用角色双脚支撑，取物以光点作提示。转身保留世界位移，坐起按 P1 座面校准并缩短静坐段。
 
 技术参考
 VRM Consortium, VRMC_springBone 1.0

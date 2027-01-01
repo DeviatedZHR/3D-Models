@@ -1,7 +1,7 @@
 {
   "source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3",
-  "file": "基石少女-V64-互动.html",
-  "sha": "139626bc73a427a2076e732d9f349f19a5e0337788a060c9a3b2b9c4867ae373",
+  "file": "基石少女-V65-互动.html",
+  "sha": "f0fa57ce85fd78dce952a451b08c9052cac435080d258ce95e09ebc6f0f1cc25",
   "browser": {
     "pause": true,
     "bypass": true,
@@ -16,50 +16,57 @@
     "wrap": true,
     "switch": true,
     "queued": true,
+    "stool": true,
+    "locomotion": true,
     "webgl": true
   },
   "physics": {
-    "release": {
+    "show65F": {
       "samples": 2000,
-      "pairs": 872,
+      "pairs": 1006,
       "hits": {
         "Trim/Dress": 2000
       },
-      "p50": 3.185699999999997,
-      "p95": 4.436799999999494,
-      "peak_proxy_mm": 0.004994883662623462,
-      "changes": 130
+      "p50": 5.817699999999604,
+      "p95": 11.043099999998958,
+      "peak_proxy_mm": 0.004822758504163804,
+      "changes": 146
     },
-    "testMix": {
+    "testMixF": {
       "samples": 2000,
-      "pairs": 872,
+      "pairs": 1006,
       "hits": {
         "Trim/Dress": 2000
       },
-      "p50": 3.6621000000000095,
-      "p95": 4.542200000001685,
-      "peak_proxy_mm": 0.004988132281377733,
-      "changes": 142
+      "p50": 5.887000000000626,
+      "p95": 11.201799999998912,
+      "peak_proxy_mm": 0.004810061693956478,
+      "changes": 132
     },
-    "partner": {
+    "partnerF": {
       "samples": 2000,
-      "pairs": 872,
+      "pairs": 1006,
       "hits": {
         "Trim/Dress": 2000
       },
-      "p50": 3.264100000000326,
-      "p95": 4.779999999999745,
-      "peak_proxy_mm": 0.004651105048172899,
-      "changes": 129
+      "p50": 6.281000000000859,
+      "p95": 10.95180000000073,
+      "peak_proxy_mm": 0.004610754532509333,
+      "changes": 122
     }
   },
   "film": {
-    "file": "基石少女-V64-听见你-双机位.mp4",
-    "sha": "04dc24cda770ea7653f39c0be4853bbc226745e2d46dc315b56fdae9ec122f91",
-    "frames": 870,
-    "seconds": 29,
-    "meanError": 2.1378547833593493,
-    "peakError": 2.2868253600823047
+    "file": "基石少女-V65-拾光-双机位.mp4",
+    "sha": "b701d4d5f763f399d4ef03584e969c6a3195ea672270e4c2be2325df3c673217",
+    "frames": 900,
+    "seconds": 30,
+    "meanError": 2.103024566472336,
+    "peakError": 2.2947824074074075
+  },
+  "single_motion": {
+    "physical_steps": 1829,
+    "old_steps_with_crossings": 363,
+    "new_steps_with_crossings": 0
   },
   "checks_ok": true
 }
