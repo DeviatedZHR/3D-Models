@@ -1,0 +1,522 @@
+[
+  [
+    {
+      "slot": 30,
+      "firstVertex": 52385,
+      "vertices": 218,
+      "firstTriangle": 0,
+      "triangles": 358,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 52603,
+      "vertices": 67,
+      "firstTriangle": 0,
+      "triangles": 94,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 52670,
+      "vertices": 72,
+      "firstTriangle": 0,
+      "triangles": 94,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 52742,
+      "vertices": 40,
+      "firstTriangle": 94,
+      "triangles": 54,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 52782,
+      "vertices": 42,
+      "firstTriangle": 148,
+      "triangles": 54,
+      "bones": [
+        127
+      ]
+    }
+  ],
+  [
+    {
+      "slot": 30,
+      "firstVertex": 52824,
+      "vertices": 219,
+      "firstTriangle": 358,
+      "triangles": 359,
+      "bones": [
+        125
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 53043,
+      "vertices": 73,
+      "firstTriangle": 94,
+      "triangles": 94,
+      "bones": [
+        125
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 53116,
+      "vertices": 67,
+      "firstTriangle": 202,
+      "triangles": 94,
+      "bones": [
+        125
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 53183,
+      "vertices": 46,
+      "firstTriangle": 296,
+      "triangles": 54,
+      "bones": [
+        125
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 53229,
+      "vertices": 38,
+      "firstTriangle": 350,
+      "triangles": 54,
+      "bones": [
+        125
+      ]
+    }
+  ],
+  [
+    {
+      "slot": 30,
+      "firstVertex": 53267,
+      "vertices": 219,
+      "firstTriangle": 717,
+      "triangles": 359,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 53486,
+      "vertices": 63,
+      "firstTriangle": 188,
+      "triangles": 94,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 53549,
+      "vertices": 63,
+      "firstTriangle": 404,
+      "triangles": 94,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 53612,
+      "vertices": 38,
+      "firstTriangle": 498,
+      "triangles": 54,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 53650,
+      "vertices": 38,
+      "firstTriangle": 552,
+      "triangles": 54,
+      "bones": [
+        127
+      ]
+    }
+  ],
+  [
+    {
+      "slot": 30,
+      "firstVertex": 53688,
+      "vertices": 221,
+      "firstTriangle": 1076,
+      "triangles": 359,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 53909,
+      "vertices": 62,
+      "firstTriangle": 282,
+      "triangles": 94,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 53971,
+      "vertices": 63,
+      "firstTriangle": 606,
+      "triangles": 94,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 54034,
+      "vertices": 39,
+      "firstTriangle": 700,
+      "triangles": 54,
+      "bones": [
+        127
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 54073,
+      "vertices": 39,
+      "firstTriangle": 754,
+      "triangles": 54,
+      "bones": [
+        127
+      ]
+    }
+  ],
+  [
+    {
+      "slot": 30,
+      "firstVertex": 54112,
+      "vertices": 218,
+      "firstTriangle": 1435,
+      "triangles": 359,
+      "bones": [
+        125
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 54330,
+      "vertices": 62,
+      "firstTriangle": 376,
+      "triangles": 94,
+      "bones": [
+        125
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 54392,
+      "vertices": 64,
+      "firstTriangle": 808,
+      "triangles": 94,
+      "bones": [
+        125
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 54456,
+      "vertices": 42,
+      "firstTriangle": 902,
+      "triangles": 54,
+      "bones": [
+        125
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 54498,
+      "vertices": 38,
+      "firstTriangle": 956,
+      "triangles": 54,
+      "bones": [
+        125
+      ]
+    }
+  ],
+  [
+    {
+      "slot": 30,
+      "firstVertex": 54896,
+      "vertices": 221,
+      "firstTriangle": 1794,
+      "triangles": 359,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 55117,
+      "vertices": 66,
+      "firstTriangle": 470,
+      "triangles": 94,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 55183,
+      "vertices": 71,
+      "firstTriangle": 1010,
+      "triangles": 94,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 55254,
+      "vertices": 38,
+      "firstTriangle": 1104,
+      "triangles": 54,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 55292,
+      "vertices": 38,
+      "firstTriangle": 1158,
+      "triangles": 54,
+      "bones": [
+        126
+      ]
+    }
+  ],
+  [
+    {
+      "slot": 30,
+      "firstVertex": 55330,
+      "vertices": 222,
+      "firstTriangle": 2153,
+      "triangles": 358,
+      "bones": [
+        124
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 55552,
+      "vertices": 67,
+      "firstTriangle": 564,
+      "triangles": 94,
+      "bones": [
+        124
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 55619,
+      "vertices": 72,
+      "firstTriangle": 1212,
+      "triangles": 94,
+      "bones": [
+        124
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 55691,
+      "vertices": 39,
+      "firstTriangle": 1306,
+      "triangles": 54,
+      "bones": [
+        124
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 55730,
+      "vertices": 39,
+      "firstTriangle": 1360,
+      "triangles": 54,
+      "bones": [
+        124
+      ]
+    }
+  ],
+  [
+    {
+      "slot": 30,
+      "firstVertex": 55769,
+      "vertices": 220,
+      "firstTriangle": 2511,
+      "triangles": 359,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 55989,
+      "vertices": 63,
+      "firstTriangle": 658,
+      "triangles": 94,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 56052,
+      "vertices": 62,
+      "firstTriangle": 1414,
+      "triangles": 94,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 56114,
+      "vertices": 38,
+      "firstTriangle": 1508,
+      "triangles": 54,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 56152,
+      "vertices": 38,
+      "firstTriangle": 1562,
+      "triangles": 54,
+      "bones": [
+        126
+      ]
+    }
+  ],
+  [
+    {
+      "slot": 30,
+      "firstVertex": 56190,
+      "vertices": 223,
+      "firstTriangle": 2870,
+      "triangles": 359,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 56413,
+      "vertices": 64,
+      "firstTriangle": 752,
+      "triangles": 94,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 56477,
+      "vertices": 63,
+      "firstTriangle": 1616,
+      "triangles": 94,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 56540,
+      "vertices": 38,
+      "firstTriangle": 1710,
+      "triangles": 54,
+      "bones": [
+        126
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 56578,
+      "vertices": 39,
+      "firstTriangle": 1764,
+      "triangles": 54,
+      "bones": [
+        126
+      ]
+    }
+  ],
+  [
+    {
+      "slot": 30,
+      "firstVertex": 56617,
+      "vertices": 218,
+      "firstTriangle": 3229,
+      "triangles": 359,
+      "bones": [
+        124
+      ]
+    },
+    {
+      "slot": 38,
+      "firstVertex": 56835,
+      "vertices": 62,
+      "firstTriangle": 846,
+      "triangles": 94,
+      "bones": [
+        124
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 56897,
+      "vertices": 63,
+      "firstTriangle": 1818,
+      "triangles": 94,
+      "bones": [
+        124
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 56960,
+      "vertices": 39,
+      "firstTriangle": 1912,
+      "triangles": 54,
+      "bones": [
+        124
+      ]
+    },
+    {
+      "slot": 32,
+      "firstVertex": 56999,
+      "vertices": 39,
+      "firstTriangle": 1966,
+      "triangles": 54,
+      "bones": [
+        124
+      ]
+    }
+  ]
+]

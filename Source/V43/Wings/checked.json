@@ -1,0 +1,30 @@
+{
+  "0": {
+    "samples": 361,
+    "orders": 60,
+    "updates": 61,
+    "meanSortCpuMsInNode": 0.01731
+  },
+  "45": {
+    "samples": 361,
+    "orders": 43,
+    "updates": 47,
+    "meanSortCpuMsInNode": 0.01833
+  },
+  "webAsset": 142351,
+  "drawingGroups": 62,
+  "wingVertices": 4293,
+  "wingTriangles": 6548,
+  "-45": {
+    "samples": 361,
+    "orders": 43,
+    "updates": 47,
+    "meanSortCpuMsInNode": 0.02942
+  },
+  "motion": {
+    "samples": 576,
+    "orders": 119,
+    "updates": 210,
+    "meanSortCpuMsInNode": 0.04293
+  }
+}
