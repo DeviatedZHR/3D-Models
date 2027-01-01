@@ -1,7 +1,0 @@
-Rest upper cage max world delta to V29 in mm 0.00036718318941751524
-26 · 自然眨眼 9 states tested
-13 · 眨眼 9 states tested
-PASS orbital geometry and closure
-Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
-
-Blender quit
