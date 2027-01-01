@@ -1,0 +1,112 @@
+{
+ "source": "dataset-2_wave-both-hands_normal_001.bvh",
+ "sha256": "5f24d6bc676895fd6c679a280a4fc2ec111b35f5436dcfcbc712f21582fa811b",
+ "frames": 161,
+ "source_count": 201,
+ "source_rate_hz": 30.000030000029998,
+ "torso_pitch_before_deg": [
+  -3.101,
+  -0.114
+ ],
+ "torso_pitch_after_deg": [
+  -1.969,
+  -0.072
+ ],
+ "L_tip_z_mm": 1673.99,
+ "L": {
+  "elbow_raw_deg": [
+   18.504,
+   110.552
+  ],
+  "elbow_out_deg": [
+   18.657,
+   95.929
+  ],
+  "shoulder_raw_deg": [
+   11.958,
+   84.728
+  ],
+  "shoulder_out_deg": [
+   27.795,
+   84.514
+  ],
+  "wrist_raw_deg": [
+   5.533,
+   40.371
+  ],
+  "wrist_out_deg": [
+   6.147,
+   24.316
+  ],
+  "hand_roll_deg": [
+   13.615,
+   45.884
+  ],
+  "arm_roll_deg": [
+   -71.096,
+   4.673
+  ],
+  "hanging_wrist_x_min_mm": 282.9
+ },
+ "R_tip_z_mm": 1709.72,
+ "R": {
+  "elbow_raw_deg": [
+   16.733,
+   102.59
+  ],
+  "elbow_out_deg": [
+   17.383,
+   95.263
+  ],
+  "shoulder_raw_deg": [
+   12.483,
+   96.804
+  ],
+  "shoulder_out_deg": [
+   28.09,
+   96.715
+  ],
+  "wrist_raw_deg": [
+   4.429,
+   44.624
+  ],
+  "wrist_out_deg": [
+   3.226,
+   25.043
+  ],
+  "hand_roll_deg": [
+   -55.906,
+   -13.633
+  ],
+  "arm_roll_deg": [
+   -5.149,
+   63.157
+  ],
+  "hanging_wrist_x_min_mm": 281.4
+ },
+ "fingertip_gap_mm": 379.67,
+ "local_peak_delta_deg": {
+  "上半身1": 0.22,
+  "上半身2": 0.18,
+  "首": 0.44,
+  "頭": 0.38,
+  "左肩": 0.81,
+  "左腕": 11.78,
+  "左腕捩": 0.0,
+  "左ひじ": 11.42,
+  "左手捩": 7.31,
+  "左手首": 7.9,
+  "右肩": 0.86,
+  "右腕": 11.42,
+  "右腕捩": 0.0,
+  "右ひじ": 12.87,
+  "右手捩": 10.53,
+  "右手首": 7.84
+ },
+ "credit": "© 2022 Bandai Namco Research Inc. All Rights Reserved.",
+ "license": "CC BY-NC 4.0",
+ "url": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset",
+ "motion": "Right arm only. Resampled to 24 Hz, repeated cycles removed with a 14-sample phase crossfade. Reduced shoulder elevation, finger animation and distributed forearm twist.",
+ "adapter": "V58/Tools/arms58.py",
+ "bridge": "2b14fcf12e4999bce5dde8d2af835201aee3f4f8ad8478e3bb1b8febf2ee18cf"
+}

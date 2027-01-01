@@ -1,2 +1,7 @@
+# Preserve bytes across Windows and Unix, including archived CRLF, UTF-8 BOMs and shader text.
 * -text
-Objects/*.bin filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.dat filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text
+*.bvh filter=lfs diff=lfs merge=lfs -text
+Vendor/data/*.js filter=lfs diff=lfs merge=lfs -text

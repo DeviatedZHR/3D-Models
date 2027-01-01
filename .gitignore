@@ -1,3 +1,15 @@
+/Build/
 __pycache__/
-*.pyc
-*.blend1
+*.py[cod]
+*.blend[0-9]*
+*.npy
+*.f32
+*.log
+*.mp4
+*.zip
+*.dmp
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

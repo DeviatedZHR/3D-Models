@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>看见你 ｜ 基石少女</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100dvh;overflow:hidden;color:#edf4ff;background:#18253e;font:14px "Microsoft YaHei UI","PingFang SC",sans-serif;user-select:none}
+#sky,canvas,#haze{position:absolute;inset:0;width:100%;height:100%}#sky{background:radial-gradient(ellipse at 27% 56%,#6798ba9e,transparent 48%),radial-gradient(ellipse at 77% 37%,#887ca490,transparent 54%),linear-gradient(174deg,#101e39 1%,#324967 38%,#778ca9 72%,#a8aabe 85%,#687e9c 100%)}#haze{background:radial-gradient(ellipse at 50% 46%,transparent 25%,#11182c40 100%),linear-gradient(0deg,#14203851,transparent 15%);pointer-events:none}
+#dust{pointer-events:none}#stage{touch-action:none;cursor:grab}#stage:active{cursor:grabbing}
+header{position:absolute;left:4vw;top:4vh;display:flex;gap:14px;align-items:center;pointer-events:none}header svg{width:34px;height:46px;color:#f7e5c6}
+h1{font:500 21px 'Songti SC','SimSun',serif;letter-spacing:.22em;margin:0 0 5px}small{font:10px/1 Arial,sans-serif;letter-spacing:3px;opacity:.72}
+button{color:inherit;background:transparent;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;height:40px;font:inherit;letter-spacing:.09em;border-radius:99px;padding:0 15px;white-space:nowrap;transition:background .2s,opacity .2s}button:hover{background:#d8ebff1a}button:focus-visible{outline:2px solid #f7e6c9;outline-offset:2px}button:disabled{cursor:default}
+button svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.55}
+nav{display:flex;gap:3px;border-radius:99px;padding:5px 6px;background:#101d34ac;border:1px solid #cfddff40;backdrop-filter:blur(22px);align-items:center;box-shadow:0 8px 32px #1226472b}
+#dock{position:absolute;bottom:max(2.9vh,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);max-width:98%;font-size:13px}
+nav hr{height:16px;margin:0 5px;border:0;border-left:1px solid #bdcdea40}
+#dock button[aria-pressed=true]{background:#dbedff23;color:white}
+#hand{margin:0 4px;background:#f5e7d0;color:#29334a;font-weight:600;min-width:107px}
+#hand:hover{background:#fff3de}#hand:disabled{background:#f5e7d0df}
+#pause,#home,#help,#close{width:40px;padding:0}#tools{position:absolute;right:4vw;top:4vh;display:flex;gap:6px}
+#home,#help{background:#1d2c4890;border:1px solid #d8e5ff36}
+#loading{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);letter-spacing:3px;text-align:center;line-height:1.9}
+progress{display:block;margin:20px auto;width:156px;height:3px;border:none;accent-color:#f7e5c6}
+[hidden]{display:none!important}
+dialog{background:#14243cf5;color:#f1f6ff;width:min(460px,90vw);border:1px solid #aabce34d;border-radius:22px;padding:32px;box-shadow:0 12px 45px #08163740;font-size:14px;line-height:1.9}
+dialog::backdrop{background:#0c122454;backdrop-filter:blur(6px)}dialog h2{font:normal 23px SimSun,serif;margin:0 0 18px;letter-spacing:.2em}#close{position:absolute;right:16px;top:14px;font-size:24px}dialog p:last-child{color:#b6cbe7;font-size:12px;margin:18px 0 0}
+#msg{position:absolute;right:4.1vw;bottom:4.4vh;color:white;letter-spacing:.12em;font-size:11px;opacity:.78;text-shadow:0 1px 6px #15273c}
+@media(max-width:960px){#msg{display:none}}
+@media(max-width:620px){#dock{bottom:2.5vh;gap:1px;padding:4px}#dock button{height:39px;padding:0 11px;font-size:12px}#dock hr{margin:0 2px}#hand{min-width:auto;margin:0 1px}#follow span{display:none}#pause{width:34px}header{top:2.4vh;gap:7px}header svg{width:22px}h1{font-size:15px}small{font-size:8px;letter-spacing:1.5px}#tools{top:2.6vh}#tools button{width:34px;height:34px}}
+@media(max-height:570px){#dock{bottom:6px;zoom:.9}header{zoom:.8}}
+</style>
+</head>
+<body>
+<div id="sky"></div><canvas id="dust"></canvas><div id="haze"></div><canvas id="stage" aria-label="基石少女三维互动场景"></canvas>
+<header><svg viewBox="0 0 40 54" fill="none" stroke="currentColor"><path d="M19 4 32 26 19 50 6 26Z"/><path d="M19 9Q20 25 38 26Q20 28 19 45Q17 28 1 26Q17 25 19 9" fill="currentColor" stroke="none"/><path d="M30 9h8m-4-4v8"/></svg><div><h1>基石少女</h1><small>ENCOUNTER &nbsp; / &nbsp; 62</small></div></header>
+<div id="loading">正在准备见面<progress value="0" max="25"></progress></div>
+<nav id="dock" hidden aria-label="动作与镜头">
+<button id="full" aria-pressed="true">全身</button><button id="face" aria-pressed="false">近景</button><hr>
+<button id="hand" title="向她打招呼"><svg viewBox="0 0 24 24"><path d="M5 13 2.9 9a1.4 1.4 0 0 1 2.5-1.2L8 12 5.1 5.6A1.45 1.45 0 0 1 7.8 4.5l3 6.1-2.2-6.8a1.4 1.4 0 0 1 2.7-.9l2.4 6.7-1.2-4.8a1.4 1.4 0 0 1 2.7-.7l2.1 9.3 1.1-2.6c.8-2.1 3.4-1.5 3 .4l-1.5 6c-1 4.7-9 7.4-12.5.4L5 13ZM18 2.5q2 1 2.3 3.6M2 16q.5 3 3.1 4.5"/></svg><span>打招呼</span></button><hr>
+<button id="follow" aria-label="视线跟随" title="视线跟随" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3.3"/></svg><span>跟随</span></button>
+<button id="pause" aria-label="暂停" title="暂停（空格）"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.4"/></svg></button>
+</nav>
+<div id="tools"><button id="home" title="镜头复位" aria-label="镜头复位"><svg viewBox="0 0 24 24"><path d="M3.5 11a8.5 8.5 0 1 1 2.8 7.4M3.5 4.6V11H10"/></svg></button><button id="help" title="操作说明" aria-label="操作说明"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.5" stroke-width="2"/></svg></button></div>
+<div id="msg" hidden>拖动环视　·　滚轮缩放</div>
+<dialog><button id="close" aria-label="关闭">×</button><h2>看见你</h2><p>移动鼠标，让她看向你。轻点角色或选择「打招呼」，她会看过来，抬手回应。招呼结束后会回到自然待机。</p><p>按住拖动来环视，滚轮缩放，双击复位。空格暂停或继续。触屏可用「全身」和「近景」切换。</p><p>V62 · 本地三维预览<br>身体和衣饰按 Blender 解算结果播放。视线与转头随指针实时变化。仅供个人非商业学习与预览。<br>动捕经截取、重定向和改编。© 2022 Bandai Namco Research Inc. All Rights Reserved. CC BY-NC 4.0<br>Three.js · MIT　其余许可与署名已随页面收录。</p></dialog>
+<script>
+const $=q=>document.querySelector(q);
+$('#help').onclick=()=>$('dialog').showModal();$('#close').onclick=()=>$('dialog').close();
+function fail(e){console.error(e);$('#loading').hidden=false;$('#loading').textContent='无法加载 · '+e.message}
+window.addEventListener('error',e=>fail(e.error||e));
+</script>
+<!--bundle-->
+</body></html>

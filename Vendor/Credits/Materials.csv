@@ -1,0 +1,65 @@
+﻿slot,source,layer,sRGB_RGB,tint_sRGB,metallic,roughness,alpha
+K00_Ink,01   眼线  /  琉璃.004,Ink,,443863,0.0,0.64,1.0
+K01_Ink,12 · 浅笑 · 暖棕 · 30,Ink,,935254,0.0,0.64,1.0
+K02_Ink,13 · 下睑,Ink,,443863,0.0,0.64,1.0
+K03_Ink,13 · 折光,Ink,,eee8ff,0.0,0.64,1.0
+K04_Ink,13 · 眉芯 · 30,Ink,,443863,0.0,0.64,1.0
+K05_Ink,13 · 眼尾,Ink,,443863,0.0,0.64,1.0
+K06_Ink,13 · 眼线 · 靛 · 30,Ink,,443863,0.0,0.64,1.0
+K07_Ink,13 · 眼褶,Ink,,443863,0.0,0.64,1.0
+K08_Ink,13 · 睫缘 · 黛 · 30,Ink,,443863,0.0,0.64,1.0
+K09_Ink,13 · 睫面微光 · 30,Ink,,eee8ff,0.0,0.64,1.0
+K10_Cloth,34 · 31 · 上装 / coat,Cloth,Material_upper_body.png,FFFFFF,0.0,0.64,1.0
+K11_Cloth,34 · 31 · 上装 / collar,Cloth,Material_upper_body.png,FFFFFF,0.0,0.64,1.0
+K12_Cloth,34 · 31 · 上装 / cuff,Cloth,Material_upper_body.png,FFFFFF,0.0,0.64,1.0
+K13_Cloth,34 · 31 · 上装 / hood,Cloth,Material_upper_body.png,FFFFFF,0.0,0.64,1.0
+K14_Cloth,34 · 31 · 上装 / lace,Cloth,Material_upper_body.png,FFFFFF,0.0,0.64,1.0
+K15_Satin,34 · 31 · 上装 / linen,Satin,Material_upper_body.png,FFFFFF,0.0,0.45,1.0
+K16_Metal,34 · 31 · 上装 / metal,Metal,Material_upper_body.png,FFFFFF,0.8,0.28,1.0
+K17_Satin,34 · 31 · 上装 / ribbon,Satin,Material_upper_body.png,FFFFFF,0.0,0.45,1.0
+K18_Satin,34 · 31 · 上装 / silk,Satin,Material_upper_body.png,FFFFFF,0.0,0.45,1.0
+K19_Cloth,34 · 31 · 上装 / sleeve,Cloth,Material_upper_body.png,FFFFFF,0.0,0.64,1.0
+K20_Cloth,34 · 31 · 下装 / dress,Cloth,Material_lower_body.png,FFFFFF,0.0,0.64,1.0
+K21_Cloth,34 · 31 · 下装 / inset,Cloth,Material_lower_body.png,FFFFFF,0.0,0.64,1.0
+K22_Leather,34 · 31 · 下装 / leather,Leather,Material_lower_body.png,FFFFFF,0.0,0.34,1.0
+K23_Metal,34 · 31 · 下装 / metal,Metal,Material_lower_body.png,FFFFFF,0.8,0.28,1.0
+K24_Cloth,34 · 31 · 下装 / sock,Cloth,Material_lower_body.png,FFFFFF,0.0,0.64,1.0
+K25_Cloth,34 · 31 · 下装 / sole,Cloth,Material_lower_body.png,FFFFFF,0.0,0.64,1.0
+K26_Metal,34 · 33 · 冷银反面,Metal,,cbcbd8,0.86,0.29,1.0
+K27_Metal,34 · 33 · 磨银棱面,Metal,,cbcbd8,0.86,0.29,1.0
+K28_Cloth,34 · 33 · 藏蓝釉底,Cloth,,202854,0.0,0.64,1.0
+K29_Metal,34 · 33 · 高光倒角,Metal,,cbcbd8,0.86,0.29,1.0
+K30_Wing,34 · 光羽 · 偏光薄膜,Wing,,9eacff,0.0,0.64,0.75
+K31_Cloth,34 · 内衬  /  深海,Cloth,,202854,0.0,0.64,1.0
+K32_Wing,34 · 刃口 · 霜,Wing,,9eacff,0.0,0.64,0.98
+K33_Metal,34 · 发饰 · 铂银,Metal,,cbcbd8,0.86,0.29,1.0
+K34_Metal,34 · 发饰 · 铂银.001,Metal,,cbcbd8,0.86,0.29,1.0
+K35_EyeWhite,34 · 巩膜 · 天光,EyeWhite,,ede5ed,0.0,0.64,1.0
+K36_Cloth,34 · 指环 · 海蓝,Cloth,,202854,0.0,0.64,1.0
+K37_Metal,34 · 氧化银 · 钛,Metal,,cbcbd8,0.86,0.29,1.0
+K38_Wing,34 · 羽脉 · 蓝紫,Wing,,9eacff,0.0,0.64,0.98
+K39_Cloth,34 · 翻领  /  夜蓝,Cloth,,202854,0.0,0.64,1.0
+K40_Face,34 · 肌肤 · 软分界,Face,FaceNeutral.png,ffe4dd,0.0,0.64,1.0
+K41_Skin,34 · 肤色 · 双腿,Skin,,ffe2dc,0.0,0.64,1.0
+K42_Skin,34 · 肤色 · 手掌,Skin,,ffe2dc,0.0,0.64,1.0
+K43_Skin,34 · 肤色 · 身体,Skin,,ffe2dc,0.0,0.64,1.0
+K44_Satin,34 · 肩章 · 银白绣线,Satin,,ecedff,0.0,0.64,1.0
+K45_Iris,34 · 虹膜 · 月白琥珀,Iris,Iris.png,9681DD,0.0,0.64,1.0
+K46_Outline,34 · 轮廓 · 颏缘,Outline,,623946,0.0,0.64,0.012
+K47_Hair,34 · 透光与刘海,Hair,,e9e4ed,0.0,0.39,1.0
+K48_Hair,34 · 银发与束间层次,Hair,,e9e4ed,0.0,0.39,1.0
+K49_Hair,34 · 银雾内层,Hair,,afaec9,0.0,0.39,1.0
+K50_Ink,34 · 鼻线 · 暖影,Ink,,935254,0.0,0.64,1.0
+K51_Cloth,35 · 安全裤 / 压线,Cloth,,202854,0.0,0.64,1.0
+K52_Cloth,35 · 安全裤 / 哑光针织,Cloth,,202854,0.0,0.64,1.0
+K53_Cloth,35 · 安全裤 / 薄包边,Cloth,,202854,0.0,0.64,1.0
+K54_Cloth,35 · 肩缝 / 藏蓝衬布,Cloth,,202854,0.0,0.64,1.0
+K55_Ink,V37 · Enamel,Ink,,fcebe0,0.0,0.64,1.0
+K56_Ink,V37 · Lower enamel,Ink,,fcebe0,0.0,0.64,1.0
+K57_Ink,V37 · Palate,Ink,,43172d,0.0,0.64,1.0
+K58_Ink,V37 · Tongue,Ink,,c36874,0.0,0.64,1.0
+K59_Ink,淡色下睫.004,Ink,,935254,0.0,0.64,1.0
+K60_Ink,眼缘 · 凝光.004,Ink,,443863,0.0,0.64,1.0
+K61_Ink,眼褶 · 灰蓝墨.004,Ink,,443863,0.0,0.64,1.0
+K62_Ink,睫缘 · 银蓝反射.004,Ink,,eee8ff,0.0,0.64,1.0
+K63_Ink,细眉.004 · 30,Ink,,443863,0.0,0.64,1.0

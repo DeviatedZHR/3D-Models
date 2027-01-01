@@ -1,0 +1,62 @@
+{
+  "name": "基石少女 V62-X2 · 看见你",
+  "parent": "9902aa8192b2fdae94b5a7224454b4a158c380d8837909f76a6e103340041c97",
+  "render_source": "e38d02494c9fe59aa8de695bac7fc8f274429a4ec60ded278fc53f58df613737",
+  "matches_delivered": true,
+  "files": {
+    "Blender/基石少女-V62-X2.blend": {
+      "bytes": 189932060,
+      "sha256": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3"
+    },
+    "Review/基石少女-V62-互动.html": {
+      "bytes": 61480292,
+      "sha256": "668c102c7f4fafa318317f893c463d4899dd9dd3110b1e0eea932e9fc1b38d62"
+    },
+    "Review/基石少女-V62-看见你-全身.mp4": {
+      "bytes": 4274257,
+      "sha256": "807623808d1e3b4d6dd6b3c9a125793f9c80cb70c57b9a9ef7e9f4ae891623d2"
+    },
+    "Review/基石少女-V62-看见你-双机位.mp4": {
+      "bytes": 11598899,
+      "sha256": "765aba1b01372341e641a0fd0232bb1912d3d1dcce3eec6a0b9ead79620ddfb7"
+    },
+    "Review/基石少女-V62-看见你-面部近景.mp4": {
+      "bytes": 7266001,
+      "sha256": "4472a65ec012311373d6c8dec0ceed2336346fc48e673860003a9cf5a04bb8a9"
+    },
+    "README.md": {
+      "bytes": 3739,
+      "sha256": "4d9394405f706112af7f54e2ed897df01d8dd16cda482ff6d2945b85645a8082"
+    }
+  },
+  "frame_range": [
+    5700,
+    6083
+  ],
+  "fps": 24,
+  "decoded": true,
+  "web_events": {
+    "pause": true,
+    "near": true,
+    "disable": true,
+    "turn": true,
+    "wrap": true,
+    "zoom": true,
+    "reset": true,
+    "idle": true,
+    "queued": true,
+    "wave": true,
+    "webgl": true
+  },
+  "web_max_mm": 0.024022298021009192,
+  "user_scope": "D:/model/V62 · 本机非商业预览",
+  "reports": [
+    "verify62",
+    "web-verified",
+    "replay62",
+    "equal62",
+    "identity-X2",
+    "check-X2",
+    "ribcheck-X2"
+  ]
+}

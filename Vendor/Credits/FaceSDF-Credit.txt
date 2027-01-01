@@ -1,0 +1,4 @@
+FaceSDF.png  |  67c8e26421f623823c2599e9033de9d50b62189f8c1184df64f72ee5fa271491
+仅限本地个人非商业研究，不公开再分发。保留原权利人与参考模型署名。
+来源：References/Endministrator-F.blend，女管理员参考工程内置 T_actor_common_female_face_01_SDF.png.001，原作《明日方舟：终末地》鹰角网络及相关权利人。原工程路径中可见 cy174_d1000cfb88fe6b40645e70a2de2d13ce、令吾05、新杨XIYAG、MiZiZZz 等署名线索，无法据此确认该单张图的独立制作者与许可。
+1024×1024，原始 PNG 字节，Non-Color，R/G 均值。sRGB 关闭，避免有损通道预处理。无需导入此图才能查看 V39.6。

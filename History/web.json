@@ -1,0 +1,10 @@
+{
+  "source": "e38d02494c9fe59aa8de695bac7fc8f274429a4ec60ded278fc53f58df613737",
+  "output": "基石少女-V62-互动.html",
+  "bytes": 61480292,
+  "sha256": "668c102c7f4fafa318317f893c463d4899dd9dd3110b1e0eea932e9fc1b38d62",
+  "samples": 384,
+  "vertices": 104772,
+  "triangles": 188474,
+  "max_axis_error_mm": 0.013917684555053711
+}
