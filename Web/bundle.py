@@ -9,7 +9,7 @@ test=False
 def load(f):return f.read_text('utf-8-sig')
 def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
 meta=json.loads((p/'web.json').read_bytes())
-assert meta['source']==sha(base/'Source/V62/Blender/基石少女-V62-X1.blend')
+assert meta['source']==sha(base/'Source/V62/Blender/基石少女-V62-X2.blend')
 license='\n\n'.join(x.name+'\n'+load(x) for x in sorted((site/'Credits').iterdir()) if x.is_file() and x.name!='README.md')
 shader=load(site/'shading.js');shader=shader[shader.index('const fragmentShader='):]
 shader=shader.replace('int t=int(tone.x+.5);','int t=int(tone.x+.5); if(t==16 && gl_FrontFacing) discard;')
@@ -24,6 +24,9 @@ shader=shader.replace('c*=1.-.044*(1.-flow)*(1.-nv);','''c*=1.-.073*(1.-flow)*(1
 shader=shader.replace('c=base*shade*(.994+thread)','c=base*shade*vec3(.81,.785,.869)*(.994+thread)').replace('vec3(.112,.165,.374)','vec3(.097,.135,.302)')
 shader=shader.replace('c*=mix(.948,1.,side);','c*=mix(.912,1.,side); c*=mix(vec3(1.),vec3(.76,.63,.66),smoothstep(1.411,1.466,original.z)*smoothstep(-.034,-.019,original.y));')
 shader=shader.replace('c+=rim*vec3(.024,.014,.026);','c+=rim*vec3(.024,.014,.026); c*=1.-vec3(.007,.023,.03)*bell(original.z-1.50,1700.);')
+license+='\n'+load(tools/'credits.txt')
+modules=['state','secondary','mount','dress63','silk63','arm63','playback','encounter']
+code='\n'.join(load(tools/(f+'.js'))for f in modules)
 pre,post=load(tools/'encounter.html').split('<!--bundle-->')
 with out.open('xb') as fp:
  def write(s):fp.write(s.encode('utf8'))
@@ -37,5 +40,5 @@ with out.open('xb') as fp:
  blob('mesh','mesh.dat')
  for lo,n,l in meta['blocks']:
   assert (p/f'b{lo}.dat').stat().st_size==l;blob('b'+str(lo),f'b{lo}.dat')
- script("const meta="+load(p/'web.json')+";\n"+shader+"\n"+load(tools/'encounter.js'))
+ script("const meta="+load(p/'web.json')+";\n"+shader+"\n"+code)
  write(post)

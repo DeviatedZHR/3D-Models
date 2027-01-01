@@ -1,10 +1,20 @@
 {
-  "source": "e38d02494c9fe59aa8de695bac7fc8f274429a4ec60ded278fc53f58df613737",
-  "output": "基石少女-V62-互动.html",
-  "bytes": 61480292,
-  "sha256": "668c102c7f4fafa318317f893c463d4899dd9dd3110b1e0eea932e9fc1b38d62",
-  "samples": 384,
-  "vertices": 104772,
+  "source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3",
+  "output": "基石少女-V63-实时互动.html",
+  "bytes": 113476787,
+  "sha256": "63bfa07016588f7f605873fa83e40e5b461f8efb5c2e44d075a96f1ebe3ff47e",
+  "samples": 723,
+  "vertices": 108102,
   "triangles": 188474,
-  "max_axis_error_mm": 0.013917684555053711
+  "max_axis_error_mm": 0.015139579772949219,
+  "inputs": {
+    "state": "4f724fcbf79f2701de98ddf1b60d9be7dc84d204a2e78737c36639f31ee0867e",
+    "secondary": "710f128c9222e4917d47dc1a6cce706298b979827bd3b6951b5e7528510448c7",
+    "mount": "dad5694b4c4aeba203ed66b3bf5104772bd3eb2d5d893d17fedb1a588b1bcef2",
+    "dress63": "cb3f1f0e34a79c7c97c00ce74a479eded8fc6267e2d357a376b5cc344e272f4f",
+    "silk63": "502f3d9f36c535a0fc4dcdaef361db3a083b75ae79ef98b9842eeca965dbcdc9",
+    "arm63": "7cdf6ba8dca6cf7e48849523c93c8efe7187f5f414145a6cce0577be4e179708",
+    "playback": "9f40f97a43ccd04b0af7533a9860cde3c83013e6d841e96c1171787dd740325e",
+    "encounter": "e80a9d83108c7c02b13bf3de4d6d8a61ced840b87c8eda7a87316799d1466099"
+  }
 }

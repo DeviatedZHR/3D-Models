@@ -1,0 +1,57 @@
+{
+  "greet": [
+    "name",
+    "title",
+    "start",
+    "count",
+    "sha",
+    "blocks",
+    "bytes",
+    "max_axis_mm",
+    "top"
+  ],
+  "guide": [
+    "name",
+    "title",
+    "start",
+    "count",
+    "sha",
+    "blocks",
+    "bytes",
+    "max_axis_mm",
+    "top"
+  ],
+  "squat": [
+    "name",
+    "title",
+    "start",
+    "count",
+    "sha",
+    "blocks",
+    "bytes",
+    "max_axis_mm",
+    "top"
+  ],
+  "raise": [
+    "name",
+    "title",
+    "start",
+    "count",
+    "sha",
+    "blocks",
+    "bytes",
+    "max_axis_mm",
+    "top"
+  ],
+  "bow": [
+    "name",
+    "title",
+    "start",
+    "count",
+    "sha",
+    "blocks",
+    "bytes",
+    "max_axis_mm",
+    "top"
+  ]
+}

@@ -1,12 +1,12 @@
 {
-  "tag": "V62",
-  "motion": "V62",
-  "output": "基石少女-V62-互动.html",
+  "tag": "V63",
+  "motion": "V63",
+  "output": "基石少女-V63-实时互动.html",
   "source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3",
-  "sha256": "668c102c7f4fafa318317f893c463d4899dd9dd3110b1e0eea932e9fc1b38d62",
-  "size": 61480292,
+  "sha256": "63bfa07016588f7f605873fa83e40e5b461f8efb5c2e44d075a96f1ebe3ff47e",
+  "size": 113476787,
   "baseline": "be37dcd5673c6bdc0bbd2a1a2195b368d92d036457f1513fcec6c71698d436a7",
-  "samples": 384,
-  "clips": 1,
-  "page_source": "e38d02494c9fe59aa8de695bac7fc8f274429a4ec60ded278fc53f58df613737"
+  "samples": 723,
+  "clips": 5,
+  "page_source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3"
 }
