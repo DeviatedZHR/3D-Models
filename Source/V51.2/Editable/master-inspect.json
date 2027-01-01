@@ -1,0 +1,184 @@
+{
+ "result": "REBUILD_MAPPING_OR_PHYSICS",
+ "baseline": "e567d5f8fbef429f4c73a0b72db1ee1b57136b112a85c421f509729fe16e26ef",
+ "candidate": "ae9d7a68adcefea534c0a64781b78091f690751cdbbdf598ccebc835788ddef2",
+ "skeleton_changed": false,
+ "missing_action_owners": [],
+ "affected_cached_objects": [
+  "31 · 下摆铆钉及衬条",
+  "31 · 侧腰银星连接件",
+  "31 · 侧裙与深色拼接",
+  "31 · 及膝袜.L",
+  "31 · 及膝袜.R",
+  "31 · 右叶 · 双折领巾",
+  "31 · 左叶 · 双折领巾",
+  "31 · 挂领刺绣与内扣",
+  "31 · 挂颈内裙与裙摆",
+  "31 · 斜襟链与扣结",
+  "31 · 白色内袖.L",
+  "31 · 白色内袖.R",
+  "31 · 立领与挂颈胸片",
+  "31 · 肩袖吊扣.R",
+  "31 · 肩部翻领与兜帽",
+  "31 · 蓝缎飘带",
+  "31 · 袖箍与星扣.L",
+  "31 · 袖箍与星扣.R",
+  "31 · 袜侧星饰.L",
+  "31 · 袜侧星饰.R",
+  "31 · 连肩长袖.L",
+  "31 · 连肩长袖.R",
+  "31 · 钴蓝开襟与后腰",
+  "31 · 银星胸针与穿环",
+  "31 · 阔口袖筒.L",
+  "31 · 阔口袖筒.R",
+  "31 · 领缘肩扣",
+  "47 · 安全裤与翻边",
+  "47 · 连续基础身体"
+ ],
+ "changed_objects": {
+  "31 · 下摆铆钉及衬条": [
+   "shapes"
+  ],
+  "31 · 侧腰银星连接件": [
+   "shapes"
+  ],
+  "31 · 侧裙与深色拼接": [
+   "shapes"
+  ],
+  "31 · 及膝袜.L": [
+   "shapes"
+  ],
+  "31 · 及膝袜.R": [
+   "shapes"
+  ],
+  "31 · 右叶 · 双折领巾": [
+   "shapes"
+  ],
+  "31 · 左叶 · 双折领巾": [
+   "shapes"
+  ],
+  "31 · 挂领刺绣与内扣": [
+   "shapes"
+  ],
+  "31 · 挂颈内裙与裙摆": [
+   "shapes"
+  ],
+  "31 · 斜襟链与扣结": [
+   "shapes"
+  ],
+  "31 · 白色内袖.L": [
+   "shapes"
+  ],
+  "31 · 白色内袖.R": [
+   "shapes"
+  ],
+  "31 · 立领与挂颈胸片": [
+   "shapes"
+  ],
+  "31 · 肩袖吊扣.R": [
+   "shapes"
+  ],
+  "31 · 肩部翻领与兜帽": [
+   "shapes"
+  ],
+  "31 · 蓝缎飘带": [
+   "shapes"
+  ],
+  "31 · 袖箍与星扣.L": [
+   "shapes"
+  ],
+  "31 · 袖箍与星扣.R": [
+   "shapes"
+  ],
+  "31 · 袜侧星饰.L": [
+   "shapes"
+  ],
+  "31 · 袜侧星饰.R": [
+   "shapes"
+  ],
+  "31 · 连肩长袖.L": [
+   "shapes"
+  ],
+  "31 · 连肩长袖.R": [
+   "shapes"
+  ],
+  "31 · 钴蓝开襟与后腰": [
+   "shapes"
+  ],
+  "31 · 银星胸针与穿环": [
+   "shapes"
+  ],
+  "31 · 阔口袖筒.L": [
+   "shapes"
+  ],
+  "31 · 阔口袖筒.R": [
+   "shapes"
+  ],
+  "31 · 领缘肩扣": [
+   "shapes"
+  ],
+  "35 · 肩缝 · 肩袖与开襟内侧衔接": [
+   "shapes"
+  ],
+  "47 · 安全裤与翻边": [
+   "shapes"
+  ],
+  "47 · 连续基础身体": [
+   "shapes"
+  ],
+  "50 · 左右袖山弧形贴边": [
+   "shapes"
+  ],
+  "50 · 立领接腰与高腰内搭": [
+   "shapes"
+  ],
+  "腰扣 · 星芒": [
+   "shapes"
+  ],
+  "腰扣 · 星芒.001": [
+   "shapes"
+  ],
+  "腰袢座 · 背部合扣": [
+   "shapes"
+  ],
+  "腰袢座 · 背部合扣 · 蓝珐琅": [
+   "shapes"
+  ],
+  "腰袢座 · 腰袢 · 星结": [
+   "shapes"
+  ],
+  "腰袢座 · 腰袢 · 星结.001": [
+   "shapes"
+  ],
+  "腰袢座 · 腰袢 · 蓝黑皮革": [
+   "shapes"
+  ],
+  "腰袢座 · 腰袢 · 蓝黑皮革.001": [
+   "shapes"
+  ],
+  "腰袢座 · 腰袢 · 银丝": [
+   "shapes"
+  ],
+  "腰袢座 · 腰袢 · 银丝.001": [
+   "shapes"
+  ],
+  "腰部悬扣": [
+   "shapes"
+  ],
+  "腰部悬扣.001": [
+   "shapes"
+  ],
+  "视频补件 · 白色三角肩章": [
+   "shapes"
+  ]
+ },
+ "changed_packed_images": [],
+ "external_images": [],
+ "scope": "Stored main-scene mesh, UV, shape, rest skeleton, modifier names and flags, group weights, slots, packed image bytes. Shader node parameters, defaults, custom normals, constraints and gameplay semantics require separate visual review.",
+ "unexpected_changes": {},
+ "missing_changes": [],
+ "other_differences": {},
+ "checked_objects": 414,
+ "images": 4,
+ "protected_ok": true
+}

@@ -1,0 +1,192 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>基石少女 · V51.2 试衣室</title><style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{--bg:#eef2f2;--fg:#183243;--dim:#516977;--teal:#006c62;--line:#d3dfe1;--pale:#e2f2ee;--gold:#a84f1e;color:var(--fg);background:var(--bg);font:15px/1.55 "Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+body,h1,h2,p,figure{margin:0}body{border-top:5px solid var(--teal)}
+main{margin:auto;width:min(1950px,100%);padding:24px clamp(14px,2.8vw,54px) 14px}
+header,.tools,.dock,.choices,.modes,.opts,.compare,.wipebar,footer,.legend,.word{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+header,.tools,.dock,footer{justify-content:space-between}
+header{margin:0 0 19px;gap:14px}
+h1{font-size:clamp(24px,2.1vw,38px);letter-spacing:.02em;line-height:1.45}
+h1 b{font:700 .93em Arial;color:var(--teal);padding-right:.64em;margin-right:.64em;border-right:1px solid #9ab0b8}
+header p{color:var(--dim);font-size:14px;margin-top:4px}
+button,select,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--teal);margin:0}
+button,select{font-size:14px;line-height:1.4;background:none;border:1px solid transparent;border-radius:7px;padding:7px 12px;white-space:nowrap}
+button:hover,select:hover{background:var(--pale)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #be7744;outline-offset:2px}
+button[aria-pressed=true]{font-weight:600;background:var(--teal);color:white}button:disabled{color:#94a4a9;cursor:default}
+.modes,.opts{gap:3px;border-radius:11px;padding:4px}
+.modes{background:#fff;border:1px solid #c9d8d8}
+.modes button{font-size:15px;padding:10px 17px}
+.shell,details{background:#fff;border:1px solid #c6d6d8;border-radius:16px;overflow:hidden}
+.tools,.dock{padding:12px 15px;border-bottom:1px solid var(--line)}
+.opts{background:#edf2f3}.opts button[aria-pressed=true]{background:white;color:var(--teal);box-shadow:0 1px 3px #15273328}
+#angles button[aria-pressed=true]{background:var(--fg)}
+.choices{gap:3px}#angles button{padding:7px 9px}.arrow{font:700 21px/1 Arial}
+.dock{font-size:14px;padding:10px 20px;gap:10px;color:var(--dim);background:#fbfdfd}
+.dock label{display:flex;align-items:center;gap:7px;cursor:pointer}.dock input{width:16px;height:16px}
+#toggles{display:flex;gap:20px;flex-wrap:wrap}#tip{font-size:13px;flex:1 1 365px;text-align:right}
+#grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:0;padding:16px 10px 15px}
+.item{min-width:0;border-right:1px solid var(--line);text-align:center;padding:11px 0 13px;background:linear-gradient(#fff,#f6f9fa)}
+.item:last-child{border-right:0}.ref{background:#eff4f5}.base{background:#f0f8f6}
+h2{font-size:clamp(16px,1.18vw,23px);font-weight:650;line-height:1.55}
+h2 b{font:700 1.04em Arial;margin-right:.4em;color:var(--teal)}
+small{display:block;color:var(--dim);font-size:13px;line-height:1.4;margin:3px 0}
+.frame{position:relative;aspect-ratio:816/1116;width:min(100%,44vh,470px);overflow:hidden;margin:8px auto 2px;isolation:isolate}
+canvas{display:block;width:100%;height:100%}
+.item p{font-size:14px;white-space:nowrap;line-height:1.45;margin:0 0 10px}
+.item p strong{font:700 1.13em Arial;margin-left:6px}
+.item button,#pairs button{border-color:#bdd6d4;color:var(--teal);font-size:13px;padding:6px 11px}
+.item button:after{content:" ▹";font:bold 15px Arial}
+.legend{padding:13px 20px;border-top:1px solid var(--line);color:var(--dim);font-size:13px;justify-content:space-between}
+#key{font-weight:600;color:var(--teal)}#key i{font-style:normal;color:var(--gold)}#key span{color:#5949be}
+#pairPane{background:#f6f9fa;padding:13px 13px 15px}.compare,.wipebar,#pairs{justify-content:center}
+.compare select,#swap{background:white;border-color:var(--line);font-weight:600}
+#swap{font:bold 19px/1 Arial}#pairs{gap:7px;margin-left:16px}#pairs button[aria-pressed=true]{color:white}
+#duo{width:min(100%,42vh,630px);touch-action:none;cursor:ew-resize;background:white;border-radius:9px;margin:15px auto 10px}
+#duo canvas,#cut{position:absolute;inset:0;width:100%}
+#lc{background:white}#cut{left:50%;width:2px;background:var(--teal);box-shadow:0 0 0 1px #ffffffba}
+#cut:before{content:"↔";position:absolute;top:50%;left:1px;width:32px;text-align:center;background:var(--teal);color:white;border-radius:100%;font:700 19px/32px Arial;transform:translate(-50%,-50%)}
+.wipebar{font-size:14px;gap:14px}#wipe{width:min(340px,38vw)}.wipebar button{font-weight:600;color:var(--teal);background:#fff;border-color:var(--line)}
+details{margin-top:14px;border-radius:12px}
+summary{cursor:pointer;font-size:15px;line-height:1.6;font-weight:600;padding:13px 19px}
+summary small{display:inline;font-weight:400;margin-left:12px}
+.inside{padding:0 19px 15px}.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}th,td{text-align:right;padding:8px 13px;border-top:1px solid var(--line)}td:first-child,th:first-child{text-align:left}th{font-weight:600;background:#f1f6f6}td:nth-child(5){color:var(--teal);font-weight:650}
+.inside p{font-size:13px;color:var(--dim);margin-top:10px}
+footer{color:var(--dim);font-size:12px;padding:15px 0 4px}
+@media(min-width:1680px){small,#tip,.legend,.item button,.inside p,footer{font-size:15px}.item p,button,.dock label,table{font-size:16px}}
+@media(max-width:1200px){main{padding:17px 15px}.tools{padding:9px;gap:8px}#angles button,.opts button{font-size:13px;padding:7px 6px}.modes button{padding:9px 11px;font-size:14px}#grid{padding:10px 4px}h2{font-size:15px}small{font-size:12px}.item p{font-size:12.5px}.item button{font-size:12px;padding:6px 8px}.item small{font-size:11.5px}.dock{padding:10px 12px}}
+@media(max-width:940px){header,.tools{justify-content:center;text-align:center}header{gap:12px;margin-bottom:12px}.dock{justify-content:center}#tip{text-align:center;flex-basis:100%}#grid.refs{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:10px}#grid.refs .item:nth-child(3){border:0}.legend{padding:10px 14px}#pairs{margin-left:0}#angles button,.opts button{padding:6px 8px}}
+@media(max-width:680px){main{padding:12px 9px}h1{font-size:22px}header p{font-size:12px}.shell{border-radius:12px}.modes,.opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%}.modes button,.opts button{padding:9px 0;font-size:13px}.opts button{padding:6px 0}.tools{padding:8px 6px;gap:5px}#angles{display:grid;width:100%;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px}#angles button{font-size:12px;padding:7px 0}.arrow{display:none}
+#grid,#grid.refs{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:10px}
+#grid .item:nth-child(even){border:0}#grid.refs .item:nth-child(3){border-right:1px solid var(--line)}.dock{font-size:12px;padding:9px 6px}#toggles{gap:12px}#tip{font-size:12px}.item{padding:9px 0}.item p{margin-bottom:7px}.item .frame{margin:4px auto 0}small{font-size:12px}
+.compare{gap:6px}.compare select{max-width:39vw;font-size:13px;padding:7px 2px}#swap{padding:7px}#pairs{width:100%;margin:2px 0;gap:5px}#pairs button{font-size:12px;padding:6px 8px}.legend,footer,.inside p{font-size:12px}#pairPane{padding:10px 4px}#duo{width:min(100%,53vh)}.wipebar{gap:8px;font-size:12px}.wipebar button{font-size:12px;padding:6px}summary{font-size:14px;padding:12px}summary small{margin-left:6px;font-size:11px}.inside{padding:0 9px 12px}th,td{font-size:13px;padding:7px 9px}
+}
+</style></head>
+<body><main>
+<header><div><h1><b>V51.2</b>基石少女 · 八向试衣</h1><p>固定肩、膝和脚踝，比较收腰位置与身腿比例</p></div><nav class="modes" id="layers" aria-label="试衣层次"></nav></header>
+<noscript>请用支持 JavaScript 的浏览器打开此离线文件。</noscript>
+<div class="shell">
+<div class="tools"><nav class="choices" id="angles" aria-label="切换角度"></nav><nav class="opts" id="zoom" aria-label="局部放大"></nav></div>
+<div class="dock"><div id="toggles"><label id="refOpt"><input type="checkbox" id="refs" checked>参考角色</label><label><input type="checkbox" id="measure">腰髋标线</label><label><input type="checkbox" id="outline">D1 轮廓</label></div><p id="tip"></p></div>
+<section id="grid"></section>
+<section id="pairPane" hidden><div class="compare"><select id="left" aria-label="左侧方案"></select><button id="swap" aria-label="左右互换">⇄</button><select id="right" aria-label="右侧方案"></select><div class="choices" id="pairs"></div></div>
+<figure class="frame" id="duo"><canvas id="rc"></canvas><canvas id="lc"></canvas><span id="cut"></span></figure>
+<div class="wipebar"><span id="ll"></span><input type="range" id="wipe" min="0" max="100" value="50" step="0.5" aria-label="左右分界"><span id="rr"></span><button id="flash" title="在两张完整图之间切换">整张切换</button><button id="reset">居中</button></div></section>
+<div class="legend"><div id="key"></div><span id="footnote">两位参考保留原装与各自站姿，颈点高统一为 1386.6 mm。</span></div>
+</div>
+<details id="metrics"><summary>查看尺寸与检查结果 <small>单位 mm　·　髋至踝 ÷ 肩至踝</small></summary>
+<div class="inside"><div class="scroll"><table><thead><tr><th>方案</th><th>髋高</th><th>肩至髋</th><th>髋至踝</th><th>腿长占比</th><th>身体腰高</th><th>外衣收腰高</th><th>腰下均宽 / px</th></tr></thead><tbody id="numbers"></tbody></table></div>
+<p>按正交站姿的垂直距离测量。参考取原模型关节中心，基石少女取体型设计定位点。橙线取身体或外套在腰段最窄横截面的位置，转到侧面后仍标同一高度。量体服的深色带仅表示分色，不是解剖腰线。</p>
+<p>各版正面最窄处均为 133 px。腰下均宽取同机位 816 × 1116 图像第 400 至 418 行中央连续不透明区域的平均宽度，行号从 0 起算。此值受衣片展开影响，不能当作腰围。</p>
+<p>四组主体静态检查均未发现衣体交叉或缝点分离。袖口、链饰仍有原有搭接，画面右侧飘带末端小件 0843 延续 D1 偏位。此轮保留衣片与饰件，未做正式重建、重新绑定或动作验证。</p>
+</div></details>
+<footer><span>基石少女原型 · 宁嗲我叫那路多　 /　《明日方舟：终末地》参考模型 · 茶叶味香皂</span><span>静态选型　·　个人研究　·　Blender 5.3.1</span></footer>
+</main><script>
+/*__EMBED__*/
+const $=id=>document.getElementById(id);
+const crops={full:[0,0,816,1116],waist:[271,249,274,375],flare:[230,263,356,487],thigh:[224,410,368,503]};
+
+const views=[['full','全身'],['waist','腰胯'],['flare','肩至裙摆'],['thigh','髋至膝']];
+let angle=0,layer='coat',zone='full',pair=false,L='D1',R='E2',token=0;
+const help={coat:'先看 D1 与 E1，再打开「D1 轮廓」放大腰胯，观察裙片从哪里展开。',form:'D1 和 E1 身体完全相同。转到侧面看 E2、E3 的腰背和大腿过渡。',inner:'内搭与内裙单独显示，便于核对下摆、侧腰和髋部的相对位置。'};
+function btn(txt,fn,target,key){
+ const el=document.createElement('button');el.type='button';el.textContent=txt;el.onclick=fn;
+ if(key!==undefined)el.dataset.key=String(key);
+ if(target)target.append(el);return el;
+}
+function setBar(id,k){for(const b of $(id).children)if(b.dataset.key!==undefined)b.setAttribute('aria-pressed',String(b.dataset.key===String(k)))}
+function go(a){angle=a;return render()}
+function step(v){return go(angles[(angles.indexOf(angle)+v+8)%8])}
+function change(v){pair=v==='pair';if(!pair)layer=v;return render()}
+function choose(a,b){L=a;R=b;pair=true;wipe(50);return render()}
+function wipe(v){const p=Math.min(100,Math.max(0,v));$('wipe').value=p;$('lc').style.clipPath='inset(0 '+(100-p)+'% 0 0)';$('cut').style.left=p+'%';$('cut').hidden=p===0||p===100}
+function card(k) {
+ const elem=document.createElement('section');elem.className='item'+(ref(k)?' ref':k==='D1'?' base':'');
+ const s=stats[k],note=ref(k)?(k==='M'?'主参考 · 原装':'辅助参考 · 原装'):k==='D1'?'V51.1 原始对照':(layer==='form'?(k==='E1'?'同 D1 身体':'髋位 ↓ '+s.shift+' mm'):'髋 ↓ '+s.shift+'　收腰 ↓ '+s.drop+' mm');
+ let metric=layer==='form'||ref(k)?'腿长占比<strong>'+pct(k)+'</strong>':layer==='inner'?'髋高<strong>'+round(s.hip)+'</strong>':'收腰高<strong>'+round(s.coat.z)+'</strong>';
+ elem.innerHTML='<h2>'+(ref(k)?'':'<b>'+k+'</b>')+roles[k]+'</h2><small>'+note+'</small><figure class="frame"><canvas></canvas></figure><p>'+metric+'</p>';
+ const base=k==='D1'||ref(k)?'E2':'D1';
+ btn('与 '+base+' 对照',()=>{const f=k==='D1'||ref(k);choose(f?k:base,f?base:k);if($('layers').getBoundingClientRect().top<0)$('layers').scrollIntoView({block:'start'})},elem);
+ $('grid').append(elem);
+ return elem.querySelector('canvas');
+}
+// Draw the D1 alpha contour in camera coordinates. No warping or image interpolation between proposals.
+const paths=new Map();
+function outline(src){
+ const key=src.layer+src.ang+(src.hd?"hd":"");
+ if(paths.has(key))return paths.get(key);
+ const cv=document.createElement('canvas');const factor=src.hd?2:1,n=cv.width=816*factor,m=cv.height=src.hd?1084:1116;
+ const c=cv.getContext('2d',{willReadFrequently:true});c.drawImage(src.im,src.index*n,0,n,m,0,0,n,m);
+ const p=c.getImageData(0,0,n,m).data,a=new Path2D();
+ for(let y=1;y<m-1;y++)for(let x=1;x<n-1;x++){
+  const i=(n*y+x)*4+3,q=p[i]>127;
+  if((p[i+4]>127)!==q){a.moveTo(x+1,y);a.lineTo(x+1,y+1)}
+  if((p[i+n*4]>127)!==q){a.moveTo(x,y+1);a.lineTo(x+1,y+1)}
+ }
+ const r=new Path2D();r.addPath(a,new DOMMatrix([1/factor,0,0,1/factor,0,src.hd?218:0]));paths.set(key,r);return r;
+}
+async function tile(cv,k,stamp){
+ const rg=crops[zone],ly=layer,az=angle,ghost=$('outline').checked&&!ref(k)&&k!=='D1',lines=$('measure').checked;
+ const detailed=zone==='waist'||zone==='flare';const [s,base]=await Promise.all([get(k,ly,az,detailed),ghost?get('D1',ly,az,detailed):null]);
+ if(stamp!==token)return;
+ const w=cv.width=900,h=cv.height=Math.round(w*1116/816);
+ const c=cv.getContext('2d');paint(c,s,0,0,w,h,rg);
+ if(ghost){
+  c.save();c.scale(w/rg[2],h/rg[3]);c.translate(-rg[0],-rg[1]);
+  c.strokeStyle='rgba(89,70,200,.86)';c.lineWidth=3.4*rg[2]/w;c.lineCap='round';
+  c.stroke(outline(base));c.restore();
+ }
+ if(lines)guides(c,s,0,0,w,h,rg,pair?29:41,false);
+ cv.setAttribute('aria-label',info(k)+' · '+(ref(k)?'原装':names[ly])+' · '+labels[angles.indexOf(az)]);
+}
+async function render(){
+ const stamp=++token;
+ setBar('layers',pair?'pair':layer);setBar('zoom',zone);setBar('angles',angle);
+ $('grid').hidden=pair;$('refOpt').hidden=pair;$('pairPane').hidden=!pair;
+ $('tip').textContent=pair?names[layer]+'　/　拖动分界线或切换整张图。切换上方衣层可回到并排对照。':help[layer];
+ $('key').innerHTML=[$('measure').checked?'绿色 · 髋位'+(layer==='inner'?'':'　<i>橙色 · '+(layer==='form'?'身体腰线':'外衣收腰点')+'</i>'):'',$('outline').checked?'<span>紫色 · D1 同层轮廓</span>':''].filter(Boolean).join('　 /　 ')||'← → 切换角度　·　点击各组下方按钮滑动对照';
+ $('footnote').textContent=(!pair&&$('refs').checked||pair&&(ref(L)||ref(R)))?'两位参考保留原装与各自站姿，颈点高统一为 1386.6 mm。':'使用同一正交机位和光照，所有变化相对于 D1，单位 mm。';
+ $('grid').replaceChildren();
+ let tasks=[];
+ if(pair){
+  $('left').value=L;$('right').value=R;
+  $('ll').textContent=ref(L)?info(L):L;$('rr').textContent=ref(R)?info(R):R;
+  setBar('pairs',L+','+R);tasks=[tile($('lc'),L,stamp),tile($('rc'),R,stamp)];
+ }else{
+  const group=$('refs').checked?all:models;
+  $('grid').style.setProperty('--cols',group.length);$('grid').classList.toggle('refs',$('refs').checked);
+  for(const k of group)tasks.push(tile(card(k),k,stamp));
+ }
+ try{await Promise.all(tasks);if(stamp===token)document.body.dataset.ready=String(stamp)}
+ catch(e){$('tip').textContent='图板读取失败，请保存 HTML 文件后在浏览器打开。';throw e}
+}
+for(const k of ['coat','form','inner','pair'])btn(k==='pair'?'滑动对照':names[k],()=>change(k),$('layers'),k);
+const arrow=(label,v)=>{let e=btn(label,()=>step(v),$('angles'));e.className='arrow';e.setAttribute('aria-label',v===1?'下一个角度':'上一个角度')};
+arrow('‹',-1);angles.forEach((a,i)=>btn(labels[i],()=>go(a),$('angles'),a));arrow('›',1);
+for(const [k,n] of views)btn(n,()=>{zone=k;render()},$('zoom'),k);
+for(const k of ['refs','measure','outline'])$(k).onchange=render;
+for(const k of all){
+ const s=stats[k];
+ for(const id of ['left','right'])$(id).add(new Option(info(k),k));
+ const tr=document.createElement('tr');
+ for(const txt of [info(k),round(s.hip),round(s.torso),round(s.leg),pct(k),ref(k)?'—':round(s.body.z),ref(k)?'—':round(s.coat.z),ref(k)?'—':round(s.low_px)]){
+  let cell=document.createElement('td');cell.textContent=txt;tr.append(cell);
+ }
+ $('numbers').append(tr)
+}
+for(const [a,b] of [['D1','E1'],['D1','E2'],['E1','E2'],['E2','E3']])btn(a+' / '+b,()=>choose(a,b),$('pairs'),a+','+b);
+$('left').onchange=e=>{if(e.target.value===R)R=L;L=e.target.value;render()};
+$('right').onchange=e=>{if(e.target.value===L)L=R;R=e.target.value;render()};
+$('swap').onclick=()=>{[L,R]=[R,L];render()};
+$('wipe').oninput=e=>wipe(+e.target.value);$('reset').onclick=()=>wipe(50);
+$('flash').onclick=()=>wipe(+$('wipe').value<50?100:0);
+function drag(e){let b=$('duo').getBoundingClientRect();wipe((e.clientX-b.left)*100/b.width)}
+$('duo').onpointerdown=e=>{$('duo').setPointerCapture(e.pointerId);drag(e)};
+$('duo').onpointermove=e=>{if($('duo').hasPointerCapture(e.pointerId))drag(e)};
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||e.target.closest('input,select,textarea'))return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}
+});
+wipe(50);render();
+</script></body></html>
