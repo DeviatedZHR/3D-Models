@@ -1,0 +1,694 @@
+{
+ "sha256": "188b7f92127bbe3bf1feb333398b29b6577a244e7e8e8ea3d5c1ab4dc19288ad",
+ "view": "Orthographic; azimuth -45 deg, elevation +25 deg. Double-sided opaque depth on visible evaluated geometry. No ray offset for camera coverage. Sample #482 tested across its full support triangle. Pixel centers, no AA, equal pixel pitch in both axes.",
+ "cameras": {
+  "full1080": "1920 x 1080, height 1800 mm, target [0,0,850] mm",
+  "full2160": "3840 x 2160, height 1800 mm, target [0,0,850] mm",
+  "upper1080": "1920 x 1080, height 360 mm, target [0,0,1340] mm",
+  "upper2160": "3840 x 2160, height 360 mm, target [0,0,1340] mm"
+ },
+ "rows": [
+  {
+   "tag": "C1",
+   "frame": 16.625,
+   "point": [
+    119.59426816409027,
+    33.97892835863702,
+    1388.5528305856747
+   ],
+   "angle": 0.00784814108233732,
+   "surface_triangle_mm2": 59.00481583057168,
+   "projection_mm2": 0.008082237848284213,
+   "visible_mm2": 0.006137603169666356,
+   "occlusion_fraction_by_object": {
+    "Facing": 0.023152659,
+    "0010": 0.146967222,
+    "0012": 0.217453311,
+    "0972": 0.0
+   },
+   "offset_mm_and_first_occluder": [
+    [
+     0,
+     null
+    ],
+    [
+     0.001,
+     null
+    ],
+    [
+     0.005,
+     null
+    ],
+    [
+     0.025,
+     null
+    ],
+    [
+     0.05,
+     [
+      11.549253717709309,
+      "Facing"
+     ]
+    ]
+   ],
+   "pixels": {
+    "full1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.002209537141079888,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0010068659748190738
+    },
+    "full2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.008838148564319552,
+     "hits": [],
+     "strongest_pixel_coverage": 0.002115211684054197
+    },
+    "upper1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.0552384285269972,
+     "hits": [],
+     "strongest_pixel_coverage": 0.005238467508161733
+    },
+    "upper2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.2209537141079888,
+     "hits": [],
+     "strongest_pixel_coverage": 0.01093964273690816
+    }
+   }
+  },
+  {
+   "tag": "C1",
+   "frame": 16.75,
+   "point": [
+    119.57094082901077,
+    34.02048293178041,
+    1388.581851291353
+   ],
+   "angle": 0.054483862502755595,
+   "surface_triangle_mm2": 58.91875005088333,
+   "projection_mm2": 0.056027173730647806,
+   "visible_mm2": 0.042294679357129356,
+   "occlusion_fraction_by_object": {
+    "Facing": 0.024941557,
+    "0010": 0.149166496,
+    "0012": 0.220162621
+   },
+   "offset_mm_and_first_occluder": [
+    [
+     0,
+     null
+    ],
+    [
+     0.001,
+     null
+    ],
+    [
+     0.005,
+     null
+    ],
+    [
+     0.025,
+     null
+    ],
+    [
+     0.05,
+     [
+      11.401512334591068,
+      "Facing"
+     ]
+    ]
+   ],
+   "pixels": {
+    "full1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.015226084568566568,
+     "hits": [],
+     "strongest_pixel_coverage": 0.00699425812916794
+    },
+    "full2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.06090433827426627,
+     "hits": [],
+     "strongest_pixel_coverage": 0.014614098929390638
+    },
+    "upper1080": {
+     "before_occlusion": 1,
+     "visible": 1,
+     "area_pixel_equivalent": 0.38065211421416423,
+     "hits": [
+      {
+       "x": 1134,
+       "y": 269,
+       "projected_distance_to_482_mm": 2.3387705699799586,
+       "world_distance_to_482_mm": 10.173573471777608,
+       "fraction": 0.030124044069361634
+      }
+     ],
+     "strongest_pixel_coverage": 0.0376287066952842
+    },
+    "upper2160": {
+     "before_occlusion": 2,
+     "visible": 2,
+     "area_pixel_equivalent": 1.522608456856657,
+     "hits": [
+      {
+       "x": 2283,
+       "y": 540,
+       "projected_distance_to_482_mm": 0.09083752901279626,
+       "world_distance_to_482_mm": 2.6749209653936616,
+       "fraction": 0.03922625656299898
+      },
+      {
+       "x": 2264,
+       "y": 538,
+       "projected_distance_to_482_mm": 3.0933640455600964,
+       "world_distance_to_482_mm": 6.870132032849638,
+       "fraction": 0.051805342684560315
+      }
+     ],
+     "strongest_pixel_coverage": 0.07619549621880865
+    }
+   }
+  },
+  {
+   "tag": "C1",
+   "frame": 57.25,
+   "point": [
+    119.57094082901077,
+    34.02048293178041,
+    1388.581851291353
+   ],
+   "angle": 0.054483862502755595,
+   "surface_triangle_mm2": 58.91875005088333,
+   "projection_mm2": 0.056027173730647806,
+   "visible_mm2": 0.042294679357129356,
+   "occlusion_fraction_by_object": {
+    "Facing": 0.024941557,
+    "0010": 0.149166496,
+    "0012": 0.220162621
+   },
+   "offset_mm_and_first_occluder": [
+    [
+     0,
+     null
+    ],
+    [
+     0.001,
+     null
+    ],
+    [
+     0.005,
+     null
+    ],
+    [
+     0.025,
+     null
+    ],
+    [
+     0.05,
+     [
+      11.401512334591068,
+      "Facing"
+     ]
+    ]
+   ],
+   "pixels": {
+    "full1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.015226084568566568,
+     "hits": [],
+     "strongest_pixel_coverage": 0.00699425812916794
+    },
+    "full2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.06090433827426627,
+     "hits": [],
+     "strongest_pixel_coverage": 0.014614098929390638
+    },
+    "upper1080": {
+     "before_occlusion": 1,
+     "visible": 1,
+     "area_pixel_equivalent": 0.38065211421416423,
+     "hits": [
+      {
+       "x": 1134,
+       "y": 269,
+       "projected_distance_to_482_mm": 2.3387705699799586,
+       "world_distance_to_482_mm": 10.173573471777608,
+       "fraction": 0.030124044069361634
+      }
+     ],
+     "strongest_pixel_coverage": 0.0376287066952842
+    },
+    "upper2160": {
+     "before_occlusion": 2,
+     "visible": 2,
+     "area_pixel_equivalent": 1.522608456856657,
+     "hits": [
+      {
+       "x": 2283,
+       "y": 540,
+       "projected_distance_to_482_mm": 0.09083752901279626,
+       "world_distance_to_482_mm": 2.6749209653936616,
+       "fraction": 0.03922625656299898
+      },
+      {
+       "x": 2264,
+       "y": 538,
+       "projected_distance_to_482_mm": 3.0933640455600964,
+       "world_distance_to_482_mm": 6.870132032849638,
+       "fraction": 0.051805342684560315
+      }
+     ],
+     "strongest_pixel_coverage": 0.07619549621880865
+    }
+   }
+  },
+  {
+   "tag": "C1",
+   "frame": 57.375,
+   "point": [
+    119.59426816409027,
+    33.97892835863702,
+    1388.5528305856747
+   ],
+   "angle": 0.00784814108233732,
+   "surface_triangle_mm2": 59.00481583057168,
+   "projection_mm2": 0.008082237848284213,
+   "visible_mm2": 0.006137603169666356,
+   "occlusion_fraction_by_object": {
+    "Facing": 0.023152659,
+    "0010": 0.146967222,
+    "0012": 0.217453311,
+    "0972": 0.0
+   },
+   "offset_mm_and_first_occluder": [
+    [
+     0,
+     null
+    ],
+    [
+     0.001,
+     null
+    ],
+    [
+     0.005,
+     null
+    ],
+    [
+     0.025,
+     null
+    ],
+    [
+     0.05,
+     [
+      11.549253717709309,
+      "Facing"
+     ]
+    ]
+   ],
+   "pixels": {
+    "full1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.002209537141079888,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0010068659748190738
+    },
+    "full2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.008838148564319552,
+     "hits": [],
+     "strongest_pixel_coverage": 0.002115211684054197
+    },
+    "upper1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.0552384285269972,
+     "hits": [],
+     "strongest_pixel_coverage": 0.005238467508161733
+    },
+    "upper2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.2209537141079888,
+     "hits": [],
+     "strongest_pixel_coverage": 0.01093964273690816
+    }
+   }
+  },
+  {
+   "tag": "D1",
+   "frame": 16.625,
+   "point": [
+    119.59426816409027,
+    33.97892835863702,
+    1388.5528305856747
+   ],
+   "angle": 0.00784814108233732,
+   "surface_triangle_mm2": 59.00481583057168,
+   "projection_mm2": 0.008082237848284213,
+   "visible_mm2": 0.0031832073011740514,
+   "occlusion_fraction_by_object": {
+    "Facing": 0.407165107,
+    "0010": 0.146967222,
+    "0012": 0.217453311,
+    "0972": 0.0
+   },
+   "offset_mm_and_first_occluder": [
+    [
+     0,
+     [
+      11.983588675988212,
+      "Facing"
+     ]
+    ],
+    [
+     0.001,
+     [
+      11.970219318994499,
+      "Facing"
+     ]
+    ],
+    [
+     0.005,
+     [
+      11.916741891019647,
+      "Facing"
+     ]
+    ],
+    [
+     0.025,
+     [
+      11.649354751145397,
+      "Facing"
+     ]
+    ],
+    [
+     0.05,
+     [
+      11.315120826302586,
+      "Facing"
+     ]
+    ]
+   ],
+   "pixels": {
+    "full1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.0011459546284226586,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0005758653184646023
+    },
+    "full2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.004583818513690634,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0011544365930561138
+    },
+    "upper1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.028648865710566462,
+     "hits": [],
+     "strongest_pixel_coverage": 0.002890150416830689
+    },
+    "upper2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.11459546284226585,
+     "hits": [],
+     "strongest_pixel_coverage": 0.005788418702042214
+    }
+   }
+  },
+  {
+   "tag": "D1",
+   "frame": 16.75,
+   "point": [
+    119.57094082901077,
+    34.02048293178041,
+    1388.581851291353
+   ],
+   "angle": 0.054483862502755595,
+   "surface_triangle_mm2": 58.91875005088333,
+   "projection_mm2": 0.056027173730647806,
+   "visible_mm2": 0.0033123126252957557,
+   "occlusion_fraction_by_object": {
+    "Facing": 0.896942341,
+    "0010": 0.149166496,
+    "0012": 0.220162621
+   },
+   "offset_mm_and_first_occluder": [
+    [
+     0,
+     [
+      11.850401716696425,
+      "Facing"
+     ]
+    ],
+    [
+     0.001,
+     [
+      11.83718173391594,
+      "Facing"
+     ]
+    ],
+    [
+     0.005,
+     [
+      11.784301802794012,
+      "Facing"
+     ]
+    ],
+    [
+     0.025,
+     [
+      11.519902147184371,
+      "Facing"
+     ]
+    ],
+    [
+     0.05,
+     [
+      11.18940257767232,
+      "Facing"
+     ]
+    ]
+   ],
+   "pixels": {
+    "full1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.0011924325451064721,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0005992709942258766
+    },
+    "full2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.0047697301804258884,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0012058864239307076
+    },
+    "upper1080": {
+     "before_occlusion": 1,
+     "visible": 0,
+     "area_pixel_equivalent": 0.029810813627661803,
+     "hits": [],
+     "strongest_pixel_coverage": 0.003084488196876743
+    },
+    "upper2160": {
+     "before_occlusion": 2,
+     "visible": 0,
+     "area_pixel_equivalent": 0.11924325451064721,
+     "hits": [],
+     "strongest_pixel_coverage": 0.006176320829232434
+    }
+   }
+  },
+  {
+   "tag": "D1",
+   "frame": 57.25,
+   "point": [
+    119.57094082901077,
+    34.02048293178041,
+    1388.581851291353
+   ],
+   "angle": 0.054483862502755595,
+   "surface_triangle_mm2": 58.91875005088333,
+   "projection_mm2": 0.056027173730647806,
+   "visible_mm2": 0.0033123126252957557,
+   "occlusion_fraction_by_object": {
+    "Facing": 0.896942341,
+    "0010": 0.149166496,
+    "0012": 0.220162621
+   },
+   "offset_mm_and_first_occluder": [
+    [
+     0,
+     [
+      11.850401716696425,
+      "Facing"
+     ]
+    ],
+    [
+     0.001,
+     [
+      11.83718173391594,
+      "Facing"
+     ]
+    ],
+    [
+     0.005,
+     [
+      11.784301802794012,
+      "Facing"
+     ]
+    ],
+    [
+     0.025,
+     [
+      11.519902147184371,
+      "Facing"
+     ]
+    ],
+    [
+     0.05,
+     [
+      11.18940257767232,
+      "Facing"
+     ]
+    ]
+   ],
+   "pixels": {
+    "full1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.0011924325451064721,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0005992709942258766
+    },
+    "full2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.0047697301804258884,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0012058864239307076
+    },
+    "upper1080": {
+     "before_occlusion": 1,
+     "visible": 0,
+     "area_pixel_equivalent": 0.029810813627661803,
+     "hits": [],
+     "strongest_pixel_coverage": 0.003084488196876743
+    },
+    "upper2160": {
+     "before_occlusion": 2,
+     "visible": 0,
+     "area_pixel_equivalent": 0.11924325451064721,
+     "hits": [],
+     "strongest_pixel_coverage": 0.006176320829232434
+    }
+   }
+  },
+  {
+   "tag": "D1",
+   "frame": 57.375,
+   "point": [
+    119.59426816409027,
+    33.97892835863702,
+    1388.5528305856747
+   ],
+   "angle": 0.00784814108233732,
+   "surface_triangle_mm2": 59.00481583057168,
+   "projection_mm2": 0.008082237848284213,
+   "visible_mm2": 0.0031832073011740514,
+   "occlusion_fraction_by_object": {
+    "Facing": 0.407165107,
+    "0010": 0.146967222,
+    "0012": 0.217453311,
+    "0972": 0.0
+   },
+   "offset_mm_and_first_occluder": [
+    [
+     0,
+     [
+      11.983588675988212,
+      "Facing"
+     ]
+    ],
+    [
+     0.001,
+     [
+      11.970219318994499,
+      "Facing"
+     ]
+    ],
+    [
+     0.005,
+     [
+      11.916741891019647,
+      "Facing"
+     ]
+    ],
+    [
+     0.025,
+     [
+      11.649354751145397,
+      "Facing"
+     ]
+    ],
+    [
+     0.05,
+     [
+      11.315120826302586,
+      "Facing"
+     ]
+    ]
+   ],
+   "pixels": {
+    "full1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.0011459546284226586,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0005758653184646023
+    },
+    "full2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.004583818513690634,
+     "hits": [],
+     "strongest_pixel_coverage": 0.0011544365930561138
+    },
+    "upper1080": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.028648865710566462,
+     "hits": [],
+     "strongest_pixel_coverage": 0.002890150416830689
+    },
+    "upper2160": {
+     "before_occlusion": 0,
+     "visible": 0,
+     "area_pixel_equivalent": 0.11459546284226585,
+     "hits": [],
+     "strongest_pixel_coverage": 0.005788418702042214
+    }
+   }
+  }
+ ]
+}
