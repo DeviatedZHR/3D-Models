@@ -1,0 +1,1582 @@
+{
+ "3750": {
+  "start": 4900,
+  "end": 4983,
+  "n": 84,
+  "fps": 24.0,
+  "substeps": 6,
+  "actions": [
+   "W1 · 发梢 / 头部惯性",
+   "W1 · 外衣与裙摆 / 共用四区",
+   "W1 · 腰羽渐弯 / U.L",
+   "W1 · 腰羽渐弯 / D.L",
+   "W1 · 腰羽渐弯 / U.R",
+   "W1 · 腰羽渐弯 / D.R",
+   "W1 · 羽饰 / 分层角度",
+   "W1 · 丝带 / 0948",
+   "W1 · 丝带 / 0949",
+   "W1 · 丝带 / 0950",
+   "W1 · 后腰饰带 / 服装表面"
+  ],
+  "source": "evaluated pose matrices and angular frames",
+  "hidden_during_sampling": 152,
+  "gain": {
+   "hair": 1.0,
+   "silk": 1.0,
+   "hem": 1.0,
+   "wing": 1.0
+  },
+  "proxy": {
+   "hinges": 12,
+   "pivot_deg_s": 191.0347137451172,
+   "vertices": 36,
+   "links": 120,
+   "n": 84,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 230,
+   "peak_proxy_strain": 0.03612973345006587,
+   "max_hem_mm": 12.106705860266548,
+   "rms_hem_mm": 3.867877770065938
+  },
+  "hair": {
+   "Hair_Fringe_0_2": {
+    "peak_deg": 0.386064,
+    "span_deg": [
+     0.4249,
+     0.4389,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_0_3": {
+    "peak_deg": 0.294411,
+    "span_deg": [
+     0.3425,
+     0.3562,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_Fringe_1_2": {
+    "peak_deg": 0.319668,
+    "span_deg": [
+     0.5297,
+     0.359,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_1_3": {
+    "peak_deg": 0.250126,
+    "span_deg": [
+     0.4414,
+     0.302,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_TempleL_0_2": {
+    "peak_deg": 1.130452,
+    "span_deg": [
+     2.0449,
+     0.7314,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_0_3": {
+    "peak_deg": 1.445965,
+    "span_deg": [
+     2.6326,
+     0.9648,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleL_1_2": {
+    "peak_deg": 1.237943,
+    "span_deg": [
+     2.0871,
+     1.1032,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_1_3": {
+    "peak_deg": 1.604754,
+    "span_deg": [
+     2.6173,
+     1.4375,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_0_2": {
+    "peak_deg": 1.456161,
+    "span_deg": [
+     1.1232,
+     1.7084,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_0_3": {
+    "peak_deg": 1.831999,
+    "span_deg": [
+     1.4408,
+     2.1396,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_1_2": {
+    "peak_deg": 1.488417,
+    "span_deg": [
+     1.1106,
+     1.699,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_1_3": {
+    "peak_deg": 1.857207,
+    "span_deg": [
+     1.3529,
+     2.1479,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_BackL_0_2": {
+    "peak_deg": 1.622119,
+    "span_deg": [
+     2.3055,
+     2.0842,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_0_3": {
+    "peak_deg": 1.91101,
+    "span_deg": [
+     2.7692,
+     2.6589,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackL_1_2": {
+    "peak_deg": 1.664279,
+    "span_deg": [
+     1.9451,
+     2.6485,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_1_3": {
+    "peak_deg": 1.985296,
+    "span_deg": [
+     2.3751,
+     3.2646,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_0_2": {
+    "peak_deg": 1.816796,
+    "span_deg": [
+     1.3764,
+     2.462,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_0_3": {
+    "peak_deg": 2.193977,
+    "span_deg": [
+     1.6348,
+     3.1609,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_1_2": {
+    "peak_deg": 1.771044,
+    "span_deg": [
+     1.3822,
+     2.8188,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_1_3": {
+    "peak_deg": 2.200383,
+    "span_deg": [
+     1.6217,
+     3.5218,
+     0.0
+    ],
+    "limit_deg": 2.98
+   }
+  },
+  "ribbon": {
+   "0948": {
+    "max_mm": 9.298842,
+    "span_mm": [
+     6.7628,
+     7.2117,
+     0.5229
+    ]
+   },
+   "0949": {
+    "max_mm": 19.582223,
+    "span_mm": [
+     7.6242,
+     7.2466,
+     1.1315
+    ]
+   },
+   "0950": {
+    "max_mm": 8.940589,
+    "span_mm": [
+     10.0131,
+     5.6181,
+     0.4111
+    ]
+   }
+  },
+  "wing": {
+   "U.L": {
+    "primary_deg": 7.082883,
+    "bend_deg": 3.11626,
+    "span_deg": [
+     1.6847,
+     1.8569,
+     4.6719
+    ]
+   },
+   "D.L": {
+    "primary_deg": 7.041478,
+    "bend_deg": 3.69624,
+    "span_deg": [
+     3.6007,
+     2.8553,
+     5.4311
+    ]
+   },
+   "U.R": {
+    "primary_deg": 6.659861,
+    "bend_deg": 3.165433,
+    "span_deg": [
+     0.8274,
+     1.8842,
+     4.7954
+    ]
+   },
+   "D.R": {
+    "primary_deg": 6.658755,
+    "bend_deg": 3.764567,
+    "span_deg": [
+     2.142,
+     3.763,
+     5.5105
+    ]
+   }
+  },
+  "hem": {
+   "peak_mm": 11.328326,
+   "span_mm": [
+    [
+     7.7807,
+     11.558,
+     4.2353
+    ],
+    [
+     12.8915,
+     9.7244,
+     6.369
+    ],
+    [
+     11.5155,
+     13.4766,
+     3.4063
+    ],
+    [
+     14.9489,
+     8.6861,
+     4.6993
+    ]
+   ],
+   "waist_peak": 2.4
+  },
+  "samples": 19,
+  "hits": [],
+  "focus_error_mm": 0.00012707195854469387
+ },
+ "3834": {
+  "start": 4985,
+  "end": 5080,
+  "n": 96,
+  "fps": 24.0,
+  "substeps": 6,
+  "actions": [
+   "W1 · 发梢 / 头部惯性.001",
+   "W1 · 外衣与裙摆 / 共用四区.001",
+   "W1 · 腰羽渐弯 / U.L.001",
+   "W1 · 腰羽渐弯 / D.L.001",
+   "W1 · 腰羽渐弯 / U.R.001",
+   "W1 · 腰羽渐弯 / D.R.001",
+   "W1 · 羽饰 / 分层角度.001",
+   "W1 · 丝带 / 0948.001",
+   "W1 · 丝带 / 0949.001",
+   "W1 · 丝带 / 0950.001",
+   "W1 · 后腰饰带 / 服装表面.001"
+  ],
+  "source": "evaluated pose matrices and angular frames",
+  "hidden_during_sampling": 152,
+  "gain": {
+   "hair": 1.0,
+   "silk": 1.0,
+   "hem": 1.0,
+   "wing": 1.0
+  },
+  "proxy": {
+   "hinges": 12,
+   "pivot_deg_s": 0.0,
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1224,
+   "peak_proxy_strain": 0.7891939871670091,
+   "max_hem_mm": 15.10187839622248,
+   "rms_hem_mm": 6.541845927187553
+  },
+  "hair": {
+   "Hair_Fringe_0_2": {
+    "peak_deg": 0.43427,
+    "span_deg": [
+     0.4806,
+     0.01,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_0_3": {
+    "peak_deg": 0.308182,
+    "span_deg": [
+     0.3207,
+     0.0057,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_Fringe_1_2": {
+    "peak_deg": 0.432186,
+    "span_deg": [
+     0.4755,
+     0.0095,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_1_3": {
+    "peak_deg": 0.306461,
+    "span_deg": [
+     0.3162,
+     0.0051,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_TempleL_0_2": {
+    "peak_deg": 1.484589,
+    "span_deg": [
+     1.585,
+     0.0433,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_0_3": {
+    "peak_deg": 1.797587,
+    "span_deg": [
+     1.7589,
+     0.0282,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleL_1_2": {
+    "peak_deg": 1.462396,
+    "span_deg": [
+     1.5612,
+     0.0076,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_1_3": {
+    "peak_deg": 1.752797,
+    "span_deg": [
+     1.6973,
+     0.0279,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_0_2": {
+    "peak_deg": 1.484051,
+    "span_deg": [
+     1.5731,
+     0.0445,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_0_3": {
+    "peak_deg": 1.799756,
+    "span_deg": [
+     1.7563,
+     0.0301,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_1_2": {
+    "peak_deg": 1.461254,
+    "span_deg": [
+     1.5566,
+     0.0163,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_1_3": {
+    "peak_deg": 1.751502,
+    "span_deg": [
+     1.6914,
+     0.0397,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_BackL_0_2": {
+    "peak_deg": 1.742989,
+    "span_deg": [
+     1.8431,
+     0.271,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_0_3": {
+    "peak_deg": 2.003704,
+    "span_deg": [
+     1.9358,
+     0.3484,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackL_1_2": {
+    "peak_deg": 1.456542,
+    "span_deg": [
+     1.5239,
+     0.352,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_1_3": {
+    "peak_deg": 1.654424,
+    "span_deg": [
+     1.6092,
+     0.3658,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_0_2": {
+    "peak_deg": 1.731323,
+    "span_deg": [
+     1.8254,
+     0.2855,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_0_3": {
+    "peak_deg": 1.972001,
+    "span_deg": [
+     1.8994,
+     0.3744,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_1_2": {
+    "peak_deg": 1.420355,
+    "span_deg": [
+     1.4948,
+     0.3133,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_1_3": {
+    "peak_deg": 1.608653,
+    "span_deg": [
+     1.5746,
+     0.3114,
+     0.0
+    ],
+    "limit_deg": 2.98
+   }
+  },
+  "ribbon": {
+   "0948": {
+    "max_mm": 10.107765,
+    "span_mm": [
+     0.086,
+     5.4205,
+     0.4999
+    ]
+   },
+   "0949": {
+    "max_mm": 20.584837,
+    "span_mm": [
+     0.0974,
+     5.4201,
+     0.9177
+    ]
+   },
+   "0950": {
+    "max_mm": 53.041792,
+    "span_mm": [
+     0.1288,
+     47.0121,
+     14.8852
+    ]
+   }
+  },
+  "wing": {
+   "U.L": {
+    "primary_deg": 3.153128,
+    "bend_deg": 2.34475,
+    "span_deg": [
+     0.9583,
+     2.3777,
+     0.9632
+    ]
+   },
+   "D.L": {
+    "primary_deg": 3.14973,
+    "bend_deg": 2.846008,
+    "span_deg": [
+     2.4434,
+     2.8094,
+     1.2187
+    ]
+   },
+   "U.R": {
+    "primary_deg": 2.576952,
+    "bend_deg": 2.344997,
+    "span_deg": [
+     0.9581,
+     2.3788,
+     0.9633
+    ]
+   },
+   "D.R": {
+    "primary_deg": 2.584701,
+    "bend_deg": 2.84585,
+    "span_deg": [
+     2.4427,
+     2.8121,
+     1.2187
+    ]
+   }
+  },
+  "hem": {
+   "peak_mm": 16.336314,
+   "span_mm": [
+    [
+     14.1916,
+     25.134,
+     12.9289
+    ],
+    [
+     14.1469,
+     25.1341,
+     12.9263
+    ],
+    [
+     3.2825,
+     13.7735,
+     3.1145
+    ],
+    [
+     3.2522,
+     13.7732,
+     3.113
+    ]
+   ],
+   "waist_peak": 2.0999999046325684
+  },
+  "samples": 96,
+  "hits": [],
+  "focus_error_mm": 0.00011467185846145232
+ },
+ "3930": {
+  "start": 5082,
+  "end": 5166,
+  "n": 85,
+  "fps": 24.0,
+  "substeps": 6,
+  "actions": [
+   "W1 · 发梢 / 头部惯性.002",
+   "W1 · 外衣与裙摆 / 共用四区.002",
+   "W1 · 腰羽渐弯 / U.L.002",
+   "W1 · 腰羽渐弯 / D.L.002",
+   "W1 · 腰羽渐弯 / U.R.002",
+   "W1 · 腰羽渐弯 / D.R.002",
+   "W1 · 羽饰 / 分层角度.002",
+   "W1 · 丝带 / 0948.002",
+   "W1 · 丝带 / 0949.002",
+   "W1 · 丝带 / 0950.002",
+   "W1 · 后腰饰带 / 服装表面.002"
+  ],
+  "source": "evaluated pose matrices and angular frames",
+  "hidden_during_sampling": 152,
+  "gain": {
+   "hair": 1.0,
+   "silk": 1.0,
+   "hem": 1.0,
+   "wing": 1.0
+  },
+  "proxy": {
+   "hinges": 12,
+   "pivot_deg_s": 0.0,
+   "vertices": 36,
+   "links": 120,
+   "n": 85,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 0,
+   "peak_proxy_strain": 0.00082128684465399,
+   "max_hem_mm": 0.30919809919527985,
+   "rms_hem_mm": 0.07696087531403398
+  },
+  "hair": {
+   "Hair_Fringe_0_2": {
+    "peak_deg": 0.077274,
+    "span_deg": [
+     0.145,
+     0.0389,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_0_3": {
+    "peak_deg": 0.074166,
+    "span_deg": [
+     0.119,
+     0.0346,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_Fringe_1_2": {
+    "peak_deg": 0.074698,
+    "span_deg": [
+     0.1437,
+     0.0351,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_1_3": {
+    "peak_deg": 0.066566,
+    "span_deg": [
+     0.1187,
+     0.0275,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_TempleL_0_2": {
+    "peak_deg": 0.314704,
+    "span_deg": [
+     0.4919,
+     0.1512,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_0_3": {
+    "peak_deg": 0.438769,
+    "span_deg": [
+     0.6289,
+     0.1977,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleL_1_2": {
+    "peak_deg": 0.382939,
+    "span_deg": [
+     0.5655,
+     0.0987,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_1_3": {
+    "peak_deg": 0.528941,
+    "span_deg": [
+     0.7295,
+     0.1303,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_0_2": {
+    "peak_deg": 0.331726,
+    "span_deg": [
+     0.4566,
+     0.197,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_0_3": {
+    "peak_deg": 0.463602,
+    "span_deg": [
+     0.612,
+     0.2534,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_1_2": {
+    "peak_deg": 0.369977,
+    "span_deg": [
+     0.5096,
+     0.1251,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_1_3": {
+    "peak_deg": 0.515534,
+    "span_deg": [
+     0.7028,
+     0.1809,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_BackL_0_2": {
+    "peak_deg": 0.469654,
+    "span_deg": [
+     0.6774,
+     0.2083,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_0_3": {
+    "peak_deg": 0.62855,
+    "span_deg": [
+     0.8495,
+     0.2772,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackL_1_2": {
+    "peak_deg": 0.464216,
+    "span_deg": [
+     0.6161,
+     0.2952,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_1_3": {
+    "peak_deg": 0.623782,
+    "span_deg": [
+     0.7902,
+     0.3724,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_0_2": {
+    "peak_deg": 0.450223,
+    "span_deg": [
+     0.6117,
+     0.217,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_0_3": {
+    "peak_deg": 0.612206,
+    "span_deg": [
+     0.8213,
+     0.2888,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_1_2": {
+    "peak_deg": 0.454992,
+    "span_deg": [
+     0.5701,
+     0.2821,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_1_3": {
+    "peak_deg": 0.616269,
+    "span_deg": [
+     0.7701,
+     0.3405,
+     0.0
+    ],
+    "limit_deg": 2.98
+   }
+  },
+  "ribbon": {
+   "0948": {
+    "max_mm": 5.062026,
+    "span_mm": [
+     0.4881,
+     1.0707,
+     0.0602
+    ]
+   },
+   "0949": {
+    "max_mm": 15.494898,
+    "span_mm": [
+     0.5025,
+     1.0689,
+     0.1516
+    ]
+   },
+   "0950": {
+    "max_mm": 4.199381,
+    "span_mm": [
+     0.6572,
+     0.8403,
+     0.0333
+    ]
+   }
+  },
+  "wing": {
+   "U.L": {
+    "primary_deg": 4.057971,
+    "bend_deg": 0.195534,
+    "span_deg": [
+     0.0535,
+     0.2042,
+     0.0488
+    ]
+   },
+   "D.L": {
+    "primary_deg": 4.071875,
+    "bend_deg": 0.242487,
+    "span_deg": [
+     0.0672,
+     0.2577,
+     0.0272
+    ]
+   },
+   "U.R": {
+    "primary_deg": 4.151897,
+    "bend_deg": 0.193071,
+    "span_deg": [
+     0.0622,
+     0.2112,
+     0.0567
+    ]
+   },
+   "D.R": {
+    "primary_deg": 4.15808,
+    "bend_deg": 0.241287,
+    "span_deg": [
+     0.1017,
+     0.2626,
+     0.0441
+    ]
+   }
+  },
+  "hem": {
+   "peak_mm": 0.300993,
+   "span_mm": [
+    [
+     0.4139,
+     0.1867,
+     0.2054
+    ],
+    [
+     0.4344,
+     0.2521,
+     0.1982
+    ],
+    [
+     0.448,
+     0.3112,
+     0.1844
+    ],
+    [
+     0.4554,
+     0.2147,
+     0.2631
+    ]
+   ],
+   "waist_peak": 0.0
+  },
+  "samples": 19,
+  "hits": [],
+  "focus_error_mm": 8.783478757798513e-05
+ },
+ "4097": {
+  "start": 5168,
+  "end": 5349,
+  "n": 182,
+  "fps": 24.0,
+  "substeps": 6,
+  "actions": [
+   "W1 · 发梢 / 头部惯性.003",
+   "W1 · 外衣与裙摆 / 共用四区.003",
+   "W1 · 腰羽渐弯 / U.L.003",
+   "W1 · 腰羽渐弯 / D.L.003",
+   "W1 · 腰羽渐弯 / U.R.003",
+   "W1 · 腰羽渐弯 / D.R.003",
+   "W1 · 羽饰 / 分层角度.003",
+   "W1 · 丝带 / 0948.003",
+   "W1 · 丝带 / 0949.003",
+   "W1 · 丝带 / 0950.003",
+   "W1 · 后腰饰带 / 服装表面.003"
+  ],
+  "source": "evaluated pose matrices and angular frames",
+  "hidden_during_sampling": 152,
+  "gain": {
+   "hair": 1.0,
+   "silk": 1.0,
+   "hem": 1.0,
+   "wing": 1.0
+  },
+  "proxy": {
+   "hinges": 12,
+   "pivot_deg_s": 0.0,
+   "vertices": 36,
+   "links": 120,
+   "n": 182,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 895,
+   "peak_proxy_strain": 0.7861318539182776,
+   "max_hem_mm": 15.15763904629381,
+   "rms_hem_mm": 4.276700538169435
+  },
+  "hair": {
+   "Hair_Fringe_0_2": {
+    "peak_deg": 0.441697,
+    "span_deg": [
+     0.5084,
+     0.0146,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_0_3": {
+    "peak_deg": 0.311177,
+    "span_deg": [
+     0.3312,
+     0.0088,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_Fringe_1_2": {
+    "peak_deg": 0.438682,
+    "span_deg": [
+     0.5022,
+     0.0145,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_1_3": {
+    "peak_deg": 0.308225,
+    "span_deg": [
+     0.3242,
+     0.0091,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_TempleL_0_2": {
+    "peak_deg": 1.495682,
+    "span_deg": [
+     1.7235,
+     0.0749,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_0_3": {
+    "peak_deg": 1.774197,
+    "span_deg": [
+     1.8472,
+     0.0568,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleL_1_2": {
+    "peak_deg": 1.46491,
+    "span_deg": [
+     1.6847,
+     0.0089,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_1_3": {
+    "peak_deg": 1.721396,
+    "span_deg": [
+     1.7586,
+     0.0282,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_0_2": {
+    "peak_deg": 1.495162,
+    "span_deg": [
+     1.7053,
+     0.0732,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_0_3": {
+    "peak_deg": 1.776584,
+    "span_deg": [
+     1.841,
+     0.0547,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_1_2": {
+    "peak_deg": 1.463631,
+    "span_deg": [
+     1.679,
+     0.0193,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_1_3": {
+    "peak_deg": 1.719286,
+    "span_deg": [
+     1.7521,
+     0.0421,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_BackL_0_2": {
+    "peak_deg": 1.74712,
+    "span_deg": [
+     2.0277,
+     0.2795,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_0_3": {
+    "peak_deg": 1.952093,
+    "span_deg": [
+     2.0348,
+     0.3479,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackL_1_2": {
+    "peak_deg": 1.448238,
+    "span_deg": [
+     1.673,
+     0.3585,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_1_3": {
+    "peak_deg": 1.60284,
+    "span_deg": [
+     1.6725,
+     0.3616,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_0_2": {
+    "peak_deg": 1.735626,
+    "span_deg": [
+     2.0088,
+     0.3051,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_0_3": {
+    "peak_deg": 1.920226,
+    "span_deg": [
+     1.9958,
+     0.3857,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_1_2": {
+    "peak_deg": 1.412839,
+    "span_deg": [
+     1.6422,
+     0.3314,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_1_3": {
+    "peak_deg": 1.557098,
+    "span_deg": [
+     1.6363,
+     0.3176,
+     0.0
+    ],
+    "limit_deg": 2.98
+   }
+  },
+  "ribbon": {
+   "0948": {
+    "max_mm": 10.104392,
+    "span_mm": [
+     0.1122,
+     5.4227,
+     0.4998
+    ]
+   },
+   "0949": {
+    "max_mm": 20.58164,
+    "span_mm": [
+     0.1265,
+     5.4208,
+     0.9176
+    ]
+   },
+   "0950": {
+    "max_mm": 51.054413,
+    "span_mm": [
+     0.1654,
+     45.2639,
+     13.7849
+    ]
+   }
+  },
+  "wing": {
+   "U.L": {
+    "primary_deg": 3.958636,
+    "bend_deg": 2.299922,
+    "span_deg": [
+     1.162,
+     2.332,
+     1.2363
+    ]
+   },
+   "D.L": {
+    "primary_deg": 3.969866,
+    "bend_deg": 2.876678,
+    "span_deg": [
+     2.8362,
+     2.7631,
+     1.474
+    ]
+   },
+   "U.R": {
+    "primary_deg": 3.96224,
+    "bend_deg": 2.30004,
+    "span_deg": [
+     1.1625,
+     2.3325,
+     1.2355
+    ]
+   },
+   "D.R": {
+    "primary_deg": 3.981695,
+    "bend_deg": 2.877686,
+    "span_deg": [
+     2.8355,
+     2.764,
+     1.4723
+    ]
+   }
+  },
+  "hem": {
+   "peak_mm": 16.041108,
+   "span_mm": [
+    [
+     13.4313,
+     24.6884,
+     12.8787
+    ],
+    [
+     13.4011,
+     24.6852,
+     12.8826
+    ],
+    [
+     3.8269,
+     13.3717,
+     3.2935
+    ],
+    [
+     3.8373,
+     13.3759,
+     3.2841
+    ]
+   ],
+   "waist_peak": 2.0999999046325684
+  },
+  "samples": 182,
+  "hits": [],
+  "focus_error_mm": 0.00012377642365236368
+ },
+ "4350": {
+  "start": 5351,
+  "end": 5878,
+  "n": 528,
+  "fps": 24.0,
+  "substeps": 6,
+  "actions": [
+   "W1 · 发梢 / 头部惯性.004",
+   "W1 · 外衣与裙摆 / 共用四区.004",
+   "W1 · 腰羽渐弯 / U.L.004",
+   "W1 · 腰羽渐弯 / D.L.004",
+   "W1 · 腰羽渐弯 / U.R.004",
+   "W1 · 腰羽渐弯 / D.R.004",
+   "W1 · 羽饰 / 分层角度.004",
+   "W1 · 丝带 / 0948.004",
+   "W1 · 丝带 / 0949.004",
+   "W1 · 丝带 / 0950.004",
+   "W1 · 后腰饰带 / 服装表面.004"
+  ],
+  "source": "evaluated pose matrices and angular frames",
+  "hidden_during_sampling": 152,
+  "gain": {
+   "hair": 1.0,
+   "silk": 1.0,
+   "hem": 1.0,
+   "wing": 1.0
+  },
+  "proxy": {
+   "hinges": 12,
+   "pivot_deg_s": 56.25468063354492,
+   "vertices": 36,
+   "links": 120,
+   "n": 528,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 683,
+   "peak_proxy_strain": 0.0654766620652536,
+   "max_hem_mm": 14.83342695936799,
+   "rms_hem_mm": 2.8987878581168927
+  },
+  "hair": {
+   "Hair_Fringe_0_2": {
+    "peak_deg": 0.371054,
+    "span_deg": [
+     0.5963,
+     0.6192,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_0_3": {
+    "peak_deg": 0.27901,
+    "span_deg": [
+     0.4858,
+     0.4558,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_Fringe_1_2": {
+    "peak_deg": 0.374513,
+    "span_deg": [
+     0.5959,
+     0.5972,
+     0.0
+    ],
+    "limit_deg": 0.59
+   },
+   "Hair_Fringe_1_3": {
+    "peak_deg": 0.278784,
+    "span_deg": [
+     0.484,
+     0.438,
+     0.0
+    ],
+    "limit_deg": 0.38
+   },
+   "Hair_TempleL_0_2": {
+    "peak_deg": 1.204904,
+    "span_deg": [
+     2.1882,
+     1.4353,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_0_3": {
+    "peak_deg": 1.531626,
+    "span_deg": [
+     2.8568,
+     1.72,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleL_1_2": {
+    "peak_deg": 1.191275,
+    "span_deg": [
+     2.3761,
+     1.0201,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleL_1_3": {
+    "peak_deg": 1.563929,
+    "span_deg": [
+     3.0737,
+     1.3509,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_0_2": {
+    "peak_deg": 1.202395,
+    "span_deg": [
+     2.1458,
+     1.6867,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_0_3": {
+    "peak_deg": 1.532153,
+    "span_deg": [
+     2.8057,
+     2.0052,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_TempleR_1_2": {
+    "peak_deg": 1.190486,
+    "span_deg": [
+     2.32,
+     1.1861,
+     0.0
+    ],
+    "limit_deg": 2.04
+   },
+   "Hair_TempleR_1_3": {
+    "peak_deg": 1.514121,
+    "span_deg": [
+     3.0147,
+     1.5411,
+     0.0
+    ],
+    "limit_deg": 2.55
+   },
+   "Hair_BackL_0_2": {
+    "peak_deg": 1.456705,
+    "span_deg": [
+     2.8113,
+     1.7765,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_0_3": {
+    "peak_deg": 1.861347,
+    "span_deg": [
+     3.5083,
+     2.2689,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackL_1_2": {
+    "peak_deg": 1.447738,
+    "span_deg": [
+     2.514,
+     2.1584,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackL_1_3": {
+    "peak_deg": 1.849078,
+    "span_deg": [
+     3.1799,
+     2.5699,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_0_2": {
+    "peak_deg": 1.400924,
+    "span_deg": [
+     2.754,
+     1.8946,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_0_3": {
+    "peak_deg": 1.802302,
+    "span_deg": [
+     3.4386,
+     2.389,
+     0.0
+    ],
+    "limit_deg": 2.98
+   },
+   "Hair_BackR_1_2": {
+    "peak_deg": 1.414133,
+    "span_deg": [
+     2.4753,
+     2.2634,
+     0.0
+    ],
+    "limit_deg": 2.48
+   },
+   "Hair_BackR_1_3": {
+    "peak_deg": 1.820179,
+    "span_deg": [
+     3.1337,
+     2.6109,
+     0.0
+    ],
+    "limit_deg": 2.98
+   }
+  },
+  "ribbon": {
+   "0948": {
+    "max_mm": 9.566055,
+    "span_mm": [
+     6.0607,
+     7.2548,
+     0.534
+    ]
+   },
+   "0949": {
+    "max_mm": 20.014496,
+    "span_mm": [
+     6.9597,
+     7.2871,
+     1.131
+    ]
+   },
+   "0950": {
+    "max_mm": 8.02523,
+    "span_mm": [
+     9.3509,
+     5.8897,
+     0.3004
+    ]
+   }
+  },
+  "wing": {
+   "U.L": {
+    "primary_deg": 5.476617,
+    "bend_deg": 2.2341,
+    "span_deg": [
+     1.414,
+     2.4855,
+     3.1153
+    ]
+   },
+   "D.L": {
+    "primary_deg": 5.464975,
+    "bend_deg": 2.820544,
+    "span_deg": [
+     3.2318,
+     3.8469,
+     3.6068
+    ]
+   },
+   "U.R": {
+    "primary_deg": 3.577249,
+    "bend_deg": 2.025031,
+    "span_deg": [
+     1.3512,
+     2.8548,
+     2.9026
+    ]
+   },
+   "D.R": {
+    "primary_deg": 3.560021,
+    "bend_deg": 2.656801,
+    "span_deg": [
+     3.0999,
+     4.1128,
+     3.3954
+    ]
+   }
+  },
+  "hem": {
+   "peak_mm": 15.358793,
+   "span_mm": [
+    [
+     13.34,
+     14.4286,
+     8.1526
+    ],
+    [
+     13.46,
+     15.0528,
+     8.4577
+    ],
+    [
+     12.7635,
+     7.3095,
+     4.8256
+    ],
+    [
+     14.3766,
+     8.8079,
+     5.9628
+    ]
+   ],
+   "waist_peak": 2.1500000953674316
+  },
+  "samples": 19,
+  "hits": [],
+  "focus_error_mm": 0.0003407329993945863
+ }
+}

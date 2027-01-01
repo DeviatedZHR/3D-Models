@@ -1,0 +1,12 @@
+{
+ "file": "dataset-1_guide_normal_001.bvh",
+ "local": "Tools/moveguide.bvh",
+ "license": "CC BY-NC 4.0",
+ "credit": "© 2022 Bandai Namco Research Inc. All Rights Reserved.",
+ "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/master/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_guide_normal_001.bvh",
+ "sha256": "30069344e592775775a5868cf625b06d902bea61ca6b68ffae3b6d0560306ad9",
+ "frames": 86,
+ "hz": 30.000030000029998,
+ "retarget": "V58/Tools/arms58.py. Mirrored, time-warped, smoothed, oriented to the guide target. Finger curl and spread are procedural.",
+ "bridge": "74a3f45d0b636f51f4842e818aa78580c8710786c758d91889d973589f1e8832"
+}

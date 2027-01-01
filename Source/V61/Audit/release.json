@@ -1,0 +1,804 @@
+{
+ "sha256": "d94e7429f693090b71a46657ab2dac8e2c677e1cf907a42da0cd70d49d7fd683",
+ "V2": "811262447799791327072dc5dfd13ad929529557f99f09aacc1fe55556812544",
+ "frames": 336,
+ "range": [
+  4900,
+  5235
+ ],
+ "views": [
+  "full",
+  "face"
+ ],
+ "fps": 24,
+ "checks": {
+  "unchanged": true,
+  "self_contained": true,
+  "new_tracks_after_V60": true,
+  "new_objects_scoped": true,
+  "expected_motion": true,
+  "original_groups_preserved": true,
+  "verified_parent": true,
+  "original_eyes": true,
+  "original_cameras": true,
+  "original_gaze": true,
+  "preview_clip": true,
+  "new_framing": true,
+  "new_face_visible": true,
+  "new_eyes": true,
+  "root_bones_fixed": true,
+  "read_only": true
+ },
+ "clothing": {
+  "hits": {},
+  "seam": {},
+  "inner": {},
+  "airborne": [],
+  "L": {
+   "ground": [
+    [
+     4900,
+     5235
+    ]
+   ],
+   "gap": [
+    [
+     0.00048,
+     4900
+    ],
+    [
+     0.00048,
+     5235
+    ]
+   ],
+   "knee": [
+    [
+     1.77475,
+     4900
+    ],
+    [
+     1.77475,
+     5235
+    ]
+   ],
+   "bend_mm": [
+    [
+     6.16541,
+     4900
+    ],
+    [
+     6.16541,
+     5235
+    ]
+   ],
+   "elbow": [
+    [
+     15.08256,
+     4983
+    ],
+    [
+     95.80936,
+     5002
+    ]
+   ],
+   "slide": [
+    [
+     0.0,
+     4901
+    ],
+    [
+     0.0,
+     5235
+    ]
+   ],
+   "slide_max": [
+    [
+     0.0,
+     4901
+    ],
+    [
+     0.0,
+     5235
+    ]
+   ],
+   "under_floor_gt_1mm": [],
+   "contact_drift_mm": [
+    {
+     "frames": [
+      4900,
+      5235
+     ],
+     "pairs": 335,
+     "with_shared": 335,
+     "sum_median": 0.0
+    }
+   ],
+   "slide_gt_4mm": [],
+   "peak_knee_delta": [
+    0.0,
+    5235
+   ]
+  },
+  "R": {
+   "ground": [
+    [
+     4900,
+     5235
+    ]
+   ],
+   "gap": [
+    [
+     -0.0,
+     4900
+    ],
+    [
+     -0.0,
+     5235
+    ]
+   ],
+   "knee": [
+    [
+     1.77503,
+     4900
+    ],
+    [
+     1.77503,
+     5235
+    ]
+   ],
+   "bend_mm": [
+    [
+     6.16638,
+     4900
+    ],
+    [
+     6.16638,
+     5235
+    ]
+   ],
+   "elbow": [
+    [
+     14.95653,
+     5070
+    ],
+    [
+     19.34283,
+     5120
+    ]
+   ],
+   "slide": [
+    [
+     0.0,
+     4901
+    ],
+    [
+     0.0,
+     5235
+    ]
+   ],
+   "slide_max": [
+    [
+     0.0,
+     4901
+    ],
+    [
+     0.0,
+     5235
+    ]
+   ],
+   "under_floor_gt_1mm": [],
+   "contact_drift_mm": [
+    {
+     "frames": [
+      4900,
+      5235
+     ],
+     "pairs": 335,
+     "with_shared": 335,
+     "sum_median": 0.0
+    }
+   ],
+   "slide_gt_4mm": [],
+   "peak_knee_delta": [
+    0.0,
+    5235
+   ]
+  },
+  "peak_rot": [
+   10.53145,
+   4991,
+   "Forearm_1.L"
+  ],
+  "peak_speed": [
+   43.98964,
+   4991,
+   "Wrist.L"
+  ],
+  "peak_dv": [
+   12.72281,
+   4989,
+   "Wrist.L"
+  ],
+  "anchors": {
+   "0938": [
+    33,
+    33
+   ],
+   "0939": [
+    35,
+    35
+   ],
+   "0940": [
+    97,
+    97
+   ]
+  },
+  "pin_max_mm": {
+   "0938": 0.0,
+   "0939": 0.0,
+   "0940": 0.0
+  }
+ },
+ "ribbon_and_belt": 0,
+ "extra_frames": 252,
+ "secondary_test": {
+  "cuts": [
+   {
+    "name": "turn",
+    "start": 5400,
+    "end": 5468,
+    "base": 3750,
+    "scale": 0.82,
+    "n": 69
+   },
+   {
+    "name": "crouch",
+    "start": 5469,
+    "end": 5545,
+    "base": 3834,
+    "scale": 0.8,
+    "n": 77
+   },
+   {
+    "name": "arms",
+    "start": 5546,
+    "end": 5651,
+    "base": 3930,
+    "scale": 1.25,
+    "n": 106
+   }
+  ],
+  "sha256": "3643531a119c1b0d6f74d6709351b961dff525ab4c71e1bd304ecf17635847a5",
+  "clothing": {
+   "hits": {},
+   "seam": {},
+   "inner": {},
+   "airborne": [],
+   "L": {
+    "ground": [
+     [
+      5400,
+      5405
+     ],
+     [
+      5419,
+      5430
+     ],
+     [
+      5440,
+      5455
+     ],
+     [
+      5467,
+      5651
+     ]
+    ],
+    "gap": [
+     [
+      -0.31226,
+      5535
+     ],
+     [
+      39.5095,
+      5415
+     ]
+    ],
+    "knee": [
+     [
+      1.77475,
+      5546
+     ],
+     [
+      97.14016,
+      5499
+     ]
+    ],
+    "bend_mm": [
+     [
+      6.16541,
+      5546
+     ],
+     [
+      273.2038,
+      5497
+     ]
+    ],
+    "elbow": [
+     [
+      13.81048,
+      5546
+     ],
+     [
+      67.56308,
+      5578
+     ]
+    ],
+    "slide": [
+     [
+      0.0,
+      5547
+     ],
+     [
+      6.67381,
+      5468
+     ]
+    ],
+    "slide_max": [
+     [
+      0.0,
+      5547
+     ],
+     [
+      6.78166,
+      5468
+     ]
+    ],
+    "under_floor_gt_1mm": [],
+    "contact_drift_mm": [
+     {
+      "frames": [
+       5400,
+       5405
+      ],
+      "pairs": 5,
+      "with_shared": 5,
+      "sum_median": 0.25346
+     },
+     {
+      "frames": [
+       5419,
+       5430
+      ],
+      "pairs": 11,
+      "with_shared": 11,
+      "sum_median": 4.44092
+     },
+     {
+      "frames": [
+       5440,
+       5455
+      ],
+      "pairs": 15,
+      "with_shared": 14,
+      "sum_median": 2.04188
+     },
+     {
+      "frames": [
+       5467,
+       5651
+      ],
+      "pairs": 184,
+      "with_shared": 182,
+      "sum_median": 7.88366
+     }
+    ],
+    "slide_gt_4mm": [
+     [
+      5468,
+      5468
+     ]
+    ],
+    "peak_knee_delta": [
+     9.53678,
+     5478
+    ]
+   },
+   "R": {
+    "ground": [
+     [
+      5406,
+      5418
+     ],
+     [
+      5429,
+      5439
+     ],
+     [
+      5456,
+      5466
+     ],
+     [
+      5469,
+      5651
+     ]
+    ],
+    "gap": [
+     [
+      -0.31252,
+      5535
+     ],
+     [
+      66.51994,
+      5400
+     ]
+    ],
+    "knee": [
+     [
+      1.77492,
+      5544
+     ],
+     [
+      97.14017,
+      5499
+     ]
+    ],
+    "bend_mm": [
+     [
+      6.166,
+      5544
+     ],
+     [
+      273.20325,
+      5497
+     ]
+    ],
+    "elbow": [
+     [
+      13.80981,
+      5546
+     ],
+     [
+      62.44003,
+      5591
+     ]
+    ],
+    "slide": [
+     [
+      0.0,
+      5474
+     ],
+     [
+      13.32304,
+      5407
+     ]
+    ],
+    "slide_max": [
+     [
+      0.0,
+      5547
+     ],
+     [
+      13.32304,
+      5407
+     ]
+    ],
+    "under_floor_gt_1mm": [],
+    "contact_drift_mm": [
+     {
+      "frames": [
+       5406,
+       5418
+      ],
+      "pairs": 12,
+      "with_shared": 12,
+      "sum_median": 14.1738
+     },
+     {
+      "frames": [
+       5429,
+       5439
+      ],
+      "pairs": 10,
+      "with_shared": 10,
+      "sum_median": 1.18396
+     },
+     {
+      "frames": [
+       5456,
+       5466
+      ],
+      "pairs": 10,
+      "with_shared": 10,
+      "sum_median": 0.28645
+     },
+     {
+      "frames": [
+       5469,
+       5651
+      ],
+      "pairs": 182,
+      "with_shared": 181,
+      "sum_median": 1.20822
+     }
+    ],
+    "slide_gt_4mm": [
+     [
+      5407,
+      5407
+     ]
+    ],
+    "peak_knee_delta": [
+     9.53678,
+     5478
+    ]
+   },
+   "peak_rot": [
+    23.31992,
+    5436,
+    "Toes.L"
+   ],
+   "peak_speed": [
+    146.50354,
+    5414,
+    "Toes.L"
+   ],
+   "peak_dv": [
+    36.37408,
+    5410,
+    "Toes.L"
+   ],
+   "anchors": {
+    "0938": [
+     33,
+     33
+    ],
+    "0939": [
+     35,
+     35
+    ],
+    "0940": [
+     97,
+     97
+    ]
+   },
+   "pin_max_mm": {
+    "0938": 0.0,
+    "0939": 0.0,
+    "0940": 0.0
+   }
+  },
+  "ribbon_and_belt": 0
+ },
+ "render_match": {
+  "original": "a4c8cec1871c979b006a3fcabdce9fd9a3bbf51a55d352564ab6ddc1368e21d6",
+  "release": "d94e7429f693090b71a46657ab2dac8e2c677e1cf907a42da0cd70d49d7fd683",
+  "render_mesh_count": 146,
+  "identical_evaluated_frames": 336
+ },
+ "delivery": {
+  "file": "基石少女-V61-W3-完整版.blend",
+  "sha256": "9902aa8192b2fdae94b5a7224454b4a158c380d8837909f76a6e103340041c97",
+  "frames": 588,
+  "identical": true,
+  "recalculated": {
+   "4900": {
+    "end": 5235,
+    "unchanged": true,
+    "n": 11
+   },
+   "5400": {
+    "end": 5468,
+    "unchanged": true,
+    "n": 11
+   },
+   "5469": {
+    "end": 5545,
+    "unchanged": true,
+    "n": 11
+   },
+   "5546": {
+    "end": 5651,
+    "unchanged": true,
+    "n": 11
+   }
+  },
+  "checks": {
+   "unchanged": true,
+   "self_contained": true,
+   "new_tracks_after_V60": true,
+   "new_objects_scoped": true,
+   "expected_motion": true,
+   "original_groups_preserved": true,
+   "verified_parent": true,
+   "original_eyes": true,
+   "original_cameras": true,
+   "original_gaze": true,
+   "preview_clip": true,
+   "new_framing": true,
+   "new_face_visible": true,
+   "new_eyes": true,
+   "root_bones_fixed": true,
+   "read_only": true
+  }
+ },
+ "heel_test": {
+  "5468": {
+   "side": "L",
+   "samples": 33,
+   "median_mm": 6.6738104820251465,
+   "height_mm": [
+    0.6978409886360168,
+    0.6031478643417358,
+    0.5098982453346252,
+    0.4172968566417694,
+    0.32624703645706177,
+    0.23596647381782532,
+    0.14692085981369019,
+    0.05912322551012039,
+    -0.005309396423399448,
+    -0.021035710349678993,
+    -0.03558855503797531,
+    -0.04880588501691818,
+    -0.06060946732759476,
+    -0.07148917764425278,
+    -0.08085828274488449,
+    -0.08886020630598068,
+    -0.09573522955179214,
+    -0.10131943970918655,
+    -0.10553088039159775,
+    -0.10841798037290573,
+    -0.11025268584489822,
+    -0.1105041429400444,
+    -0.10973487049341202,
+    -0.10752204805612564,
+    -0.10411527007818222,
+    -0.09937483817338943,
+    -0.09337339550256729,
+    -0.0860215350985527,
+    -0.07746268063783646,
+    -0.06754409521818161,
+    -0.05633842200040817,
+    -0.04384379833936691,
+    -0.029970819130539894
+   ],
+   "at_one_mm": [
+    5467.0,
+    6.676249027252197
+   ],
+   "at_floor": [
+    5467.25,
+    0.012710589915513992
+   ],
+   "at_quarter_mm": [
+    5467.15625,
+    2.3219776153564453
+   ]
+  },
+  "5407": {
+   "side": "R",
+   "samples": 33,
+   "median_mm": 13.323031425476074,
+   "height_mm": [
+    1.6403357982635498,
+    1.533516764640808,
+    1.428450584411621,
+    1.3251445293426514,
+    1.2237086296081543,
+    1.1240310668945312,
+    1.0261285305023193,
+    0.9302022457122803,
+    0.835935652256012,
+    0.7435186505317688,
+    0.6529977917671204,
+    0.5642725825309753,
+    0.4773746132850647,
+    0.39217349886894226,
+    0.3087475001811981,
+    0.22746722400188446,
+    0.14790061116218567,
+    0.07013890892267227,
+    -0.0027389463502913713,
+    -0.03480251878499985,
+    -0.06435152143239975,
+    -0.09136173874139786,
+    -0.1159914955496788,
+    -0.13780494034290314,
+    -0.15713174641132355,
+    -0.17399799823760986,
+    -0.18834781646728516,
+    -0.20015326142311096,
+    -0.20932306349277496,
+    -0.21591682732105255,
+    -0.21995876729488373,
+    -0.22137251496315002,
+    -0.22028100490570068
+   ],
+   "at_one_mm": [
+    5406.21875,
+    8.114028930664062
+   ],
+   "at_floor": [
+    5406.5625,
+    0.09756264835596085
+   ],
+   "at_quarter_mm": [
+    5406.46875,
+    2.1679561138153076
+   ]
+  }
+ },
+ "films": {
+  "full": {
+   "file": "基石少女-V61-引路-全身.mp4",
+   "sha256": "63e04babfb6e4fb113cd65bdad78bb7ae139dd491166db77c32a814eae8379cc",
+   "decoded_frames": 336,
+   "mae_mean": 2.1233156162735156,
+   "mae_max": 2.1834529320987652,
+   "min_motion": 0.021870177469135804,
+   "peak_motion": 2.553690200617284,
+   "peak_between": 89
+  },
+  "face": {
+   "file": "基石少女-V61-引路-面部近景.mp4",
+   "sha256": "8f612dd1361387800b5d029c122002645fe2a7a7f2bc664e5d0ed490d8935bc9",
+   "decoded_frames": 336,
+   "mae_mean": 2.5664210390946502,
+   "mae_max": 2.690652488425926,
+   "min_motion": 0.2995635609567901,
+   "peak_motion": 9.075477430555555,
+   "peak_between": 219
+  },
+  "pair": {
+   "file": "基石少女-V61-引路-双机位.mp4",
+   "sha256": "d92f05fb0d4de6e62369290b10dc2febdb395cef9506f6b9592d915ca3fa557d",
+   "decoded_frames": 336,
+   "mae_mean": 2.567124996555335,
+   "mae_max": 2.6994285300925926,
+   "min_motion": 0.15932508680555554,
+   "peak_motion": 5.585539158950617,
+   "peak_between": 218
+  },
+  "DW3": {
+   "file": "基石少女-V61-急转蹲起与举臂.mp4",
+   "sha256": "9c6d2b45dde78e00ffd107bda6953680b7b931b3b5ad43726c75ed9db964246c",
+   "decoded_frames": 252,
+   "mae_mean": 2.085250223739187,
+   "mae_max": 2.1668869874338625,
+   "min_motion": 0.2201789847883598,
+   "peak_motion": 10.929240244708994,
+   "peak_between": 145
+  }
+ },
+ "scripts": {
+  "actions.py": "a1173579cb090771c6d96b4075071526187fbb1941aaed94fc5a4497c192bea5",
+  "adapt61.py": "cc4c712b0268865fd06ea16ed620e291a7d1f60c42903f07405cc00dc2cf96b7",
+  "adapt_xpbd.py": "706e8098811fee1aeb4ff0d2d7cb5bb1ee5052faa4b49b2f596b31a427adc4cc",
+  "base.py": "c4651b3f8b2854d1693dd2443c1464e369a8c8b5ba3fa54e0c7994d0295ccb0e",
+  "build.py": "94395ee9ed2e0cbc5feca04537925c9664b99eb252083790e7095f76a45dad3d",
+  "camera61.py": "9e542bb19954d832bc4fcd9c1435972afc2154ff504db57b18180375dabab489",
+  "check56.py": "5aecbc9e5d8b69560a77196e328c11e2e39d3670c1f2be1302543b71c9a57a48",
+  "combine61.py": "0602123e8d102643414968cf5dbe24f2f03d7ab426370ee318cac09d31f758a1",
+  "contact61.py": "c8c06de3dae7509bcbc0bbc4e7a8d3044cf41a36a02f52558e246bc23b0c7cef",
+  "film.py": "dc2811ea19478556d675da3b3c2cda8a367b3887f95a59e20cd37c8f992c0816",
+  "flex61.py": "8a7adb8427bc02e059586ae3419ac01b11f0f3ba13149570b7e438b3df7c2acc",
+  "identity61.py": "8797ec73e23a7a92b22c331739df1fbab13d642fd115ac7f44467bc5aa6e2829",
+  "manual61.py": "9a47a75f5f7caf5ef5bf42c014e9379fd374d88c03513fab4701fc43caff71ad",
+  "manualtest.py": "1f639bfabdff61ae3cb73917c89d8ddb0ebd3b2147f1c21d054029442a319cab",
+  "match61.py": "45cd9ccaf98dd920234d7d950923e68fc681094d66679db4ae26f3dcd360d1bc",
+  "mesh.py": "c7b521d050490cfe52ee772f14aefb054405a56b82238ad3bb4245c895889b2f",
+  "move61.py": "6a50c2eb8a848f239da58fc4f068bf2932bc778c533bc9ddd6a87a39cd597c2d",
+  "moveguide.py": "a4ecc8a564f97c28e239823d71c56475a5dd8282ec829769d20096a9ace5ef07",
+  "range61.py": "5bff74bbe9183310181145e35be4bd9d14c91af188194bb2026cc48edd6a5a3d",
+  "rangeview.py": "4bbb5e54dee89ed199ea037d5e5427112bc98001b4f8a919ac4ded49551ad03f",
+  "reel.py": "8b2ce64d3170bd4fac1dd22beaabbd910f34c0421a5d3e76337a8d15aa3baf90",
+  "render.py": "180e52faca377a81a4c6332945bb177454d960211df73d5afa0c1a682aa9c8f8",
+  "replay61.py": "85564451138075157088d8a5c85d5d463fb6354dd317506ce48df99377f6cef2",
+  "ribcheck.py": "f826d98cb01382c9e7130c35fcab994b1b3deaaec5942edf42d304df04bb3bd3",
+  "silk61.py": "141f2873b10cb5b3fc0bb3efdaa34d20be417a11081f3d994bbe0a79adbd3ab7",
+  "stage.py": "9b2f674aa003185c19519e0933b3025aa2f8e9a2566c4234b835ab57fffb5ea6",
+  "studio.py": "ca7ccaf4bc06bbc62ea41f9aeecea1814dac18db5bda803b9d5770024736df36",
+  "survey.py": "fdd0877eac6166ddc65aaed9fc24579f44a1ae065331b3d0b3a51c4a06154cb5",
+  "survey_trim.py": "7697bfd2e5fd73db99d58edd0c3a57a2c1fdfc2a2fb68c1a64dcaf97d7b52f7d",
+  "verify61.py": "9f1ac74e850ee1cf8461bb3b49700abd5d00f1ec76a5e1d4e73bc69752bebfd6"
+ }
+}
