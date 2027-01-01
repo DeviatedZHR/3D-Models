@@ -1,0 +1,67 @@
+{
+  "L": {
+    "ik_error_mm": 4.020706333275398e-06,
+    "peak_knee_deg": 22.30168153514495,
+    "knee_delta_deg": 2.7102335585126553,
+    "peak_foot_delta_deg": 1.1784860705743594,
+    "slip_mm": 0.019452602848967736,
+    "lift_mm": 0.0,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        95
+      ]
+    ]
+  },
+  "R": {
+    "ik_error_mm": 3.459156256739192e-06,
+    "peak_knee_deg": 18.498536608630967,
+    "knee_delta_deg": 0.849544715280043,
+    "peak_foot_delta_deg": 0.938350507580507,
+    "slip_mm": 0.005776087521821939,
+    "lift_mm": 0.0,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        95
+      ]
+    ]
+  },
+  "airborne": [],
+  "min_shoe_distance_mm": 118.78,
+  "min_knee_distance_mm": 180.99,
+  "peak_yaw_change_deg": 0.91,
+  "source": "D:\\model\\V49\\Motion\\sources\\hold\\shuffle_turn_in_place.bvh",
+  "sha256": "7087b1c65a9686fcadc2468b471756bb2486e708c75a4ecb9777005e180b401e",
+  "script_sha256": "acd1604dce0b3639aada62b4eca682d07e3db9f8b163b10bdfa27adfc1578a23",
+  "source_range": [
+    14320,
+    14795
+  ],
+  "fps": 24,
+  "output_frames": 96,
+  "end_yaw_deg": -31.800680588512243,
+  "end_m": [
+    -0.05913680423764343,
+    -0.00566201731338559,
+    -0.011406748062735863
+  ],
+  "leg_length_ratio": 0.9196007155112339,
+  "solver": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "iterations": 144,
+  "width_factor": 0.6906328223297832,
+  "original_path_m": 0.3985178302197054,
+  "path_m": 0.3664772818140253,
+  "separation": {
+    "counter_guard_mm": 93.17538753151894,
+    "pivot_turn": false,
+    "transverse_weight": 0.0,
+    "transverse_scale": 1.0,
+    "peak_abduction_difference": 0.0865071570907446,
+    "original_sole_mm": 118.78442583279124,
+    "original_ankle_mm": 191.1491832615786,
+    "peak_translation_mm": 0.0
+  }
+}

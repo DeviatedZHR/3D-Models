@@ -1,0 +1,118 @@
+{
+  "L": {
+    "ik_error_mm": 6.176743473528092e-06,
+    "peak_knee_deg": 61.971934316372774,
+    "knee_delta_deg": 7.693386972690764,
+    "peak_foot_delta_deg": 12.865392297246098,
+    "slip_mm": 0.06754461929867635,
+    "lift_mm": 44.11302685797222,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        7
+      ],
+      [
+        21,
+        32
+      ],
+      [
+        47,
+        58
+      ],
+      [
+        73,
+        79
+      ]
+    ]
+  },
+  "R": {
+    "ik_error_mm": 3.445931705152461e-06,
+    "peak_knee_deg": 73.25631019532848,
+    "knee_delta_deg": 7.874528835497795,
+    "peak_foot_delta_deg": 14.640348487533679,
+    "slip_mm": 0.09162733455366358,
+    "lift_mm": 66.81677077765472,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        7,
+        20
+      ],
+      [
+        33,
+        46
+      ],
+      [
+        59,
+        72
+      ]
+    ]
+  },
+  "airborne": [],
+  "min_shoe_distance_mm": 48.98,
+  "min_knee_distance_mm": 153.71,
+  "peak_yaw_change_deg": 4.07,
+  "source": "D:\\model\\V49\\Motion\\sources\\bandai\\dataset-2_walk-turn-right_normal_001.bvh",
+  "sha256": "9bd51f35392773dec98fbc78a0277015106f4f397ad96b984536c1e5472d2bc8",
+  "script_sha256": "0692f8d02d0d19abd3c50c5dedcc95e7ddaea98acfede475ce506a20724279c9",
+  "source_range": [
+    0,
+    99
+  ],
+  "fps": 24,
+  "output_frames": 80,
+  "end_yaw_deg": -100.69475833457257,
+  "end_m": [
+    -2.300908687108334,
+    -1.7518043150690008,
+    -0.028651205120854534
+  ],
+  "leg_length_ratio": 0.9949984239170192,
+  "solver": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "iterations": 295,
+  "width_factor": 1.1798805721114602,
+  "original_path_m": 3.773847550438434,
+  "path_m": 3.7549723647893445,
+  "separation": {
+    "counter_guard_mm": 93.17538753151894,
+    "pivot_turn": false,
+    "transverse_weight": 0.0,
+    "transverse_scale": 1.0,
+    "peak_abduction_difference": 0.2676500041805514,
+    "original_sole_mm": 10.32308760674566,
+    "original_ankle_mm": 37.01268538895119,
+    "peak_translation_mm": 123.69372099489055
+  },
+  "bvh_frames": 100,
+  "source_dt_s": 0.0333333,
+  "source_coordinates": "X left, Y up, Z forward, centimetres",
+  "calibration": {
+    "L": {
+      "ankle_height_m": 0.11739289127104352,
+      "flat_foot_direction_local": [
+        0.7706266677063389,
+        0.012044187839993087,
+        0.6371730350219625
+      ],
+      "metatarsal_m": 0.11752649821989375,
+      "weighted_samples": 16
+    },
+    "R": {
+      "ankle_height_m": 0.11739414573219176,
+      "flat_foot_direction_local": [
+        -0.7706314818043839,
+        -0.012052005634932311,
+        -0.6371670647578664
+      ],
+      "metatarsal_m": 0.11752729230811759,
+      "weighted_samples": 16
+    }
+  },
+  "kernel_sha256": "acd1604dce0b3639aada62b4eca682d07e3db9f8b163b10bdfa27adfc1578a23",
+  "rig_sha256": "ae83f579187b661c547240ddda37e187d3954ccf29cbacd71384b077fa5a4513",
+  "npz_sha256": "026ad63ed1721d95042346becacbd6a965031dcacffbdd99c7b903ddaa67771b",
+  "license": "© 2022 Bandai Namco Research Inc., CC BY-NC 4.0",
+  "url": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset",
+  "adaptation": "Entire BVH, FK and SLERP to 24 Hz. Virtual sole markers measured from stationary ankle samples. Common R1 retarget, contact and two-link IK."
+}

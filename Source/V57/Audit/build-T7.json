@@ -1,0 +1,96 @@
+{
+ "source": "5110b111bb91f25f49b134eec2eee9b35c1ad71275b2c3453e4afe6e12c4db5e",
+ "order": [
+  {
+   "name": "落座与起身",
+   "start": 2460,
+   "end": 2655,
+   "file": "chairA"
+  }
+ ],
+ "sim": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 196,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1747,
+   "peak_proxy_strain": 0.7989302005942376,
+   "max_hem_mm": 14.774692990761322,
+   "rms_hem_mm": 3.801543159337959,
+   "waist_peak": 0.0
+  }
+ ],
+ "sweep": {
+  "name": "S1 · 内裙后幅与后背净空",
+  "skin": "K2 / 0972.001",
+  "lower_mm": 2.6,
+  "pressure_mm": [
+   9.0,
+   3.0
+  ],
+  "backing_mm": 0.032,
+  "front_mm": 0.022
+ },
+ "bodice": {
+  "name": "S1 · 里外衣片净空",
+  "source": "B1 / Dress · 体表外扩.002",
+  "panel": "K2 / 0940.001",
+  "probes": [
+   133,
+   313,
+   741,
+   1259,
+   665
+  ],
+  "max_mm": [
+   2.5,
+   2.5,
+   8.6,
+   1.45,
+   2.6
+  ]
+ },
+ "armhole": {
+  "return_source": [
+   3,
+   5,
+   8,
+   2169,
+   2170
+  ],
+  "connector": [
+   20,
+   22,
+   24,
+   73,
+   76
+  ],
+  "0938": {
+   "reach": [
+    0.005,
+    -0.00175,
+    0.0
+   ],
+   "points": 113
+  },
+  "0939": {
+   "reach": [
+    -0.004,
+    -0.002,
+    0.0
+   ],
+   "points": 114
+  },
+  "crease_mm": [
+   0.34,
+   0.6
+  ]
+ },
+ "wrists": {
+  "trim_max_mm": 3.6,
+  "metal_max_mm": 8.1
+ },
+ "sha256": "e8b43984ae353da927ff4796aefb3ce00228bb21541a27854e2ac8554d45c572"
+}

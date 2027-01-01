@@ -1,0 +1,263 @@
+{
+ "source": "5110b111bb91f25f49b134eec2eee9b35c1ad71275b2c3453e4afe6e12c4db5e",
+ "order": [
+  {
+   "name": "向左转身",
+   "start": 2460,
+   "end": 2541,
+   "file": "b57Left"
+  },
+  {
+   "name": "侧身坐起",
+   "start": 2542,
+   "end": 2690,
+   "file": "chairB"
+  },
+  {
+   "name": "原地换向",
+   "start": 2691,
+   "end": 2851,
+   "file": "shuffle"
+  },
+  {
+   "name": "后退",
+   "start": 2852,
+   "end": 2876,
+   "file": "b57Back"
+  },
+  {
+   "name": "向右转身",
+   "start": 2877,
+   "end": 2956,
+   "file": "b57Right"
+  },
+  {
+   "name": "轻快步行",
+   "start": 2957,
+   "end": 3124,
+   "file": "b57Young"
+  },
+  {
+   "name": "落座与起身",
+   "start": 3125,
+   "end": 3320,
+   "file": "chairA"
+  },
+  {
+   "name": "舒缓步行",
+   "start": 3321,
+   "end": 3520,
+   "file": "b57Soft"
+  },
+  {
+   "name": "自然步行",
+   "start": 3521,
+   "end": 3739,
+   "file": "b57Normal"
+  }
+ ],
+ "sim": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 82,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 582,
+   "peak_proxy_strain": 0.062433359593045745,
+   "max_hem_mm": 12.786334661173393,
+   "rms_hem_mm": 5.022238768806676,
+   "waist_peak": 2.15
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 149,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1413,
+   "peak_proxy_strain": 0.8019186317456248,
+   "max_hem_mm": 14.804210115964196,
+   "rms_hem_mm": 4.991112846039685,
+   "waist_peak": 0.0
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 161,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 0,
+   "peak_proxy_strain": 0.005660216179560917,
+   "max_hem_mm": 1.6828917799316352,
+   "rms_hem_mm": 0.49974828646114977,
+   "waist_peak": 1.88
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 25,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 152,
+   "peak_proxy_strain": 0.09359066228239499,
+   "max_hem_mm": 13.315577328190056,
+   "rms_hem_mm": 4.7943165653070725,
+   "waist_peak": 1.88
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 80,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 593,
+   "peak_proxy_strain": 0.08817549091540156,
+   "max_hem_mm": 12.805926648681305,
+   "rms_hem_mm": 5.493027193522014,
+   "waist_peak": 2.1
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 168,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1091,
+   "peak_proxy_strain": 0.0874140493254969,
+   "max_hem_mm": 14.145926855419988,
+   "rms_hem_mm": 6.384122911889041,
+   "waist_peak": 2.15
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 196,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1747,
+   "peak_proxy_strain": 0.7989302005942376,
+   "max_hem_mm": 14.774692990761322,
+   "rms_hem_mm": 3.801543159337959,
+   "waist_peak": 0.0
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 200,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1183,
+   "peak_proxy_strain": 0.07458696070575477,
+   "max_hem_mm": 13.740172927645629,
+   "rms_hem_mm": 5.466681224581226,
+   "waist_peak": 1.88
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 219,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1498,
+   "peak_proxy_strain": 0.09069085604421145,
+   "max_hem_mm": 13.917915869398971,
+   "rms_hem_mm": 5.575910218776527,
+   "waist_peak": 1.88
+  }
+ ],
+ "sweep": {
+  "name": "S1 · 内裙后幅与后背净空",
+  "skin": "K2 / 0972.001",
+  "lower_mm": 2.6,
+  "pressure_mm": [
+   9.0,
+   3.0
+  ],
+  "backing_mm": 0.032,
+  "front_mm": 0.022
+ },
+ "bodice": {
+  "name": "S1 · 里外衣片净空",
+  "source": "B1 / Dress · 体表外扩.002",
+  "panel": "K2 / 0940.001",
+  "probes": [
+   133,
+   313,
+   741,
+   1259,
+   665
+  ],
+  "max_mm": [
+   2.5,
+   2.5,
+   8.6,
+   1.45,
+   2.6
+  ]
+ },
+ "armhole": {
+  "return_source": [
+   3,
+   5,
+   8,
+   2169,
+   2170
+  ],
+  "connector": [
+   20,
+   22,
+   24,
+   73,
+   76
+  ],
+  "0938": {
+   "reach": [
+    0.005,
+    -0.00175,
+    0.0
+   ],
+   "points": 113
+  },
+  "0939": {
+   "reach": [
+    -0.004,
+    -0.002,
+    0.0
+   ],
+   "points": 114
+  },
+  "crease_mm": [
+   0.34,
+   0.6
+  ]
+ },
+ "wrists": {
+  "trim_max_mm": 3.6,
+  "metal_max_mm": 8.1
+ },
+ "sha256": "40d7fec4a539ec0f9c0ebafee665747c09d8d74e2ae82cca988211a9d32035e7",
+ "palm": {
+  "landmarks": [
+   697,
+   2034
+  ],
+  "distance_mm": [
+   32,
+   58
+  ]
+ },
+ "edgeguard": {
+  "name": "S1 · 前襟交叉边净空",
+  "panel": [
+   230,
+   234
+  ],
+  "seam": [
+   50,
+   51
+  ],
+  "max_mm": 0.2112,
+  "buffer_mm": 0.00018
+ }
+}

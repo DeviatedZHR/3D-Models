@@ -1,0 +1,158 @@
+{
+  "L": {
+    "ik_error_mm": 6.383638778892956e-06,
+    "peak_knee_deg": 65.41204144421452,
+    "knee_delta_deg": 7.881673303018104,
+    "peak_foot_delta_deg": 13.786517350809408,
+    "slip_mm": 0.07953840515950733,
+    "lift_mm": 56.67186941590028,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        25
+      ],
+      [
+        39,
+        51
+      ],
+      [
+        65,
+        77
+      ],
+      [
+        91,
+        104
+      ],
+      [
+        118,
+        131
+      ],
+      [
+        145,
+        157
+      ],
+      [
+        171,
+        183
+      ],
+      [
+        197,
+        209
+      ]
+    ]
+  },
+  "R": {
+    "ik_error_mm": 3.475530748771517e-06,
+    "peak_knee_deg": 64.35768577590484,
+    "knee_delta_deg": 7.863899267576034,
+    "peak_foot_delta_deg": 13.96372158344041,
+    "slip_mm": 0.05275082756972454,
+    "lift_mm": 44.92016241944722,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        12
+      ],
+      [
+        23,
+        38
+      ],
+      [
+        52,
+        64
+      ],
+      [
+        78,
+        90
+      ],
+      [
+        105,
+        117
+      ],
+      [
+        132,
+        144
+      ],
+      [
+        158,
+        170
+      ],
+      [
+        184,
+        196
+      ],
+      [
+        210,
+        218
+      ]
+    ]
+  },
+  "airborne": [],
+  "min_shoe_distance_mm": 39.81,
+  "min_knee_distance_mm": 153.77,
+  "peak_yaw_change_deg": 0.82,
+  "source": "D:\\model\\V49\\Motion\\sources\\bandai\\dataset-2_walk_normal_001.bvh",
+  "sha256": "30aa8c9251ffdaa9c3ed416953d4e4154ad4132e607987231ea02ad2fde9672d",
+  "script_sha256": "0692f8d02d0d19abd3c50c5dedcc95e7ddaea98acfede475ce506a20724279c9",
+  "source_range": [
+    0,
+    272
+  ],
+  "fps": 24,
+  "output_frames": 219,
+  "end_yaw_deg": -0.9570895499608764,
+  "end_m": [
+    0.9005448161840102,
+    -9.981364554425268,
+    -0.01314163208350462
+  ],
+  "leg_length_ratio": 0.9949722749218278,
+  "solver": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "iterations": 318,
+  "width_factor": 1.1798661687467475,
+  "original_path_m": 10.13157210333686,
+  "path_m": 10.080633344191604,
+  "separation": {
+    "counter_guard_mm": 93.17538753151894,
+    "pivot_turn": false,
+    "transverse_weight": 0.0,
+    "transverse_scale": 1.0,
+    "peak_abduction_difference": 0.13215105218489953,
+    "original_sole_mm": 14.53043901788757,
+    "original_ankle_mm": 67.87957581506484,
+    "peak_translation_mm": 50.23034046982588
+  },
+  "bvh_frames": 273,
+  "source_dt_s": 0.0333333,
+  "source_coordinates": "X left, Y up, Z forward, centimetres",
+  "calibration": {
+    "L": {
+      "ankle_height_m": 0.11739323409193073,
+      "flat_foot_direction_local": [
+        0.7706269616676712,
+        0.012043915528676652,
+        0.6371726846386242
+      ],
+      "metatarsal_m": 0.11754061627379571,
+      "weighted_samples": 44
+    },
+    "R": {
+      "ankle_height_m": 0.11758993119731956,
+      "flat_foot_direction_local": [
+        -0.770547014332406,
+        -0.018663583434463664,
+        -0.6371098565842469
+      ],
+      "metatarsal_m": 0.11754070198080806,
+      "weighted_samples": 44
+    }
+  },
+  "kernel_sha256": "acd1604dce0b3639aada62b4eca682d07e3db9f8b163b10bdfa27adfc1578a23",
+  "rig_sha256": "ae83f579187b661c547240ddda37e187d3954ccf29cbacd71384b077fa5a4513",
+  "npz_sha256": "69a0f462630255fbae16e6f156d2352af51e2350d563ef135b2b3a3c0e138ac9",
+  "license": "© 2022 Bandai Namco Research Inc., CC BY-NC 4.0",
+  "url": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset",
+  "adaptation": "Entire BVH, FK and SLERP to 24 Hz. Virtual sole markers measured from stationary ankle samples. Common R1 retarget, contact and two-link IK."
+}

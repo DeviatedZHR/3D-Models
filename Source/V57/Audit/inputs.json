@@ -1,0 +1,24 @@
+{
+ "order": [
+  "b57Left",
+  "chairB",
+  "shuffle",
+  "b57Back",
+  "b57Right",
+  "b57Young",
+  "chairA",
+  "b57Soft",
+  "b57Normal"
+ ],
+ "sha256": {
+  "b57Left": "6645f8689504543e5253a98294c0c7f421ca50220677a0acbba261d42b8699eb",
+  "chairB": "838c7ec2361b1e03cf62ad08ddabb4ed425cb503b9a9c0bbc0eecc1ef4040151",
+  "shuffle": "6cb8deed2e99dda9ea235267bd9bea24cf229c8c6cce37889a91846c09afdc87",
+  "b57Back": "bc8aa4cdd732ef93a816683c2d875c66c919e7b65df3edaed8f80e30a8e4d48c",
+  "b57Right": "026ad63ed1721d95042346becacbd6a965031dcacffbdd99c7b903ddaa67771b",
+  "b57Young": "1f3a23fef3c0529e10fc632323227b9a8707fb71f0950d8fcaf2cf83cfa37e68",
+  "chairA": "eb03aa4cba779b92cd3c6df1afc6083a586b74152f01640640cefb10304523bf",
+  "b57Soft": "dfa262a08e5ce1214f9ff4f87e3f3b300ec4d2a89c02b64dcc7f094ccc115b09",
+  "b57Normal": "69a0f462630255fbae16e6f156d2352af51e2350d563ef135b2b3a3c0e138ac9"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "mods": [
+  {
+   "name": "S1 · 内裙后幅与后背净空",
+   "skin": "K2 / 0972.001",
+   "lower_mm": 2.6,
+   "pressure_mm": [
+    9.0,
+    3.0
+   ],
+   "backing_mm": 0.032
+  }
+ ],
+ "rows": [
+  {
+   "f": 2777,
+   "actual": 0,
+   "coat": 0,
+   "translated": 14
+  },
+  {
+   "f": 2778,
+   "actual": 0,
+   "coat": 0,
+   "translated": 9
+  },
+  {
+   "f": 2780,
+   "actual": 0,
+   "coat": 0,
+   "translated": 14
+  },
+  {
+   "f": 2783,
+   "actual": 0,
+   "coat": 0,
+   "translated": 19
+  },
+  {
+   "f": 2787,
+   "actual": 0,
+   "coat": 0,
+   "translated": 20
+  },
+  {
+   "f": 2795,
+   "actual": 0,
+   "coat": 0,
+   "translated": 17
+  },
+  {
+   "f": 2800,
+   "actual": 0,
+   "coat": 0,
+   "translated": 9
+  }
+ ],
+ "source": "ba59776af3773219e89ecac864b5e3b009b21203f44c66b294fef90d9b0b3bda"
+}

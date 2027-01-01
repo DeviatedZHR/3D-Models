@@ -1,0 +1,38 @@
+{
+ "sha256": "2c53dc0c0cbfc133ec91c34248bf0303f6c1c46f689092b15e4610b58c4cbd71",
+ "source": "T5 with latest armhole reinstalled at reference frame 354",
+ "range_inclusive": [
+  2609,
+  2769
+ ],
+ "extra": [
+  24,
+  36,
+  42,
+  86,
+  124,
+  126,
+  128,
+  130,
+  132,
+  135,
+  140,
+  144,
+  146,
+  150,
+  154,
+  156,
+  1399,
+  1738,
+  1772,
+  1806
+ ],
+ "anchor_counts": [
+  33,
+  35,
+  97
+ ],
+ "broken_anchor_matches": [],
+ "contacts": {},
+ "pairs": "Fixed 354 triangulation. All six among 0938/0939/0940/0943, sleeve skin and collar, jacket skin and dress. 0943 matching endpoints exempt."
+}

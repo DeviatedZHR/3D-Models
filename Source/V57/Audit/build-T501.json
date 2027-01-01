@@ -1,0 +1,99 @@
+{
+ "source": "5110b111bb91f25f49b134eec2eee9b35c1ad71275b2c3453e4afe6e12c4db5e",
+ "order": [
+  {
+   "name": "b57Back",
+   "start": 2460,
+   "end": 2484
+  },
+  {
+   "name": "b57Left",
+   "start": 2485,
+   "end": 2566
+  },
+  {
+   "name": "b57Right",
+   "start": 2567,
+   "end": 2646
+  },
+  {
+   "name": "b57Young",
+   "start": 2647,
+   "end": 2814
+  }
+ ],
+ "sim": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 25,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 152,
+   "peak_proxy_strain": 0.09359066228239499,
+   "max_hem_mm": 13.315577328190056,
+   "rms_hem_mm": 4.7943165653070725,
+   "waist_peak": 0.8835900619323465
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 82,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 582,
+   "peak_proxy_strain": 0.062433359593045745,
+   "max_hem_mm": 12.786334661173393,
+   "rms_hem_mm": 5.022238768806676,
+   "waist_peak": 2.15
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 80,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 593,
+   "peak_proxy_strain": 0.08817549091540156,
+   "max_hem_mm": 12.805926648681305,
+   "rms_hem_mm": 5.493027193522014,
+   "waist_peak": 2.1
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 168,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1091,
+   "peak_proxy_strain": 0.0874140493254969,
+   "max_hem_mm": 14.145926855419988,
+   "rms_hem_mm": 6.384122911889041,
+   "waist_peak": 2.15
+  }
+ ],
+ "wrists": {
+  "trim_max_mm": 3.6,
+  "metal_max_mm": 8.1
+ },
+ "bodice": {
+  "name": "S1 · 里外衣片净空",
+  "source": "B1 / Dress · 体表外扩.002",
+  "panel": "K2 / 0940.001",
+  "probes": [
+   133,
+   313,
+   741,
+   1259,
+   665
+  ],
+  "max_mm": [
+   2.5,
+   2.5,
+   8.6,
+   1.45,
+   2.6
+  ]
+ },
+ "sha256": "2f0fd2c97dea9fddbf230f76745bcf811551172b2f15b653f7392373e686a4d7"
+}

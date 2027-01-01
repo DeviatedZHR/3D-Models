@@ -1,0 +1,591 @@
+{
+  "model": "基石少女-V57-S1.blend",
+  "sha256": "40d7fec4a539ec0f9c0ebafee665747c09d8d74e2ae82cca988211a9d32035e7",
+  "parent": "5110b111bb91f25f49b134eec2eee9b35c1ad71275b2c3453e4afe6e12c4db5e",
+  "identity": {
+    "unchanged": true,
+    "self_contained": true,
+    "new_tracks_after_R1": true,
+    "new_objects_scoped": true,
+    "verified_parent": true,
+    "original_eyes": true,
+    "read_only": true
+  },
+  "pair_count": 307,
+  "before_0_to_863": {
+    "n": 864,
+    "intersection_count": 131,
+    "intersection_frames": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      139,
+      140,
+      141,
+      142,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      398,
+      399,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      423,
+      424
+    ],
+    "events_by_pair": {
+      "0938/0943": 6,
+      "0938/0940": 23,
+      "0939/0943": 14,
+      "0939/0940": 12,
+      "0941/0940": 2,
+      "0942/0953": 2,
+      "0940/Dress": 40,
+      "0940/0972": 3,
+      "0943/0940": 89
+    }
+  },
+  "blocks": {
+    "older": {
+      "n": 864,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "first": 0,
+      "last": 863,
+      "peak_weld_mm": {
+        "0938": 0.0,
+        "0939": 0.0,
+        "0940": 0.0
+      },
+      "nearest_counts": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          98
+        ]
+      }
+    },
+    "prev": {
+      "n": 1021,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "first": 870,
+      "last": 1890,
+      "peak_weld_mm": {
+        "0938": 0.0,
+        "0939": 0.0,
+        "0940": 0.0
+      },
+      "nearest_counts": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      }
+    },
+    "last": {
+      "n": 548,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "first": 1900,
+      "last": 2447,
+      "peak_weld_mm": {
+        "0938": 0.0,
+        "0939": 0.0,
+        "0940": 0.0
+      },
+      "nearest_counts": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      }
+    },
+    "new": {
+      "n": 1280,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "first": 2460,
+      "last": 3739,
+      "peak_weld_mm": {
+        "0938": 0.0,
+        "0939": 0.0,
+        "0940": 0.0
+      },
+      "nearest_counts": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      }
+    }
+  },
+  "clips": [
+    {
+      "name": "向左转身",
+      "start": 2460,
+      "end": 2541,
+      "file": "b57Left",
+      "n": 82,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "no_support": [],
+      "max_median_sole_shift_mm": 0.04403,
+      "min_shoe_z_mm": -0.00024
+    },
+    {
+      "name": "侧身坐起",
+      "start": 2542,
+      "end": 2690,
+      "file": "chairB",
+      "n": 149,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "no_support": [],
+      "max_median_sole_shift_mm": 0.00047,
+      "min_shoe_z_mm": -0.00063
+    },
+    {
+      "name": "原地换向",
+      "start": 2691,
+      "end": 2851,
+      "file": "shuffle",
+      "n": 161,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "no_support": [],
+      "max_median_sole_shift_mm": 0.00491,
+      "min_shoe_z_mm": -0.00031
+    },
+    {
+      "name": "后退",
+      "start": 2852,
+      "end": 2876,
+      "file": "b57Back",
+      "n": 25,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "no_support": [],
+      "max_median_sole_shift_mm": 0.03436,
+      "min_shoe_z_mm": -0.00032
+    },
+    {
+      "name": "向右转身",
+      "start": 2877,
+      "end": 2956,
+      "file": "b57Right",
+      "n": 80,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "no_support": [],
+      "max_median_sole_shift_mm": 0.07281,
+      "min_shoe_z_mm": -0.00032
+    },
+    {
+      "name": "轻快步行",
+      "start": 2957,
+      "end": 3124,
+      "file": "b57Young",
+      "n": 168,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "no_support": [],
+      "max_median_sole_shift_mm": 0.09313,
+      "min_shoe_z_mm": -0.00031
+    },
+    {
+      "name": "落座与起身",
+      "start": 3125,
+      "end": 3320,
+      "file": "chairA",
+      "n": 196,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "no_support": [],
+      "max_median_sole_shift_mm": 0.00042,
+      "min_shoe_z_mm": -0.0006
+    },
+    {
+      "name": "舒缓步行",
+      "start": 3321,
+      "end": 3520,
+      "file": "b57Soft",
+      "n": 200,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "no_support": [],
+      "max_median_sole_shift_mm": 0.07432,
+      "min_shoe_z_mm": -0.00034
+    },
+    {
+      "name": "自然步行",
+      "start": 3521,
+      "end": 3739,
+      "file": "b57Normal",
+      "n": 219,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {},
+      "no_support": [],
+      "max_median_sole_shift_mm": 0.04343,
+      "min_shoe_z_mm": -0.00027
+    }
+  ],
+  "frames": 3713,
+  "pin_count": 165,
+  "peak_weld_mm": 0.0,
+  "intersection_frames": 0,
+  "files": {
+    "Tools\\actions.py": "40e72e7a0a870a283dfd61368e0129057bf38f81c6489613c4f7c17a4e1c9068",
+    "Tools\\armhole.py": "2c53dc0c0cbfc133ec91c34248bf0303f6c1c46f689092b15e4610b58c4cbd71",
+    "Tools\\b57Back.npz": "bc8aa4cdd732ef93a816683c2d875c66c919e7b65df3edaed8f80e30a8e4d48c",
+    "Tools\\b57Left.npz": "6645f8689504543e5253a98294c0c7f421ca50220677a0acbba261d42b8699eb",
+    "Tools\\b57Normal.npz": "69a0f462630255fbae16e6f156d2352af51e2350d563ef135b2b3a3c0e138ac9",
+    "Tools\\b57Right.npz": "026ad63ed1721d95042346becacbd6a965031dcacffbdd99c7b903ddaa67771b",
+    "Tools\\b57Soft.npz": "dfa262a08e5ce1214f9ff4f87e3f3b300ec4d2a89c02b64dcc7f094ccc115b09",
+    "Tools\\b57Young.npz": "1f3a23fef3c0529e10fc632323227b9a8707fb71f0950d8fcaf2cf83cfa37e68",
+    "Tools\\bandai57.py": "0692f8d02d0d19abd3c50c5dedcc95e7ddaea98acfede475ce506a20724279c9",
+    "Tools\\base.py": "f4ac5d2a10bc83f76ced9085632067fe4d72a7fee262da23788b6b4730889dfd",
+    "Tools\\bodice.py": "92a8fad3e5cd3d95620a7a76ddc253532ac0b28a95cd15197cb272a476dbad85",
+    "Tools\\build.py": "93f970c45a6343ab25136148eb1e95c0b983192ade8f6e6d16f014f73e0c9dd4",
+    "Tools\\chainprobe.py": "39589a96b379b2760226bc447b9bdd0d602bc36355d11ffbb274684268864eac",
+    "Tools\\chairA.npz": "eb03aa4cba779b92cd3c6df1afc6083a586b74152f01640640cefb10304523bf",
+    "Tools\\chairB.npz": "838c7ec2361b1e03cf62ad08ddabb4ed425cb503b9a9c0bbc0eecc1ef4040151",
+    "Tools\\check56.py": "5490d46bb343b47d7c6613e1447e6284f38179acf52ec42f62bb2dbd3cf16b55",
+    "Tools\\contact.py": "14ec60ae0974cc71583cb3d99e6321493b4ab286510d65f3f66c8492318050c4",
+    "Tools\\dolly.py": "9f104202fd030a7acc25d9ccc694344fef1754981a2cc89f943b19efc71376e7",
+    "Tools\\edgeguard.py": "4e544df7dd2e0d0cd083c5556878318acbe1e1176e61326fafc59dfe37d18888",
+    "Tools\\edges.py": "6bae94a018dd54dfba2fba1b09cbe5e34b0dff136ce5bf93f54c353ecf69ba01",
+    "Tools\\film.py": "bc5aafe3d91aaba0e7b98bf2ee071d18b2dcd1857d1563405f240b0bc35f8023",
+    "Tools\\filmcheck.py": "c998a2f7fc6b22a0e655be8b2b52be06c4d1b3ae68ccecc46850b35cba3fdea2",
+    "Tools\\filmshots.py": "9e648951aac9726e238d5dfe6bf7996f6e00d1cff811218870d3171667b570ff",
+    "Tools\\finish.py": "33dda70e80c79bdae31bd08372f42222d45ba6b6f9f7f568ce4e1f16031e039f",
+    "Tools\\free.npz": "b76716af5c1c30ed27fbeff459d28f4845e048b65a66f844f94e3792195c0f5a",
+    "Tools\\history.py": "4af76bd8a2c96793cc204db84278ce0528b164fcc08c1bda58fc761cbdbcf3f2",
+    "Tools\\identity.py": "b3d7b9b346390cd86468b28362bbc3c68a4bc21b022bc03cc79734911824dc35",
+    "Tools\\mesh.py": "c7b521d050490cfe52ee772f14aefb054405a56b82238ad3bb4245c895889b2f",
+    "Tools\\pace.npz": "9496938070caf0b6c24267177ee07e8464ca28bf36a2aaac7e664d5fd11599db",
+    "Tools\\palm.py": "62d5a3ebd2fd6beb842bdd7f3446c2c023f2b53c62b9c86ba48b778618859e6f",
+    "Tools\\pivot.npz": "eb11262562845d4cff63cdcead681284ab9d6d6a06572d0e3c1107a79ef6ca8c",
+    "Tools\\probe.py": "fa390e91d1fc97841bb2daa8a8f3ddc5f8f8d42d3d1f1e4ee4632ae2323c8f79",
+    "Tools\\probeArmsB.npz": "6fd7d4480654ff8aa0a7c21565acb02d5f3feedf70a64f1262156d73fcfc2fa1",
+    "Tools\\release.py": "27a93013a7dee706017c0c5860c612a3e342c8fee23be70fb239f960c3cb509d",
+    "Tools\\render.py": "42523d574ad09a8ff0a547272ab451c1ab5e3b50dfa56ab0a0b400551fc4b479",
+    "Tools\\rig.npz": "ae83f579187b661c547240ddda37e187d3954ccf29cbacd71384b077fa5a4513",
+    "Tools\\rig_physics.py": "5b40a513a3aa1a3348b07aec7a742168e349037f5ee05b1d97ebf864853af59e",
+    "Tools\\seat57.py": "dba38df25f82806ebd3beeb4421907431552a40eea4a466f1e62bd79569c24a3",
+    "Tools\\shuffle.npz": "6cb8deed2e99dda9ea235267bd9bea24cf229c8c6cce37889a91846c09afdc87",
+    "Tools\\sitting.py": "82814c58505f9fe1f265bdaf63cdf380961ba084f0258bc080ede27620bfc6bf",
+    "Tools\\stance.py": "0399b4c77b77031ab4a4104012c6f405ac02259309ec331d8247e70cb77dd717",
+    "Tools\\stills.py": "8c8e875c4e92bef134bd5fd07bb62cb05c2399bf91dae9b1f9f1540007dee82f",
+    "Tools\\stride56.py": "acd1604dce0b3639aada62b4eca682d07e3db9f8b163b10bdfa27adfc1578a23",
+    "Tools\\studio.py": "e4df9c9920d887819fad1819fd449ac8fa58af68e1cdf34b9b65ba5ea8b432ae",
+    "Tools\\sweep.py": "1769940051a600412e0010fb38eabe7bfc5b45c98dffe7aafb3810b3773ead1c",
+    "Tools\\takes.py": "9624fcd95b96970adfb9f0336e6efb21e492fa0de693aa02e7e78aa59b4de328",
+    "Tools\\upper.npz": "c7071afbaf68515ced3ce8da11a9f6d4928c694cf894871c4da9877ad13902c9",
+    "Tools\\verify_shots.py": "2d5036f798be2fe4a79da21a05ecdd28996dca55f5adadefc9a03d0d026a7fe4",
+    "Tools\\wrists.py": "04fd964a2ac6d4bf9cf31deb3ed92c1322af298c973dda9084fd742f4c9c0dde",
+    "Tools\\xpbd.py": "4ceb8ecf7356cbfac422b3fea914c3323b1e32471150824659649937f2365d6e"
+  },
+  "separate": {
+    "sha256": "bef0cf8b93873b32f6f785a22e3c1f59dd93a61b1b5806b605fb2d4c3470cbcf",
+    "clips": [
+      {
+        "name": "pace",
+        "start": 2460,
+        "end": 2555,
+        "file": "pace"
+      },
+      {
+        "name": "pivot",
+        "start": 2556,
+        "end": 2651,
+        "file": "pivot"
+      },
+      {
+        "name": "free",
+        "start": 2652,
+        "end": 2747,
+        "file": "free"
+      }
+    ],
+    "inputs": {
+      "pace": [
+        "Walk_Random_Speed_Transitions_Take_001.bvh",
+        12560,
+        13035,
+        "4265003b8f48e10b7394ad5b01b4184db565a50f539bc3bcdc5218d0ffd3279d"
+      ],
+      "pivot": [
+        "shuffle_turn_in_place.bvh",
+        14320,
+        14795,
+        "7087b1c65a9686fcadc2468b471756bb2486e708c75a4ecb9777005e180b401e"
+      ],
+      "free": [
+        "S0_normal_walk_0.bvh",
+        6590,
+        7065,
+        "eeb5177978352827450be7f8612c039cfad2b36a1d3bb054136a91b8fbbb762b"
+      ]
+    },
+    "results": {
+      "n": 288,
+      "intersection_count": 0,
+      "intersection_frames": [],
+      "events_by_pair": {}
+    },
+    "weld_mm": {
+      "0938": 0.0,
+      "0939": 0.0,
+      "0940": 0.0
+    },
+    "airborne": []
+  },
+  "preview": {
+    "compared": 395,
+    "source": "176c08380a3867a34b90269c2522c0688c70f01361b7430041693774462a3c40",
+    "frames_changed": []
+  },
+  "video": {
+    "file": "基石少女-V57-转向落座与招呼.mp4",
+    "sha256": "f9789c0bb814ca34877d2f4f628551c9d58d88acd703deda206dd360198e80f2",
+    "width": 810,
+    "height": 1080,
+    "fps": 24.0,
+    "frames": 392,
+    "duration": 16.333333333333332,
+    "min_std": 38.16188049316406,
+    "peak_delta": 18.085599899291992,
+    "peak_frame_index": 82,
+    "mean_abs_pixel_difference_to_render": {
+      "0": 1.9581180810928345,
+      "12": 1.9842325448989868,
+      "20": 1.941306233406067,
+      "25": 1.981472373008728,
+      "46": 1.9464136362075806,
+      "52": 1.9672046899795532,
+      "53": 1.9710962772369385,
+      "68": 1.9520050287246704,
+      "79": 1.9809460639953613,
+      "80": 1.9973536729812622,
+      "81": 2.0247108936309814,
+      "82": 1.8843811750411987,
+      "125": 2.037942409515381,
+      "143": 2.044480323791504,
+      "152": 2.0540053844451904,
+      "175": 2.0300955772399902,
+      "196": 2.0530178546905518,
+      "218": 1.9954545497894287,
+      "230": 1.944806456565857,
+      "231": 1.8674976825714111,
+      "250": 1.9190298318862915,
+      "272": 1.9703832864761353,
+      "309": 2.128978729248047,
+      "348": 2.2621827125549316,
+      "391": 2.2868049144744873
+    },
+    "stills": {
+      "基石少女-V57-交臂.png": "1970efac93d007ed046e12471231ea6ff6b0963a863da6151e7004e22a820de3",
+      "基石少女-V57-双手招呼.png": "4b99a8c81320cac980b8d1acb5de08a51719bfc8667a312b0afa7c70a5bac498",
+      "基石少女-V57-坐姿.png": "af03035d58c16a24ad1a9f88d9e2bb62628191ef428c1eeaad69b66f43ba1135",
+      "基石少女-V57-抬臂.png": "0115f40f14c5d2bdda0866f52c9ff1a69c994a4102e60b7f6502ce88adbf712e",
+      "基石少女-V57-换步.png": "7b894297ebd2374443b2e22fa6dc025d5136277007739590da4e5547b7fb72ee",
+      "基石少女-V57-转向.png": "b0a179ffac265b61bd8a72607b1b3b7dab6a26d4f9566a3c929d8a857699b0bd"
+    }
+  },
+  "history_video": {
+    "file": "基石少女-V57-历史动作复测.mp4",
+    "sha256": "b2ee1d1cd11317e498a37dd23c2aff0c9e862e2b307fe99cc366ccd685075804",
+    "width": 810,
+    "height": 1080,
+    "fps": 24.0,
+    "frames": 144,
+    "duration": 6.0,
+    "min_std": 37.23525619506836,
+    "peak_delta": 25.536436080932617,
+    "peak_frame_index": 80,
+    "mean_abs_pixel_difference_to_render": {
+      "0": 1.8773380517959595,
+      "12": 1.9923921823501587,
+      "20": 2.144508123397827,
+      "25": 2.1516098976135254,
+      "46": 1.9415767192840576,
+      "52": 1.9750239849090576,
+      "53": 2.103794813156128,
+      "68": 2.1788554191589355,
+      "79": 2.269117832183838,
+      "80": 1.9309766292572021,
+      "81": 1.9649721384048462,
+      "82": 1.9746551513671875,
+      "125": 2.116163969039917,
+      "143": 2.2130491733551025
+    },
+    "stills": {
+      "基石少女-V57-交臂.png": "1970efac93d007ed046e12471231ea6ff6b0963a863da6151e7004e22a820de3",
+      "基石少女-V57-双手招呼.png": "4b99a8c81320cac980b8d1acb5de08a51719bfc8667a312b0afa7c70a5bac498",
+      "基石少女-V57-坐姿.png": "af03035d58c16a24ad1a9f88d9e2bb62628191ef428c1eeaad69b66f43ba1135",
+      "基石少女-V57-抬臂.png": "0115f40f14c5d2bdda0866f52c9ff1a69c994a4102e60b7f6502ce88adbf712e",
+      "基石少女-V57-换步.png": "7b894297ebd2374443b2e22fa6dc025d5136277007739590da4e5547b7fb72ee",
+      "基石少女-V57-转向.png": "b0a179ffac265b61bd8a72607b1b3b7dab6a26d4f9566a3c929d8a857699b0bd"
+    }
+  }
+}

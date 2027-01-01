@@ -1,0 +1,20 @@
+{
+ "pace": [
+  "Walk_Random_Speed_Transitions_Take_001.bvh",
+  12560,
+  13035,
+  "4265003b8f48e10b7394ad5b01b4184db565a50f539bc3bcdc5218d0ffd3279d"
+ ],
+ "pivot": [
+  "shuffle_turn_in_place.bvh",
+  14320,
+  14795,
+  "7087b1c65a9686fcadc2468b471756bb2486e708c75a4ecb9777005e180b401e"
+ ],
+ "free": [
+  "S0_normal_walk_0.bvh",
+  6590,
+  7065,
+  "eeb5177978352827450be7f8612c039cfad2b36a1d3bb054136a91b8fbbb762b"
+ ]
+}
