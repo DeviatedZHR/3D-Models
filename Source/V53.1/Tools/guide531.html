@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><title>基石少女 V53.1 ／ 肩臂与胸侧</title>
+<style>
+*{box-sizing:border-box} body{margin:0;width:2384px;height:1988px;background:#edf2f6;color:#142e47;font:25px/1.35 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+main{margin:0 56px}
+header{height:146px;border-bottom:2px solid #c8d5df;display:flex;align-items:center;justify-content:space-between}
+.k{color:#08756f;font:bold 20px Arial;letter-spacing:4px}h1{font-size:47px;line-height:1.3;margin:5px 0 0;letter-spacing:1.8px}aside{text-align:right;font-size:23px;color:#4d6680}aside b{font:600 26px/1.7 'Microsoft YaHei';color:#183750}
+.legend{display:flex;height:64px;align-items:center;justify-content:space-between;font-weight:600;font-size:25px}.links{display:flex;gap:23px;align-items:center}
+i{display:inline-block;width:57px;vertical-align:middle;border-top:5px solid #087f79;margin-right:11px}i.q0{border-top:5px dashed #ab5b34}
+.cols,.row{display:grid;grid-template-columns:740px 740px 744px;gap:24px}
+.cols>div{height:60px;background:#e0e7f0;border-radius:10px;display:flex;align-items:center;padding:0 24px;justify-content:space-between;font-weight:bold}.cols>div:nth-child(1){background:#f2e5dd;color:#844425}.cols>div:nth-child(2){background:#d1e9e7;color:#06655e}.cols .label{font:700 25px Arial;letter-spacing:2px}
+h2{height:75px;font-size:30px;margin:0;display:flex;align-items:center;gap:16px;letter-spacing:.7px}h2 span{font-size:24px;font-weight:normal;color:#425e75;letter-spacing:0px}h2 em{font:700 28px Arial;color:#007d78;margin-right:5px}h2 aside{margin-left:auto;font-size:22px;letter-spacing:0;font-weight:normal}
+figure{position:relative;margin:0;background:linear-gradient(154deg,#fbfcfd,#e1eaf0);overflow:hidden;border-radius:14px;box-shadow:0 0 0 1px #d1dfe8 inset}
+figure:nth-child(3){background:white}figure>img,figure>svg{position:absolute;left:0;top:0;width:100%;height:100%}
+svg text{fill:#4d647a;font-size:21px;}svg text.hot{font-weight:bold;font-size:24px;fill:#143956}svg text.num{font-size:32px;fill:#087d78;font-weight:bold}svg text.del{fill:#9d552f;font-size:23px}
+footer{margin:25px 0 0;border-top:2px solid #ccd8e0;line-height:1.55;color:#4d667e;font-size:22px;padding-top:11px}footer b{color:#122f4b;margin-right:12px}
+</style>
+<body><main>
+<header><div><div class="k">KEYSTONE　 /　 V53.1</div><h1>肩颈、上臂与胸侧轮廓</h1></div><aside><b>F171　自然垂臂 · 正交前视</b><br>角色右侧，画面左侧　 /　 同一行使用相同的取景范围</aside></header>
+<div class="legend"><div>基石少女　<span style="color:#56748c;font-weight:400">／　局部造型对照</span></div><div class="links"><span><i class="q0"></i>Q0 · 原轮廓</span><span><i></i>Q1 · 调整后</span></div></div>
+<div class="cols"><div><strong class="label">Q0</strong>V53 · P3 对照</div><div><strong class="label">Q1</strong>V53.1 调整后</div><div><strong>两版轮廓叠加</strong><span style="font-size:22px;color:#48637c;font-weight:400">等比例坐标　mm</span></div></div>
+<h2><em>01</em> 颈根到肩峰　<span>比较肩顶平台与外侧转折</span><aside>肩线采样区　距中线 40–150 mm</aside></h2>
+<div class="row" id="neck" style="height:380px"></div>
+<h2><em>02</em> 上臂与肘部　<span>蓝色虚线连接肩、肘关节中心</span><aside>左右轮廓间的细线为各截面中点轨迹</aside></h2>
+<div class="row" id="arm" style="height:512px"></div>
+<h2><em>03</em> 胸侧到腰线　<span>隐藏双袖与饰件，单看外套和白裙</span><aside>分色表示衣层　 /　 追踪同一高度的躯干、内搭及外套</aside></h2>
+<div class="row" id="side" style="height:490px"></div>
+<footer><b>测量说明</b>轮廓由真实网格截取。肩部每隔 5 mm 计算一次相邻线段的转角。上臂在 Z1160–1280 内每隔 5 mm 比较轮廓中点与骨轴的水平距离。<br><b>读图方法</b>横坐标为外缘到身体中线的距离，向左增大。纵坐标为离地高度。胸侧各层采用同一水平面的最外点，投影差值不代表面料厚度。</footer>
+</main>
+<script>
+const M=__MODEL__,ks=['Q0','Q1'],c=['#ac5b33','#007f79'],axis='#3678aa';
+const text=(x,y,s,cls='',anchor='start')=>'<text x="'+x+'" y="'+y+'" class="'+cls+'" text-anchor="'+anchor+'">'+s+'</text>';
+const line=(x,y,a,b,stroke='#dbe4eb',width=1.5,dash='')=>'<path d="M'+x+' '+y+'L'+a+' '+b+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-dasharray="'+dash+'"/>';
+const poly=(data,X,Y,color,thick,dash='',opacity=1)=>'<polyline fill="none" stroke="'+color+'" stroke-width="'+thick+'" opacity="'+opacity+'" stroke-dasharray="'+dash+'" stroke-linejoin="round" stroke-linecap="round" points="'+data.map(([x,z])=>X(x).toFixed(2)+','+Y(z).toFixed(2)).join(' ')+'"/>';
+const dot=(x,y,color,r=6)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+color+'" stroke="white" stroke-width="2.5"/>';
+const badge=(x,y,w,txt)=>'<rect x="'+x+'" y="'+y+'" rx="8" width="'+w+'" height="41" fill="white" fill-opacity=".91"/>'+text(x+w/2,y+28,txt,'','middle');
+function panel(id,k,a){
+ const m=M[k],p=m.camera[id],d=m.data;
+ let X=x=>370+(p.cx-x)*p.scale,Y=z=>p.h*.5+(p.cz-z)*p.scale;
+ let art='';
+ if(id==='neck'){
+   art=poly(d.top,X,Y,c[a],4,a?'':'10 7')+badge(21,19,163,'肩峰  →  颈根');
+ }
+ if(id==='arm'){
+   const points=d.axis;let at=z=>points[0][0]+(z-1160)*(points[120][0]-points[0][0])/120;
+   art=poly(d.outer,X,Y,c[a],4,a?'':'10 7')+poly(d.inner,X,Y,c[a],4,a?'':'10 7')+poly(d.mid,X,Y,c[a],3.3,'',.86);
+   const [zl,zr]=m.axis_z,l=at(zl),r=at(zr);
+   art+=line(X(l),Y(zl),X(r),Y(zr),axis,3.8,'12 8')+dot(X(l),Y(zl),axis)+dot(X(r),Y(zr),axis);
+   art+=badge(21,19,159,'人体灰模');
+ }
+ if(id==='side'){
+   art=poly(d.coat,X,Y,'white',8,'',.92)+poly(d.coat,X,Y,c[a],4.4,a?'':'10 7');
+   const t=m.metrics.coat1180,u=Y(1180);art+=line(22,u,X(t),u,'#45647a',2.7,'9 5')+dot(X(t),u,c[a],7)+badge(21,u-52,126,'Z 1180');
+ }
+ return '<figure><img src="data:image/png;base64,'+p.img+'"><svg viewBox="0 0 740 '+p.h+'">'+art+'</svg></figure>'
+}
+function chart(id){
+ const neck=id==='neck',arm=id==='arm';
+ const [left,top,w,h,x0,z0,sc,dx,dy]=neck?[89,26,397,283,155,1415,3.34,20,20]:arm?[86,34,408,416,236,1296,2.69,20,20]:[87,42,367,383,164,1255,2.73,20,20];
+ const X=x=>left+(x0-x)*sc,Y=z=>top+(z0-z)*sc;
+ const frame=M.Q0.camera[id].h;
+ let art='';
+ for(let x=Math.floor(x0/dx)*dx;X(x)<=left+w;x-=dx){art+=line(X(x),top,X(x),top+h)+text(X(x),top+h+31,String(x),'','middle')}
+ for(let z=Math.floor(z0/dy)*dy;Y(z)<=top+h;z-=dy){art+=line(left,Y(z),left+w,Y(z))+text(left-10,Y(z)+7,String(z),'','end')}
+ if(arm)art+=poly(M.Q0.data.axis,X,Y,axis,3.8,'10 7');
+ for(let a=0;a<=1;a++){
+  let d=M[ks[a]].data;
+  for(let f of neck?['top']:arm?['outer','inner']:['coat','dress','body']){
+   let curve=d[f];if(!arm&&!neck)curve=curve.filter(p=>p[1]>=1120);
+   art+=poly(curve,X,Y,c[a],f==='body'||f==='dress'?3.15:4.35,a?'':'8 6',1)
+  }
+  if(arm)art+=poly(d.mid,X,Y,c[a],2.5,a?'':'5 5',.84);
+ }
+ let tx=523;
+ if(!neck&&!arm){
+  art+=line(left,Y(1180),left+w,Y(1180),'#54738b',2.6,'6 5');
+  for(let [q,label,tx]of [['coat','外套',171],['dress','白裙',250],['body','躯干',322]]){
+   let f=M.Q1.data[q].at(-1),x=X(f[0]);art+=text(tx,29,label,'','middle')+line(tx,35,x,Y(f[1])-3,'#728798',1.7);
+   for(let a=0;a<=1;a++)art+=dot(X(M[ks[a]].metrics[q+'1180']),Y(1180),c[a],5.1);
+  }
+  art+=text(497,82,'Z1180 横向收进','hot')
+  for(let [j,key]of ['coat','dress','body'].entries()){
+   let delta=M.Q0.metrics[key+'1180']-M.Q1.metrics[key+'1180'];
+   art+=text(tx,148+109*j,['外套','白裙','躯干'][j])+text(tx,189+109*j,delta.toFixed(1)+' mm','num')
+  }
+ }else{
+  const key=neck?'shoulder':'arm_offset',nm=neck?'最大转角':'平均偏离骨轴',unit=neck?'°':' mm',off=neck?0:55;
+  art+=text(tx,91+off,nm,'hot')+text(tx,153+off,'Q0','del')+text(tx,194+off,M.Q0.metrics[key].toFixed(1)+unit,'hot')+text(tx,249+off,'Q1')+text(tx,294+off,M.Q1.metrics[key].toFixed(1)+unit,'num');
+ }
+ return '<figure><svg viewBox="0 0 744 '+frame+'">'+art+'</svg></figure>'
+}
+for(let id of ['neck','arm','side'])document.getElementById(id).innerHTML=ks.map((k,i)=>panel(id,k,i)).join('')+chart(id);
+</script></body></html>

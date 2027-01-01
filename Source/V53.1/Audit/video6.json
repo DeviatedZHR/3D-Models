@@ -1,0 +1,22 @@
+{
+  "file": "下载 (6).mp4",
+  "sha256": "6bdac819798f4fbe24e4b7d9de2557d7e6273dd048db8c5bff4fbd0872927ac9",
+  "fps": 60.0,
+  "samples": [
+    {
+      "frame_from_zero": 74,
+      "seconds": 1.23333,
+      "sha256": "c598397ef4ace244db1916ee073977b940e891c8f1ec197a3195fcb204e1cfd1"
+    },
+    {
+      "frame_from_zero": 291,
+      "seconds": 4.85,
+      "sha256": "b34f81f81f428dd7bb01a42be885eded11e0f3ca454197bd1c6bee8edce93418"
+    },
+    {
+      "frame_from_zero": 378,
+      "seconds": 6.3,
+      "sha256": "604fdd673166f11b4d8b46e54b3f7480f110283ed04798b5f365cf3e7aa61e53"
+    }
+  ]
+}
