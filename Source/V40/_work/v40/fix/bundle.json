@@ -1,0 +1,33 @@
+{
+ "files": [
+  "README.md",
+  "rebuild.py",
+  "bundle.json",
+  "collect.py",
+  "solve2.py",
+  "settle.py",
+  "check.py",
+  "basis.py",
+  "build.py",
+  "audit.py",
+  "stats.py",
+  "judge.py",
+  "common.py",
+  "detail.py",
+  "anchorB.json",
+  "gpu.py",
+  "section.py",
+  "pressure.npz",
+  "pressure.json",
+  "E.json",
+  "F.json",
+  "checkE.json",
+  "checkF.json",
+  "summary.json",
+  "settle.json",
+  "v3_guard.json"
+ ],
+ "source": "240cebafec40f5bcb88430564d178d55333b31c6fc9f69a99f6384238c214cba",
+ "cache": "1977facaadad3fbe633ad441fe3e938a4bd347ced4bb7dab7bc5cbc6ff22a22c",
+ "master": "f21306c99d6cfc36b0c7d14ab913797f025efc718ffa62306537c03cbc9deed0"
+}

@@ -1,0 +1,926 @@
+[
+ [
+  "佩丽卡 / cloth",
+  "_D(sRGB).A",
+  "节点组输入",
+  "MULTIPLY(Value) → ShaderOutput.001(Alpha) → 混合着色器(Factor) → 混合着色器.001(Shader) → 混合着色器.004(Shader)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_pelica_cloth_01_D.png / Alpha",
+  "[2048, 2048] / sRGB",
+  "PBRToonBase.001(_D(sRGB).A) → MULTIPLY(Value) → ShaderOutput.001(Alpha) → 混合着色器(Factor) → 混合着色器.001(Shader)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_body_01_RD.png.002 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(A) → MIX:Result(A) → MIX:Result(A) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_N(非色彩Non_Color)",
+  "节点组输入",
+  "分离 XYZ.009:X(Vector) → DecodeNormalAndBumpNWS(X) → 合并 XYZ.001(X) → 法线贴图(Color) → MIX:Result(A)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_pelica_cloth_01_N.png / Color",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBase.001(_N(非色彩Non_Color)) → 分离 XYZ.009:X(Vector) → DecodeNormalAndBumpNWS(X) → 合并 XYZ.001(X) → 法线贴图(Color)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_rain_01_M.png / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.008:Z(Vector) → MULTIPLY(Value) → MAXIMUM(Value) → SmoothStep.001(x) → SUBTRACT(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_rain_02_M.png / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.006:Z(Vector) → SmoothStep.001(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_rain_02_M.png / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.004:Z(Vector) → SmoothStep.001(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_N(非色彩Non_Color)",
+  "节点组输入",
+  "MIX:Result(A) → 分离 XYZ:X(Vector) → DecodeNormalAndBumpNWS(X) → 合并 XYZ.001(X) → 分离 XYZ:X(Vector)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_rain_03_M.png / Alpha",
+  "[1024, 1024] / Non-Color",
+  "MULTIPLY(Value) → MULTIPLY(Value) → DecodeNormalAndBumpNWS(BumpNormalTS_Strength) → MIX:Result(Factor) → RNM_NormalBlend(u)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_rain_03_M.png / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.010:X(Vector) → DecodeNormalAndBumpNWS(X) → 合并 XYZ.001(X) → 分离 XYZ:X(Vector) → 合并 XYZ.002(X)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_cloth_04_RD.png.003 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MIX:Result(A) → MIX:Result(A) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_cloth_04_RD.png.004 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MIX:Result(A) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector) → MULTIPLY:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "TPLK_actor_common_cloth_03_RD.png.001 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_P(非色彩Non_Color)A",
+  "节点组输入",
+  "MIX:Result(Factor) → MIX:Result(A) → PerceptualSmoothnessToPerceptualRoughness.001(smoothness) → SUBTRACT(Value) → PerceptualRoughnessToRoughness.001(perceptualRoughness)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_pelica_cloth_01_P.png / Alpha",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBase.001(_P(非色彩Non_Color)A) → MIX:Result(Factor) → MIX:Result(A) → PerceptualSmoothnessToPerceptualRoughness.001(smoothness) → SUBTRACT(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.001:X(Vector) → MIX:Result(Factor) → ComputeFresnel0.001(metallic) → MIX:Result(Factor) → F_Schlick.001(f0)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_pelica_cloth_01_P.png / Color",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBase.001(_P(非色彩Non_Color)R.G.B) → 分离 XYZ.001:X(Vector) → MIX:Result(Factor) → ComputeFresnel0.001(metallic) → MIX:Result(Factor)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MIX:Result(A) → MULTIPLY:Result(A) → MIX:Result(A) → ComputeFresnel0.001(BaseColor) → MIX:Result(B)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_pelica_cloth_01_D.png / Color",
+  "[2048, 2048] / sRGB",
+  "PBRToonBase.001(_D(sRGB)R.G.B) → MIX:Result(A) → MULTIPLY:Result(A) → MIX:Result(A) → ComputeFresnel0.001(BaseColor)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MIX:Result(B) → MIX:Result(B) → MULTIPLY:Result(A) → MIX:Result(A) → ComputeFresnel0.001(BaseColor)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_rain_01_M.png / Alpha",
+  "[1024, 1024] / Non-Color",
+  "SmoothStep.001(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.002:Z(Vector) → MIX:Result(A) → MIX:Result(Factor) → MULTIPLY:Vector(Vector) → MULTIPLY:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_D(sRGB).A",
+  "节点组输入",
+  "MIX:Result(B) → MIX:Result(Factor) → MULTIPLY:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "PreIntegratedFGD_GGXDisneyDiffuse.png.001 / Color",
+  "[64, 64] / Non-Color",
+  "分离 XYZ.001:Y(Vector) → DIVIDE(Value) → SUBTRACT(Value) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "Eff_MatCap_019.png / Color",
+  "[256, 256] / sRGB",
+  "SCALE:Vector(Vector) → MIX:Result(A) → MULTIPLY:Vector(Vector) → MULTIPLY:Result(B) → MULTIPLY:Result(B)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_hdri_003_Front_equi.png / Color",
+  "[1024, 512] / sRGB",
+  "SCALE:Vector(Vector) → MIX:Result(B) → MULTIPLY:Vector(Vector) → MULTIPLY:Result(B) → MULTIPLY:Result(B)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_body_01_RD.png.002 / Alpha",
+  "[256, 1] / sRGB",
+  "MIX:Result(A) → MIX:Result(A) → MIX:Result(A) → SmoothStep.001(x) → SUBTRACT(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_cloth_04_RD.png.003 / Alpha",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MIX:Result(A) → MIX:Result(A) → SmoothStep.001(x) → SUBTRACT(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_common_cloth_04_RD.png.004 / Alpha",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MIX:Result(A) → SmoothStep.001(x) → SUBTRACT(Value) → DIVIDE(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "TPLK_actor_common_cloth_03_RD.png.001 / Alpha",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → SmoothStep.001(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_ToonfresnelSMO_L",
+  "节点组输入",
+  "SmoothStep.001(min) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_ToonfresnelSMO_H",
+  "节点组输入",
+  "SmoothStep.001(max) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_E（非色彩）",
+  "节点组输入",
+  "MULTIPLY:Result(A) → ADD:Result(B) → MIX:Result(A) → 色相/饱和度/明度(Color) → MIX:Result(A)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_pelica_cloth_01_E.png / Color",
+  "[2048, 2048] / sRGB",
+  "PBRToonBase.001(_E（非色彩）) → MULTIPLY:Result(A) → ADD:Result(B) → MIX:Result(A) → 色相/饱和度/明度(Color)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_aurora_cloth_03_RS.png.001 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "T_actor_yvonne_cloth_05_RS.png.001 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_M（非色彩）",
+  "节点组输入",
+  "MULTIPLY:Result(B) → MIX:Result(A) → LIGHTEN:Result(B) → MIX:Result(B) → 色相/饱和度/明度(Color)"
+ ],
+ [
+  "佩丽卡 / cloth",
+  "_M（非色彩）",
+  "节点组输入",
+  "MULTIPLY:Result(A) → MIX:Result(B) → LIGHTEN:Result(B) → MIX:Result(B) → 色相/饱和度/明度(Color)"
+ ],
+ [
+  "佩丽卡 / face",
+  "CsutmMask.001 / Color",
+  "[512, 512] / Non-Color",
+  "分离 XYZ.006:Y(Vector) → GREATER_THAN(Value) → MIX:Result(Factor) → 自发光(发射)(Color) → 材质输出(Surface)"
+ ],
+ [
+  "佩丽卡 / face",
+  "T_actor_common_face_01_RD.png.001 / Color",
+  "[256, 1] / sRGB",
+  "RGB 曲线(Color) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / face",
+  "T_actor_common_female_face_01_cm_M.png.004 / Color",
+  "[256, 256] / Non-Color",
+  "分离 XYZ.002:Y(Vector) → MIX:Result(Factor) → SigmoidSharp.001(x) → SUBTRACT(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "佩丽卡 / face",
+  "CsutmMask.001 / Color",
+  "[512, 512] / Non-Color",
+  "分离 XYZ.005:Z(Vector) → MIX:Result(Factor) → GREATER_THAN(Value) → LESS_THAN(Value) → SUBTRACT(Value)"
+ ],
+ [
+  "佩丽卡 / face",
+  "T_actor_common_female_face_01_SDF.png.001 / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.001:X(Vector) → ADD(Value) → DIVIDE(Value) → SigmoidSharp.001(x) → SUBTRACT(Value)"
+ ],
+ [
+  "佩丽卡 / face",
+  "T_actor_common_female_face_01_cm_M.png.004 / Alpha",
+  "[256, 256] / Non-Color",
+  "MULTIPLY(Value) → SUBTRACT(Value) → MULTIPLY(Value) → MULTIPLY(Value) → 钳制(Value)"
+ ],
+ [
+  "佩丽卡 / face",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → ComputeFresnel0.001(BaseColor) → MIX:Result(B)"
+ ],
+ [
+  "佩丽卡 / face",
+  "T_actor_pelica_face_01_D.png / Color",
+  "[1024, 1024] / sRGB",
+  "PBRToonBaseFace.001(_D(sRGB)R.G.B) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → ComputeFresnel0.001(BaseColor)"
+ ],
+ [
+  "佩丽卡 / face",
+  "PreIntegratedFGD_GGXDisneyDiffuse.png.001 / Color",
+  "[64, 64] / Non-Color",
+  "分离 XYZ.001:Y(Vector) → DIVIDE(Value) → SUBTRACT(Value) → 合并 XYZ.001(X) → MULTIPLY:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / face",
+  "T_actor_common_face_01_RD.png.001 / Alpha",
+  "[256, 1] / sRGB",
+  "SmoothStep.001(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "佩丽卡 / face",
+  "_D(sRGB).A",
+  "节点组输入",
+  "MIX:Result(Factor) → MULTIPLY:Result(B) → ADD:Result(A) → 色相/饱和度/明度(Color) → MIX:Result(A)"
+ ],
+ [
+  "佩丽卡 / face",
+  "T_actor_pelica_face_01_D.png / Alpha",
+  "[1024, 1024] / sRGB",
+  "PBRToonBaseFace.001(_D(sRGB).A) → MIX:Result(Factor) → MULTIPLY:Result(B) → ADD:Result(A) → 色相/饱和度/明度(Color)"
+ ],
+ [
+  "佩丽卡 / face",
+  "T_actor_common_face_01_hl_M.png.001 / Color",
+  "[512, 512] / Non-Color",
+  "分离 XYZ.007:X(Vector) → MULTIPLY:Result(B) → MULTIPLY:Result(A) → ADD:Result(B) → 色相/饱和度/明度(Color)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "T_actor_common_hair_01_RD.png.004 / Color",
+  "[256, 1] / sRGB",
+  "DeSaturation(Color) → SUBTRACT:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector) → ADD(Value)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_HN(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.004:X(Vector) → DecodeNormal(X) → 合并 XYZ.001(X) → 法线贴图(Color) → Shader Info:Cast Shadows(Normal)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "T_actor_pelica_hair_01_HN.png / Color",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBaseHair(_HN(非色彩Non_Color)R.G.B) → 分离 XYZ.004:X(Vector) → DecodeNormal(X) → 合并 XYZ.001(X) → 法线贴图(Color)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MIX:Result(A) → MULTIPLY:Result(A) → ComputeFresnel0(BaseColor) → MIX:Result(B) → F_Schlick(f0)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "T_actor_pelica_hair_01_D.png.004 / Color",
+  "[2048, 2048] / sRGB",
+  "PBRToonBaseHair(_D(sRGB)R.G.B) → MIX:Result(A) → MULTIPLY:Result(A) → ComputeFresnel0(BaseColor) → MIX:Result(B)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_D(sRGB).A",
+  "节点组输入",
+  "MAXIMUM(Value) → MIX:Result(Factor) → MIX:Result(B) → MULTIPLY:Result(A) → ComputeFresnel0(BaseColor)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "T_actor_pelica_hair_01_D.png.004 / Alpha",
+  "[2048, 2048] / sRGB",
+  "PBRToonBaseHair(_D(sRGB).A) → MAXIMUM(Value) → MIX:Result(Factor) → MIX:Result(B) → MULTIPLY:Result(A)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MIX:Result(B) → MIX:Result(B) → MULTIPLY:Result(A) → ComputeFresnel0(BaseColor) → MIX:Result(B)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.001:Z(Vector) → MIX:Result(Factor) → MULTIPLY:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "T_actor_pelica_hair_01_P.png / Color",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBaseHair(_P(非色彩Non_Color)R.G.B) → 分离 XYZ.001:Z(Vector) → MIX:Result(Factor) → MULTIPLY:Vector(Vector) → MULTIPLY:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "PreIntegratedFGD_GGXDisneyDiffuse.png.004 / Color",
+  "[64, 64] / Non-Color",
+  "分离 XYZ.001:Y(Vector) → DIVIDE(Value) → SUBTRACT(Value) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.005:X(Vector) → MIX:Result(Factor) → CROSS_PRODUCT:Vector(Vector) → NORMALIZE:Vector(Vector) → DOT_PRODUCT:Value(Vector)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_HN(非色彩Non_Color)A",
+  "节点组输入",
+  "DecodeNormal(Y) → 合并 XYZ.001(Y) → 法线贴图(Color) → CROSS_PRODUCT:Vector(Vector) → NORMALIZE:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "T_actor_pelica_hair_01_HN.png / Alpha",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBaseHair(_HN(非色彩Non_Color)A) → DecodeNormal(Y) → 合并 XYZ.001(Y) → 法线贴图(Color) → CROSS_PRODUCT:Vector(Vector)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.006:Y(Vector) → MULTIPLY(Value) → MULTIPLY(Value) → MULTIPLY(Value) → MULTIPLY:Result(B)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_P(非色彩Non_Color)A",
+  "节点组输入",
+  "MULTIPLY(Value) → MULTIPLY:Result(B) → MULTIPLY:Result(A) → ADD:Result(B) → ADD:Result(A)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "T_actor_pelica_hair_01_P.png / Alpha",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBaseHair(_P(非色彩Non_Color)A) → MULTIPLY(Value) → MULTIPLY:Result(B) → MULTIPLY:Result(A) → ADD:Result(B)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "T_actor_common_hair_01_RD.png.004 / Alpha",
+  "[256, 1] / sRGB",
+  "SmoothStep.004(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_ToonfresnelSMO_L",
+  "节点组输入",
+  "SmoothStep.004(min) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "佩丽卡 / hair",
+  "_ToonfresnelSMO_H",
+  "节点组输入",
+  "SmoothStep.004(max) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "佩丽卡 / iris",
+  "T_actor_pelica_iris_01_D.png.004 / Color",
+  "[512, 512] / sRGB",
+  "PBRToon_irisBase(D_RGB) → MULTIPLY:Result(A) → ADD:Result(A) → 自发光(发射)(Color) → 相加着色器(Shader)"
+ ],
+ [
+  "佩丽卡 / iris",
+  "T_actor_common_matcap_05_D.png / Color",
+  "[256, 256] / sRGB",
+  "MULTIPLY:Result(A) → ADD:Result(B) → 自发光(发射)(Color) → 相加着色器(Shader) → 材质输出(Surface)"
+ ],
+ [
+  "佩丽卡 / iris",
+  "T_actor_pelica_iris_01_D.png.004 / Alpha",
+  "[512, 512] / sRGB",
+  "PBRToon_irisBase(D_Alpha) → MIX:Result(Factor) → 自发光(发射)(Strength) → 相加着色器(Shader) → 材质输出(Surface)"
+ ],
+ [
+  "佩丽卡 / iris",
+  "T_actor_common_matcap_07_D.png / Color",
+  "[256, 256] / sRGB",
+  "自发光(Color) → 相加着色器(Shader) → 材质输出(Surface)"
+ ],
+ [
+  "佩丽卡 / brow",
+  "T_actor_pelica_face_01_D.png / Color",
+  "[1024, 1024] / sRGB",
+  "PBRToonBaseBrow(D_RGB) → MULTIPLY:Result(A) → 自发光(发射)(Color) → 材质输出(Surface)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_D(sRGB).A",
+  "节点组输入",
+  "MULTIPLY(Value) → ShaderOutput.001(Alpha) → 混合着色器(Factor) → 混合着色器.001(Shader) → 混合着色器.004(Shader)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_endminf_cloth_01_D.png / Alpha",
+  "[2048, 2048] / sRGB",
+  "PBRToonBase.001(_D(sRGB).A) → MULTIPLY(Value) → ShaderOutput.001(Alpha) → 混合着色器(Factor) → 混合着色器.001(Shader)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_body_01_RD.png.002 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(A) → MIX:Result(A) → MIX:Result(A) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_N(非色彩Non_Color)",
+  "节点组输入",
+  "分离 XYZ.009:X(Vector) → DecodeNormalAndBumpNWS(X) → 合并 XYZ.001(X) → 法线贴图(Color) → MIX:Result(A)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_endminf_cloth_01_N.png / Color",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBase.001(_N(非色彩Non_Color)) → 分离 XYZ.009:X(Vector) → DecodeNormalAndBumpNWS(X) → 合并 XYZ.001(X) → 法线贴图(Color)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_rain_01_M.png / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.008:Z(Vector) → MULTIPLY(Value) → MAXIMUM(Value) → SmoothStep.002(x) → SUBTRACT(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_rain_02_M.png / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.006:Z(Vector) → SmoothStep.002(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_rain_02_M.png / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.004:Z(Vector) → SmoothStep.002(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_N(非色彩Non_Color)",
+  "节点组输入",
+  "MIX:Result(A) → 分离 XYZ:X(Vector) → DecodeNormalAndBumpNWS(X) → 合并 XYZ.001(X) → 分离 XYZ:X(Vector)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_endminf_cloth_01_N.png_scaled_0.25 / Color",
+  "[128, 128] / Non-Color",
+  "PBRToonBase.001(MipN) → MIX:Result(B) → 分离 XYZ:X(Vector) → DecodeNormalAndBumpNWS(X) → 合并 XYZ.001(X)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_rain_03_M.png / Alpha",
+  "[1024, 1024] / Non-Color",
+  "MULTIPLY(Value) → MULTIPLY(Value) → DecodeNormalAndBumpNWS(BumpNormalTS_Strength) → MIX:Result(Factor) → RNM_NormalBlend(u)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_rain_03_M.png / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.010:X(Vector) → DecodeNormalAndBumpNWS(X) → 合并 XYZ.001(X) → 分离 XYZ:X(Vector) → 合并 XYZ.002(X)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_cloth_04_RD.png.003 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MIX:Result(A) → MIX:Result(A) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_cloth_04_RD.png.004 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MIX:Result(A) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector) → MULTIPLY:Vector(Vector)"
+ ],
+ [
+  "女管理员 / cloth",
+  "TPLK_actor_common_cloth_03_RD.png.001 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_P(非色彩Non_Color)A",
+  "节点组输入",
+  "MIX:Result(Factor) → MIX:Result(A) → PerceptualSmoothnessToPerceptualRoughness.001(smoothness) → SUBTRACT(Value) → PerceptualRoughnessToRoughness.001(perceptualRoughness)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_endminf_cloth_01_P.png / Alpha",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBase.001(_P(非色彩Non_Color)A) → MIX:Result(Factor) → MIX:Result(A) → PerceptualSmoothnessToPerceptualRoughness.001(smoothness) → SUBTRACT(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.001:X(Vector) → MIX:Result(Factor) → ComputeFresnel0.001(metallic) → MIX:Result(Factor) → F_Schlick.001(f0)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_endminf_cloth_01_P.png / Color",
+  "[2048, 2048] / Non-Color",
+  "PBRToonBase.001(_P(非色彩Non_Color)R.G.B) → 分离 XYZ.001:X(Vector) → MIX:Result(Factor) → ComputeFresnel0.001(metallic) → MIX:Result(Factor)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MIX:Result(A) → MULTIPLY:Result(A) → MIX:Result(A) → ComputeFresnel0.001(BaseColor) → MIX:Result(B)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_endminf_cloth_01_D.png / Color",
+  "[2048, 2048] / sRGB",
+  "色相/饱和度/明度(Color) → PBRToonBase.001(_D(sRGB)R.G.B) → MIX:Result(A) → MULTIPLY:Result(A) → MIX:Result(A)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MIX:Result(B) → MIX:Result(B) → MULTIPLY:Result(A) → MIX:Result(A) → ComputeFresnel0.001(BaseColor)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_endminf_cloth_01_D.png_scaled_0.25 / Color",
+  "[128, 128] / sRGB",
+  "PBRToonBase.001(MipD) → MULTIPLY:Result(A) → MIX:Result(B) → MULTIPLY:Result(A) → MIX:Result(B)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_rain_01_M.png / Alpha",
+  "[1024, 1024] / Non-Color",
+  "SmoothStep.002(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.002:Z(Vector) → MIX:Result(A) → MIX:Result(Factor) → MULTIPLY:Vector(Vector) → MULTIPLY:Vector(Vector)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_D(sRGB).A",
+  "节点组输入",
+  "MIX:Result(B) → MIX:Result(Factor) → MULTIPLY:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "女管理员 / cloth",
+  "PreIntegratedFGD_GGXDisneyDiffuse.png.001 / Color",
+  "[64, 64] / Non-Color",
+  "分离 XYZ.001:Y(Vector) → DIVIDE(Value) → SUBTRACT(Value) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "女管理员 / cloth",
+  "Eff_MatCap_019.png / Color",
+  "[256, 256] / sRGB",
+  "SCALE:Vector(Vector) → MIX:Result(A) → MULTIPLY:Vector(Vector) → MULTIPLY:Result(B) → MULTIPLY:Result(B)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_hdri_003_Front_equi.png / Color",
+  "[1024, 512] / sRGB",
+  "SCALE:Vector(Vector) → MIX:Result(B) → MULTIPLY:Vector(Vector) → MULTIPLY:Result(B) → MULTIPLY:Result(B)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_body_01_RD.png.002 / Alpha",
+  "[256, 1] / sRGB",
+  "MIX:Result(A) → MIX:Result(A) → MIX:Result(A) → SmoothStep.002(x) → SUBTRACT(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_cloth_04_RD.png.003 / Alpha",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MIX:Result(A) → MIX:Result(A) → SmoothStep.002(x) → SUBTRACT(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_common_cloth_04_RD.png.004 / Alpha",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MIX:Result(A) → SmoothStep.002(x) → SUBTRACT(Value) → DIVIDE(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "TPLK_actor_common_cloth_03_RD.png.001 / Alpha",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → SmoothStep.002(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_ToonfresnelSMO_L",
+  "节点组输入",
+  "SmoothStep.002(min) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_ToonfresnelSMO_H",
+  "节点组输入",
+  "SmoothStep.002(max) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_E（非色彩）",
+  "节点组输入",
+  "MULTIPLY:Result(A) → ADD:Result(B) → MIX:Result(A) → 色相/饱和度/明度(Color) → ShaderOutput.001(着色结果)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_aurora_cloth_03_RS.png.001 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A)"
+ ],
+ [
+  "女管理员 / cloth",
+  "T_actor_yvonne_cloth_05_RS.png.001 / Color",
+  "[256, 1] / sRGB",
+  "MIX:Result(B) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_M（非色彩）",
+  "节点组输入",
+  "MULTIPLY:Result(B) → MIX:Result(A) → LIGHTEN:Result(B) → MIX:Result(B) → 色相/饱和度/明度(Color)"
+ ],
+ [
+  "女管理员 / cloth",
+  "_M（非色彩）",
+  "节点组输入",
+  "MULTIPLY:Result(A) → MIX:Result(B) → LIGHTEN:Result(B) → MIX:Result(B) → 色相/饱和度/明度(Color)"
+ ],
+ [
+  "女管理员 / face",
+  "CsutmMask.001 / Color",
+  "[512, 512] / Non-Color",
+  "分离 XYZ.006:Y(Vector) → GREATER_THAN(Value) → MIX:Result(Factor) → 自发光(发射)(Color) → Material Output(Surface)"
+ ],
+ [
+  "女管理员 / face",
+  "T_actor_common_face_01_RD.png.001 / Color",
+  "[256, 1] / sRGB",
+  "RGB 曲线(Color) → DeSaturation.001(Color) → SUBTRACT:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "女管理员 / face",
+  "T_actor_common_female_face_01_cm_M.png.004 / Color",
+  "[256, 256] / Non-Color",
+  "分离 XYZ.002:Y(Vector) → MIX:Result(Factor) → SigmoidSharp.001(x) → SUBTRACT(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "女管理员 / face",
+  "CsutmMask.001 / Color",
+  "[512, 512] / Non-Color",
+  "分离 XYZ.005:Z(Vector) → MIX:Result(Factor) → GREATER_THAN(Value) → LESS_THAN(Value) → SUBTRACT(Value)"
+ ],
+ [
+  "女管理员 / face",
+  "T_actor_common_female_face_01_SDF.png.001 / Color",
+  "[1024, 1024] / Non-Color",
+  "分离 XYZ.001:X(Vector) → ADD(Value) → DIVIDE(Value) → SigmoidSharp.001(x) → SUBTRACT(Value)"
+ ],
+ [
+  "女管理员 / face",
+  "T_actor_common_female_face_01_cm_M.png.004 / Alpha",
+  "[256, 256] / Non-Color",
+  "MULTIPLY(Value) → SUBTRACT(Value) → MULTIPLY(Value) → MULTIPLY(Value) → 钳制(Value)"
+ ],
+ [
+  "女管理员 / face",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → ComputeFresnel0.001(BaseColor) → MIX:Result(B)"
+ ],
+ [
+  "女管理员 / face",
+  "T_actor_endminf_face_01_D.png / Color",
+  "[1024, 1024] / sRGB",
+  "PBRToonBaseFace.001(_D(sRGB)R.G.B) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → MULTIPLY:Result(A) → ComputeFresnel0.001(BaseColor)"
+ ],
+ [
+  "女管理员 / face",
+  "PreIntegratedFGD_GGXDisneyDiffuse.png.001 / Color",
+  "[64, 64] / Non-Color",
+  "分离 XYZ.001:Y(Vector) → DIVIDE(Value) → SUBTRACT(Value) → 合并 XYZ.001(X) → MULTIPLY:Vector(Vector)"
+ ],
+ [
+  "女管理员 / face",
+  "T_actor_common_face_01_RD.png.001 / Alpha",
+  "[256, 1] / sRGB",
+  "SmoothStep.002(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "女管理员 / face",
+  "_D(sRGB).A",
+  "节点组输入",
+  "MIX:Result(Factor) → MULTIPLY:Result(B) → ADD:Result(A) → 色相/饱和度/明度(Color) → MIX:Result(A)"
+ ],
+ [
+  "女管理员 / face",
+  "T_actor_endminf_face_01_D.png / Alpha",
+  "[1024, 1024] / sRGB",
+  "PBRToonBaseFace.001(_D(sRGB).A) → MIX:Result(Factor) → MULTIPLY:Result(B) → ADD:Result(A) → 色相/饱和度/明度(Color)"
+ ],
+ [
+  "女管理员 / face",
+  "T_actor_common_face_01_hl_M.png.001 / Color",
+  "[512, 512] / Non-Color",
+  "分离 XYZ.007:X(Vector) → MULTIPLY:Result(B) → MULTIPLY:Result(A) → ADD:Result(B) → 色相/饱和度/明度(Color)"
+ ],
+ [
+  "女管理员 / hair",
+  "T_actor_common_hair_01_RD.png / Color",
+  "[256, 1] / sRGB",
+  "DeSaturation(Color) → SUBTRACT:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector) → ADD(Value)"
+ ],
+ [
+  "女管理员 / hair",
+  "_HN(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.004:X(Vector) → DecodeNormal(X) → 合并 XYZ.001(X) → 法线贴图(Color) → Shader Info:Cast Shadows(Normal)"
+ ],
+ [
+  "女管理员 / hair",
+  "T_actor_endminf_hair_01_N.png / Color",
+  "[1024, 1024] / Non-Color",
+  "PBRToonBaseHair(_HN(非色彩Non_Color)R.G.B) → 分离 XYZ.004:X(Vector) → DecodeNormal(X) → 合并 XYZ.001(X) → 法线贴图(Color)"
+ ],
+ [
+  "女管理员 / hair",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MIX:Result(A) → MULTIPLY:Result(A) → ComputeFresnel0(BaseColor) → MIX:Result(B) → F_Schlick(f0)"
+ ],
+ [
+  "女管理员 / hair",
+  "T_actor_endminf_hair_01_D.png / Color",
+  "[1024, 1024] / sRGB",
+  "PBRToonBaseHair(_D(sRGB)R.G.B) → MIX:Result(A) → MULTIPLY:Result(A) → ComputeFresnel0(BaseColor) → MIX:Result(B)"
+ ],
+ [
+  "女管理员 / hair",
+  "_D(sRGB).A",
+  "节点组输入",
+  "MAXIMUM(Value) → MIX:Result(Factor) → MIX:Result(B) → MULTIPLY:Result(A) → ComputeFresnel0(BaseColor)"
+ ],
+ [
+  "女管理员 / hair",
+  "T_actor_endminf_hair_01_D.png / Alpha",
+  "[1024, 1024] / sRGB",
+  "PBRToonBaseHair(_D(sRGB).A) → MAXIMUM(Value) → MIX:Result(Factor) → MIX:Result(B) → MULTIPLY:Result(A)"
+ ],
+ [
+  "女管理员 / hair",
+  "_D(sRGB)R.G.B",
+  "节点组输入",
+  "MIX:Result(B) → MIX:Result(B) → MULTIPLY:Result(A) → ComputeFresnel0(BaseColor) → MIX:Result(B)"
+ ],
+ [
+  "女管理员 / hair",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.001:Z(Vector) → MIX:Result(Factor) → MULTIPLY:Vector(Vector) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "女管理员 / hair",
+  "T_actor_endminf_hair_01_P.png / Color",
+  "[1024, 1024] / Non-Color",
+  "PBRToonBaseHair(_P(非色彩Non_Color)R.G.B) → 分离 XYZ.001:Z(Vector) → MIX:Result(Factor) → MULTIPLY:Vector(Vector) → MULTIPLY:Vector(Vector)"
+ ],
+ [
+  "女管理员 / hair",
+  "PreIntegratedFGD_GGXDisneyDiffuse.png / Color",
+  "[64, 64] / Non-Color",
+  "分离 XYZ.001:Y(Vector) → DIVIDE(Value) → SUBTRACT(Value) → MULTIPLY:Vector(Vector) → ADD:Vector(Vector)"
+ ],
+ [
+  "女管理员 / hair",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.005:X(Vector) → MIX:Result(Factor) → CROSS_PRODUCT:Vector(Vector) → NORMALIZE:Vector(Vector) → DOT_PRODUCT:Value(Vector)"
+ ],
+ [
+  "女管理员 / hair",
+  "_HN(非色彩Non_Color)A",
+  "节点组输入",
+  "DecodeNormal(Y) → 合并 XYZ.001(Y) → 法线贴图(Color) → CROSS_PRODUCT:Vector(Vector) → NORMALIZE:Vector(Vector)"
+ ],
+ [
+  "女管理员 / hair",
+  "T_actor_endminf_hair_01_N.png / Alpha",
+  "[1024, 1024] / Non-Color",
+  "PBRToonBaseHair(_HN(非色彩Non_Color)A) → DecodeNormal(Y) → 合并 XYZ.001(Y) → 法线贴图(Color) → CROSS_PRODUCT:Vector(Vector)"
+ ],
+ [
+  "女管理员 / hair",
+  "_P(非色彩Non_Color)R.G.B",
+  "节点组输入",
+  "分离 XYZ.006:Y(Vector) → MULTIPLY(Value) → MULTIPLY(Value) → MULTIPLY(Value) → MULTIPLY:Result(B)"
+ ],
+ [
+  "女管理员 / hair",
+  "_P(非色彩Non_Color)A",
+  "节点组输入",
+  "MULTIPLY(Value) → MULTIPLY:Result(B) → MULTIPLY:Result(A) → ADD:Result(B) → ADD:Result(A)"
+ ],
+ [
+  "女管理员 / hair",
+  "T_actor_endminf_hair_01_P.png / Alpha",
+  "[1024, 1024] / Non-Color",
+  "PBRToonBaseHair(_P(非色彩Non_Color)A) → MULTIPLY(Value) → MULTIPLY:Result(B) → MULTIPLY:Result(A) → ADD:Result(B)"
+ ],
+ [
+  "女管理员 / hair",
+  "T_actor_common_hair_01_RD.png / Alpha",
+  "[256, 1] / sRGB",
+  "SmoothStep(x) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "女管理员 / hair",
+  "_ToonfresnelSMO_L",
+  "节点组输入",
+  "SmoothStep(min) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "女管理员 / hair",
+  "_ToonfresnelSMO_H",
+  "节点组输入",
+  "SmoothStep(max) → SUBTRACT(Value) → DIVIDE(Value) → 钳制(Value) → MULTIPLY(Value)"
+ ],
+ [
+  "女管理员 / iris",
+  "T_actor_endminf_iris_01_D.png / Color",
+  "[512, 512] / sRGB",
+  "PBRToon_irisBase.001(D_RGB) → MULTIPLY:Result(A) → ADD:Result(A) → MULTIPLY:Result(A) → 自发光(发射)(Color)"
+ ],
+ [
+  "女管理员 / iris",
+  "T_actor_common_matcap_05_D.png.001 / Color",
+  "[256, 256] / sRGB",
+  "MULTIPLY:Result(A) → ADD:Result(B) → MULTIPLY:Result(A) → 自发光(发射)(Color) → 相加着色器(Shader)"
+ ],
+ [
+  "女管理员 / iris",
+  "T_actor_common_matcap_07_D.png.001 / Color",
+  "[256, 256] / sRGB",
+  "MULTIPLY:Result(A) → 自发光(Color) → 相加着色器(Shader) → Material Output(Surface)"
+ ],
+ [
+  "女管理员 / brow",
+  "T_actor_endminf_face_01_D.png / Color",
+  "[1024, 1024] / sRGB",
+  "PBRToonBaseBrow(D_RGB) → MULTIPLY:Result(A) → 自发光(发射)(Color) → Material Output(Surface)"
+ ]
+]
