@@ -1,0 +1,131 @@
+{
+ "test": "isolation only: 1 left sleeve proxy translates along +Y, SI, ramp up 23 frames, hold 21, return over 20, then 69 frames decay. No keyframes. Negative clearance measures proxy contact, with a 4mm cushion.",
+ "samples": [
+  {
+   "probe_travel_mm": 0,
+   "active_frames": 0,
+   "gap_without_response_mm": 76.29209213770582,
+   "gap_with_response_mm": 76.29209213770582,
+   "max_offset_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "probe_travel_mm": 80.0,
+   "active_frames": 0,
+   "gap_without_response_mm": 19.564356684437975,
+   "gap_with_response_mm": 19.564356684437975,
+   "max_offset_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "probe_travel_mm": 100.0,
+   "active_frames": 0,
+   "gap_without_response_mm": 7.9486704631266845,
+   "gap_with_response_mm": 7.9486704631266845,
+   "max_offset_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "probe_travel_mm": 120.0,
+   "active_frames": 23,
+   "gap_without_response_mm": -0.8827679545391591,
+   "gap_with_response_mm": 7.735176086459683e-06,
+   "max_offset_mm": [
+    1.391029594248678,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest_mm": [
+    9.988718183387544e-12,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "probe_travel_mm": 140.0,
+   "active_frames": 29,
+   "gap_without_response_mm": -5.70372502425363,
+   "gap_with_response_mm": 9.772339038330302e-05,
+   "max_offset_mm": [
+    9.134649691173852,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest_mm": [
+    7.263950228008342e-11,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "probe_travel_mm": 160.0,
+   "active_frames": 32,
+   "gap_without_response_mm": -10.186362966973599,
+   "gap_with_response_mm": 2.8233931616272745e-06,
+   "max_offset_mm": [
+    16.058420523911476,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest_mm": [
+    5.886060056018724e-11,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "probe_travel_mm": 180.0,
+   "active_frames": 36,
+   "gap_without_response_mm": -12.24651440788574,
+   "gap_with_response_mm": -0.00019494986518847623,
+   "max_offset_mm": [
+    20.125690566434262,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rest_mm": [
+    3.534814004930587e-10,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}
