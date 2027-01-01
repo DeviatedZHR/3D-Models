@@ -1,0 +1,249 @@
+{
+ "sha256": "c0b13ee23daabe2c8ddb3419c2395238e9a2ef1ca7c9aca524247cb15c22929c",
+ "source": "Temp/project.npz",
+ "pose": "R",
+ "step_mm": 0.125,
+ "rectangle_mm": [
+  -36,
+  36,
+  1313,
+  1340
+ ],
+ "pitch_deg": {
+  "front": 0,
+  "detail": 9,
+  "match": 20.5
+ },
+ "origin_correction_mm": [
+  7.290542521687371e-06,
+  -0.0008479885586041291,
+  0.00044248317431083706
+ ],
+ "note": "以 X 和投影高度为采样轴，中心 D=141、Z=1317 mm。自然垂臂，正面、胸扣特写、视频配准俯角。去除画面内旋转。沿每条采样线比较 Seat 和 Metal 最前表面，正值表示托架在扣面之后。检查不含其他衣物、丝带和独立垂尖，不能推算实体净距或任意视角下的穿插。",
+ "cases": {
+  "RR2": {
+   "front": {
+    "seat_samples": 27565,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.07033,
+    "grid_at_min_mm": [
+     12.875,
+     1327.0
+    ]
+   },
+   "detail": {
+    "seat_samples": 29963,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 0.89811,
+    "grid_at_min_mm": [
+     12.75,
+     1330.375
+    ]
+   },
+   "match": {
+    "seat_samples": 32216,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 0.76795,
+    "grid_at_min_mm": [
+     12.625,
+     1334.25
+    ]
+   }
+  },
+  "RC1": {
+   "front": {
+    "seat_samples": 27565,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.5344,
+    "grid_at_min_mm": [
+     -19.625,
+     1320.0
+    ]
+   },
+   "detail": {
+    "seat_samples": 29963,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.46075,
+    "grid_at_min_mm": [
+     -19.75,
+     1322.625
+    ]
+   },
+   "match": {
+    "seat_samples": 32216,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.36985,
+    "grid_at_min_mm": [
+     20.0,
+     1333.0
+    ]
+   }
+  },
+  "RC2": {
+   "front": {
+    "seat_samples": 27565,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.48241,
+    "grid_at_min_mm": [
+     14.625,
+     1325.75
+    ]
+   },
+   "detail": {
+    "seat_samples": 29963,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.32721,
+    "grid_at_min_mm": [
+     14.625,
+     1328.875
+    ]
+   },
+   "match": {
+    "seat_samples": 32216,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.21629,
+    "grid_at_min_mm": [
+     14.25,
+     1332.625
+    ]
+   }
+  },
+  "RC3": {
+   "front": {
+    "seat_samples": 27565,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.5344,
+    "grid_at_min_mm": [
+     -19.625,
+     1320.0
+    ]
+   },
+   "detail": {
+    "seat_samples": 29963,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.46075,
+    "grid_at_min_mm": [
+     -19.75,
+     1322.625
+    ]
+   },
+   "match": {
+    "seat_samples": 32216,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.37115,
+    "grid_at_min_mm": [
+     20.0,
+     1333.0
+    ]
+   }
+  },
+  "RD1": {
+   "front": {
+    "seat_samples": 27565,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.48241,
+    "grid_at_min_mm": [
+     14.625,
+     1325.75
+    ]
+   },
+   "detail": {
+    "seat_samples": 29963,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.32721,
+    "grid_at_min_mm": [
+     14.625,
+     1328.875
+    ]
+   },
+   "match": {
+    "seat_samples": 32216,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.21629,
+    "grid_at_min_mm": [
+     14.25,
+     1332.625
+    ]
+   }
+  },
+  "RD2": {
+   "front": {
+    "seat_samples": 27565,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.48241,
+    "grid_at_min_mm": [
+     14.625,
+     1325.75
+    ]
+   },
+   "detail": {
+    "seat_samples": 29963,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.32721,
+    "grid_at_min_mm": [
+     14.625,
+     1328.875
+    ]
+   },
+   "match": {
+    "seat_samples": 32216,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.21629,
+    "grid_at_min_mm": [
+     14.25,
+     1332.625
+    ]
+   }
+  },
+  "RD3": {
+   "front": {
+    "seat_samples": 27565,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.48241,
+    "grid_at_min_mm": [
+     14.625,
+     1325.75
+    ]
+   },
+   "detail": {
+    "seat_samples": 29963,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.32721,
+    "grid_at_min_mm": [
+     14.625,
+     1328.875
+    ]
+   },
+   "match": {
+    "seat_samples": 32216,
+    "uncovered": 0,
+    "seat_in_front": 0,
+    "min_cover_mm": 1.21629,
+    "grid_at_min_mm": [
+     14.25,
+     1332.625
+    ]
+   }
+  }
+ }
+}

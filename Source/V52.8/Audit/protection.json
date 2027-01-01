@@ -1,0 +1,198 @@
+{
+ "sha256": "c0b13ee23daabe2c8ddb3419c2395238e9a2ef1ca7c9aca524247cb15c22929c",
+ "units": "mm",
+ "cases": {
+  "C1": {
+   "rest_equal": 198,
+   "changed": [
+    "Metal_position",
+    "Metal_corner_normal"
+   ],
+   "preserves_source_polygon_loops": true,
+   "ring_unchanged": 340,
+   "frontal_XZ_max_change_mm": 0,
+   "depth_shift_minmax_mm": [
+    -0.6000027060508728,
+    16.7219340801239
+   ],
+   "metal_vertices": 8060,
+   "metal_changed": 1919,
+   "uv_zero": 1,
+   "uv_zero_inherited_H0_indices": [
+    111
+   ],
+   "uv_zero_excluding_threading_loop": 0,
+   "triangles": 15960,
+   "min_triangle_mm2": 1.169819796587035e-05,
+   "area_ratio_p05_50_95": [
+    0.8151783935028626,
+    1.0,
+    1.0041695052946098
+   ],
+   "reoriented_triangulation_rows": 0,
+   "contact_groups_checked": 2940,
+   "hits": 0
+  },
+  "C2": {
+   "rest_equal": 198,
+   "changed": [
+    "Metal_position",
+    "Metal_corner_normal"
+   ],
+   "preserves_source_polygon_loops": true,
+   "ring_unchanged": 340,
+   "frontal_XZ_max_change_mm": 0,
+   "depth_shift_minmax_mm": [
+    -0.6000027060508728,
+    11.035218834877014
+   ],
+   "metal_vertices": 8060,
+   "metal_changed": 1919,
+   "uv_zero": 1,
+   "uv_zero_inherited_H0_indices": [
+    111
+   ],
+   "uv_zero_excluding_threading_loop": 0,
+   "triangles": 15960,
+   "min_triangle_mm2": 1.169819796587035e-05,
+   "area_ratio_p05_50_95": [
+    0.892685474020358,
+    1.0,
+    1.0043805034316169
+   ],
+   "reoriented_triangulation_rows": 0,
+   "contact_groups_checked": 2940,
+   "hits": 0
+  },
+  "C3": {
+   "rest_equal": 198,
+   "changed": [
+    "Metal_position",
+    "Metal_corner_normal"
+   ],
+   "preserves_source_polygon_loops": true,
+   "ring_unchanged": 340,
+   "frontal_XZ_max_change_mm": 0,
+   "depth_shift_minmax_mm": [
+    -0.6000027060508728,
+    23.400619626045227
+   ],
+   "metal_vertices": 8060,
+   "metal_changed": 1918,
+   "uv_zero": 1,
+   "uv_zero_inherited_H0_indices": [
+    111
+   ],
+   "uv_zero_excluding_threading_loop": 0,
+   "triangles": 15960,
+   "min_triangle_mm2": 1.169819796587035e-05,
+   "area_ratio_p05_50_95": [
+    0.7818265883828305,
+    1.0,
+    1.0041316169427443
+   ],
+   "reoriented_triangulation_rows": 0,
+   "contact_groups_checked": 2940,
+   "hits": 0
+  },
+  "D1": {
+   "rest_equal": 196,
+   "changed": [
+    "Metal_position",
+    "Metal_faces",
+    "Metal_tri_loops",
+    "Metal_corner_normal"
+   ],
+   "preserves_source_polygon_loops": true,
+   "ring_unchanged": 340,
+   "frontal_XZ_max_change_mm": 0,
+   "depth_shift_minmax_mm": [
+    -0.6000027060508728,
+    11.10745221376419
+   ],
+   "metal_vertices": 8060,
+   "metal_changed": 4480,
+   "uv_zero": 1,
+   "uv_zero_inherited_H0_indices": [
+    111
+   ],
+   "uv_zero_excluding_threading_loop": 0,
+   "triangles": 15960,
+   "min_triangle_mm2": 1.7122303574979014e-05,
+   "area_ratio_p05_50_95": [
+    0.89381204643693,
+    1.0,
+    1.1586681094086586
+   ],
+   "reoriented_triangulation_rows": 6,
+   "contact_groups_checked": 2940,
+   "hits": 0
+  },
+  "D2": {
+   "rest_equal": 196,
+   "changed": [
+    "Metal_position",
+    "Metal_faces",
+    "Metal_tri_loops",
+    "Metal_corner_normal"
+   ],
+   "preserves_source_polygon_loops": true,
+   "ring_unchanged": 340,
+   "frontal_XZ_max_change_mm": 0,
+   "depth_shift_minmax_mm": [
+    -0.6000027060508728,
+    11.70618087053299
+   ],
+   "metal_vertices": 8060,
+   "metal_changed": 4480,
+   "uv_zero": 1,
+   "uv_zero_inherited_H0_indices": [
+    111
+   ],
+   "uv_zero_excluding_threading_loop": 0,
+   "triangles": 15960,
+   "min_triangle_mm2": 1.7122303574979014e-05,
+   "area_ratio_p05_50_95": [
+    0.8981544276167854,
+    1.0,
+    1.3025553356979382
+   ],
+   "reoriented_triangulation_rows": 6,
+   "contact_groups_checked": 2940,
+   "hits": 0
+  },
+  "D3": {
+   "rest_equal": 196,
+   "changed": [
+    "Metal_position",
+    "Metal_faces",
+    "Metal_tri_loops",
+    "Metal_corner_normal"
+   ],
+   "preserves_source_polygon_loops": true,
+   "ring_unchanged": 340,
+   "frontal_XZ_max_change_mm": 0,
+   "depth_shift_minmax_mm": [
+    -0.6000027060508728,
+    12.515276670455933
+   ],
+   "metal_vertices": 8060,
+   "metal_changed": 4480,
+   "uv_zero": 1,
+   "uv_zero_inherited_H0_indices": [
+    111
+   ],
+   "uv_zero_excluding_threading_loop": 0,
+   "triangles": 15960,
+   "min_triangle_mm2": 1.7122303574979014e-05,
+   "area_ratio_p05_50_95": [
+    0.9002489066302596,
+    1.0,
+    1.4725334397205987
+   ],
+   "reoriented_triangulation_rows": 6,
+   "contact_groups_checked": 2940,
+   "hits": 0
+  }
+ }
+}

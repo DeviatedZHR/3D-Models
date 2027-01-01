@@ -1,0 +1,2269 @@
+{
+ "sha256": "c0b13ee23daabe2c8ddb3419c2395238e9a2ef1ca7c9aca524247cb15c22929c",
+ "packed": [
+  "31 · Material_lower_body",
+  "31 · Material_upper_body",
+  "524 · Blue",
+  "524 · T1",
+  "524 · T2",
+  "524 · T3",
+  "T_actor_endminf_face_01_D.png",
+  "V42 · FaceNeutral · web base",
+  "V52 · Coat · RGB thread mask",
+  "V52 · Sleeve · RGB thread mask"
+ ],
+ "stats": {
+  "RH0": {
+   "geometry": "a40896532a2f130e92bb3f48d00615f1e6b8812e385220b3e96956237da8446b",
+   "panels": {},
+   "bones": 156
+  },
+  "RR2": {
+   "geometry": "61b10b0e6971c4f5fc0f0631b42dfbcdc59b5031baca102f8ac76b2cb1e43fdc",
+   "panels": {},
+   "bones": 156
+  },
+  "RC1": {
+   "geometry": "f5b0bbe015f41a100f6b969db7ae50bd6482e2000d467510110296d9f4468662",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 182,
+    "0-2": 92,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "ac4e7145bc8ff34a5858d88935a9672fd45fd13936550d91c7e9e6c6646aed30",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "RC2": {
+   "geometry": "cd38554da4b58e3eb039cda4de6868c35be36d07a414c479aee3078dfbb69531",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "ac4e7145bc8ff34a5858d88935a9672fd45fd13936550d91c7e9e6c6646aed30",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "RC3": {
+   "geometry": "288cd5778ebf26bc3070e33a9b5007110f3e9ed4e97380d7f8ad8c47a1f1fbaf",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 186,
+    "0-2": 92,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "ac4e7145bc8ff34a5858d88935a9672fd45fd13936550d91c7e9e6c6646aed30",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "RD1": {
+   "geometry": "0ac293ca7964c47e7565e86c5516ba682f7e06ea19839f6afee8654aee1c7682",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "ac4e7145bc8ff34a5858d88935a9672fd45fd13936550d91c7e9e6c6646aed30",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "RD2": {
+   "geometry": "c6487e6a575ffb88cfa5276d1f64661bc40492fe922cf97626e0e6a503cd55bf",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "ac4e7145bc8ff34a5858d88935a9672fd45fd13936550d91c7e9e6c6646aed30",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "RD3": {
+   "geometry": "3e7f426f6d5807a6a29af73bb56692ca326b46085cd3370ff773e73df6098d7a",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "ac4e7145bc8ff34a5858d88935a9672fd45fd13936550d91c7e9e6c6646aed30",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "AH0": {
+   "geometry": "6ec58a780ca3b347d13715620feff7fb0e148cf7dcb6449672de9a44a2f38700",
+   "panels": {},
+   "bones": 156
+  },
+  "AR2": {
+   "geometry": "b6598183318278deb625c553a8efbcfc5a0b1ce0ee1b7e5604ab41476a7fa819",
+   "panels": {},
+   "bones": 156
+  },
+  "AC1": {
+   "geometry": "6737b2787560d13d0344eaa37e2eaee18eaaa775e2235a24102f5d4581423484",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 182,
+    "0-2": 92,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "d176062ecb4fa0af88ebd5994e777ce1ba11ec1534e362e1f0f9fda99ad099bd",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "AC2": {
+   "geometry": "cea5a7dba5ee7f87a16586dd62824731478326b43dd2e46ed4231f96f8fdf392",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "d176062ecb4fa0af88ebd5994e777ce1ba11ec1534e362e1f0f9fda99ad099bd",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "AC3": {
+   "geometry": "bfb4ba5570071a89aa214b6286b1e10705a731d6a34e302ce21b2d6727653a2c",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 186,
+    "0-2": 92,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "d176062ecb4fa0af88ebd5994e777ce1ba11ec1534e362e1f0f9fda99ad099bd",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "AD1": {
+   "geometry": "e3b5045b27bda23dff72dff3dccee67d8681af00628a8f05a8ba70e49453cffa",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "d176062ecb4fa0af88ebd5994e777ce1ba11ec1534e362e1f0f9fda99ad099bd",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "AD2": {
+   "geometry": "9285a4fe7ea5d8df0a7e784f048b7f442c84815f97420a41f0cab55c4afda09c",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "d176062ecb4fa0af88ebd5994e777ce1ba11ec1534e362e1f0f9fda99ad099bd",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "AD3": {
+   "geometry": "1b1606eb7a11864844aad17be8f498f48f76e830e8987b286c720799bfa2f6c3",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "d176062ecb4fa0af88ebd5994e777ce1ba11ec1534e362e1f0f9fda99ad099bd",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "UH0": {
+   "geometry": "07a0c55d1e3ac0837860df7571c8c105e56c0d2cc90317622cfe618d24ded90a",
+   "panels": {
+    "0972/0937": [
+     [
+      19333,
+      647
+     ],
+     [
+      19333,
+      652
+     ],
+     [
+      29142,
+      573
+     ],
+     [
+      29142,
+      647
+     ],
+     [
+      29142,
+      652
+     ],
+     [
+      29142,
+      653
+     ],
+     [
+      29142,
+      656
+     ],
+     [
+      29142,
+      657
+     ],
+     [
+      29142,
+      658
+     ]
+    ]
+   },
+   "bones": 156
+  },
+  "UR2": {
+   "geometry": "dedfafe01178d5a5be720326e23797ca5ed5edef517ddd1402f4ed7c72fce11f",
+   "panels": {
+    "0972/0937": [
+     [
+      19333,
+      647
+     ],
+     [
+      19333,
+      652
+     ],
+     [
+      29142,
+      573
+     ],
+     [
+      29142,
+      647
+     ],
+     [
+      29142,
+      652
+     ],
+     [
+      29142,
+      653
+     ],
+     [
+      29142,
+      656
+     ],
+     [
+      29142,
+      657
+     ],
+     [
+      29142,
+      658
+     ]
+    ]
+   },
+   "bones": 156
+  },
+  "UC1": {
+   "geometry": "12cfeb411c2822890b084ba4aec560b1848e7baaaff3e11af593f4e30ba90e5a",
+   "panels": {
+    "0972/0937": [
+     [
+      19333,
+      647
+     ],
+     [
+      19333,
+      652
+     ],
+     [
+      29142,
+      573
+     ],
+     [
+      29142,
+      647
+     ],
+     [
+      29142,
+      652
+     ],
+     [
+      29142,
+      653
+     ],
+     [
+      29142,
+      656
+     ],
+     [
+      29142,
+      657
+     ],
+     [
+      29142,
+      658
+     ]
+    ]
+   },
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 172,
+    "0-2": 92,
+    "1-3": 129,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "273657b7f1c94dc7f5cbf354c583eca07dc450ed5ec9f73e4ece79ede7e77ff6",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "UC2": {
+   "geometry": "4bf627dbe02a3f89fd4708c5874d95c06ae7b28c27d2ecf25cd156c0af0a04b0",
+   "panels": {
+    "0972/0937": [
+     [
+      19333,
+      647
+     ],
+     [
+      19333,
+      652
+     ],
+     [
+      29142,
+      573
+     ],
+     [
+      29142,
+      647
+     ],
+     [
+      29142,
+      652
+     ],
+     [
+      29142,
+      653
+     ],
+     [
+      29142,
+      656
+     ],
+     [
+      29142,
+      657
+     ],
+     [
+      29142,
+      658
+     ]
+    ]
+   },
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 172,
+    "0-2": 115,
+    "1-3": 129,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "273657b7f1c94dc7f5cbf354c583eca07dc450ed5ec9f73e4ece79ede7e77ff6",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "UC3": {
+   "geometry": "1a2a9227cf233d6ed6ce684175a8d97b9b8e271b84606f68f0ce0d79ba0b1224",
+   "panels": {
+    "0972/0937": [
+     [
+      19333,
+      647
+     ],
+     [
+      19333,
+      652
+     ],
+     [
+      29142,
+      573
+     ],
+     [
+      29142,
+      647
+     ],
+     [
+      29142,
+      652
+     ],
+     [
+      29142,
+      653
+     ],
+     [
+      29142,
+      656
+     ],
+     [
+      29142,
+      657
+     ],
+     [
+      29142,
+      658
+     ]
+    ]
+   },
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 172,
+    "0-2": 92,
+    "1-3": 129,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "273657b7f1c94dc7f5cbf354c583eca07dc450ed5ec9f73e4ece79ede7e77ff6",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "UD1": {
+   "geometry": "c06343da0f3e19ca395fc1c49efc16e7ce1d2c894a35e03763e10795ac656522",
+   "panels": {
+    "0972/0937": [
+     [
+      19333,
+      647
+     ],
+     [
+      19333,
+      652
+     ],
+     [
+      29142,
+      573
+     ],
+     [
+      29142,
+      647
+     ],
+     [
+      29142,
+      652
+     ],
+     [
+      29142,
+      653
+     ],
+     [
+      29142,
+      656
+     ],
+     [
+      29142,
+      657
+     ],
+     [
+      29142,
+      658
+     ]
+    ]
+   },
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 172,
+    "0-2": 115,
+    "1-3": 129,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "273657b7f1c94dc7f5cbf354c583eca07dc450ed5ec9f73e4ece79ede7e77ff6",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "UD2": {
+   "geometry": "9e8c4531371fe9efd05747088a909bbf2e33565f36c23e16376d5c580ca6546a",
+   "panels": {
+    "0972/0937": [
+     [
+      19333,
+      647
+     ],
+     [
+      19333,
+      652
+     ],
+     [
+      29142,
+      573
+     ],
+     [
+      29142,
+      647
+     ],
+     [
+      29142,
+      652
+     ],
+     [
+      29142,
+      653
+     ],
+     [
+      29142,
+      656
+     ],
+     [
+      29142,
+      657
+     ],
+     [
+      29142,
+      658
+     ]
+    ]
+   },
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 172,
+    "0-2": 115,
+    "1-3": 129,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "273657b7f1c94dc7f5cbf354c583eca07dc450ed5ec9f73e4ece79ede7e77ff6",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "UD3": {
+   "geometry": "5d331af5d9bfdabde93507c9281eec888aff4b022f3584b057009a00370bba4a",
+   "panels": {
+    "0972/0937": [
+     [
+      19333,
+      647
+     ],
+     [
+      19333,
+      652
+     ],
+     [
+      29142,
+      573
+     ],
+     [
+      29142,
+      647
+     ],
+     [
+      29142,
+      652
+     ],
+     [
+      29142,
+      653
+     ],
+     [
+      29142,
+      656
+     ],
+     [
+      29142,
+      657
+     ],
+     [
+      29142,
+      658
+     ]
+    ]
+   },
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 7,
+     "0950/0950": 4
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 172,
+    "0-2": 115,
+    "1-3": 129,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "273657b7f1c94dc7f5cbf354c583eca07dc450ed5ec9f73e4ece79ede7e77ff6",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "BR2": {
+   "geometry": "a466e10a611042b5d376905f9788323e05f520096369505883a0a12febb7a85a",
+   "panels": {},
+   "bones": 156
+  },
+  "BC1": {
+   "geometry": "3a7d980de37c1788949ca5ab65461210655671766c2c9e18ee7baf558cbb6790",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 4,
+     "0950/0950": 5
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 182,
+    "0-2": 92,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "4c020b7401b5bb6701cb323cbad117c9bd98ba529651fc43a529347b9e1736ae",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "BC2": {
+   "geometry": "34a501005bffeb3264aa400273268aa1e00019cafccea7a0551092d064a88e37",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 4,
+     "0950/0950": 5
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "4c020b7401b5bb6701cb323cbad117c9bd98ba529651fc43a529347b9e1736ae",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "BC3": {
+   "geometry": "781a713d93fc761885e843c8a7133e01e030e8ca717cf2c57e54f81c7d60e028",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 4,
+     "0950/0950": 5
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 186,
+    "0-2": 92,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "4c020b7401b5bb6701cb323cbad117c9bd98ba529651fc43a529347b9e1736ae",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "BD1": {
+   "geometry": "fd87f6d1829c37407d2e6c8bb5fd9922deb042cac198dfe37fe6ebff2ac591c9",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 4,
+     "0950/0950": 5
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "4c020b7401b5bb6701cb323cbad117c9bd98ba529651fc43a529347b9e1736ae",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "BD2": {
+   "geometry": "3b491bdd8995cea2b7f43b73628c8bdc36f517a1c926b02ff0e4578e7acea915",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 4,
+     "0950/0950": 5
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "4c020b7401b5bb6701cb323cbad117c9bd98ba529651fc43a529347b9e1736ae",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  },
+  "BD3": {
+   "geometry": "32181246b8ad7ad45bbe985d960c5624a4865e33f58d38bb06a115f1d2bf0549",
+   "panels": {},
+   "bones": 156,
+   "contacts": {
+    "checked": 735,
+    "checked_by_group": {
+     "ribbon_self": 3,
+     "ribbon_ribbon": 3,
+     "ribbon_metal": 9,
+     "ribbon_rest": 360,
+     "metal_rest": 360
+    },
+    "raw_overlap": {
+     "0948/0948": 6,
+     "0949/0949": 4,
+     "0950/0950": 5
+    },
+    "hits": {},
+    "hits_by_group": {
+     "ribbon_self": 0,
+     "ribbon_ribbon": 0,
+     "ribbon_metal": 0,
+     "ribbon_rest": 0,
+     "metal_rest": 0
+    },
+    "examples": {}
+   },
+   "joints": {
+    "0-1": 180,
+    "0-2": 115,
+    "1-3": 132,
+    "2-3": 112,
+    "3-4": 178,
+    "0-4": 204,
+    "0-5": 57
+   },
+   "ribbons": {
+    "0948": {
+     "mesh_uv": "2f26cc51cf85ddd9c9aa63499d885c6a4283e0ac1a3eae886761cf5029d0326a",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 225,
+     "affected_over_01mm": 98,
+     "max_shift_mm": 5.74369
+    },
+    "0949": {
+     "mesh_uv": "c6e2adf4c27fb23375ad48dba671fae5faa1777d3ce606f33de79e322d7995a9",
+     "materials": [
+      "34 · 31 · 上装 / silk"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 198,
+     "affected_over_01mm": 96,
+     "max_shift_mm": 10.28735
+    },
+    "0950": {
+     "mesh_uv": "ef9166c951dc5c140d935ced450041a60f8c31713f3df2e9a835c470f8bb518f",
+     "materials": [
+      "34 · 31 · 上装 / ribbon"
+     ],
+     "uv": [
+      "PMX_UV"
+     ],
+     "count": 264,
+     "affected_over_01mm": 113,
+     "max_shift_mm": 3.99987
+    }
+   },
+   "nonmetal": "4c020b7401b5bb6701cb323cbad117c9bd98ba529651fc43a529347b9e1736ae",
+   "ring_max_deviation_mm": 0.0,
+   "width_mm": 128.216
+  }
+ },
+ "controls_match": [
+  "RH0",
+  "RR2",
+  "AH0",
+  "AR2",
+  "UH0",
+  "UR2",
+  "BR2"
+ ]
+}

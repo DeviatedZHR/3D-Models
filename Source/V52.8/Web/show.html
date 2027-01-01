@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#152942">
+<title>基石少女　V52.8　胸扣审阅</title>
+<style>
+:root{--ink:#162c44;--muted:#53677f;--bg:#f0f3f7;--blue:#1c426d;--teal:#006b72;--line:#d1dce7;--rad:13px;--focus:#02888d;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;background:var(--bg);font-variant-numeric:tabular-nums}
+main,.head{max-width:1620px;margin:auto;padding-inline:clamp(16px,3.7vw,66px)}
+header{color:#fff;background:linear-gradient(110deg,#122740,#203e67);border-top:3px solid #78b7bd}
+.head,.line,.foot,.row,.cards,.cap,.picker,.buttonset,.toolbar,.heading,.nav,.textrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.head{min-height:100px;gap:18px;flex-wrap:nowrap;padding-block:13px}
+svg.mark{width:57px;flex-shrink:0}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(20px,2vw,29px);font-weight:600;line-height:1.45;letter-spacing:1.5px}
+h1 small{font-weight:500;font-size:.72em;letter-spacing:1px;color:#a6e2db;margin-left:12px}
+.head p{font-size:13px;color:#cae0f2;letter-spacing:1px}
+#about{font-size:13px;text-align:right;color:#cfdeee;margin-left:auto;line-height:1.9}
+#about b{font-weight:550;letter-spacing:.7px;font-size:15px;color:white}
+h2{font-size:19px;font-weight:620}h3{font-size:16px;font-weight:650}
+p{color:var(--muted);font-size:14px}
+button,select,input,a{font:inherit;cursor:pointer;color:inherit;max-width:100%}
+button,select,a.download{border:1px solid var(--line);border-radius:8px;min-height:35px;background:#fff;padding:5px 12px;line-height:1.5;font-size:14px;white-space:nowrap}
+a.download{display:inline-flex;align-items:center;text-decoration:none}
+button:hover,select:hover,a.download:hover{color:var(--teal);background:#f1f8fb;border-color:#8fb7c8}
+button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
+.nav{gap:clamp(11px,2.8vw,50px);border-bottom:1px solid #cedae7;margin-bottom:18px;flex-wrap:nowrap}
+.nav button{background:transparent;color:var(--muted);font-weight:600;font-size:16px;padding:15px 1px 13px;border:0;border-radius:0;border-bottom:3px solid transparent;line-height:1.5}
+.nav button.active,.nav button:hover{color:var(--blue);border-bottom-color:var(--blue)}
+.box,.card,.panel{background:white;border:1px solid #dbe3ec;border-radius:var(--rad);min-width:0;overflow:hidden}
+.box,.panel{padding:15px 18px}
+.line,.buttonset,.picker{gap:7px}
+.sub{font-size:13px;color:var(--muted);font-weight:500;line-height:1.55}
+.heading,.cap,.textrow,.foot{justify-content:space-between}
+.heading{margin-block:0 13px}
+.heading>p{max-width:950px}
+.row{display:grid;grid-template-columns:46px 1fr;gap:10px}
+.row+.row{margin-top:10px}
+.row>div{min-width:0}
+.row>.sub{font-size:13px;color:#4c6681;font-weight:600}
+.picker{flex:1}
+.picker select{min-width:110px;flex:1;max-width:250px}
+.spacer{height:20px;width:1px;background:var(--line);margin-inline:5px}
+.start{margin-left:auto}
+.hint{display:flex;gap:10px;margin:13px 1px;align-items:center;justify-content:space-between;color:var(--muted);font-size:14px;min-height:23px}
+.hint i{width:3px;height:16px;background:var(--teal);flex-shrink:0}
+.hint span{flex:1}
+.hint button{font-size:13px;background:none;border:0;padding:0;color:var(--blue);font-weight:600;min-height:25px}
+.cards{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:14px;align-items:stretch}
+.cap{padding:11px 14px;gap:3px 7px;flex-wrap:nowrap}
+.cap strong{font-weight:650;font-size:18px;color:var(--blue);line-height:1.25}
+.cap .sub{font-size:13px;text-align:right}
+.photo,.plate{width:100%;display:block;padding:0;position:relative;border:0;border-radius:0;cursor:zoom-in;overflow:hidden}
+.back,.photo,.photo:hover{background:radial-gradient(ellipse at 50% 34%,#e2eaf3,#bacade 65%,#98aec8)}
+.photo img,.plate img{width:100%;display:block;height:auto;max-height:74vh;object-fit:contain}
+.plate img{max-height:none}
+.expand{position:absolute;right:10px;bottom:10px;color:#fff;background:#0a243e99;display:grid;width:27px;height:27px;place-items:center;font-size:16px;line-height:1;border-radius:5px}
+.plate .expand{top:10px;bottom:auto}
+.card p{font-size:13px;padding:10px 14px;line-height:1.55}
+.foot{font-size:12px;color:var(--muted);padding:17px 0 30px;border-top:1px solid var(--line);margin-top:27px;line-height:1.8}
+.compact{display:none}
+.pair{display:grid;gap:16px;grid-template-columns:minmax(0,1fr) minmax(300px,34%);align-items:start}
+.stage{position:relative;width:100%;max-width:calc(78vh * var(--ratio));aspect-ratio:var(--ratio);overflow:hidden;isolation:isolate;user-select:none;margin:auto}
+.stage img,.stage svg{position:absolute;width:100%;height:100%;top:0;left:0;display:block;pointer-events:none;user-select:none}
+.slide{touch-action:pan-y;cursor:ew-resize}
+.leftchip,.rightchip{position:absolute;top:12px;color:#fff;font-size:14px;line-height:1.4;font-weight:600;background:#0c2442d9;padding:5px 10px;border-radius:6px;pointer-events:none}
+.leftchip{left:12px}.rightchip{right:12px}
+.divide{position:absolute;left:var(--pos);width:2px;top:0;bottom:0;transform:translateX(-50%);background:white;box-shadow:0 0 0 1px #133a5959;pointer-events:none}
+.divide span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:41px;height:41px;font-size:21px;line-height:1;border-radius:50%;background:var(--blue);border:2px solid white;color:white;box-shadow:0 3px 6px #0002}
+.panel>*+*{margin-top:12px}
+.panel button{font-size:13px}
+.txt{font-size:14px}
+.panel strong{color:var(--blue)}
+.panel hr{border:0;border-top:1px solid #dbe5ec;margin-block:15px}
+.txt+.txt{margin-top:8px}
+input[type=range]{width:100%;margin:0;height:28px;display:block;accent-color:var(--blue)}
+.meters{background:#f2f6fa;border-radius:9px;padding:10px 12px}
+.meters div{display:grid;grid-template-columns:1.25fr .82fr .82fr;gap:6px;font-size:13px}
+.meters div+div{margin-top:5px}
+.meters div:first-child{color:var(--muted);font-size:12px}
+.meters span:not(:first-child){text-align:right}
+.meters div:not(:first-child) span:last-child{color:var(--teal);font-weight:600}
+#overlay{max-width:none}
+.ct{margin-top:15px}
+.shortcut{font-weight:600;color:var(--blue)}
+dialog{border:0;border-radius:10px;margin:auto;padding:0;background:#142840;color:#fff;box-shadow:0 15px 70px #0006;max-width:none;max-height:none;width:96vw;height:95dvh;height:min(95dvh,1300px)}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#071827da}
+.toolbar{gap:8px;justify-content:center;padding:10px;flex-shrink:0}
+.toolbar button,.toolbar a.download{background:#294968;border-color:#4a6a8f;color:#fff;font-size:14px;min-height:32px;padding:5px 12px}
+.toolbar button:hover,.toolbar a.download:hover{background:#3b618c}
+#name{margin-right:6px}
+#pan{flex:1;overflow:auto;min-height:0;overscroll-behavior:contain;display:flex}
+#zoom{flex:none;display:block;margin:auto;max-width:100%;max-height:100%;cursor:zoom-in;user-select:none}
+#zoom.big{max-width:none;max-height:none;cursor:grab}
+#zoom.grab{cursor:grabbing}
+#pan.plateBg{background:white}
+.notice{background:#a13c2f;color:white;font-weight:650;text-align:center;padding:6px}
+@media(max-width:1140px){.cap{padding:10px 12px;flex-wrap:wrap}.cap strong{font-size:17px}.cap .sub{font-size:12px}.cards{gap:9px}.card p{padding:9px 12px}.spacer{display:none}.pair{grid-template-columns:minmax(0,1fr) minmax(270px,36%)}}
+@media(max-width:960px){.cards.four{grid-template-columns:repeat(2,minmax(0,1fr))}.row .picker{flex-basis:100%}.picker select{max-width:none}.line button{padding:6px 10px}.head{min-height:90px}.nav{justify-content:space-between;gap:0}.nav button{font-size:15px}.pair{grid-template-columns:minmax(0,1fr) minmax(250px,38%)}.box,.panel{padding:14px}}
+@media(max-width:760px){.head{min-height:76px;gap:9px}.head p{font-size:11px;letter-spacing:.3px}svg.mark{width:40px}#about{display:none}.nav{margin-bottom:13px}.nav button{font-size:clamp(11px,3vw,14px);padding:11px 0 10px}.hint{font-size:12px;gap:6px;margin:11px 0;align-items:flex-start;flex-wrap:wrap}.hint i{display:none}.hint span{flex-basis:70%}.hint button{min-height:19px;font-size:12px}.row:not(.versions),.versions>.sub{display:none}.compact{display:flex;gap:7px}.compact label{flex:1;font-size:12px;color:var(--muted);min-width:0}.compact select{width:100%;display:block;margin-top:3px;color:var(--ink)}.row.versions{display:block;margin-top:9px}.picker .version{flex:1 1 calc(50% - 4px);max-width:calc(50% - 4px);min-width:0}.pair{grid-template-columns:1fr}.stage{max-width:100%}.cards{gap:10px}.box,.panel{padding:12px}.heading{gap:6px;margin-bottom:10px}h2{font-size:17px}p{font-size:13px}.cap{padding:8px 10px;gap:3px 6px}.cap strong{font-size:16px}.card p{padding:7px 10px;font-size:12px}.cap .sub{font-size:12px}.expand{width:22px;height:22px;font-size:14px;bottom:6px;right:6px}.line,.picker{gap:6px}button,select,.line button,a.download{font-size:13px;padding:6px 8px}.line select,.compact select{padding:5px 4px}#name{width:100%;font-size:13px;text-align:center}.toolbar{gap:5px;padding:8px}.toolbar button,.toolbar a.download{font-size:12px;padding:5px 7px}.foot{font-size:11px;margin-top:16px}.leftchip,.rightchip{font-size:12px;top:8px}.leftchip{left:8px}.rightchip{right:8px}}
+@media(max-width:600px){main,.head{padding-inline:11px}.cards.three{grid-template-columns:1fr}.cards.three .card{max-width:100%}.cards.four,.cards.two{gap:8px}.cards .cap{display:block}.cards .cap .sub{display:block;text-align:left}.cards.three .cap{display:flex}.nav button{letter-spacing:-.2px}.hint span{flex-basis:100%}.compact label{font-size:11px}.head p{font-size:10px}.row.versions .line .start{margin:0}.box,.panel{padding:10px}.foot{gap:5px}.toolbar button,.toolbar a.download{min-height:31px}.hint:has(button) span{flex-basis:60%}}
+@media(max-width:365px){.nav button{font-size:10.5px}.head p{letter-spacing:0}h1 small{margin-left:7px}button,select,.line button{font-size:12px}.compact select{font-size:11px}.cards .cap .sub{font-size:11px}}
+.legend{display:flex;gap:4px 13px;font-size:12px;color:#3c5370;flex-wrap:wrap}
+.legend span:before{content:"";display:inline-block;height:3px;background:var(--code);width:17px;margin-right:5px;vertical-align:middle}
+.rowclip{width:100%;position:relative;display:block;border:0;padding:0;overflow:hidden;cursor:zoom-in;border-radius:0}
+.rowclip img{position:absolute;max-width:none;max-height:none;pointer-events:none}
+.cutlist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cutinfo{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:12px}
+.cutinfo p{font-size:13px}
+.stats{overflow-x:auto}.stats table{border-collapse:collapse;width:100%;min-width:595px}
+.stats th,.stats td{font-size:14px;line-height:1.45;text-align:right;border-bottom:1px solid #e2e9f2;padding:8px 15px}
+.stats th{background:#eaf1f8;color:var(--blue);font-weight:600}
+.stats th:first-child,.stats td:first-child{text-align:left}
+.stats tr:nth-child(5) td{border-top:2px solid #b4c9da}
+.stats tr:last-child td{border:0}
+.stats tr:nth-child(n+5) td:first-child{color:#086a71}
+@media(max-width:1160px){.cutlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:670px){.cutlist{grid-template-columns:1fr}.stats th,.stats td{font-size:12px;padding:7px 5px}.stats table{min-width:340px}.legend{gap:3px 8px}.legend span:before{width:12px;margin-right:3px}.cutinfo{gap:4px}.cutinfo p{font-size:12px}.stats th:first-child,.stats td:first-child{white-space:nowrap}.rowclip .expand{width:18px;height:18px;bottom:4px;right:4px}}
+.nav{justify-content:space-between;gap:8px}
+.nav button{font-size:clamp(14px,1.35vw,16px)}
+.nav button.active{color:#04636d;border-color:#08757b}
+.inspector{display:flex;gap:8px 20px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.inspector label{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+.inspector select{color:var(--ink)}
+.turns{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px;margin:12px auto;max-width:760px}
+.turns button{padding:6px 1px}
+.turns button:first-child,.turns button:last-child{background:#deebf4;color:#264766;border-color:#bacfe0;font-weight:650}
+.octet{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.piece .photo,.piece .photo:hover{background:radial-gradient(ellipse at 50% 40%,#f2f5fa,#cbd8e6 71%,#b5c8da)}
+.piece .cap strong{font-size:16px;line-height:1.4}
+.twin .photo img{max-height:54vh}
+.grayGrid .photo img{max-height:48vh}
+.assembly .photo img{max-height:61vh}
+.layers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:18px;margin:0}
+.layers li{display:flex;gap:10px;list-style:none;align-items:flex-start}
+.layers b{background:#dcebef;color:#006069;line-height:1;padding:6px;border-radius:6px;font-size:13px;font-weight:600}
+.layers span{display:block;font-size:12px;color:var(--muted);margin-bottom:3px}
+.layers strong{font-size:14px;font-weight:600}
+.stats tr .chosen{color:var(--teal);background:#e3f3f2;font-weight:600}
+@media(max-width:960px){.octet{grid-template-columns:repeat(2,minmax(0,1fr))}.layers{padding:14px;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 6px}.layers strong{font-size:13px}.piece .cap strong{font-size:15px}}
+@media(max-width:720px){
+ .nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0px;border-bottom-width:0;background:#e1e9f1;border-radius:9px;padding:4px;margin:10px 0 13px}
+ .nav button{padding:7px 0;line-height:1.55;font-size:clamp(12px,3.35vw,14px);border:0;border-radius:7px}
+ .nav button.active{background:#fff;color:#005e65;box-shadow:0 2px 4px #142d4614}
+ .turns{gap:3px}.turns button{font-size:clamp(11px,2.8vw,14px);border-radius:6px}
+ .inspector{gap:8px 12px}.inspector label{gap:4px;font-size:12px;display:block}.inspector label select{display:block;margin-top:3px}
+ .inspector .line:first-child{width:100%}.inspector .line:first-child button{flex:1}
+ .layers{padding:13px;grid-template-columns:repeat(2,minmax(0,1fr))}.layers li{gap:6px}.layers b{font-size:11px}
+ .octet{gap:8px}.piece .cap strong{font-size:14px}
+ .stats:has(th:nth-child(9)) table{min-width:510px}.stats:has(th:nth-child(9)) tr :first-child{position:sticky;left:0;background:white}
+}
+@media(max-width:420px){.inspector .line button{font-size:12px;padding:5px 6px}.inspector select{font-size:12px}.layers{grid-template-columns:1fr}.layers span{display:inline-block;margin-right:7px}.layers b{padding:5px}}
+@media(max-width:365px){.inspector .line:has(label){display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.inspector select{width:100%}.inspector .line button{padding-inline:4px}.piece .cap strong{font-size:13px}}
+.readings{font-size:12px;display:flex;align-items:center;gap:6px 14px;padding:7px 14px;background:#f0f6fa;color:var(--muted);border:0;border-radius:0;width:100%;min-height:32px;flex-wrap:wrap;text-align:left}
+.readings b{font-weight:600;color:var(--teal)}
+.readings span:last-child{margin-left:auto}
+.readings:hover{color:var(--teal);background:#e0eff0}
+.readings:focus-visible{outline-offset:-3px}
+@media(max-width:1140px){.readings{padding:6px 10px;gap:4px 9px}}
+@media(max-width:600px){.readings{font-size:11px;gap:1px;padding:5px 10px;display:grid;grid-template-columns:1fr auto}.readings span:last-child{grid-row:1/3;grid-column:2;font-size:14px}.readings span:nth-child(-n+2){grid-column:1}}
+@media(max-width:410px){.hint:has(button){display:grid;grid-template-columns:auto}.hint:has(button) button{text-align:left}}
+.stats .proportion td{font-weight:620;color:var(--blue)}.stats .proportion .chosen{color:var(--teal)}
+
+</style>
+<body>
+<header><div class="head">
+<svg class="mark" viewBox="-64 -64 128 128" aria-hidden="true">
+ <path d="M0-43Q42-38 47-1Q37 37 0 41Q-40 34-47-1Q-39-37 0-43Z" fill="none" stroke="#d6e5f4" stroke-width="5"/>
+ <path d="M0-35Q35-31 39-1Q30 30 0 33Q-33 26-39-1Q-33-30 0-35Z" fill="none" stroke="#9eb9d5" stroke-width="2"/>
+ <path d="M0-63L8-47L23-49L9-34L5-11H-5L-9-34L-23-49L-8-47Z M-63-10L-41-11L-21-1L-37 6ZM63-10L41-11L21-1L37 6Z" fill="#fff"/>
+ <path d="M0-63V-11H5L9-34L23-49L8-47Z" fill="#94b6d4"/>
+ <circle r="13" fill="#193652" stroke="#96dbd4" stroke-width="5"/>
+ <path d="M-1 1Q-23 20-28 50L-11 42L-7 61ZM1 1Q7 44 18 52L29 42Q23 19 1 1Z" fill="#edf5ff"/>
+</svg>
+<div><h1>基石少女 · 胸扣审阅<small>V52.8</small></h1><p>圆角菱形　/　佩戴弧度、金属厚度与装配关系</p></div>
+<div id="about"></div>
+</div></header>
+<main><nav class="nav" id="tabs" aria-label="审阅模式"></nav><div id="app"></div>
+<footer class="foot"><span>原型 · 宁嗲我叫那路多　　参考模型 · 茶叶味香皂<br>参考画面取自《下载（6）》约 5.48 秒</span><span>Blender 静态审阅　/　点图放大，方向键切换</span></footer></main>
+<dialog id="modal" aria-labelledby="name"><div class="toolbar">
+<span id="name"></span><button id="prev">上一张</button><button id="next">下一张</button><button id="reset">原图 / 适屏</button><a id="download" class="download">保存图</a><button id="close">关闭 ×</button></div>
+<div id="pan"><img id="zoom" alt="放大画面" draggable="false"></div></dialog>
+<noscript>请在浏览器中打开本地 HTML 文件，并启用 JavaScript。</noscript>
+<script>
+'use strict';
+const cfg=@@CFG@@,assets=@@IMAGES@@;
+const $=id=>document.getElementById(id),cache={},codes=cfg.codes,activeCodes=()=>cfg.allowed[s.pose];
+const titles={H0:'原版',R2:'圆角菱形',C1:'原版倾角',C2:'自然浅弧',C3:'低曲率',D1:'轻度增厚',D2:'原版比例',D3:'加强浮雕'};
+const label=c=>c;
+const nameOf=c=>label(c)+' · '+titles[c];
+const obj=(a,f)=>Object.fromEntries(a.map(k=>[k,f(k)]));
+const modes={grid:'并排审阅',slide:'滑动对比',parts:'独立八向',gray:'灰模对比',assembly:'装配分解',cuts:'剖面测量',ref:'原画叠图',full:'全身姿态'};
+const desc={H0:'观察原版星冠的起拱及翼根的厚度。',R2:'上一版圆角菱形，作为弧度对照。',C1:'对照原版的安装倾角和星冠曲面。',C2:'比较主环上缘和星冠的侧面弧度。',C3:'观察曲率减小时边缘与翻领的空隙。',D1:'观察主环和翼根的局部增厚。',D2:'对照原版右翼中段的厚度与高光。',D3:'对照侧壁、倒角与正面高光的宽度。'};
+const poses=obj(Object.keys(cfg.cams),k=>({R:'自然垂臂',A:'标准 A 字',U:'双臂上举',B:'身体前倾'})[k]);
+const views={front:'正面与丝带',detail:'胸扣特写',l45:'左 45°',r45:'右 45°',l90:'左 90°',r90:'右 90°',tilt:'斜俯视',match:'原画角度',0:'全身正面',35:'全身右 35°',90:'全身侧面',side:'右 79°','-35':'全身左 35°',180:'全身背面',macro:'正视微距',crown:'星冠俯视'};
+const groups={fit:['R2','C1','C2','C3'],form:[cfg.pick,'D1','D2','D3'],progress:['H0','R2',cfg.pick,cfg.form],main:['R2',cfg.form]};
+const groupNames={progress:'版本沿革',fit:'弧度方案',form:'厚度方案',main:'与上版对照',custom:'自选'};
+const s={mode:'grid',pose:'R',view:'detail',grid:[...groups.progress],slide:['R2',cfg.form],group:'progress',pos:50,opacity:46,
+ ref:cfg.form,detail:true,outline:false,cut:'fit',level:'0',full:cfg.form,angle:'0',part:cfg.form,compare:'R2',orient:'45',style:'pair',
+ grayAngle:'gray90',grayGroup:'form',material:'gray'};
+let gallery=[],current=0;
+function src(k){
+ const id=cfg.index[k];
+ if(!(id in cache)){
+   const [type,b64]=assets[id],binary=atob(b64),buf=new Uint8Array(binary.length);
+   for(let i=0;i<buf.length;i++)buf[i]=binary.charCodeAt(i);
+   cache[id]=URL.createObjectURL(new Blob([buf],{type:'image/'+type}));
+ }
+ return cache[id]
+}
+function button(a,v,text,on,cl=''){
+ return '<button type="button" data-a="'+a+'" data-v="'+v+'" class="'+(on?'active ':'')+cl+'"'+(typeof on==='boolean'?' aria-pressed="'+on+'"':'')+'>'+text+'</button>'
+}
+function buttons(a,map,v,keys=Object.keys(map)){return keys.map(k=>button(a,k,map[k],v===k)).join('')}
+function select(a,map,v,title,keys=Object.keys(map),cl=''){
+ return '<select class="'+cl+'" data-action="'+a+'" aria-label="'+title+'">'+keys.map(k=>'<option value="'+k+'"'+(v===k?' selected':'')+'>'+map[k]+'</option>').join('')+'</select>'
+}
+const line=body=>'<div class="line">'+body+'</div>';
+const row=(k,body,cl='')=>'<div class="row '+cl+'"><span class="sub">'+k+'</span>'+line(body)+'</div>';
+const hint=(text,b='')=>'<div class="hint"><i></i><span>'+text+'</span>'+b+'</div>';
+const heading=(t,p='')=>'<div class="heading"><h2>'+t+'</h2><p>'+p+'</p></div>';
+const groupImage=(pose,k,angle)=>pose+k+'-'+angle;
+const imgFor=c=>groupImage(s.pose,c,s.view);
+function sourceTitle(c,pose=s.pose,v=s.view){return label(c)+'　'+poses[pose]+' · '+views[v]}
+function register(k,t){gallery.push([k,t]);return gallery.length-1}
+function preview(k,t,plate=false){
+ const i=register(k,t),[w,h]=cfg.dims[k];
+ return '<button class="'+(plate?'plate':'photo')+'" data-a="zoom" data-v="'+i+'" aria-label="放大 '+t+'"><img width="'+w+'" height="'+h+'" src="'+src(k)+'" data-id="'+k+'" alt="'+t+'"><span class="expand">↗</span></button>'
+}
+function card(c,pose=s.pose,v=s.view,full=false){
+ const k=groupImage(pose,c,v),t=sourceTitle(c,pose,v);
+ return '<figure class="card"><figcaption class="cap"><strong>'+(full?poses[pose]:label(c))+'</strong><span class="sub">'+(full?label(c):titles[c])+'</span></figcaption>'+preview(k,t)+(!full&&v!=='0'&&v!=='35'&&v!=='90'?chips(c):'')+(!full?'<p>'+desc[c]+'</p>':'')+'</figure>'
+}
+function cards(items){return '<div class="cards '+['','one','two','three','four'][items.length]+'" style="--n:'+items.length+'">'+items.join('')+'</div>'}
+function controls(){
+ const isGrid=s.mode==='grid',list=s[s.mode],angles=cfg.cams[s.pose],allowed=activeCodes();
+ const compact=(t,k,dict,keys)=>'<label>'+t+select(k,dict,s[k],t,keys)+'</label>';
+ const mobile='<div class="compact">'+(isGrid?compact('分组','group',groupNames):'')+compact('姿态','pose',poses)+compact('镜头','view',views,angles)+'</div>';
+ const order=allowed.map(c=>[c,nameOf(c)]);
+ const pick='<div class="picker">'+list.map((c,i)=>select('pick'+i,Object.fromEntries(order),c,'第 '+(i+1)+' 个版本',undefined,'version')).join('')+'</div>';
+ const extra=isGrid?'<div class="buttonset">'+(list.length>2?button('count',-1,'减少一版'):'')+(list.length<4&&list.length<allowed.length?button('count',1,'增加一版'):'')+'</div>':button('swap',0,'交换左右');
+ const whole=angles.filter(c=>/^-?\d+$/.test(c)),near=angles.filter(c=>!whole.includes(c));
+ return '<section class="box">'+mobile+
+ (isGrid?row('分组',buttons('group',groupNames,s.group)):'')+
+ row('版本',pick+extra,'versions')+
+ row('姿态',buttons('pose',poses,s.pose))+
+ row('镜头',buttons('view',views,s.view,near)+'<span class="spacer"></span>'+buttons('view',views,s.view,whole))+'</section>'
+}
+function grid(){
+ const msg=s.pose==='B'?'前倾仅列出已制作该姿态的版本。':s.group==='fit'?'切换左右 90°，对照星尖、穿带环与翻领之间的空隙。':s.group==='form'?'D 组共用 '+cfg.pick+' 的弧度。切换右侧 90° 或灰模，观察翼中段厚度和主环层次。':s.group==='progress'?'先比较正面银饰，再切到左右 90° 查看胸扣弧度和翻领之间的间隙。':'使用同一姿态和镜头，点击图片放大，按方向键切换。';
+ return controls()+hint(msg,button('toSlide',0,'滑动比较首尾两版 →'))+cards(s.grid.map(c=>card(c)))
+}
+function range(t,k,left,right){
+ return '<div><div class="textrow"><label for="'+k+'" class="txt">'+t+'</label><strong id="value">'+s[k]+'%</strong></div><input id="'+k+'" type="range" min="0" max="100" step="1" value="'+s[k]+'"><div class="textrow sub"><span>'+left+'</span><span>'+right+'</span></div></div>'+
+ line(button(k,0,'0%')+button(k,50,'50%')+button(k,100,'100%'))
+}
+function slide(){
+ return controls()+hint('拖动分隔线，或用滑块查看两端。',button('toGrid',0,'两版并排 →'))+slider([s.slide[0],s.slide[1]],imgFor,sourceTitle,poses[s.pose]+' · '+views[s.view])
+}
+function slider(list,imageKey,imageTitle,caption){
+ const [a,b]=list,ka=imageKey(a),kb=imageKey(b),[w,h]=cfg.dims[ka];
+ register(ka,imageTitle(a));register(kb,imageTitle(b));
+ return '<div class="pair"><section class="card back"><div id="slide" class="stage slide" style="--ratio:'+(w/h)+';--pos:'+s.pos+'%">'+
+ '<img class="back" alt="'+imageTitle(b)+'" src="'+src(kb)+'"><img class="back" alt="'+imageTitle(a)+'" id="left" src="'+src(ka)+'" style="clip-path:inset(0 '+(100-s.pos)+'% 0 0)">'+
+ '<span class="leftchip">'+label(a)+'</span><span class="rightchip">'+label(b)+'</span><div class="divide"><span>↔</span></div></div></section>'+
+ '<aside class="panel"><h3>'+caption+'</h3>'+range('分隔线位置','pos','仅 '+label(b),'仅 '+label(a))+
+ list.map((c,i)=>'<hr><div class="textrow"><strong>'+nameOf(c)+'</strong>'+button('zoom',i,'放大')+'</div><p>'+desc[c]+'</p>').join('')+'</aside></div>'
+}
+const turns=['0','45','90','135','180','225','270','315'];
+const azimuth=obj(turns,k=>k+'°');
+function spin(d){return turns[(turns.indexOf(s.orient)+d+turns.length)%turns.length]}
+function single(c,o,all=false){
+ const key='I'+c+'-'+o,gray=o.startsWith('gray'),angle=o.replace('gray','')+'°';
+ const info=(gray?'灰模':'金属')+' · '+angle;
+ return '<figure class="card piece"><figcaption class="cap"><strong>'+(all?angle:nameOf(c))+'</strong><span class="sub">'+(all?nameOf(c):info)+'</span></figcaption>'+preview(key,nameOf(c)+'　'+info)+'</figure>'
+}
+function parts(){
+ const pair=s.style!=='all',c=s.part,other=s.compare;
+ const versions=obj(codes,nameOf);
+ const choose=(v,w,tip)=>'<label>'+tip+select(v,versions,w,tip+'版本')+'</label>';
+ const switcher=(pair?choose('compare',other,'左侧')+button('partSwap',0,'交换'):'')+choose('part',c,pair?'右侧':'版本');
+ const options=buttons('style',{pair:'同步双图',slider:'滑动对比',all:'八向总览'},s.style);
+ const toolbar='<div class="box inspector">'+line(switcher)+line(options)+'</div>';
+ const intro=hint('各版统一校正约 43.6° 的佩戴角度，再向右旋转。星冠投影会随弧度变化，佩戴比例请看“正面与丝带”。'+(pair?'可按 ← → 切换角度。':'点开任意方向，按 ← → 切换。'),button('assembleFocus',0,'查看装配 →'));
+ if(!pair)return toolbar+intro+'<div class="octet">'+turns.map(o=>single(c,o,true)).join('')+'</div>';
+ const control='<div class="turns">'+button('step',-1,'←')+buttons('orient',azimuth,s.orient,turns)+button('step',1,'→')+'</div>';
+ if(s.style==='slider'){
+   return toolbar+intro+control+slider([other,c],v=>'I'+v+'-'+s.orient,v=>nameOf(v)+'　独立视图 · '+s.orient+'°','独立视图 · '+s.orient+'°')
+ }
+ return toolbar+intro+control+'<div class="twin">'+cards([single(other,s.orient),single(c,s.orient)])+'</div>'
+}
+function gray(){
+ const subset=groups[s.grayGroup],gray=s.material==='gray';
+ const angle=gray?s.grayAngle:s.grayAngle.replace('gray','');
+ const control='<div class="box inspector">'+line(buttons('grayGroup',groupNames,s.grayGroup,['progress','fit','form','main']))+line(buttons('grayAngle',{gray0:'正面',gray90:'侧面'},s.grayAngle))+line(buttons('material',{gray:'灰模',metal:'金属'},s.material))+'</div>';
+ const caption=gray?'灰模去掉金属反射的影响，可对比翼根、星冠与外圈的厚薄。':'切换回灰模，区分倒角造成的明暗和金属反光。';
+ return control+hint(caption+'　各版本按同一角度摆放。',cfg.index.profile!==undefined?button('profile',0,'核对局部厚度 →'):'')+
+ '<div class="grayGrid">'+cards(subset.map(c=>single(c,angle)))+'</div>'+profileTable(subset)
+}
+function assembly(){
+ const layers=[['固定片与托梁','背部支撑'],['靛蓝衬底、下耳与金钩','衬色及下缘装饰'],['双槽主环与带环底座','主环及中心支座'],['星冠与左右翼','正面棱脊'],['H0 穿带环与垂尖','原版穿带结构']];
+ return heading('D2 · 胸扣装配分解','从左至右依次由靠近衣物的一面移向外侧。')+
+ '<section class="card piece assembly">'+preview('explode','D2　装配分解')+'<ol class="layers">'+
+ layers.map(([u,v],i)=>'<li><b>0'+(i+1)+'</b><div><span>'+v+'</span><strong>'+u+'</strong></div></li>').join('')+
+ '</ol></section>'+hint('为展示零件关系，各组沿前后方向拉开。实际佩戴间隙以剖面为准。',button('mode','cuts','查看纵横剖面 →'))
+}
+function profileTable(list){
+ const rows=[['冠背倾角','°'],['冠脊前拱',''],['冠背最大偏移',''],['星冠厚度',''],['右翼厚度',''],['主环外圈厚度','']];
+ if(!list.every(c=>cfg.sections[c]))return '';
+ const values=Object.fromEntries(list.map(c=>[c,cfg.sections[c].slice()]));
+ const measured=list.every(c=>cfg.stats[c]?.width>0);
+ if(measured){
+  rows.push(['总翼展',''],['翼厚占比','%']);
+  list.forEach(c=>{
+   const w=cfg.stats[c].width;
+   values[c].push(w,100*values[c][4]/w)
+  })
+ }
+ const th=(k,c)=>'<'+k+(c===cfg.form?' class="chosen"':'')+'>';
+ return '<section class="ct">'+heading('金属曲面与厚度','单位为毫米，角度相对竖直方向。')+
+ '<div class="stats card"><table><tbody><tr><th>测量位置</th>'+list.map(c=>th('th',c)+c+'</th>').join('')+'</tr>'+
+ rows.map(([t,u],i)=>'<tr'+(u==='%'?' class="proportion"':'')+'><td>'+t+'</td>'+list.map(c=>{
+  const v=values[c][i];
+  return th('td',c)+(v===null?'—':v.toFixed(i===0?1:u==='%'?3:2)+u)+'</td>'
+ }).join('')+'</tr>').join('')+'</tbody></table></div>'+
+ (measured&&cfg.stats.H0?.width&&cfg.sections.H0?hint('H0 原版右翼厚度占总翼展 '+(100*cfg.sections.H0[4]/cfg.stats.H0.width).toFixed(3)+'%。按这一比例比较，可以排除两版整体尺寸的差异。'):'')+
+ hint('厚度为局部法向测量的中位数。冠脊和冠背扣除各自倾角后测量。H0 没有对应的双槽外圈。')+'</section>'
+}
+function chips(c){
+ const d=cfg.sections[c];
+ if(!d||cfg.index.profile===undefined)return '';
+ const metric=(t,n,u)=>'<span>'+t+' <b>'+n+u+'</b></span>';
+ return '<button class="readings" data-a="profile" data-v="0" title="对照侧影与厚度">'+metric('冠背',d[0].toFixed(1),'°')+metric('右翼',d[4].toFixed(2),' mm')+'<span aria-hidden="true">↗</span></button>'
+}
+function extraAngles(c){
+ const extras=cfg.extras[c];
+ if(!extras||!extras.length)return '';
+ return '<div class="ct">'+heading(c+' · 补充视角','自然垂臂，单独查看。')+cards(extras.map(a=>{
+  const k=groupImage('R',c,a);
+  return '<figure class="card"><figcaption class="cap"><strong>'+views[a]+'</strong><span class="sub">'+nameOf(c)+'</span></figcaption>'+preview(k,sourceTitle(c,'R',a))+'</figure>'
+ }))+'</div>'
+}
+function poseMeasurements(list,c){
+ if(!list.every(k=>cfg.posed[k+c]))return '';
+ const rows=['星尖至白裙','环壁至白裙','环壁至衣层','左固定片至衣层','右固定片至衣层','托梁至衣层'];
+ return '<section class="ct">'+heading(c+' · 姿态间距','测量三维最近距离，单位为毫米。')+
+ '<div class="stats card"><table><tbody><tr><th>测量位置</th>'+list.map(k=>'<th>'+poses[k]+'</th>').join('')+'</tr>'+
+ rows.map((t,i)=>'<tr><td>'+t+'</td>'+list.map(k=>'<td>'+cfg.posed[k+c][i].toFixed(i<2?2:3)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+
+ hint('星尖取近顶点。衣层包含白裙、外衣和翻领。部分零件的相对位置随姿态变化很小，读数取舍后可能相同。距离无法指示受力大小。')+'</section>'
+}
+
+function metrics(c){
+ const d=cfg.stats[c];
+ if(!d)return '<p>参考帧中主翼占翻领宽度约 36.7%，白领中央齿至星尖的竖向距离约 66 像素。</p>';
+ const mk=(a,b,c)=>'<div><span>'+a+'</span><span>'+b+'</span><span>'+c+'</span></div>';
+ return '<div class="meters">'+mk('投影估读','原画',label(c))+mk('主翼 / 翻领','36.7%',d.ratio.toFixed(2)+'%')+mk('领齿至星尖','66 px',d.white_field_px.toFixed(1)+' px')+(d.areaVsH0!==undefined?mk('面积 / H0','—',d.areaVsH0.toFixed(1)+'%'):'')+'</div>'+
+ '<p class="sub">留白按原帧像素折算。'+(d.areaVsH0!==undefined?'可见金属面积已考虑遮挡，仅在模型间比较。':'')+'</p>'
+}
+function reference(){
+ const c=s.ref,k='R'+c+'-match',id0=register('ref','《下载（6）》约 5.48 秒'),id1=register(k,sourceTitle(c,'R','match'));
+ const [x,y,w,h]=s.detail?[288,1152,430,352]:cfg.crop,[ox,oy,ow,oh]=cfg.crop,[rw,rh]=cfg.dims.ref;
+ const pos=(x1,y1,w1,h1)=>'left:'+((x1-x)*100/w)+'%;top:'+((y1-y)*100/h)+'%;width:'+(w1*100/w)+'%;height:'+(h1*100/h)+'%;';
+ const rc=pos(0,0,rw,rh),mc=pos(ox,oy,ow,oh);
+ const outline=cfg.contours[c]&&s.outline?'<svg style="'+mc+'" viewBox="0 0 1440 1140" aria-label="模型金属边界"><path d="'+cfg.contours[c]+'" fill="none" stroke="#16334b" stroke-width="4"/><path d="'+cfg.contours[c]+'" fill="none" stroke="#6ffff1" stroke-width="2"/></svg>':'';
+ return heading('《下载（6）》 · 约 5.48 秒','以蓝色翻领两端对齐。各版本采用同一台正交相机。')+
+ '<div class="pair"><section class="card back"><div class="stage" id="overlay" style="--ratio:'+(w/h)+'">'+
+ '<img id="original" alt="视频原画局部" style="'+rc+'" src="'+src('ref')+'"><img id="model" class="back" alt="'+sourceTitle(c,'R','match')+'" style="'+mc+'opacity:'+s.opacity/100+'" src="'+src(k)+'">'+outline+'</div></section>'+
+ '<aside class="panel"><h3>'+nameOf(c)+'</h3>'+line(buttons('ref',obj(codes,label),c))+
+ line(button('detail',0,'完整领口',!s.detail)+button('detail',1,'胸扣局部',s.detail)+(cfg.contours[c]?button('outline',0,'金属轮廓',s.outline):''))+
+ range('模型不透明度','opacity','视频原画','模型实渲')+metrics(c)+'<hr>'+
+ '<p>观察左右翼尖、星冠和白领齿的相对位置。原画与模型的姿态及透视有差异，重合程度只作视觉参考。</p>'+
+ line(button('zoom',id0,'查看原帧')+button('zoom',id1,'放大实渲'))+'</aside></div>'
+}
+function distanceTable(list){
+ if(!list.every(c=>cfg.gaps[c]))return '';
+ const rows=['轴向 · 星尖至白裙','轴向 · 托架至白裙','轴向 · 底座至白裙','最近 · 星尖至白裙','最近 · 底座至白裙','最近 · 环壁至白裙','最近 · 环壁至衣层'];
+ const fmt=v=>v===null?'—':v.toFixed(Math.abs(v)<1?3:2);
+ return '<div class="ct">'+heading('间距核对 · 毫米','自然垂臂，沿前后轴测量与三维最近距离分列。')+
+ '<div class="stats card"><table><tbody><tr><th>测量位置</th>'+list.map(k=>'<th>'+k+'</th>').join('')+'</tr>'+
+ rows.map((t,i)=>'<tr><td>'+t+'</td>'+list.map(k=>'<td>'+fmt(cfg.gaps[k][i])+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+
+ hint('星尖取顶点下方 0.2 mm 的中线后缘。最近衣层从白裙、外衣和翻领中选取。分件至白裙的距离可能跨过其他结构，全部读数均不计丝带。')+'</div>'
+}
+function cuts(){
+ const labels={fit:'弧度剖面',shape:'厚度剖面'};
+ if(cfg.index.profile!==undefined)labels.profile='侧影与曲率';
+ const n=Object.keys(labels).indexOf(s.cut),list=n?groups.form:groups.fit,[w,h]=cfg.dims[s.cut];
+ for(let k in labels)register(k,labels[k]);
+ if(s.cut==='profile')return '<div class="heading">'+line(buttons('cut',labels,s.cut)+button('zoom',n,'打开原图 ↗'))+'</div>'+hint('对比佩戴时的侧影与扣件自身的弧线。点图放大至对应位置，拖动浏览。')+profileTable(codes)+'<div class="card"><button class="plate" data-a="zoom" data-v="'+n+'"><img data-id="profile" alt="侧影与曲率" src="'+src('profile')+'"><span class="expand">↗</span></button></div>';
+ const levels=['中央纵剖','左侧纵剖','右侧纵剖','星冠横剖','翼根横剖','底座横剖','下缘横剖','托梁斜剖','环壁横剖','固定片局部','完整图版'];
+ const positions=['X = 0','X = −32','X = 32','Z = 1350','Z = 1323','Z = 1314','Z = 1277','沿左右固定片中心','Z = 1314，X = ±12 取环壁，X = 0 取底座','左、右固定点纵剖'];
+ const legend={'人体':'#bb526c','白裙':'#008f80','外衣':'#5a73ab','翻领':'#173688','浅蓝飘带':'#119fd1','白丝带':'#9360b2','扣件':'#925631','托架':'#649900','穿带环':'#dd6619','底座':'#724040','冠脊':'#a6770e'};
+ const rim=h===7739,ys=[555,555,555,480,480,480,480,540,850];
+ if(rim){levels.splice(9,0,'外圈横剖');positions.splice(9,0,'Z = 1338，双槽外圈宽度');ys.push(500);legend['垂尖']='#754373'}
+ const keys=levels.map((_,i)=>i>=ys.length?i===ys.length?'inset':'all':String(i));
+ if(!keys.includes(s.level))s.level='0';
+ const indexed=w===2994&&[7187,7739].includes(h),i=indexed?keys.indexOf(s.level):levels.length-1;
+ const sel=indexed?select('level',Object.fromEntries(levels.map((v,i)=>[keys[i],(i<ys.length?(i<9?'0':'')+(i+1)+'　':'')+v])),s.level,'剖切位置',keys):'';
+ let body='<div class="card"><button class="plate" data-a="zoom" data-v="'+n+'"><img data-id="'+s.cut+'" alt="'+labels[s.cut]+'" src="'+src(s.cut)+'"><span class="expand">↗</span></button></div>';
+ if(i<=ys.length){
+  const fixed=i===ys.length,y0=338+ys.slice(0,i).reduce((a,t)=>a+t+52,0)+(fixed?12:-4),ch=fixed?216:ys[i]+38,cw=668;
+  const dir=i<3||fixed?'前方 →':'前方 ↑',grid=i<7?'10':'5';
+  body='<section class="box"><div class="cutinfo"><h3>'+levels[i]+'</h3><p>'+positions[i]+'　·　每格 '+grid+' mm　·　'+dir+'</p></div>'+
+  '<div class="legend">'+Object.entries(legend).map(([k,color])=>'<span style="--code:'+color+'">'+k+'</span>').join('')+'</div></section>'+
+  '<div class="cutlist ct">'+list.map((k,j)=>{
+   const x0=245+678*j;
+   return '<div class="card"><div class="cap"><strong>'+k+'</strong><span class="sub">'+titles[k]+'</span></div><button class="rowclip" data-a="cutZoom" data-v="'+n+'" data-hit="'+[(x0+cw/2)/w,(y0+ch/2)/h].join(',')+'" style="aspect-ratio:'+cw+'/'+ch+'"><img alt="'+k+levels[i]+'" src="'+src(s.cut)+'" style="width:'+(100*w/cw)+'%;height:'+(100*h/ch)+'%;left:'+(-100*x0/cw)+'%;top:'+(-100*y0/ch)+'%"><span class="expand">↗</span></button></div>'
+  }).join('')+'</div>'
+ }
+ return '<div class="heading">'+line(buttons('cut',labels,s.cut)+sel+button('zoom',n,'打开原图 ↗'))+'<p>'+list.join('　/　')+'</p></div>'+
+ hint('选择剖切位置，点图放大，拖动查看相邻区域。两图仅反映静态间距，无法从间距直接得出接触压力。')+body+distanceTable(list)
+}
+function full(){
+ const ps=Object.keys(poses).filter(p=>cfg.allowed[p].includes(s.full));
+ return heading('同一版本的姿态对比','第 1 帧静态试衣。可对比胸扣的视觉占比与丝带走向，未模拟运动中的摆动。')+
+ '<section class="box">'+line(select('full',obj(codes,nameOf),s.full,'选择版本')+buttons('angle',views,s.angle,['0','35','front'])+button('bodyPair',0,'与 '+(s.full==='R2'?cfg.form:'R2')+' 比较',undefined,'start'))+'</section>'+
+ hint(ps.length<Object.keys(poses).length?'该版本仅显示已制作的姿态。':'选择“正面与丝带”，检查手臂姿态及身体倾斜对视觉轮廓的影响。')+
+ cards(ps.map(p=>card(s.full,p,s.angle,true)))+poseMeasurements(ps,s.full)+extraAngles(s.full)
+}
+function redraw(){
+ gallery=[];
+ if(!cfg.cams[s.pose].includes(s.view))s.view=/^-?\d+$/.test(s.view)?'0':'front';
+ if((s.mode==='grid'||s.mode==='slide')&&s[s.mode].some(c=>!activeCodes().includes(c))){
+   const l=s[s.mode],pool=[...new Set([...groups.fit,...groups.form,...activeCodes()])].filter(k=>activeCodes().includes(k));
+   s[s.mode]=l.slice(0,activeCodes().length).map(x=>activeCodes().includes(x)?x:pool.splice(pool.findIndex(t=>!l.includes(t)),1)[0]);
+   if(s.mode==='grid')s.group='custom'
+ }
+ $('tabs').innerHTML=buttons('mode',modes,s.mode);
+ $('app').innerHTML=({grid,slide,parts,gray,assembly,ref:reference,cuts,full})[s.mode]();
+ const box=$('slide');
+ if(box){
+   const move=e=>{const b=box.getBoundingClientRect();adjust('pos',100*(e.clientX-b.left)/b.width)};
+   box.onpointerdown=e=>{box.setPointerCapture(e.pointerId);move(e)};
+   box.onpointermove=e=>{if(box.hasPointerCapture(e.pointerId))move(e)}
+ }
+}
+function adjust(field,v){
+ let n=s[field]=Math.min(100,Math.max(0,Math.round(Number(v))));
+ $(field).value=n;$('value').textContent=n+'%';
+ if(field==='pos'){
+  $('slide').style.setProperty('--pos',n+'%');
+  $('left').style.clipPath='inset(0 '+(100-n)+'% 0 0)'
+ }else $('model').style.opacity=n/100
+}
+function focusAt(x,y){
+ const pan=$('pan'),im=$('zoom');
+ pan.scrollLeft=x*im.clientWidth-pan.clientWidth/2;
+ pan.scrollTop=y*im.clientHeight-pan.clientHeight/2
+}
+function openZoom(i,hit,keep=false){
+ const im=$('zoom'),pan=$('pan'),z=keep?im.classList.contains('big'):false;
+ const px=keep&&z&&im.clientWidth?(pan.scrollLeft+pan.clientWidth/2)/im.clientWidth:.5;
+ const py=keep&&z&&im.clientHeight?(pan.scrollTop+pan.clientHeight/2)/im.clientHeight:.5;
+ current=(i+gallery.length)%gallery.length;
+ const [k,t]=gallery[current],plate=['fit','shape','profile'].includes(k);
+ $('name').textContent=t;$('prev').disabled=$('next').disabled=gallery.length<2;
+ $('download').href=src(k);$('download').download='V52.8-'+k+'.'+assets[cfg.index[k]][0].replace('svg+xml','svg');
+ im.className=z||plate?'big':'';
+ pan.className=plate||k==='ref'?'plateBg':'back';
+ if(!$('modal').open)$('modal').showModal();
+ im.onload=()=>{focusAt(hit?hit[0]:px,hit?hit[1]:keep?py:plate?0:.5)};
+ im.src=src(k);im.alt=t;
+}
+function posOn(el,e){
+ const b=el.getBoundingClientRect();
+ return [(e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height]
+}
+function act(a,k,e){
+ switch(a){
+ case 'mode':s.mode=k;break;
+ case 'group':s.group=k;if(k!=='custom'){s.grid=[...groups[k]];if(s.grid.some(c=>!activeCodes().includes(c)))s.pose='R'}break;
+ case 'pose':case 'full':case 'angle':case 'cut':case 'level':case 'view':case 'ref':s[a]=k;break;
+ case 'cutZoom':openZoom(Number(k),e.target.closest('.rowclip').dataset.hit.split(',').map(Number));return;
+ case 'detail':s.detail=!!Number(k);break;
+ case 'outline':s.outline=!s.outline;break;
+ case 'count':
+   if(Number(k)>0)s.grid.push(activeCodes().find(c=>!s.grid.includes(c)));
+   else s.grid.pop();
+   s.group='custom';break;
+ case 'swap':s.slide.reverse();break;
+ case 'toSlide':s.mode='slide';s.slide=[s.grid[0],s.grid.at(-1)];break;
+ case 'toGrid':s.mode='grid';s.grid=[...s.slide];s.group='custom';break;
+ case 'style':case 'orient':case 'grayAngle':case 'grayGroup':case 'material':s[a]=k;break;
+ case 'step':s.orient=spin(Number(k));break;
+ case 'part':case 'compare':{
+   const other=a==='part'?'compare':'part';
+   if(s[other]===k)s[other]=s[a];
+   s[a]=k;break
+ }
+ case 'partSwap':[s.part,s.compare]=[s.compare,s.part];break;
+ case 'assembleFocus':s.mode='assembly';break;
+ case 'profile':s.cut='profile';s.mode='cuts';break;
+ case 'bodyPair':s.mode='grid';s.grid=['R2',s.full==='R2'?cfg.form:s.full];s.pose='R';s.view=s.angle;s.group='custom';break;
+ case 'pos':case 'opacity':adjust(a,k);return;
+ case 'zoom':{
+   const el=e?.target?.closest('.plate');
+   openZoom(Number(k),el&&e.detail?posOn(el,e):null);return
+ }
+ default:
+   if(a.startsWith('pick')){
+    const i=Number(a.slice(4)),list=s[s.mode],j=list.indexOf(k);
+    if(j>=0)list[j]=list[i];
+    list[i]=k;if(s.mode==='grid')s.group='custom'
+   }else return
+ }
+ redraw()
+}
+document.addEventListener('click',e=>{let b=e.target.closest('[data-a]');if(b)act(b.dataset.a,b.dataset.v,e)});
+document.addEventListener('change',e=>{if(e.target.dataset.action)act(e.target.dataset.action,e.target.value,e)});
+document.addEventListener('input',e=>{if(e.target.type==='range')adjust(e.target.id,e.target.value)});
+$('prev').onclick=()=>openZoom(current-1,null,true);
+$('next').onclick=()=>openZoom(current+1,null,true);
+$('close').onclick=()=>$('modal').close();
+const im=$('zoom'),pan=$('pan');
+let drag=null,dragged=false;
+im.onpointerdown=e=>{
+ dragged=false;
+ if(!im.classList.contains('big')||e.pointerType==='touch'||e.button!==0)return;
+ drag=[e.clientX,e.clientY,pan.scrollLeft,pan.scrollTop];
+ im.setPointerCapture(e.pointerId);
+ im.classList.add('grab')
+};
+im.onpointermove=e=>{
+ if(!drag||!im.hasPointerCapture(e.pointerId))return;
+ const dx=e.clientX-drag[0],dy=e.clientY-drag[1];
+ if(Math.abs(dx)+Math.abs(dy)>3)dragged=true;
+ if(dragged){pan.scrollLeft=drag[2]-dx;pan.scrollTop=drag[3]-dy}
+};
+im.onlostpointercapture=()=>{drag=null;im.classList.remove('grab')};
+im.onclick=e=>{
+ if(dragged)return;
+ const [x,y]=posOn(im,e);
+ im.classList.toggle('big');focusAt(x,y)
+};
+$('reset').onclick=()=>{im.classList.toggle('big');focusAt(.5,.5)};
+document.addEventListener('keydown',e=>{
+ if(!$('modal').open){
+ if(s.mode==='parts'&&s.style!=='all'&&!/SELECT|INPUT/.test(e.target.tagName)&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();act('step',e.key==='ArrowLeft'?-1:1)}
+ return
+}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault();openZoom(current+(e.key==='ArrowLeft'?-1:1),null,true)
+ }
+});
+if(cfg.fixture)document.body.insertAdjacentHTML('afterbegin','<div class="notice">布局测试 · 旧版样图</div>');
+$('about').innerHTML='<b>'+codes.length+' 个版本　/　'+Object.keys(poses).length+' 种姿态</b><br>'+(cfg.count+cfg.partsCount)+' 幅实渲　·　离线查看';
+redraw()
+</script></body></html>
+
