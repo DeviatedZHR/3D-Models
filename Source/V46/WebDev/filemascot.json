@@ -1,0 +1,195 @@
+{
+ "stats": {
+  "support": {
+   "vertices": 7126,
+   "triangles": 14248,
+   "enabled": true,
+   "colors": false,
+   "wire": false
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 63,
+  "triangles": 156599,
+  "textureCount": 7,
+  "geometries": 2,
+  "programs": 2,
+  "uploads": 1751682,
+  "geometryBytes": 10186008,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true,
+  "assets": {
+   "files": {
+    "model.json": {
+     "received": 64688,
+     "inflated": 64688,
+     "readMs": 13.299999997019768,
+     "inflateMs": 0.10000000894069672
+    },
+    "motion.gz": {
+     "received": 4252365,
+     "inflated": 12720690,
+     "readMs": 13.100000008940697,
+     "inflateMs": 69.59999999403954
+    },
+    "character.glb.gz": {
+     "received": 3535067,
+     "inflated": 9349720,
+     "readMs": 10.700000002980232,
+     "inflateMs": 68.40000000596046
+    },
+    "surface.gz": {
+     "received": 157762
+    },
+    "wings.bin": {
+     "received": 17780
+    },
+    "support.gz": {
+     "received": 220083
+    },
+    "contacts.gz": {
+     "received": 734129
+    }
+   },
+   "mode": "V46 GLB",
+   "decodeMs": 27,
+   "elapsedMs": 110.29999999701977,
+   "bytes": 8981874,
+   "retainedBytes": 21679962
+  },
+  "readyMs": 1135.9000000059605,
+  "fps": 0,
+  "cpuMs": 851.2000000029802,
+  "animMs": 15.599999994039536
+ },
+ "tests": [
+  [
+   "V46 live support",
+   true,
+   {
+    "vertices": 7126,
+    "triangles": 14248,
+    "enabled": true,
+    "colors": false,
+    "wire": false
+   }
+  ],
+  [
+   "gaze+head",
+   true,
+   [
+    0.21787642949888486,
+    0,
+    0.3084840690755839,
+    0.19357879848087348,
+    -0.023113408033387243,
+    0.002579826406717891,
+    0.0684277827280802
+   ]
+  ],
+  [
+   "transparent corner ignored",
+   true,
+   []
+  ],
+  [
+   "body details",
+   true,
+   null
+  ],
+  [
+   "button uncovered",
+   true,
+   {
+    "x": 170,
+    "y": 421.625,
+    "width": 166.09375,
+    "height": 44.390625,
+    "top": 421.625,
+    "right": 336.09375,
+    "bottom": 466.015625,
+    "left": 170
+   }
+  ],
+  [
+   "anchor",
+   true,
+   null
+  ],
+  [
+   "scroll",
+   true,
+   300
+  ],
+  [
+   "greeting",
+   true,
+   null
+  ],
+  [
+   "drag touch",
+   true,
+   null
+  ],
+  [
+   "scale",
+   true,
+   null
+  ],
+  [
+   "hide",
+   true,
+   null
+  ],
+  [
+   "restore",
+   true,
+   null
+  ],
+  [
+   "graphics",
+   true,
+   null
+  ],
+  [
+   "teardown",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "head": [
+  0.5013305235126342,
+  0.1523604110942154,
+  0.07578398163105547
+ ],
+ "requests": {}
+}

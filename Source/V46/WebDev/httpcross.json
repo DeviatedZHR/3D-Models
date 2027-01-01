@@ -1,0 +1,493 @@
+{
+ "stats": {
+  "fps": 3.127443315089914,
+  "p95": 637.8000000119209,
+  "p99": 637.8000000119209,
+  "cpu": 1.4500000029802322,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 2,
+  "pose": 0,
+  "collision": 0,
+  "support": {
+   "vertices": 7126,
+   "triangles": 14248,
+   "enabled": true,
+   "colors": false,
+   "wire": false
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 63,
+  "triangles": 156599,
+  "textureCount": 7,
+  "geometries": 2,
+  "programs": 2,
+  "uploads": 9984,
+  "geometryBytes": 10186008,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   }
+  },
+  "antiAlias": true
+ },
+ "tests": [
+  [
+   "separate cross-check list",
+   true,
+   null
+  ],
+  [
+   "recorded and synthetic source labels",
+   true,
+   null
+  ],
+  [
+   "no unsupported v45",
+   true,
+   null
+  ],
+  [
+   "opaque navy skinned body in raw",
+   true,
+   {
+    "vertices": 7126,
+    "triangles": 14248,
+    "enabled": true,
+    "colors": false,
+    "wire": false
+   }
+  ],
+  [
+   "shared pose palette",
+   true,
+   null
+  ],
+  [
+   "bind track untouched",
+   true,
+   null
+  ],
+  [
+   "no historical Fit",
+   true,
+   null
+  ],
+  [
+   "step +1",
+   true,
+   null
+  ],
+  [
+   "step −1",
+   true,
+   null
+  ],
+  [
+   "background",
+   true,
+   null
+  ],
+  [
+   "camera side",
+   true,
+   null
+  ],
+  [
+   "no stale patch rise",
+   true,
+   null
+  ],
+  [
+   "palette rise",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton rise",
+   true,
+   null
+  ],
+  [
+   "colored body wire rise",
+   true,
+   null
+  ],
+  [
+   "no invented special rise",
+   true,
+   null
+  ],
+  [
+   "debug rise",
+   true,
+   null
+  ],
+  [
+   "WebGL rise",
+   true,
+   null
+  ],
+  [
+   "no stale patch bend",
+   true,
+   null
+  ],
+  [
+   "palette bend",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton bend",
+   true,
+   null
+  ],
+  [
+   "colored body wire bend",
+   true,
+   null
+  ],
+  [
+   "no invented special bend",
+   true,
+   null
+  ],
+  [
+   "debug bend",
+   true,
+   null
+  ],
+  [
+   "WebGL bend",
+   true,
+   null
+  ],
+  [
+   "no stale patch chair",
+   true,
+   null
+  ],
+  [
+   "palette chair",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton chair",
+   true,
+   null
+  ],
+  [
+   "colored body wire chair",
+   true,
+   null
+  ],
+  [
+   "no invented special chair",
+   true,
+   null
+  ],
+  [
+   "debug chair",
+   true,
+   null
+  ],
+  [
+   "WebGL chair",
+   true,
+   null
+  ],
+  [
+   "no stale patch lift",
+   true,
+   null
+  ],
+  [
+   "palette lift",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton lift",
+   true,
+   null
+  ],
+  [
+   "colored body wire lift",
+   true,
+   null
+  ],
+  [
+   "no invented special lift",
+   true,
+   null
+  ],
+  [
+   "debug lift",
+   true,
+   null
+  ],
+  [
+   "WebGL lift",
+   true,
+   null
+  ],
+  [
+   "switch start",
+   true,
+   0
+  ],
+  [
+   "switch finish",
+   true,
+   null
+  ],
+  [
+   "clean raw",
+   true,
+   null
+  ],
+  [
+   "last gl",
+   true,
+   null
+  ],
+  [
+   "memory unit all",
+   true,
+   null
+  ],
+  [
+   "memory unit without plus",
+   true,
+   null
+  ],
+  [
+   "memory unit collision",
+   true,
+   null
+  ],
+  [
+   "memory unit pose",
+   true,
+   null
+  ],
+  [
+   "memory unit none",
+   true,
+   null
+  ],
+  [
+   "layer addition rise",
+   true,
+   [
+    7.450580596923828e-09,
+    0.1710972934961319
+   ]
+  ],
+  [
+   "layer addition bend",
+   true,
+   [
+    3.4888216760009527e-09,
+    0.09082920104265213
+   ]
+  ],
+  [
+   "layer addition chair",
+   true,
+   [
+    6.9267116487026215e-09,
+    0.15493999421596527
+   ]
+  ],
+  [
+   "layer addition lift",
+   true,
+   [
+    7.34871719032526e-09,
+    0.1539199948310852
+   ]
+  ],
+  [
+   "same first rise",
+   true,
+   null
+  ],
+  [
+   "same fresh rise",
+   true,
+   null
+  ],
+  [
+   "same first bend",
+   true,
+   null
+  ],
+  [
+   "same fresh bend",
+   true,
+   null
+  ],
+  [
+   "same first chair",
+   true,
+   null
+  ],
+  [
+   "same fresh chair",
+   true,
+   null
+  ],
+  [
+   "same first lift",
+   true,
+   null
+  ],
+  [
+   "same fresh lift",
+   true,
+   null
+  ],
+  [
+   "no error after tests",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "last": {
+  "fps": 469.20821102067305,
+  "p95": 7.600000008940697,
+  "p99": 7.600000008940697,
+  "cpu": 1.8812500005587935,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 16,
+  "pose": 0.19999999832361937,
+  "collision": 0.47500000055879354,
+  "support": {
+   "vertices": 7126,
+   "triangles": 14248,
+   "enabled": true,
+   "colors": false,
+   "wire": false
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 63,
+  "triangles": 156599,
+  "textureCount": 7,
+  "geometries": 4,
+  "programs": 3,
+  "uploads": 326934,
+  "geometryBytes": 10186008,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   }
+  },
+  "antiAlias": true
+ },
+ "requests": {
+  "/lab.html": 200,
+  "/lab-start.js": 200,
+  "/lab.css": 200,
+  "/src/lab.js": 200,
+  "/src/MotionLab.js": 200,
+  "/src/math.js": 200,
+  "/src/LabTracks.js": 200,
+  "/src/CharacterLoader.js": 200,
+  "/src/CharacterRenderer.js": 200,
+  "/src/LabOverlay.js": 200,
+  "/vendor/three.js": 200,
+  "/src/Turn.js": 200,
+  "/src/SupportBody.js": 200,
+  "/src/Contact.js": 200,
+  "/src/WingFlow.js": 200,
+  "/src/CharacterMaterial.js": 200,
+  "/src/AnimationController.js": 200,
+  "/src/Light.js": 200,
+  "/gate.js": 200,
+  "/assets/model.json": 200,
+  "/assets/character.glb.gz": 200,
+  "/assets/cross/clips.json": 200,
+  "/src/character.frag.glsl": 200,
+  "/assets/FaceNeutral.png": 200,
+  "/src/character.vert.glsl": 200,
+  "/assets/FaceSDF.png": 200,
+  "/assets/Iris.png": 200,
+  "/assets/Material_lower_body.webp": 200,
+  "/assets/Material_upper_body.webp": 200,
+  "/assets/surface.gz": 200,
+  "/assets/wings.bin": 200,
+  "/assets/support.gz": 200,
+  "/assets/cross/rise.gz": 304,
+  "/assets/cross/rise-pose.gz": 304,
+  "/assets/cross/rise-caps.gz": 304,
+  "/assets/cross/rise-collision.gz": 304,
+  "/assets/cross/bend.gz": 304,
+  "/assets/cross/bend-pose.gz": 304,
+  "/assets/cross/bend-caps.gz": 304,
+  "/assets/cross/bend-collision.gz": 304,
+  "/assets/cross/chair.gz": 304,
+  "/assets/cross/chair-caps.gz": 304,
+  "/assets/cross/chair-collision.gz": 304,
+  "/assets/cross/chair-pose.gz": 304,
+  "/assets/cross/lift-caps.gz": 304,
+  "/assets/cross/lift.gz": 304,
+  "/assets/cross/lift-collision.gz": 304,
+  "/assets/cross/lift-pose.gz": 304,
+  "/favicon.ico": 204
+ }
+}

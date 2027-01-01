@@ -1,0 +1,17 @@
+{
+  "vertices": 7126,
+  "triangles": 14248,
+  "regions": [
+    2648,
+    1084,
+    1084,
+    1252,
+    529,
+    529
+  ],
+  "weightError": 1.1920928955078125e-07,
+  "rawBytes": 406150,
+  "zipBytes": 220083,
+  "sha256": "9d6e76c733ca740c777dd30728c82bf9991304035485b31ddedbdccf39d4cb1f",
+  "compressed_sha256": "05d99139d0c68437bbe4cc48163eac2aebda0b3321bf82310f270ad649ea1c97"
+}
