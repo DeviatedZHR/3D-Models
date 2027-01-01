@@ -1,0 +1,77 @@
+{
+  "L": {
+    "ik_error_mm": 6.597990011880548e-06,
+    "peak_knee_deg": 68.99397371682547,
+    "knee_delta_deg": 8.117440162430213,
+    "peak_foot_delta_deg": 13.450138025070656,
+    "slip_mm": 0.08510107978762176,
+    "lift_mm": 101.44029777641062,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        12,
+        33
+      ],
+      [
+        47,
+        63
+      ],
+      [
+        76,
+        89
+      ]
+    ]
+  },
+  "R": {
+    "ik_error_mm": 3.4779680220211617e-06,
+    "peak_knee_deg": 65.82107281827815,
+    "knee_delta_deg": 8.08846292370185,
+    "peak_foot_delta_deg": 11.774481165946385,
+    "slip_mm": 0.08644192933820949,
+    "lift_mm": 65.8545030090871,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        16
+      ],
+      [
+        29,
+        48
+      ],
+      [
+        62,
+        76
+      ],
+      [
+        90,
+        95
+      ]
+    ]
+  },
+  "airborne": [],
+  "min_shoe_distance_mm": 48.41,
+  "min_knee_distance_mm": 169.07,
+  "peak_yaw_change_deg": 0.44,
+  "source": "D:\\model\\V49\\Motion\\sources\\hold\\Walk_Random_Speed_Transitions_Take_001.bvh",
+  "sha256": "4265003b8f48e10b7394ad5b01b4184db565a50f539bc3bcdc5218d0ffd3279d",
+  "script_sha256": "ed2a296da8812d8eae13521e4dd9a16070963cfb635d562066ee79908d1ea54a",
+  "source_range": [
+    450,
+    925
+  ],
+  "fps": 24,
+  "output_frames": 96,
+  "end_yaw_deg": 1.1936220436439093,
+  "end_m": [
+    0.026688433982908547,
+    -3.487545832057736,
+    -0.022355014002470426
+  ],
+  "leg_length_ratio": 0.9357867599704601,
+  "solver": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "iterations": 295,
+  "width_factor": 0.7634400832555276,
+  "original_path_m": 3.7639501028550257,
+  "path_m": 3.5222546714411846
+}

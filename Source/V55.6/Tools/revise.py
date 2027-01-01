@@ -1,5 +1,0 @@
-exec(tool('binding556'))
-meta['seam']=binding556(s)
-exec(tool('follow556'))
-meta['hem']=follow556(s)
-if (base/'Tools/stool.py').exists():exec(tool('stool'))

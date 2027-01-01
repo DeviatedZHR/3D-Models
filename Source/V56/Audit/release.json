@@ -1,0 +1,396 @@
+{
+  "blend_sha256": "8dce76de2fafe0a24096ba1cec52dafd56421968ef9937f88b72dc562a780c20",
+  "video_sha256": "2765c4f71adef0d7b3222f37a0514d74a52e5bc4b44c03d7fb1244b80931c915",
+  "parent_sha256": "27fd3277304d778add6f9c9ecdf3a7117ba2e15e56c4950f5ffcd490a48ceffa",
+  "motion": [
+    {
+      "name": "变速行走",
+      "start": 870,
+      "end": 965
+    },
+    {
+      "name": "变向行走",
+      "start": 966,
+      "end": 1061
+    },
+    {
+      "name": "转弯减速",
+      "start": 1062,
+      "end": 1157
+    },
+    {
+      "name": "左手挥手",
+      "start": 1158,
+      "end": 1315
+    },
+    {
+      "name": "鞠躬致意",
+      "start": 1316,
+      "end": 1426
+    },
+    {
+      "name": "probeWalkA",
+      "start": 1427,
+      "end": 1522
+    },
+    {
+      "name": "probeWalkB",
+      "start": 1523,
+      "end": 1618
+    },
+    {
+      "name": "probeArmsA",
+      "start": 1619,
+      "end": 1729
+    },
+    {
+      "name": "probeArmsB",
+      "start": 1730,
+      "end": 1890
+    }
+  ],
+  "contact_pairs": 303,
+  "base_leg_frames": [
+    47,
+    58,
+    40
+  ],
+  "new_leg_frames": [
+    0,
+    0,
+    0
+  ],
+  "original": {
+    "unchanged": true,
+    "self_contained": true,
+    "new_tracks_after_P1": true,
+    "new_objects_scoped": true,
+    "original_eyes": true,
+    "read_only": true
+  },
+  "preview_records_equal": true,
+  "summary": {
+    "frames": 1021,
+    "distinct_frames_with_hits": 0,
+    "hits": {},
+    "anchor_ranges": {
+      "0938": [
+        33,
+        33
+      ],
+      "0939": [
+        35,
+        35
+      ],
+      "0940": [
+        97,
+        97
+      ]
+    },
+    "seams": {
+      "0938/0943": 123,
+      "0939/0943": 15,
+      "0943/0940": 419
+    },
+    "inside_cuffs": {
+      "0935/0972": 1021,
+      "0936/0972": 1021
+    },
+    "airborne": [],
+    "support_peak_mm": 0.08697
+  },
+  "placement_mm": [
+    20.25103273432303,
+    0.029328448652068573
+  ],
+  "trial_order": {
+    "T11": "First stress set 4 clips, adjusted before inclusion in Q1",
+    "T17": "Three more unseen windows before retest",
+    "T19": "Three more unseen windows before retest",
+    "T301-303": "Final three windows, before updating waist allowance",
+    "T23": "Repeat T301-303",
+    "T24": "First two walks of T11 and three intervals from T17, release importer",
+    "T25": "Repeat T19"
+  },
+  "runs": {
+    "T11": {
+      "frames": 464,
+      "distinct_frames_with_hits": 240,
+      "hits": {
+        "0729/HandL": 5,
+        "0938/0940": 83,
+        "0939/0972": 16,
+        "0940/0972": 109,
+        "0940/Dress": 133,
+        "0941/0729": 5,
+        "0941/0775": 1,
+        "0959/0960": 2,
+        "0959/CalfR": 2,
+        "0961/0960": 3,
+        "0961/0963": 4,
+        "0961/CalfR": 2,
+        "0962/0960": 5,
+        "0962/0963": 6,
+        "0962/0964": 3,
+        "0962/CalfR": 2,
+        "CalfL/0960": 2,
+        "CalfL/CalfR": 2,
+        "Dress/0972": 16
+      },
+      "anchor_ranges": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      },
+      "seams": {
+        "0938/0943": 85,
+        "0939/0943": 11,
+        "0943/0940": 223
+      },
+      "inside_cuffs": {
+        "0935/0972": 464,
+        "0936/0972": 464
+      },
+      "airborne": [],
+      "support_peak_mm": 0.07127
+    },
+    "T17": {
+      "frames": 288,
+      "distinct_frames_with_hits": 19,
+      "hits": {
+        "0961/0963": 15,
+        "0961/0964": 11,
+        "0962/0963": 11,
+        "0962/0964": 12,
+        "Dress/0972": 15,
+        "Dress/LegL": 8,
+        "Dress/LegR": 3
+      },
+      "anchor_ranges": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      },
+      "seams": {},
+      "inside_cuffs": {
+        "0935/0972": 288,
+        "0936/0972": 288
+      },
+      "airborne": [],
+      "support_peak_mm": 0.09375
+    },
+    "T19": {
+      "frames": 288,
+      "distinct_frames_with_hits": 7,
+      "hits": {
+        "0941/0729": 4,
+        "0959/0963": 1,
+        "0959/0964": 1,
+        "0961/0960": 1,
+        "0961/0963": 1,
+        "0961/0964": 1,
+        "0961/CalfR": 1,
+        "0962/0960": 1,
+        "0962/CalfR": 1,
+        "Dress/0972": 1
+      },
+      "anchor_ranges": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      },
+      "seams": {},
+      "inside_cuffs": {
+        "0935/0972": 288,
+        "0936/0972": 288
+      },
+      "airborne": [],
+      "support_peak_mm": 0.08804
+    },
+    "T301": {
+      "frames": 96,
+      "distinct_frames_with_hits": 4,
+      "hits": {
+        "Dress/0972": 4
+      },
+      "anchor_ranges": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      },
+      "seams": {},
+      "inside_cuffs": {
+        "0935/0972": 96,
+        "0936/0972": 96
+      },
+      "airborne": [],
+      "support_peak_mm": 0.06789
+    },
+    "T302": {
+      "frames": 96,
+      "distinct_frames_with_hits": 0,
+      "hits": {},
+      "anchor_ranges": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      },
+      "seams": {},
+      "inside_cuffs": {
+        "0935/0972": 96,
+        "0936/0972": 96
+      },
+      "airborne": [],
+      "support_peak_mm": 0.03583
+    },
+    "T303": {
+      "frames": 96,
+      "distinct_frames_with_hits": 0,
+      "hits": {},
+      "anchor_ranges": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      },
+      "seams": {},
+      "inside_cuffs": {
+        "0935/0972": 96,
+        "0936/0972": 96
+      },
+      "airborne": [],
+      "support_peak_mm": 0.02755
+    },
+    "T23": {
+      "frames": 288,
+      "distinct_frames_with_hits": 0,
+      "hits": {},
+      "anchor_ranges": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      },
+      "seams": {},
+      "inside_cuffs": {
+        "0935/0972": 288,
+        "0936/0972": 288
+      },
+      "airborne": [],
+      "support_peak_mm": 0.06789
+    },
+    "T24": {
+      "frames": 480,
+      "distinct_frames_with_hits": 0,
+      "hits": {},
+      "anchor_ranges": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      },
+      "seams": {},
+      "inside_cuffs": {
+        "0935/0972": 480,
+        "0936/0972": 480
+      },
+      "airborne": [],
+      "support_peak_mm": 0.09375
+    },
+    "T25": {
+      "frames": 288,
+      "distinct_frames_with_hits": 0,
+      "hits": {},
+      "anchor_ranges": {
+        "0938": [
+          33,
+          33
+        ],
+        "0939": [
+          35,
+          35
+        ],
+        "0940": [
+          97,
+          97
+        ]
+      },
+      "seams": {},
+      "inside_cuffs": {
+        "0935/0972": 288,
+        "0936/0972": 288
+      },
+      "airborne": [],
+      "support_peak_mm": 0.08787
+    }
+  }
+}

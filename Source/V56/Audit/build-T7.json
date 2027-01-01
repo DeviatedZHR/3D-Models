@@ -1,0 +1,36 @@
+{
+ "parent_sha256": "27fd3277304d778add6f9c9ecdf3a7117ba2e15e56c4950f5ffcd490a48ceffa",
+ "axes": {
+  "n": 296,
+  "refs": [
+   "DEF-Forearm_1.L",
+   "DEF-Forearm_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-Wrist.L",
+   "DEF-Wrist.R"
+  ],
+  "max_error": 7.450580596923828e-09
+ },
+ "order": [
+  {
+   "name": "转弯减速",
+   "start": 870,
+   "end": 965
+  }
+ ],
+ "physical": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 506,
+   "peak_proxy_strain": 0.14754646031804408,
+   "max_hem_mm": 13.286547539880146,
+   "rms_hem_mm": 4.512711019540565
+  }
+ ],
+ "sha256": "a68c87e14e7eded8d1d0d25276e6ac2d048cf8da8ed5bc1324aa0dabea69cf0d"
+}

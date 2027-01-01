@@ -1,0 +1,86 @@
+{
+  "L": {
+    "ik_error_mm": 6.4498356432341244e-06,
+    "peak_knee_deg": 66.51573323356276,
+    "knee_delta_deg": 8.49258064504513,
+    "peak_foot_delta_deg": 13.052362567064945,
+    "slip_mm": 0.08735708141419268,
+    "lift_mm": 70.12564146603212,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        13
+      ],
+      [
+        27,
+        46
+      ],
+      [
+        59,
+        74
+      ],
+      [
+        87,
+        95
+      ]
+    ]
+  },
+  "R": {
+    "ik_error_mm": 3.4694751266205983e-06,
+    "peak_knee_deg": 66.72212375139311,
+    "knee_delta_deg": 8.42493566296794,
+    "peak_foot_delta_deg": 11.51338510146263,
+    "slip_mm": 0.0791998844872982,
+    "lift_mm": 76.38246303218436,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        9,
+        29
+      ],
+      [
+        44,
+        60
+      ],
+      [
+        74,
+        87
+      ]
+    ]
+  },
+  "airborne": [],
+  "min_shoe_distance_mm": 44.6,
+  "min_knee_distance_mm": 165.07,
+  "peak_yaw_change_deg": 1.54,
+  "source": "D:\\model\\V49\\Motion\\sources\\hold\\Walk_Random_Speed_Transitions_Take_001.bvh",
+  "sha256": "4265003b8f48e10b7394ad5b01b4184db565a50f539bc3bcdc5218d0ffd3279d",
+  "script_sha256": "bdc21afa492cc409f683d91a1a5231beddee5e344017fd8033c7ede9858a93c6",
+  "source_range": [
+    3040,
+    3515
+  ],
+  "fps": 24,
+  "output_frames": 96,
+  "end_yaw_deg": 87.53865768532226,
+  "end_m": [
+    2.3666943515130527,
+    -1.6668606797924868,
+    -0.013079939626505287
+  ],
+  "leg_length_ratio": 0.93578675997046,
+  "solver": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "iterations": 250,
+  "width_factor": 0.7634400832555276,
+  "original_path_m": 3.7023713192500525,
+  "path_m": 3.464630061048564,
+  "separation": {
+    "pivot_turn": false,
+    "transverse_weight": 0.0,
+    "transverse_scale": 1.0,
+    "peak_abduction_difference": 0.1977204818863107,
+    "original_sole_mm": 44.59703481185931,
+    "original_ankle_mm": 113.62145124633406,
+    "peak_translation_mm": 0.0
+  }
+}

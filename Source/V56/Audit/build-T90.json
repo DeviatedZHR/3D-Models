@@ -1,0 +1,31 @@
+{
+ "parent_sha256": "27fd3277304d778add6f9c9ecdf3a7117ba2e15e56c4950f5ffcd490a48ceffa",
+ "order": [
+  {
+   "name": "变速行走",
+   "start": 870,
+   "end": 965
+  },
+  {
+   "name": "变向行走",
+   "start": 966,
+   "end": 1061
+  },
+  {
+   "name": "转弯减速",
+   "start": 1062,
+   "end": 1157
+  },
+  {
+   "name": "左手挥手",
+   "start": 1158,
+   "end": 1315
+  },
+  {
+   "name": "鞠躬致意",
+   "start": 1316,
+   "end": 1426
+  }
+ ],
+ "sha256": "d69780164f8f55b1dadca86607fb65a3da062716279edbf9f6ddcdef418ba612"
+}

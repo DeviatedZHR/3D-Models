@@ -1,0 +1,210 @@
+[
+ {
+  "source": "dataset-1_bow_normal_001.bvh",
+  "sha256": "4e390b9c92caf7bb92b49bb0b5df72cf6e9f48900656b55a100a77b6bab0946b",
+  "frames": 111,
+  "source_count": 138,
+  "source_rate_hz": 30.000030000029998,
+  "torso_pitch_before_deg": [
+   -4.331,
+   38.485
+  ],
+  "torso_pitch_after_deg": [
+   -2.75,
+   24.438
+  ],
+  "L": {
+   "elbow_raw_deg": [
+    18.799,
+    107.627
+   ],
+   "elbow_out_deg": [
+    11.981,
+    93.805
+   ],
+   "shoulder_raw_deg": [
+    8.411,
+    45.239
+   ],
+   "shoulder_out_deg": [
+    27.134,
+    48.257
+   ],
+   "wrist_raw_deg": [
+    1.132,
+    26.943
+   ],
+   "wrist_out_deg": [
+    4.373,
+    22.346
+   ],
+   "hand_roll_deg": [
+    8.751,
+    73.117
+   ],
+   "arm_roll_deg": [
+    -22.777,
+    5.932
+   ],
+   "hanging_wrist_x_min_mm": 282.9
+  },
+  "R": {
+   "elbow_raw_deg": [
+    25.524,
+    106.701
+   ],
+   "elbow_out_deg": [
+    17.013,
+    93.293
+   ],
+   "shoulder_raw_deg": [
+    13.755,
+    43.057
+   ],
+   "shoulder_out_deg": [
+    27.627,
+    45.999
+   ],
+   "wrist_raw_deg": [
+    5.046,
+    17.092
+   ],
+   "wrist_out_deg": [
+    4.131,
+    17.379
+   ],
+   "hand_roll_deg": [
+    -87.295,
+    -11.48
+   ],
+   "arm_roll_deg": [
+    -12.205,
+    15.91
+   ],
+   "hanging_wrist_x_min_mm": 205.26
+  },
+  "fingertip_gap_mm": 150.71,
+  "local_peak_delta_deg": {
+   "\u4e0a\u534a\u8eab1": 0.98,
+   "\u4e0a\u534a\u8eab2": 0.8,
+   "\u9996": 0.76,
+   "\u982d": 0.65,
+   "\u5de6\u80a9": 2.71,
+   "\u5de6\u8155": 8.67,
+   "\u5de6\u8155\u6369": 0.0,
+   "\u5de6\u3072\u3058": 18.45,
+   "\u5de6\u624b\u6369": 12.53,
+   "\u5de6\u624b\u9996": 8.69,
+   "\u53f3\u80a9": 2.5,
+   "\u53f3\u8155": 11.49,
+   "\u53f3\u8155\u6369": 0.0,
+   "\u53f3\u3072\u3058": 20.17,
+   "\u53f3\u624b\u6369": 8.35,
+   "\u53f3\u624b\u9996": 6.02
+  }
+ },
+ {
+  "source": "dataset-2_wave-both-hands_normal_001.bvh",
+  "sha256": "5f24d6bc676895fd6c679a280a4fc2ec111b35f5436dcfcbc712f21582fa811b",
+  "frames": 161,
+  "source_count": 201,
+  "source_rate_hz": 30.000030000029998,
+  "torso_pitch_before_deg": [
+   -3.101,
+   -0.114
+  ],
+  "torso_pitch_after_deg": [
+   -1.969,
+   -0.072
+  ],
+  "L": {
+   "elbow_raw_deg": [
+    18.504,
+    110.552
+   ],
+   "elbow_out_deg": [
+    18.631,
+    95.932
+   ],
+   "shoulder_raw_deg": [
+    11.958,
+    84.728
+   ],
+   "shoulder_out_deg": [
+    27.386,
+    83.973
+   ],
+   "wrist_raw_deg": [
+    5.533,
+    40.371
+   ],
+   "wrist_out_deg": [
+    6.147,
+    24.401
+   ],
+   "hand_roll_deg": [
+    13.813,
+    47.553
+   ],
+   "arm_roll_deg": [
+    -77.259,
+    4.297
+   ],
+   "hanging_wrist_x_min_mm": 281.72
+  },
+  "R": {
+   "elbow_raw_deg": [
+    16.733,
+    102.59
+   ],
+   "elbow_out_deg": [
+    17.309,
+    95.315
+   ],
+   "shoulder_raw_deg": [
+    12.483,
+    96.804
+   ],
+   "shoulder_out_deg": [
+    27.68,
+    95.586
+   ],
+   "wrist_raw_deg": [
+    4.429,
+    44.624
+   ],
+   "wrist_out_deg": [
+    3.226,
+    25.043
+   ],
+   "hand_roll_deg": [
+    -58.029,
+    -13.818
+   ],
+   "arm_roll_deg": [
+    -4.822,
+    68.623
+   ],
+   "hanging_wrist_x_min_mm": 280.24
+  },
+  "fingertip_gap_mm": 382.44,
+  "local_peak_delta_deg": {
+   "\u4e0a\u534a\u8eab1": 0.14,
+   "\u4e0a\u534a\u8eab2": 0.12,
+   "\u9996": 0.32,
+   "\u982d": 0.27,
+   "\u5de6\u80a9": 1.02,
+   "\u5de6\u8155": 12.99,
+   "\u5de6\u8155\u6369": 0.0,
+   "\u5de6\u3072\u3058": 15.68,
+   "\u5de6\u624b\u6369": 7.69,
+   "\u5de6\u624b\u9996": 7.58,
+   "\u53f3\u80a9": 1.09,
+   "\u53f3\u8155": 12.98,
+   "\u53f3\u8155\u6369": 0.0,
+   "\u53f3\u3072\u3058": 16.32,
+   "\u53f3\u624b\u6369": 9.22,
+   "\u53f3\u624b\u9996": 7.73
+  }
+ }
+]

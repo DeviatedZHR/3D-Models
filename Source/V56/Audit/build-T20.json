@@ -1,0 +1,44 @@
+{
+ "parent_sha256": "27fd3277304d778add6f9c9ecdf3a7117ba2e15e56c4950f5ffcd490a48ceffa",
+ "axes": {
+  "n": 730,
+  "refs": [
+   "DEF-Forearm_1.L",
+   "DEF-Forearm_1.R",
+   "DEF-Knee_1.L",
+   "DEF-Thigh_1.L",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-Wrist.L",
+   "DEF-Wrist.R",
+   "右ひざ",
+   "右足",
+   "右足D",
+   "左ひざ",
+   "左足",
+   "左足D"
+  ],
+  "max_error": 7.450580596923828e-09
+ },
+ "order": [
+  {
+   "name": "evalC",
+   "start": 870,
+   "end": 965
+  }
+ ],
+ "physical": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 674,
+   "peak_proxy_strain": 0.07653421636709457,
+   "max_hem_mm": 13.8068379084328,
+   "rms_hem_mm": 5.287445175814167
+  }
+ ],
+ "sha256": "dbedae8821c541cd699a61496704c1db93e835a8fe050c99decbae420663be31"
+}

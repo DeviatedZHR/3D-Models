@@ -1,0 +1,33 @@
+{
+ "base": "V56-T11",
+ "upper_statistics": [
+  [
+   "dataset-1_bow_happy_001.bvh",
+   158,
+   40,
+   0.0
+  ],
+  [
+   "dataset-2_wave-left-hand_normal_001.bvh",
+   0,
+   40,
+   0.0
+  ]
+ ],
+ "clips": [
+  {
+   "file": "dataset-1_bow_normal_001.bvh",
+   "sha256": "a23cc61ffdbac781a527bfdc4235302cf20807449f91526d081b69dd27be65a6",
+   "frame_count": 111,
+   "test_pairs": 156,
+   "hit_frames": 0
+  },
+  {
+   "file": "dataset-2_wave-both-hands_normal_001.bvh",
+   "sha256": "6fd7d4480654ff8aa0a7c21565acb02d5f3feedf70a64f1262156d73fcfc2fa1",
+   "frame_count": 161,
+   "test_pairs": 156,
+   "hit_frames": 0
+  }
+ ]
+}

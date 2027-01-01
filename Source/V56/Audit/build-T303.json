@@ -1,0 +1,44 @@
+{
+ "parent_sha256": "27fd3277304d778add6f9c9ecdf3a7117ba2e15e56c4950f5ffcd490a48ceffa",
+ "axes": {
+  "n": 730,
+  "refs": [
+   "DEF-Forearm_1.L",
+   "DEF-Forearm_1.R",
+   "DEF-Knee_1.L",
+   "DEF-Thigh_1.L",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-Wrist.L",
+   "DEF-Wrist.R",
+   "右ひざ",
+   "右足",
+   "右足D",
+   "左ひざ",
+   "左足",
+   "左足D"
+  ],
+  "max_error": 7.450580596923828e-09
+ },
+ "order": [
+  {
+   "name": "newT303",
+   "start": 870,
+   "end": 965
+  }
+ ],
+ "physical": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 96,
+   "peak_proxy_strain": 0.0384376475573307,
+   "max_hem_mm": 9.972808229093502,
+   "rms_hem_mm": 1.7503429048703303
+  }
+ ],
+ "sha256": "9744d5b2798a162ae3ddf81954dc39b1defeaf038fa3d8954e59c8e040509408"
+}

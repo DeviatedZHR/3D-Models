@@ -1,0 +1,92 @@
+{
+ "parent_sha256": "27fd3277304d778add6f9c9ecdf3a7117ba2e15e56c4950f5ffcd490a48ceffa",
+ "axes": {
+  "n": 730,
+  "refs": [
+   "DEF-Forearm_1.L",
+   "DEF-Forearm_1.R",
+   "DEF-Knee_1.L",
+   "DEF-Thigh_1.L",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-Wrist.L",
+   "DEF-Wrist.R",
+   "右ひざ",
+   "右足",
+   "右足D",
+   "左ひざ",
+   "左足",
+   "左足D"
+  ],
+  "max_error": 7.450580596923828e-09
+ },
+ "order": [
+  {
+   "name": "probeWalkA",
+   "start": 870,
+   "end": 965
+  },
+  {
+   "name": "probeWalkB",
+   "start": 966,
+   "end": 1061
+  },
+  {
+   "name": "probeArmsA",
+   "start": 1062,
+   "end": 1172
+  },
+  {
+   "name": "probeArmsB",
+   "start": 1173,
+   "end": 1333
+  }
+ ],
+ "physical": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 688,
+   "peak_proxy_strain": 0.07948760191709381,
+   "max_hem_mm": 6.130519847696493,
+   "rms_hem_mm": 2.3574659396516577
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 609,
+   "peak_proxy_strain": 0.07599259297032845,
+   "max_hem_mm": 13.58990063139738,
+   "rms_hem_mm": 5.183615352457604
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 111,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 0,
+   "peak_proxy_strain": 0.0026302390261966346,
+   "max_hem_mm": 0.8534230021199855,
+   "rms_hem_mm": 0.22179795313651657
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 161,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 0,
+   "peak_proxy_strain": 0.0014651859397609712,
+   "max_hem_mm": 0.41182123364008216,
+   "rms_hem_mm": 0.1268144977616029
+  }
+ ],
+ "sha256": "636c5e9edbee336d0d61b53a2f95df72e5509c9b4cf1bcf11911fb2de7b5a54d"
+}

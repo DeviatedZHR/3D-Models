@@ -1,0 +1,36 @@
+{
+ "parent_sha256": "27fd3277304d778add6f9c9ecdf3a7117ba2e15e56c4950f5ffcd490a48ceffa",
+ "axes": {
+  "n": 296,
+  "refs": [
+   "DEF-Forearm_1.L",
+   "DEF-Forearm_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-Wrist.L",
+   "DEF-Wrist.R"
+  ],
+  "max_error": 7.450580596923828e-09
+ },
+ "order": [
+  {
+   "name": "变向行走",
+   "start": 870,
+   "end": 965
+  }
+ ],
+ "physical": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 773,
+   "peak_proxy_strain": 0.096926762665005,
+   "max_hem_mm": 13.758370082354903,
+   "rms_hem_mm": 5.956071565565189
+  }
+ ],
+ "sha256": "6b0a27b073f79cfac34407a4a5ed55f2db8192e145263f5238c2a0d7f68f222b"
+}
