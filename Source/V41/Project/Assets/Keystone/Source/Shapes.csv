@@ -1,0 +1,405 @@
+﻿renderer,channel,role,min,max
+Game_0010,LookRight,expression,0.0,0.27
+Game_0010,LookUp,expression,0.0,0.0
+Game_0010,LookLeft,expression,0.0,0.17
+Game_0010,LookDown,expression,0.0,0.38
+Game_0010,Blink,expression,0.0,1.0
+Game_0010,LidArc,expression,0.0,1.0
+Game_0010,Smile,expression,0.0,0.68
+Game_0010,Joy,expression,0.0,0.0
+Game_0010,Surprise,expression,0.0,0.0
+Game_0010,Doubt,expression,0.0,0.0
+Game_0010,Focus,expression,0.0,0.0
+Game_0010,Aa,expression,0.0,0.0
+Game_0010,Ee,expression,0.0,0.0
+Game_0010,Oh,expression,0.0,0.0
+Game_0010,HappyLid,expression,0.0,0.0
+Game_0010,Fit_0010_00,signed corrective,-1.0,0.0016813006
+Game_0010,Fit_0010_01,signed corrective,-1.0,0.70397943
+Game_0010,Fit_0010_02,signed corrective,-1.0,0.8104504
+Game_0010,Fit_0010_03,signed corrective,-0.8039792,1.0
+Game_0010,Fit_0010_04,signed corrective,-0.50202274,1.0
+Game_0012,Joy,expression,0.0,0.0
+Game_0012,Surprise,expression,0.0,0.0
+Game_0012,Aa,expression,0.0,0.0
+Game_0012,Ee,expression,0.0,0.0
+Game_0012,Oh,expression,0.0,0.0
+Game_0012,Fit_0012_00,signed corrective,-1.0,0.0718635
+Game_0012,Fit_0012_01,signed corrective,-0.27223444,1.0
+Game_0422,LookUp,expression,0.0,0.0
+Game_0422,LookDown,expression,0.0,0.38
+Game_0422,Blink,expression,0.0,1.0
+Game_0422,Smile,expression,0.0,0.68
+Game_0422,Joy,expression,0.0,0.0
+Game_0422,Surprise,expression,0.0,0.0
+Game_0422,Doubt,expression,0.0,0.0
+Game_0422,Focus,expression,0.0,0.0
+Game_0422,HappyLid,expression,0.0,0.0
+Game_0422,Fit_0422_00,signed corrective,-0.00011099911,1.0
+Game_0423,LookUp,expression,0.0,0.0
+Game_0423,LookDown,expression,0.0,0.38
+Game_0423,Blink,expression,0.0,1.0
+Game_0423,Smile,expression,0.0,0.68
+Game_0423,Joy,expression,0.0,0.0
+Game_0423,Surprise,expression,0.0,0.0
+Game_0423,Doubt,expression,0.0,0.0
+Game_0423,Focus,expression,0.0,0.0
+Game_0423,HappyLid,expression,0.0,0.0
+Game_0423,Fit_0423_00,signed corrective,-0.00011234896,1.0
+Game_0538,Fit_0538_00,signed corrective,-1.0,0.32782337
+Game_0538,Fit_0538_01,signed corrective,-1.0,0.46525365
+Game_0538,Fit_0538_02,signed corrective,-1.0,0.97655916
+Game_0538,Fit_0538_03,signed corrective,-0.7112738,1.0
+Game_0538,Fit_0538_04,signed corrective,-1.0,0.37591398
+Game_0538,Fit_0538_05,signed corrective,-0.9403886,1.0
+Game_0538,Fit_0538_06,signed corrective,-1.0,0.8414397
+Game_0538,Fit_0538_07,signed corrective,-0.9731255,1.0
+Game_0538,Fit_0538_08,signed corrective,-1.0,0.75915736
+Game_0538,Fit_0538_09,signed corrective,-0.84203875,1.0
+Game_0538,Fit_0538_10,signed corrective,-1.0,0.6031277
+Game_0559,Fit_0559_00,signed corrective,-0.62183326,1.0
+Game_0559,Fit_0559_01,signed corrective,-1.0,0.62735146
+Game_0559,Fit_0559_02,signed corrective,-1.0,0.14932196
+Game_0559,Fit_0559_03,signed corrective,-0.9274121,1.0
+Game_0559,Fit_0559_04,signed corrective,-1.0,0.99250925
+Game_0844,Fit_0844_00,signed corrective,-0.9570976,1.0
+Game_0844,Fit_0844_01,signed corrective,1.6124776e-08,1.0
+Game_0844,Fit_0844_02,signed corrective,-0.21346734,1.0
+Game_0844,Fit_0844_03,signed corrective,-1.0,0.9536784
+Game_0844,Fit_0844_04,signed corrective,-0.3203661,1.0
+Game_0844,Fit_0844_05,signed corrective,-0.80719084,1.0
+Game_0844,Fit_0844_06,signed corrective,-1.0,0.70398533
+Game_0844,Fit_0844_07,signed corrective,-1.0,0.56636876
+Game_0844,Fit_0844_08,signed corrective,-0.38546088,1.0
+Game_0844,Fit_0844_09,signed corrective,-1.0,0.85051334
+Game_0844,Fit_0844_10,signed corrective,-0.8073432,1.0
+Game_0844,Fit_0844_11,signed corrective,-1.0,0.85072404
+Game_0844,Fit_0844_12,signed corrective,-1.0,0.87147814
+Game_0844,Fit_0844_13,signed corrective,-0.7182323,1.0
+Game_0844,Fit_0844_14,signed corrective,-1.0,0.88960284
+Game_0844,Fit_0844_15,signed corrective,-0.96313965,1.0
+Game_0844,Fit_0844_16,signed corrective,-1.0,0.814508
+Game_0844,Fit_0844_17,signed corrective,-1.0,0.850173
+Game_0844,Fit_0844_18,signed corrective,-0.48334685,1.0
+Game_0844,Fit_0844_19,signed corrective,-0.59886736,1.0
+Game_0844,Fit_0844_20,signed corrective,-0.89516544,1.0
+Game_0844,Fit_0844_21,signed corrective,-0.7276458,1.0
+Game_0844,Fit_0844_22,signed corrective,-1.0,0.93013865
+Game_0844,Fit_0844_23,signed corrective,-0.83922565,1.0
+Game_0844,Fit_0844_24,signed corrective,-0.77597207,1.0
+Game_0844,Fit_0844_25,signed corrective,-0.9197463,1.0
+Game_0848,Fit_0848_00,signed corrective,-0.99839014,1.0
+Game_0848,Fit_0848_01,signed corrective,-1.0,0.008960985
+Game_0848,Fit_0848_02,signed corrective,-1.0,0.8915055
+Game_0848,Fit_0848_03,signed corrective,-1.0,0.91780144
+Game_0848,Fit_0848_04,signed corrective,-1.0,0.55140746
+Game_0848,Fit_0848_05,signed corrective,-1.0,0.3736102
+Game_0848,Fit_0848_06,signed corrective,-1.0,0.5033438
+Game_0848,Fit_0848_07,signed corrective,-1.0,0.2957577
+Game_0848,Fit_0848_08,signed corrective,-1.0,0.2683574
+Game_0848,Fit_0848_09,signed corrective,-0.8303818,1.0
+Game_0848,Fit_0848_10,signed corrective,-1.0,0.33863032
+Game_0848,Fit_0848_11,signed corrective,-1.0,0.61595964
+Game_0848,Fit_0848_12,signed corrective,-1.0,0.96430975
+Game_0848,Fit_0848_13,signed corrective,-0.43162957,1.0
+Game_0848,Fit_0848_14,signed corrective,-0.35625434,1.0
+Game_0848,Fit_0848_15,signed corrective,-1.0,0.69954824
+Game_0848,Fit_0848_16,signed corrective,-0.7557695,1.0
+Game_0848,Fit_0848_17,signed corrective,-1.0,0.99510765
+Game_0848,Fit_0848_18,signed corrective,-0.97223264,1.0
+Game_0848,Fit_0848_19,signed corrective,-1.0,0.5674062
+Game_0848,Fit_0848_20,signed corrective,-0.9959907,1.0
+Game_0848,Fit_0848_21,signed corrective,-0.806411,1.0
+Game_0848,Fit_0848_22,signed corrective,-0.6984632,1.0
+Game_0848,Fit_0848_23,signed corrective,-1.0,0.7839217
+Game_0848,Fit_0848_24,signed corrective,-1.0,0.91833013
+Game_0848,Fit_0848_25,signed corrective,-1.0,0.8972812
+Game_0849,Fit_0849_00,signed corrective,-1.0,0.06604688
+Game_0849,Fit_0849_01,signed corrective,-1.0,0.30951402
+Game_0849,Fit_0849_02,signed corrective,-1.0,0.29296726
+Game_0849,Fit_0849_03,signed corrective,-1.0,0.45728862
+Game_0849,Fit_0849_04,signed corrective,-0.8068022,1.0
+Game_0849,Fit_0849_05,signed corrective,-1.0,0.922934
+Game_0849,Fit_0849_06,signed corrective,-1.0,0.9827652
+Game_0849,Fit_0849_07,signed corrective,-1.0,0.3780283
+Game_0849,Fit_0849_08,signed corrective,-1.0,0.53953415
+Game_0849,Fit_0849_09,signed corrective,-0.71273434,1.0
+Game_0849,Fit_0849_10,signed corrective,-1.0,0.9555876
+Game_0849,Fit_0849_11,signed corrective,-0.783585,1.0
+Game_0849,Fit_0849_12,signed corrective,-1.0,0.98405653
+Game_0849,Fit_0849_13,signed corrective,-0.82256967,1.0
+Game_0850,Fit_0850_00,signed corrective,-0.0006815072,1.0
+Game_0850,Fit_0850_01,signed corrective,-0.6443991,1.0
+Game_0850,Fit_0850_02,signed corrective,-1.0,0.47926185
+Game_0850,Fit_0850_03,signed corrective,-1.0,0.75569785
+Game_0850,Fit_0850_04,signed corrective,-1.0,0.998964
+Game_0850,Fit_0850_05,signed corrective,-1.0,0.91390705
+Game_0850,Fit_0850_06,signed corrective,-0.75518805,1.0
+Game_0850,Fit_0850_07,signed corrective,-1.0,0.42444885
+Game_0850,Fit_0850_08,signed corrective,-1.0,0.64490014
+Game_0850,Fit_0850_09,signed corrective,-1.0,0.9257633
+Game_0850,Fit_0850_10,signed corrective,-0.7989487,1.0
+Game_0935,Fit_0935_00,signed corrective,-0.92731494,1.0
+Game_0935,Fit_0935_01,signed corrective,-1.0,0.000990753
+Game_0935,Fit_0935_02,signed corrective,-0.9814731,1.0
+Game_0935,Fit_0935_03,signed corrective,-0.87161326,1.0
+Game_0936,Fit_0936_00,signed corrective,-1.0,0.7713255
+Game_0936,Fit_0936_01,signed corrective,-1.0,0.00096233736
+Game_0936,Fit_0936_02,signed corrective,-0.609267,1.0
+Game_0936,Fit_0936_03,signed corrective,-1.0,0.9499398
+Game_0937,Fit_0937_00,signed corrective,-1.0,0.6246735
+Game_0937,Fit_0937_01,signed corrective,-1.0,0.02884363
+Game_0937,Fit_0937_02,signed corrective,-0.29574758,1.0
+Game_0937,Fit_0937_03,signed corrective,-1.0,0.39532825
+Game_0938,Fit_0938_00,signed corrective,-1.0,0.26094097
+Game_0938,Fit_0938_01,signed corrective,-1.0,0.29986882
+Game_0938,Fit_0938_02,signed corrective,-1.0,0.9849965
+Game_0938,Fit_0938_03,signed corrective,-0.5571132,1.0
+Game_0938,Fit_0938_04,signed corrective,-0.56954366,1.0
+Game_0938,Fit_0938_05,signed corrective,-1.0,0.60169053
+Game_0938,Fit_0938_06,signed corrective,-1.0,0.68935937
+Game_0938,Fit_0938_07,signed corrective,-0.9601817,1.0
+Game_0938,Fit_0938_08,signed corrective,-0.92358506,1.0
+Game_0938,Fit_0938_09,signed corrective,-0.90194863,1.0
+Game_0938,Fit_0938_10,signed corrective,-1.0,0.8485131
+Game_0938,Fit_0938_11,signed corrective,-1.0,0.7109892
+Game_0938,Fit_0938_12,signed corrective,-0.58374655,1.0
+Game_0938,Fit_0938_13,signed corrective,-0.64269555,1.0
+Game_0938,Fit_0938_14,signed corrective,-1.0,0.75172645
+Game_0938,Fit_0938_15,signed corrective,-0.94959927,1.0
+Game_0938,Fit_0938_16,signed corrective,-0.7363305,1.0
+Game_0938,Fit_0938_17,signed corrective,-1.0,0.77668834
+Game_0939,Fit_0939_00,signed corrective,-0.00027234835,1.0
+Game_0939,Fit_0939_01,signed corrective,-0.9393346,1.0
+Game_0939,Fit_0939_02,signed corrective,-1.0,0.8683492
+Game_0939,Fit_0939_03,signed corrective,-1.0,0.7286277
+Game_0939,Fit_0939_04,signed corrective,-0.24203545,1.0
+Game_0939,Fit_0939_05,signed corrective,-1.0,0.41559407
+Game_0939,Fit_0939_06,signed corrective,-0.87239015,1.0
+Game_0939,Fit_0939_07,signed corrective,-0.8218693,1.0
+Game_0939,Fit_0939_08,signed corrective,-1.0,0.69523805
+Game_0939,Fit_0939_09,signed corrective,-0.5532738,1.0
+Game_0939,Fit_0939_10,signed corrective,-0.91563624,1.0
+Game_0939,Fit_0939_11,signed corrective,-0.9859946,1.0
+Game_0939,Fit_0939_12,signed corrective,-0.81445634,1.0
+Game_0939,Fit_0939_13,signed corrective,-0.39452252,1.0
+Game_0939,Fit_0939_14,signed corrective,-0.65668046,1.0
+Game_0939,Fit_0939_15,signed corrective,-0.8519421,1.0
+Game_0939,Fit_0939_16,signed corrective,-1.0,0.9024683
+Game_0939,Fit_0939_17,signed corrective,-0.8748673,1.0
+Game_0940,Fit_0940_00,signed corrective,-0.066470265,1.0
+Game_0940,Fit_0940_01,signed corrective,-1.0,0.34100613
+Game_0940,Fit_0940_02,signed corrective,-0.3925284,1.0
+Game_0940,Fit_0940_03,signed corrective,-0.75273895,1.0
+Game_0940,Fit_0940_04,signed corrective,-1.0,0.9166161
+Game_0940,Fit_0940_05,signed corrective,-0.8385434,1.0
+Game_0940,Fit_0940_06,signed corrective,-1.0,0.75246614
+Game_0940,Fit_0940_07,signed corrective,-0.6918471,1.0
+Game_0940,Fit_0940_08,signed corrective,-1.0,0.554592
+Game_0940,Fit_0940_09,signed corrective,-0.80861866,1.0
+Game_0940,Fit_0940_10,signed corrective,-1.0,0.7184639
+Game_0940,Fit_0940_11,signed corrective,-0.93376034,1.0
+Game_0940,Fit_0940_12,signed corrective,-1.0,0.39276677
+Game_0940,Fit_0940_13,signed corrective,-1.0,0.79546875
+Game_0940,Fit_0940_14,signed corrective,-0.9853102,1.0
+Game_0940,Fit_0940_15,signed corrective,-1.0,0.54619706
+Game_0940,Fit_0940_16,signed corrective,-1.0,0.8994854
+Game_0940,Fit_0940_17,signed corrective,-0.8297341,1.0
+Game_0940,Fit_0940_18,signed corrective,-0.48625693,1.0
+Game_0940,Fit_0940_19,signed corrective,-1.0,0.7119014
+Game_0940,Fit_0940_20,signed corrective,-0.9515727,1.0
+Game_0940,Fit_0940_21,signed corrective,-1.0,0.8213862
+Game_0940,Fit_0940_22,signed corrective,-0.9729476,1.0
+Game_0940,Fit_0940_23,signed corrective,-1.0,0.97058064
+Game_0940,Fit_0940_24,signed corrective,-0.7716513,1.0
+Game_0940,Fit_0940_25,signed corrective,-0.86051494,1.0
+Game_0940,Fit_0940_26,signed corrective,-1.0,0.8563454
+Game_0940,Fit_0940_27,signed corrective,-0.78902596,1.0
+Game_0940,Fit_0940_28,signed corrective,-1.0,0.6454368
+Game_0940,Fit_0940_29,signed corrective,-1.0,0.9658401
+Game_0940,Fit_0940_30,signed corrective,-1.0,0.7489692
+Game_0940,Fit_0940_31,signed corrective,-0.7207387,1.0
+Game_0940,Fit_0940_32,signed corrective,-1.0,0.92274404
+Game_0940,Fit_0940_33,signed corrective,-1.0,0.8972977
+Game_0940,Fit_0940_34,signed corrective,-1.0,0.99766433
+Game_0940,Fit_0940_35,signed corrective,-0.6791576,1.0
+Game_0940,Fit_0940_36,signed corrective,-1.0,0.88710463
+Game_0940,Fit_0940_37,signed corrective,-1.0,0.8263188
+Game_0940,Fit_0940_38,signed corrective,-1.0,0.65562105
+Game_0941,Fit_0941_00,signed corrective,-0.017458031,1.0
+Game_0941,Fit_0941_01,signed corrective,-0.7182443,1.0
+Game_0941,Fit_0941_02,signed corrective,-0.6896713,1.0
+Game_0941,Fit_0941_03,signed corrective,-1.0,0.68341714
+Game_0941,Fit_0941_04,signed corrective,-1.0,0.8787129
+Game_0941,Fit_0941_05,signed corrective,-0.8197698,1.0
+Game_0941,Fit_0941_06,signed corrective,-1.0,0.7754077
+Game_0941,Fit_0941_07,signed corrective,-0.7237093,1.0
+Game_0941,Fit_0941_08,signed corrective,-1.0,0.56102586
+Game_0941,Fit_0941_09,signed corrective,-0.75994235,1.0
+Game_0941,Fit_0941_10,signed corrective,-1.0,0.62503874
+Game_0941,Fit_0941_11,signed corrective,-1.0,0.7965224
+Game_0941,Fit_0941_12,signed corrective,-0.78014565,1.0
+Game_0941,Fit_0941_13,signed corrective,-0.9775982,1.0
+Game_0941,Fit_0941_14,signed corrective,-1.0,0.92054546
+Game_0941,Fit_0941_15,signed corrective,-1.0,0.7585283
+Game_0941,Fit_0941_16,signed corrective,-0.6880658,1.0
+Game_0942,Fit_0942_00,signed corrective,-1.0,0.015827103
+Game_0942,Fit_0942_01,signed corrective,-0.6421292,1.0
+Game_0942,Fit_0942_02,signed corrective,-0.55362356,1.0
+Game_0942,Fit_0942_03,signed corrective,-1.0,0.8417757
+Game_0942,Fit_0942_04,signed corrective,-1.0,0.59274983
+Game_0942,Fit_0942_05,signed corrective,-0.87110186,1.0
+Game_0942,Fit_0942_06,signed corrective,-1.0,0.6284777
+Game_0942,Fit_0942_07,signed corrective,-0.491448,1.0
+Game_0942,Fit_0942_08,signed corrective,-1.0,0.470655
+Game_0942,Fit_0942_09,signed corrective,-0.98144656,1.0
+Game_0942,Fit_0942_10,signed corrective,-1.0,0.7784564
+Game_0942,Fit_0942_11,signed corrective,-1.0,0.6831596
+Game_0942,Fit_0942_12,signed corrective,-0.6808621,1.0
+Game_0942,Fit_0942_13,signed corrective,-0.64891726,1.0
+Game_0942,Fit_0942_14,signed corrective,-1.0,0.56990695
+Game_0942,Fit_0942_15,signed corrective,-0.744743,1.0
+Game_0942,Fit_0942_16,signed corrective,-1.0,0.84920377
+Game_0943,Fit_0943_00,signed corrective,-1.0,0.63039464
+Game_0943,Fit_0943_01,signed corrective,-0.13460226,1.0
+Game_0943,Fit_0943_02,signed corrective,-1.0,0.32952207
+Game_0943,Fit_0943_03,signed corrective,-1.0,0.9671442
+Game_0943,Fit_0943_04,signed corrective,-0.566284,1.0
+Game_0943,Fit_0943_05,signed corrective,-0.51733446,1.0
+Game_0943,Fit_0943_06,signed corrective,-0.97595596,1.0
+Game_0943,Fit_0943_07,signed corrective,-1.0,0.6799253
+Game_0943,Fit_0943_08,signed corrective,-0.64103025,1.0
+Game_0943,Fit_0943_09,signed corrective,-0.70941883,1.0
+Game_0944,Fit_0944_00,signed corrective,-1.0,0.008389436
+Game_0944,Fit_0944_01,signed corrective,-0.43638209,1.0
+Game_0944,Fit_0944_02,signed corrective,-0.43569508,1.0
+Game_0944,Fit_0944_03,signed corrective,-0.8240184,1.0
+Game_0944,Fit_0944_04,signed corrective,-0.35653117,1.0
+Game_0944,Fit_0944_05,signed corrective,-1.0,0.81841415
+Game_0944,Fit_0944_06,signed corrective,-1.0,0.91391414
+Game_0944,Fit_0944_07,signed corrective,-1.0,0.58758825
+Game_0944,Fit_0944_08,signed corrective,-0.9457685,1.0
+Game_0944,Fit_0944_09,signed corrective,-1.0,0.8806702
+Game_0944,Fit_0944_10,signed corrective,-1.0,0.91359776
+Game_0944,Fit_0944_11,signed corrective,-0.6602001,1.0
+Game_0944,Fit_0944_12,signed corrective,-0.71986955,1.0
+Game_0944,Fit_0944_13,signed corrective,-1.0,0.5575085
+Game_0944,Fit_0944_14,signed corrective,-0.60060066,1.0
+Game_0944,Fit_0944_15,signed corrective,-0.7820633,1.0
+Game_0944,Fit_0944_16,signed corrective,-1.0,0.65524775
+Game_0944,Fit_0944_17,signed corrective,-1.0,0.8642249
+Game_0944,Fit_0944_18,signed corrective,-1.0,0.65228885
+Game_0944,Fit_0944_19,signed corrective,-1.0,0.84579754
+Game_0944,Fit_0944_20,signed corrective,-1.0,0.76024014
+Game_0944,Fit_0944_21,signed corrective,-1.0,0.65078723
+Game_0944,Fit_0944_22,signed corrective,-1.0,0.66923606
+Game_0944,Fit_0944_23,signed corrective,-0.9096563,1.0
+Game_0944,Fit_0944_24,signed corrective,-1.0,0.7461567
+Game_0944,Fit_0944_25,signed corrective,-0.83874464,1.0
+Game_0944,Fit_0944_26,signed corrective,-1.0,0.9706761
+Game_0945,Fit_0945_00,signed corrective,-0.6433993,1.0
+Game_0945,Fit_0945_01,signed corrective,-1.0,0.06763691
+Game_0946,Fit_0946_00,signed corrective,-1.0,0.00071315706
+Game_0946,Fit_0946_01,signed corrective,-1.0,0.43053523
+Game_0946,Fit_0946_02,signed corrective,-1.0,0.5882734
+Game_0946,Fit_0946_03,signed corrective,-0.37521634,1.0
+Game_0946,Fit_0946_04,signed corrective,-1.0,0.8178275
+Game_0946,Fit_0946_05,signed corrective,-0.7986195,1.0
+Game_0946,Fit_0946_06,signed corrective,-0.790118,1.0
+Game_0946,Fit_0946_07,signed corrective,-0.98625344,1.0
+Game_0946,Fit_0946_08,signed corrective,-1.0,0.7284524
+Game_0946,Fit_0946_09,signed corrective,-0.8096847,1.0
+Game_0946,Fit_0946_10,signed corrective,-0.82618827,1.0
+Game_0946,Fit_0946_11,signed corrective,-1.0,0.90928257
+Game_0946,Fit_0946_12,signed corrective,-0.99857163,1.0
+Game_0946,Fit_0946_13,signed corrective,-0.9607903,1.0
+Game_0946,Fit_0946_14,signed corrective,-1.0,0.67481726
+Game_0946,Fit_0946_15,signed corrective,-1.0,0.6461495
+Game_0946,Fit_0946_16,signed corrective,-1.0,0.56927586
+Game_0946,Fit_0946_17,signed corrective,-1.0,0.59675187
+Game_0946,Fit_0946_18,signed corrective,-1.0,0.9415569
+Game_0946,Fit_0946_19,signed corrective,-1.0,0.999829
+Game_0946,Fit_0946_20,signed corrective,-1.0,0.86812663
+Game_0946,Fit_0946_21,signed corrective,-0.97734946,1.0
+Game_0946,Fit_0946_22,signed corrective,-1.0,0.9625268
+Game_0946,Fit_0946_23,signed corrective,-1.0,0.7747966
+Game_0946,Fit_0946_24,signed corrective,-1.0,0.90740085
+Game_0946,Fit_0946_25,signed corrective,-1.0,0.85700625
+Game_0946,Fit_0946_26,signed corrective,-1.0,0.9554493
+Game_0946,Fit_0946_27,signed corrective,-1.0,0.9432461
+Game_0946,Fit_0946_28,signed corrective,-1.0,0.8049687
+Game_0946,Fit_0946_29,signed corrective,-1.0,0.7244523
+Game_0946,Fit_0946_30,signed corrective,-1.0,0.9153817
+Game_0946,Fit_0946_31,signed corrective,-0.99460834,1.0
+Game_0946,Fit_0946_32,signed corrective,-0.83530456,1.0
+Game_0946,Fit_0946_33,signed corrective,-1.0,0.898707
+Game_0946,Fit_0946_34,signed corrective,-1.0,0.67169285
+Game_0946,Fit_0946_35,signed corrective,-1.0,0.95998746
+Game_0946,Fit_0946_36,signed corrective,-0.6963378,1.0
+Game_0946,Fit_0946_37,signed corrective,-1.0,0.98395795
+Game_0946,Fit_0946_38,signed corrective,-1.0,0.88009536
+Game_0946,Fit_0946_39,signed corrective,-1.0,0.7111048
+Game_0946,Fit_0946_40,signed corrective,-0.9336193,1.0
+Game_0946,Fit_0946_41,signed corrective,-0.8155432,1.0
+Game_0946,Fit_0946_42,signed corrective,-0.84928566,1.0
+Game_0947,Fit_0947_00,signed corrective,-0.6434106,1.0
+Game_0947,Fit_0947_01,signed corrective,-1.0,0.068168655
+Game_0948,Fit_0948_00,signed corrective,-1.0,0.4185548
+Game_0948,Fit_0948_01,signed corrective,-1.0,0.9268512
+Game_0948,Fit_0948_02,signed corrective,-0.1985183,1.0
+Game_0948,Fit_0948_03,signed corrective,-0.4056624,1.0
+Game_0948,Fit_0948_04,signed corrective,-1.0,0.7720772
+Game_0948,Fit_0948_05,signed corrective,-1.0,0.95433825
+Game_0949,Fit_0949_00,signed corrective,-1.0,0.72286594
+Game_0949,Fit_0949_01,signed corrective,-1.0,0.73864025
+Game_0949,Fit_0949_02,signed corrective,-1.0,0.9732064
+Game_0949,Fit_0949_03,signed corrective,-1.0,0.93527126
+Game_0949,Fit_0949_04,signed corrective,-0.956095,1.0
+Game_0949,Fit_0949_05,signed corrective,-0.08264969,1.0
+Game_0950,Fit_0950_00,signed corrective,-1.0,0.023340214
+Game_0950,Fit_0950_01,signed corrective,-1.0,0.42115146
+Game_0950,Fit_0950_02,signed corrective,-0.7279028,1.0
+Game_0950,Fit_0950_03,signed corrective,-0.9607222,1.0
+Game_0950,Fit_0950_04,signed corrective,-1.0,0.9995518
+Game_0950,Fit_0950_05,signed corrective,-1.0,0.5791147
+Game_0951,Fit_0951_00,signed corrective,-0.011544795,1.0
+Game_0951,Fit_0951_01,signed corrective,-0.14299023,1.0
+Game_0951,Fit_0951_02,signed corrective,-1.0,0.7989857
+Game_0951,Fit_0951_03,signed corrective,-0.41268006,1.0
+Game_0951,Fit_0951_04,signed corrective,-1.0,0.91135734
+Game_0951,Fit_0951_05,signed corrective,-1.0,0.828683
+Game_0951,Fit_0951_06,signed corrective,-1.0,0.8061258
+Game_0951,Fit_0951_07,signed corrective,-0.7593743,1.0
+Game_0951,Fit_0951_08,signed corrective,-0.668622,1.0
+Game_0951,Fit_0951_09,signed corrective,-1.0,0.73761547
+Game_0951,Fit_0951_10,signed corrective,-1.0,0.915368
+Game_0951,Fit_0951_11,signed corrective,-0.7049818,1.0
+Game_0951,Fit_0951_12,signed corrective,-0.7948166,1.0
+Game_0951,Fit_0951_13,signed corrective,-1.0,0.75710875
+Game_0951,Fit_0951_14,signed corrective,-1.0,0.9729558
+Game_0951,Fit_0951_15,signed corrective,-1.0,0.49102643
+Game_0951,Fit_0951_16,signed corrective,-0.8016622,1.0
+Game_0951,Fit_0951_17,signed corrective,-0.56051797,1.0
+Game_0951,Fit_0951_18,signed corrective,-0.7985888,1.0
+Game_0955,Fit_0955_00,signed corrective,-1.0,0.016227083
+Game_0955,Fit_0955_01,signed corrective,-1.0,0.7819579
+Game_0955,Fit_0955_02,signed corrective,-1.0,0.940898
+Game_0955,Fit_0955_03,signed corrective,-0.46700785,1.0
+Game_0955,Fit_0955_04,signed corrective,-0.9028768,1.0
+Game_0955,Fit_0955_05,signed corrective,-1.0,0.89307004
+Game_0956,Fit_0956_00,signed corrective,-1.0,0.23125982
+Game_0956,Fit_0956_01,signed corrective,-1.0,0.7651509
+Game_0956,Fit_0956_02,signed corrective,-0.8948519,1.0
+Game_0956,Fit_0956_03,signed corrective,-1.0,0.9536262
+Game_0959,Fit_0959_00,signed corrective,-1.0,0.781268
+Game_0959,Fit_0959_01,signed corrective,-1.0,0.58413637
+Game_0959,Fit_0959_02,signed corrective,-0.094527245,1.0
+Game_0959,Fit_0959_03,signed corrective,-0.48378354,1.0
+Game_0959,Fit_0959_04,signed corrective,-1.0,0.037270375
+Game_0959,Fit_0959_05,signed corrective,-0.71966743,1.0
+Game_0960,Fit_0960_00,signed corrective,-1.0,0.044276148
+Game_0960,Fit_0960_01,signed corrective,-0.42355794,1.0
+Game_0960,Fit_0960_02,signed corrective,-1.0,0.1613601
+Game_0960,Fit_0960_03,signed corrective,-0.24327172,1.0
+Game_0960,Fit_0960_04,signed corrective,-0.47256264,1.0
+Game_0960,Fit_0960_05,signed corrective,-0.7226675,1.0
