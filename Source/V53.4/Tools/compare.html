@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>基石少女 · V53.4 | X1 原壳补全</title>
+<style>
+*{box-sizing:border-box}html{color:#1e3440;background:#f8fafb;font:15px/1.5 "Segoe UI","Microsoft YaHei UI",sans-serif}body{margin:0 auto;width:min(97%,1860px);padding:22px 12px 35px}header,.tools,.controls,nav,.kv,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header,.tools,.row{justify-content:space-between}header{margin-bottom:17px}small,.num,.eyebrow{font:600 12px/1.3 "Segoe UI",sans-serif;letter-spacing:1.7px;color:#58737e}h1{font-size:27px;margin:2px 0 0;letter-spacing:.8px}.eyebrow{color:#147b71}h1 span{font-weight:400;color:#83949a}.kv{gap:30px}b{font-variant-numeric:tabular-nums}.kv b{display:block;font-size:23px;line-height:1.25;color:#274552}.kv div:first-child b{color:#09796e}.kv span,.note{color:#607582;font-size:13px}.tools{margin-bottom:10px}button{font:inherit;border:1px solid #d5dfe4;border-radius:7px;padding:6px 12px;background:white;color:inherit;cursor:pointer}button:hover{border-color:#57978f}button.on{background:#205c5a;color:#fff;border-color:#205c5a}#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{border:1px solid #dce4e8;overflow:hidden;border-radius:12px;background:#fff}.bar{display:flex;align-items:center;gap:12px;font-size:16px;padding:11px 16px;border-bottom:1px solid #dbe3e7;background:#fff}.bar i{font-style:normal;font-weight:600;color:#1f7169;letter-spacing:1px}.bar small{margin-left:auto;letter-spacing:.5px;font-weight:400}.card:nth-child(2) .bar{background:#e1f1ef}.stage{position:relative;height:clamp(420px,min(65vh,43vw),900px);background:radial-gradient(ellipse at 47% 38%,#f8fbfd,#e8edf1 98%);overflow:hidden}.stage canvas,.stage img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;touch-action:none;cursor:grab}.stage canvas:active{cursor:grabbing}.stage canvas[hidden],.stage img[hidden]{display:none}.row{padding:12px 0}.row button{font-size:13px;min-width:51px}.controls{gap:6px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#32ad9c;margin-right:6px}.callout{background:#fff;border:1px solid #dde5e8;padding:14px 18px;border-radius:10px;display:flex;gap:24px;font-size:14px;align-items:baseline}.callout b{flex-shrink:0;color:#0a766b}details{margin-top:16px;line-height:1.75;padding:14px;background:white;border:1px solid #dde5e8;border-radius:10px}summary{cursor:pointer;font-weight:600}table{border-collapse:collapse;width:100%;max-width:1050px;margin:8px auto;font-size:14px}td,th{padding:6px;border-bottom:1px solid #dce4e8;text-align:right}td:first-child,th:first-child{text-align:left}th{background:#f4f7fa}.single #grid{grid-template-columns:1fr}.single .card:not(:nth-child(2)){display:none}.single .stage{height:70vh}.board{width:100%;max-width:none;padding:36px 44px}.board .tools,.board .row,.board details{display:none}.board .stage{height:833px}.board .card{border-radius:18px}.board .bar{font-size:25px;padding:17px 20px}.board .bar small,.board .eyebrow{font-size:18px}.board .kv{gap:48px}.board .kv span{font-size:19px}.board .kv b{font-size:32px}.board header{margin-bottom:24px}.board h1{font-size:40px}.board #grid{gap:20px}.board .callout{font-size:20px;margin-top:20px;padding:21px 24px}.board .dot{width:14px;height:14px}
+@media(max-width:880px){body{padding:12px 4px}.kv b{font-size:18px}.kv{gap:16px}.bar small{display:none}button{font-size:13px;padding:5px 8px}.stage{height:43vw;min-height:210px}.bar{padding:8px;gap:5px;font-size:13px}#grid{gap:5px}.callout{display:block}.callout b{display:block}.tools{gap:10px}.row button{min-width:0}.note{font-size:12px}}
+</style></head>
+<body><header><div><div class="eyebrow">基石少女　 /　 V53.4　 ·　 F000</div><h1>小刻原壳补全 <span> / </span> 灰模对照</h1></div>
+<div class="kv"><div><b>0 mm</b><span>原面角点最大位移</span></div><div><b>7,301</b><span>保留三角面</span></div><div><b>16,683</b><span>新增三角面</span></div><div><b>1</b><span>颈顶接口</span></div></div></header>
+<div class="tools"><nav id="loc"></nav><div class="controls"><button id="wire">线框</button><button id="solo">只看补全</button><button id="reset">复位</button></div></div>
+<div id="grid">
+<section class="card"><div class="bar"><i>X1</i><b>原壳</b><small>28 处开口</small></div><div class="stage"><img src="FALL0" alt="原壳"><canvas hidden></canvas></div></section>
+<section class="card"><div class="bar"><i>V53.4</i><b>补全</b><small>23,984 面</small></div><div class="stage"><img src="FALL1" alt="完成的灰模"><canvas hidden></canvas></div></section>
+<section class="card"><div class="bar"><b>补面范围</b><small><span class="dot"></span>青色为新增面</small></div><div class="stage"><img src="FALL2" alt="新增面标记"><canvas hidden></canvas></div></section>
+</div>
+<div class="row"><nav id="angle"></nav><div class="note" id="note">拖动旋转　 ·　 滚轮缩放　 ·　 Shift 拖动平移　 ·　 双击复位视角</div></div>
+<div class="callout"><b id="topic">几何检查</b><span id="desc">逐一核对原有 21,903 个面角点，坐标与 UV 均保持不变。补全后为单个连通体，静态自交为零。原有绑带压痕保留，颈顶留出 20 条边用于接头。</span></div>
+<details><summary>查看分区数据与检查范围</summary><table><thead><tr><th>补面区域</th><th>新增点</th><th>新增面</th><th>接缝边</th><th>接缝面夹角中位数</th><th>第 95 百分位</th></tr></thead><tbody id="rows"></tbody></table>
+<p>原壳有 4,575 个顶点记录。合并完全同位的拆点后，保留 3,949 个原始位置，增加 8,054 个点。网格共有 12,003 个顶点、23,984 个三角面。原有 UV 按面角保留，新增面尚未展开。页面使用同一几何的法线和环境遮蔽，未套用服装或骨架。</p>
+<p>接缝面夹角衡量共边两个三角面的方向差，包含身体自身曲率。接缝共用顶点，局部转折仍受原面形状限制。静态自交检查覆盖整个工作网格。封颈检查副本另见 Blender 场景 04，含额外的临时封盖。</p>
+</details>
+<script>
+const d=__MODEL__,g=__GEOMETRY__,id=k=>document.getElementById(k);
+if(location.hash==='#board')document.body.className='board';
+for(let t of g.region){const tr=id('rows').insertRow();for(let v of [t.name,t.points,t.triangles,t.join_edges,t.bend_deg[0].toFixed(2)+'°',t.bend_deg[1].toFixed(2)+'°'])tr.insertCell().textContent=v}
+const parts=[
+['全身',[0,-26,726],1510,1070,0,0,'几何检查',id('desc').textContent],
+['肩颈',[0,-3,1298],266,390,28,20,'肩颈与上背','沿肩峰到肩胛的弧度补齐左右长条缺口。换到背面可以检查颈根向上背两侧的过渡。'],
+['躯干',[0,-49,1216],428,362,34,1,'胸廓与腰部','胸侧和肋缘分别建面，沿两侧向腰线逐渐收窄。背面保留原壳中央的独立小片，并将它接回周围曲面。'],
+['腰髋',[0,0,960],430,417,30,0,'腰髋衔接','从腰部的一圈边界过渡到双腿的两圈边界，保留髂部向大腿根部转折的层次。'],
+['掌指',[430,-4,973],233,170,68,-12,'腕口与指根','掌面从腕口展开，拇指根与四指根分别过渡到原有指段。可拖动查看虎口、指蹼和掌背。'],
+['膝腿',[0,9,603],668,420,12,0,'大腿与膝部','缺失侧以另一侧的膝盖、膝窝和小腿为基础。已存在的绑带压痕留在原位，补面在压痕边缘逐渐过渡。'],
+['踝足',[0,-47,165],337,320,24,25,'足部与跟腱','按 S1 鞋楦推定足长及跟高，分开塑造内外踝、足弓和五趾。足趾为推定结构，没有逐趾绑定。']];
+const as=(str,type)=>new type(Uint8Array.from(atob(str),x=>x.charCodeAt(0)).buffer);
+const p=as(d.p,Float32Array),faces=as(d.f,Uint16Array),lights=[as(d.n0,Float32Array),as(d.n1,Float32Array)];
+let part=0,yaw=0,tilt=0,zoom=1,dx=0,dy=0,wire=0,drag=null;
+const vertex=`#version 300 es
+layout(location=0) in vec3 pos;
+layout(location=1) in vec4 normalOcclusion;
+uniform mat3 R;
+uniform vec3 target;
+uniform vec4 size;
+out vec3 N;
+out vec3 bary;
+out float ao;
+void main(){
+vec3 xyz=R*(pos-target);
+gl_Position=vec4(xyz.xy*size.xy+size.zw,-xyz.z/2900.,1.);
+N=R*normalOcclusion.xyz;
+ao=normalOcclusion.w;
+bary=vec3(0.);
+bary[gl_VertexID%3]=1.;
+}`;
+const frag=`#version 300 es
+precision highp float;
+in vec3 N;
+in vec3 bary;
+in float ao;
+out vec4 col;
+uniform float mark,lines;
+void main(){
+vec3 n=normalize(N);if(!gl_FrontFacing)n=-n;
+float key=max(0.,dot(n,normalize(vec3(-.4,.68,.65))));
+float fill=max(0.,dot(n,normalize(vec3(.75,.48,.3))));
+float spec=pow(max(0.,dot(n,normalize(vec3(-.25,.42,1.)))),18.);
+float edge=pow(1.-abs(n.z),3.);
+vec3 base=mix(vec3(.81,.843,.89),vec3(.186,.737,.654),mark);
+vec3 val=base*(.53+.41*key+.125*fill+.075*edge)*ao+spec*.049;
+if(!gl_FrontFacing)val*=.61;
+vec3 b=smoothstep(vec3(.03),fwidth(bary)*1.20,bary);
+float m=min(b.r,min(b.b,b.g));
+val=mix(val,vec3(.08,.16,.21),.75*lines*(1.-m));
+col=vec4(val,1.);
+}`;
+function create(can,i){
+const gl=can.getContext('webgl2',{antialias:true,alpha:true,preserveDrawingBuffer:true});
+if(!gl)throw 'WebGL 2';
+let prog=gl.createProgram();
+for(let [type,src]of [[gl.VERTEX_SHADER,vertex],[gl.FRAGMENT_SHADER,frag]]){
+const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);
+if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(s);gl.attachShader(prog,s)}
+gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw gl.getProgramInfoLog(prog);
+gl.useProgram(prog);gl.enable(gl.DEPTH_TEST);
+const loc=k=>gl.getUniformLocation(prog,k);
+const n=i?faces.length:d.before*3;
+for(let [j,data,len]of [[0,p,3],[1,lights[+!!i],4]]){
+ const a=new Float32Array(n*len);
+ for(let k=0;k<n;k++)for(let h=0;h<len;h++)a[k*len+h]=data[faces[k]*len+h];
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,a,gl.STATIC_DRAW);
+ gl.enableVertexAttribArray(j);gl.vertexAttribPointer(j,len,gl.FLOAT,false,0,0)}
+can.hidden=false;can.previousElementSibling.hidden=true;
+return function(){
+ if(!can.clientWidth)return;
+ let ratio=Math.min(2.5,Math.max(1.5,window.devicePixelRatio)),w=Math.round(can.clientWidth*ratio),h=Math.round(can.clientHeight*ratio);
+ if(can.width!==w||can.height!==h){can.width=w;can.height=h}
+ gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ let item=parts[part],sz=2*zoom/Math.max(item[2],item[3]*h/w),a=yaw*Math.PI/180,b=tilt*Math.PI/180,c=Math.cos(a),s=Math.sin(a),r=Math.cos(b),t=Math.sin(b);
+ gl.uniformMatrix3fv(loc('R'),false,[c,-t*s,s*r,s,t*c,-c*r,0,r,t]);
+ gl.uniform3fv(loc('target'),item[1]);gl.uniform4f(loc('size'),sz*h/w,sz,dx,dy);
+ gl.uniform1f(loc('lines'),wire);gl.uniform1f(loc('mark'),0);
+ gl.drawArrays(gl.TRIANGLES,0,3*d.before);
+ if(i){gl.uniform1f(loc('mark'),+(i===2));gl.drawArrays(gl.TRIANGLES,3*d.before,n-3*d.before)}
+}}
+const cams=[...document.querySelectorAll('canvas')];let draws;
+const paint=()=>{draws.forEach(draw=>draw());[...id('angle').children].forEach((x,i)=>x.classList.toggle('on',Math.abs(((yaw%360)+360)%360-45*i)<.01))};
+const home=()=>{let a=parts[part];yaw=a[4];tilt=a[5];dx=dy=0;zoom=1;
+ id('topic').textContent=a[6];id('desc').textContent=a[7];
+ [...id('loc').children].forEach((x,i)=>x.classList.toggle('on',i===part));paint()};
+function button(group,label,fn){let x=document.createElement('button');x.textContent=label;x.onclick=fn;id(group).append(x)}
+try{
+draws=cams.map(create);
+parts.forEach((x,i)=>button('loc',x[0],()=>{part=i;home()}));
+for(let i=0;i<8;i++)button('angle',i*45+'°',()=>{yaw=i*45;tilt=0;dx=dy=0;paint()});
+id('wire').onclick=()=>{wire=1-wire;id('wire').classList.toggle('on',!!wire);paint()};
+id('reset').onclick=()=>{part=0;wire=0;document.body.classList.remove('single');id('wire').classList.remove('on');id('solo').textContent='只看补全';home()};
+id('solo').onclick=()=>{id('solo').textContent=document.body.classList.toggle('single')?'三栏对照':'只看补全';paint()};
+for(const c of cams){
+ c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,yaw,tilt,dx,dy,e.shiftKey||e.button===2]};
+ c.onpointermove=e=>{if(!drag)return;let a=e.clientX-drag[0],b=e.clientY-drag[1];
+ if(drag[6]){dx=drag[4]+2*a/c.clientWidth;dy=drag[5]-2*b/c.clientHeight}
+ else{yaw=drag[2]-a*.55;tilt=Math.max(-89,Math.min(89,drag[3]+b*.45))}paint()};
+ c.onlostpointercapture=()=>drag=null;c.oncontextmenu=e=>e.preventDefault();c.ondblclick=home;
+ c.onwheel=e=>{e.preventDefault();let f=Math.min(8,Math.max(.4,zoom*Math.exp(-e.deltaY*.0012))),b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*2-1,y=1-2*(e.clientY-b.top)/b.height;dx=x-(x-dx)*f/zoom;dy=y-(y-dy)*f/zoom;zoom=f;paint()}
+}
+addEventListener('resize',paint);home();
+if(/^#part[0-6]/.test(location.hash)){part=+location.hash[5];home();if(location.hash.endsWith('w'))id('wire').click()}
+}catch(err){console.error(err);for(let c of cams){c.hidden=true;c.previousElementSibling.hidden=false}
+document.querySelector('.tools').hidden=true;document.querySelector('.tools').style.display='none';id('note').textContent='当前为静态正视图。请在启用 WebGL 2 的浏览器打开文件以旋转模型。'}
+</script></body></html>

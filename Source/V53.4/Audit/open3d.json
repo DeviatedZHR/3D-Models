@@ -1,0 +1,708 @@
+{
+  "open3d": "0.19.0",
+  "units": "mm",
+  "vertices": 12003,
+  "triangles": 23984,
+  "unused_vertices": 0,
+  "duplicate_positions": 0,
+  "duplicate_faces": 0,
+  "vertex_manifold": true,
+  "edge_manifold_allow_boundary": true,
+  "edge_manifold_closed": false,
+  "orientable": true,
+  "watertight": false,
+  "nonmanifold_vertex_ids": [],
+  "nonmanifold_edges": [],
+  "connected_components": 1,
+  "component_faces": [
+    23984
+  ],
+  "component_areas_mm2": [
+    1142874.3112
+  ],
+  "self_intersection_pairs": 0,
+  "self_intersections_original_only": 0,
+  "self_intersections_with_new_faces": 0,
+  "pair_ids": [],
+  "edges": 35986,
+  "boundary_edges": 20,
+  "edges_with_over_two_faces": 0,
+  "repeated_directed_edges": 0,
+  "boundaries": [
+    {
+      "edges": 20,
+      "closed_cycle": true,
+      "bounds_mm": [
+        [
+          -29.5676,
+          -23.5699,
+          1420.8119
+        ],
+        [
+          29.5676,
+          39.0852,
+          1427.9834
+        ]
+      ],
+      "perimeter_mm": 206.8355,
+      "vertex_ids": [
+        249,
+        250,
+        325,
+        328,
+        329,
+        331,
+        335,
+        337,
+        340,
+        341,
+        342,
+        1474,
+        1480,
+        1484,
+        1487,
+        1490,
+        1493,
+        1495,
+        1498,
+        1499
+      ]
+    }
+  ],
+  "euler_characteristic": 1,
+  "neck_is_only_opening": true,
+  "x1_openings": 28,
+  "x1_open_edges": 585,
+  "x1_triangles_expected": 7301,
+  "x1_triangles_actual": 7301,
+  "x1_exact_face_corner_match": true,
+  "x1_max_corner_delta_mm": 0.0,
+  "quality_rules": "Inspection flags only. Minimum triangle angle under 10 degrees, or 4*sqrt(3)*area/sum(edge_length^2) below 0.15, or area below 0.1 mm^2. Listed quantiles: 0, 1, 5, 50, 95, 99, 100%. Face ids are zero-based.",
+  "degenerate_faces": 0,
+  "new_tiny_faces": 0,
+  "new_slivers": 0,
+  "new_inspection_faces": 0,
+  "quality": {
+    "0": {
+      "region": "X1 原壳",
+      "count": 7301,
+      "area_mm2": [
+        0.1809336,
+        0.3436977,
+        0.594361,
+        51.4241907,
+        266.4433639,
+        347.9756985,
+        463.02739
+      ],
+      "angle_deg": [
+        2.1989793,
+        11.8550335,
+        15.6317763,
+        36.06675,
+        49.311549,
+        53.6961383,
+        58.0124164
+      ],
+      "quality": [
+        0.0623515,
+        0.3483939,
+        0.4398451,
+        0.8207862,
+        0.9576861,
+        0.986953,
+        0.998816
+      ],
+      "inspection_count": 31,
+      "inspection_bounds_mm": [
+        [
+          -107.898,
+          -36.2545,
+          392.4274
+        ],
+        [
+          170.6955,
+          59.6473,
+          1378.7724
+        ]
+      ],
+      "worst_angles": [
+        {
+          "id": 2399,
+          "tag": 0,
+          "vertices": [
+            1449,
+            1456,
+            1453
+          ],
+          "center_mm": [
+            -32.749,
+            57.882,
+            1365.309
+          ],
+          "min_angle_deg": 2.199,
+          "area_mm2": 3.290475,
+          "quality": 0.06235
+        },
+        {
+          "id": 4782,
+          "tag": 0,
+          "vertices": [
+            2772,
+            2763,
+            2775
+          ],
+          "center_mm": [
+            170.137,
+            4.952,
+            792.905
+          ],
+          "min_angle_deg": 2.3898,
+          "area_mm2": 8.1225676,
+          "quality": 0.07216
+        },
+        {
+          "id": 4783,
+          "tag": 0,
+          "vertices": [
+            2758,
+            2775,
+            2763
+          ],
+          "center_mm": [
+            170.696,
+            -7.932,
+            793.635
+          ],
+          "min_angle_deg": 2.4405,
+          "area_mm2": 7.9209996,
+          "quality": 0.07368
+        },
+        {
+          "id": 4779,
+          "tag": 0,
+          "vertices": [
+            2770,
+            2769,
+            2772
+          ],
+          "center_mm": [
+            165.448,
+            24.06,
+            792.085
+          ],
+          "min_angle_deg": 2.5392,
+          "area_mm2": 8.9009846,
+          "quality": 0.07666
+        },
+        {
+          "id": 4778,
+          "tag": 0,
+          "vertices": [
+            2772,
+            2769,
+            2763
+          ],
+          "center_mm": [
+            169.036,
+            11.419,
+            792.956
+          ],
+          "min_angle_deg": 2.5762,
+          "area_mm2": 8.7544967,
+          "quality": 0.07777
+        }
+      ],
+      "flagged": []
+    },
+    "1": {
+      "region": "肩口与躯干",
+      "count": 4239,
+      "area_mm2": [
+        0.4244789,
+        2.2002893,
+        4.5467256,
+        16.7413923,
+        42.3659227,
+        63.6907623,
+        176.7385908
+      ],
+      "angle_deg": [
+        10.7171179,
+        14.5776363,
+        23.4760222,
+        51.9394393,
+        58.0700256,
+        59.1946335,
+        59.9564693
+      ],
+      "quality": [
+        0.2437224,
+        0.4015697,
+        0.5688516,
+        0.9795064,
+        0.9988124,
+        0.9997786,
+        0.9999996
+      ],
+      "inspection_count": 0,
+      "inspection_bounds_mm": null,
+      "worst_angles": [
+        {
+          "id": 8738,
+          "tag": 1,
+          "vertices": [
+            1568,
+            1563,
+            4642
+          ],
+          "center_mm": [
+            -27.604,
+            -121.486,
+            1220.217
+          ],
+          "min_angle_deg": 10.7171,
+          "area_mm2": 25.4155063,
+          "quality": 0.24372
+        },
+        {
+          "id": 7760,
+          "tag": 1,
+          "vertices": [
+            4160,
+            449,
+            443
+          ],
+          "center_mm": [
+            27.605,
+            -121.298,
+            1220.167
+          ],
+          "min_angle_deg": 10.8418,
+          "area_mm2": 26.9016462,
+          "quality": 0.25605
+        },
+        {
+          "id": 8937,
+          "tag": 1,
+          "vertices": [
+            1563,
+            4649,
+            4642
+          ],
+          "center_mm": [
+            -29.457,
+            -125.693,
+            1220.402
+          ],
+          "min_angle_deg": 10.8627,
+          "area_mm2": 10.5452363,
+          "quality": 0.28621
+        },
+        {
+          "id": 11264,
+          "tag": 1,
+          "vertices": [
+            443,
+            5841,
+            4157
+          ],
+          "center_mm": [
+            30.831,
+            -111.589,
+            1213.599
+          ],
+          "min_angle_deg": 12.5315,
+          "area_mm2": 16.339155,
+          "quality": 0.34909
+        },
+        {
+          "id": 9876,
+          "tag": 1,
+          "vertices": [
+            443,
+            5616,
+            5841
+          ],
+          "center_mm": [
+            30.663,
+            -110.833,
+            1210.924
+          ],
+          "min_angle_deg": 12.6727,
+          "area_mm2": 25.4825931,
+          "quality": 0.35637
+        }
+      ],
+      "flagged": []
+    },
+    "2": {
+      "region": "腰胯",
+      "count": 934,
+      "area_mm2": [
+        20.8870715,
+        29.1171116,
+        38.7077412,
+        116.6539928,
+        216.243341,
+        246.2407574,
+        305.4760887
+      ],
+      "angle_deg": [
+        13.8420326,
+        19.4855994,
+        24.1307773,
+        39.4799409,
+        52.868428,
+        57.1556933,
+        59.4388551
+      ],
+      "quality": [
+        0.3981911,
+        0.5320423,
+        0.6175403,
+        0.8786657,
+        0.9812717,
+        0.9972394,
+        0.999873
+      ],
+      "inspection_count": 0,
+      "inspection_bounds_mm": null,
+      "worst_angles": [
+        {
+          "id": 12427,
+          "tag": 2,
+          "vertices": [
+            3059,
+            2913,
+            6200
+          ],
+          "center_mm": [
+            -2.256,
+            51.976,
+            1021.219
+          ],
+          "min_angle_deg": 13.842,
+          "area_mm2": 84.0210911,
+          "quality": 0.40209
+        },
+        {
+          "id": 11960,
+          "tag": 2,
+          "vertices": [
+            6200,
+            2913,
+            2912
+          ],
+          "center_mm": [
+            2.125,
+            51.921,
+            1021.214
+          ],
+          "min_angle_deg": 14.4577,
+          "area_mm2": 87.9866599,
+          "quality": 0.41842
+        },
+        {
+          "id": 12053,
+          "tag": 2,
+          "vertices": [
+            1578,
+            1586,
+            6223
+          ],
+          "center_mm": [
+            -17.56,
+            48.847,
+            876.348
+          ],
+          "min_angle_deg": 17.0783,
+          "area_mm2": 81.9203423,
+          "quality": 0.39819
+        },
+        {
+          "id": 11586,
+          "tag": 2,
+          "vertices": [
+            6010,
+            2590,
+            2582
+          ],
+          "center_mm": [
+            17.544,
+            48.828,
+            876.303
+          ],
+          "min_angle_deg": 17.2324,
+          "area_mm2": 82.8666573,
+          "quality": 0.40119
+        },
+        {
+          "id": 11963,
+          "tag": 2,
+          "vertices": [
+            6198,
+            6199,
+            2911
+          ],
+          "center_mm": [
+            12.636,
+            60.128,
+            1014.552
+          ],
+          "min_angle_deg": 17.8772,
+          "area_mm2": 122.6566868,
+          "quality": 0.47151
+        }
+      ],
+      "flagged": []
+    },
+    "3": {
+      "region": "手掌与指根",
+      "count": 3438,
+      "area_mm2": [
+        2.4489044,
+        2.9913727,
+        3.6760568,
+        8.6247537,
+        15.4679349,
+        23.7061911,
+        46.618333
+      ],
+      "angle_deg": [
+        16.6090869,
+        22.228658,
+        29.4905737,
+        41.8181647,
+        51.5566846,
+        56.3491721,
+        58.9880023
+      ],
+      "quality": [
+        0.4698875,
+        0.6073345,
+        0.7400103,
+        0.8937185,
+        0.971801,
+        0.9950091,
+        0.9996062
+      ],
+      "inspection_count": 0,
+      "inspection_bounds_mm": null,
+      "worst_angles": [
+        {
+          "id": 15059,
+          "tag": 3,
+          "vertices": [
+            7374,
+            7681,
+            7680
+          ],
+          "center_mm": [
+            -411.013,
+            -21.87,
+            988.521
+          ],
+          "min_angle_deg": 16.6091,
+          "area_mm2": 16.7222733,
+          "quality": 0.46989
+        },
+        {
+          "id": 13340,
+          "tag": 3,
+          "vertices": [
+            6859,
+            6860,
+            6553
+          ],
+          "center_mm": [
+            411.013,
+            -21.87,
+            988.521
+          ],
+          "min_angle_deg": 16.6091,
+          "area_mm2": 16.7222722,
+          "quality": 0.46989
+        },
+        {
+          "id": 15250,
+          "tag": 3,
+          "vertices": [
+            7748,
+            7749,
+            7759
+          ],
+          "center_mm": [
+            -444.629,
+            -8.063,
+            947.039
+          ],
+          "min_angle_deg": 18.0778,
+          "area_mm2": 3.8313894,
+          "quality": 0.50598
+        },
+        {
+          "id": 13531,
+          "tag": 3,
+          "vertices": [
+            6938,
+            6928,
+            6927
+          ],
+          "center_mm": [
+            444.612,
+            -8.017,
+            947.046
+          ],
+          "min_angle_deg": 18.1544,
+          "area_mm2": 3.8712955,
+          "quality": 0.50846
+        },
+        {
+          "id": 15061,
+          "tag": 3,
+          "vertices": [
+            7375,
+            7682,
+            7681
+          ],
+          "center_mm": [
+            -414.587,
+            -23.73,
+            989.001
+          ],
+          "min_angle_deg": 18.6011,
+          "area_mm2": 24.993274,
+          "quality": 0.52385
+        }
+      ],
+      "flagged": []
+    },
+    "4": {
+      "region": "腿部与双足",
+      "count": 8072,
+      "area_mm2": [
+        0.4597087,
+        0.7285515,
+        1.1958642,
+        27.8722695,
+        148.9463289,
+        229.0112522,
+        372.4396922
+      ],
+      "angle_deg": [
+        10.7390483,
+        12.1517444,
+        13.9143479,
+        29.8639711,
+        48.7408703,
+        55.036838,
+        59.0938281
+      ],
+      "quality": [
+        0.2769481,
+        0.319916,
+        0.3871975,
+        0.7355236,
+        0.954342,
+        0.9928004,
+        0.9993942
+      ],
+      "inspection_count": 0,
+      "inspection_bounds_mm": null,
+      "worst_angles": [
+        {
+          "id": 20948,
+          "tag": 4,
+          "vertices": [
+            1745,
+            1746,
+            10523
+          ],
+          "center_mm": [
+            -62.06,
+            -68.217,
+            784.443
+          ],
+          "min_angle_deg": 10.739,
+          "area_mm2": 50.0229129,
+          "quality": 0.3002
+        },
+        {
+          "id": 20949,
+          "tag": 4,
+          "vertices": [
+            1741,
+            1745,
+            10523
+          ],
+          "center_mm": [
+            -55.621,
+            -65.962,
+            788.826
+          ],
+          "min_angle_deg": 10.8603,
+          "area_mm2": 35.5847905,
+          "quality": 0.29301
+        },
+        {
+          "id": 20922,
+          "tag": 4,
+          "vertices": [
+            1594,
+            1593,
+            10497
+          ],
+          "center_mm": [
+            -17.764,
+            -9.247,
+            791.945
+          ],
+          "min_angle_deg": 10.8686,
+          "area_mm2": 51.6339732,
+          "quality": 0.3205
+        },
+        {
+          "id": 17475,
+          "tag": 4,
+          "vertices": [
+            8302,
+            8263,
+            8262
+          ],
+          "center_mm": [
+            89.75,
+            -25.984,
+            87.08
+          ],
+          "min_angle_deg": 10.8799,
+          "area_mm2": 31.8154036,
+          "quality": 0.30775
+        },
+        {
+          "id": 17474,
+          "tag": 4,
+          "vertices": [
+            8301,
+            8262,
+            8261
+          ],
+          "center_mm": [
+            86.651,
+            -30.327,
+            87.514
+          ],
+          "min_angle_deg": 10.8849,
+          "area_mm2": 33.428954,
+          "quality": 0.30996
+        }
+      ],
+      "flagged": []
+    }
+  },
+  "new_review_regions": [],
+  "intersection_locations": [],
+  "topology_and_lock_pass": true,
+  "result_sha256": "bedaf33f141fd0e85d8ff7fdd514b3bc8eac8c1c2127f756d0438ed3b652393b",
+  "probe_sha256": "a31cd8cef64f7bd279186cd1be7f40aec7462e8654ddcef7abe45c9a5e991141"
+}

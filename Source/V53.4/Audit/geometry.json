@@ -1,0 +1,61 @@
+{
+  "old_points": 3949,
+  "source_points": 4575,
+  "source_faces": 7301,
+  "old_open": 585,
+  "source_loops": 28,
+  "points": 12003,
+  "triangles": 23984,
+  "edges": 35986,
+  "n_comp": 1,
+  "boundary": 20,
+  "new_area_mm2": 573347.59,
+  "nonmanifold_edges": 0,
+  "euler": 1,
+  "region": [
+    {
+      "name": "肩口与躯干",
+      "points": 2030,
+      "triangles": 4239,
+      "join_edges": 181,
+      "bend_deg": [
+        2.856,
+        11.315,
+        19.682
+      ]
+    },
+    {
+      "name": "腰胯",
+      "points": 421,
+      "triangles": 934,
+      "join_edges": 90,
+      "bend_deg": [
+        2.416,
+        9.823,
+        13.07
+      ]
+    },
+    {
+      "name": "手掌与指根",
+      "points": 1642,
+      "triangles": 3438,
+      "join_edges": 138,
+      "bend_deg": [
+        6.436,
+        17.357,
+        20.404
+      ]
+    },
+    {
+      "name": "腿部与双足",
+      "points": 3961,
+      "triangles": 8072,
+      "join_edges": 156,
+      "bend_deg": [
+        3.154,
+        8.49,
+        17.52
+      ]
+    }
+  ]
+}
