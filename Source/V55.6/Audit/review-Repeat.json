@@ -1,0 +1,91 @@
+{
+  "file": "基石少女-V55.6-P1.blend",
+  "sha256": "27fd3277304d778add6f9c9ecdf3a7117ba2e15e56c4950f5ffcd490a48ceffa",
+  "take": [
+    683,
+    695
+  ],
+  "tested_frames": 13,
+  "candidate_frames": [],
+  "candidates": {},
+  "seams_and_cuff_contacts": {
+    "袖口内缘 0935/0972": {
+      "count": 13,
+      "ranges": [
+        [
+          683,
+          695
+        ]
+      ],
+      "peak_frame_and_value": [
+        683,
+        27
+      ]
+    },
+    "袖口内缘 0936/0972": {
+      "count": 13,
+      "ranges": [
+        [
+          683,
+          695
+        ]
+      ],
+      "peak_frame_and_value": [
+        683,
+        25
+      ]
+    },
+    "接缝含共点 0939/0943": {
+      "count": 13,
+      "ranges": [
+        [
+          683,
+          695
+        ]
+      ],
+      "peak_frame_and_value": [
+        684,
+        17
+      ]
+    },
+    "接缝含共点 0938/0943": {
+      "count": 8,
+      "ranges": [
+        [
+          684,
+          686
+        ],
+        [
+          688,
+          690
+        ],
+        [
+          692,
+          693
+        ]
+      ],
+      "peak_frame_and_value": [
+        690,
+        3
+      ]
+    }
+  },
+  "velocity_peaks": {
+    "peak_speed": [
+      5.52734,
+      688,
+      "Wrist.R"
+    ],
+    "peak_dv": [
+      2.21461,
+      687,
+      "Wrist.R"
+    ],
+    "peak_rot": [
+      4.11911,
+      688,
+      "Wrist.R"
+    ]
+  },
+  "criterion": "P1 同拓扑、静止地面和固定座椅。共边、接条非共点不超过两对和袖口内缘贴合另列。相交面数不等于可见穿模。腾空对跳跃可正常。速度峰值只供参考。"
+}

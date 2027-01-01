@@ -1,0 +1,35 @@
+{
+  "ease": [
+    {
+      "layer": "0940",
+      "travel_mm": -5.25
+    },
+    {
+      "layer": "0938",
+      "travel_mm": 2.35
+    },
+    {
+      "layer": "0939",
+      "travel_mm": 2.35
+    }
+  ],
+  "lining": {
+    "name": "P1 · 内搭净空与后腋放量",
+    "driver": "posterior armhole shear",
+    "anchor_samples": [
+      [
+        54,
+        951
+      ],
+      [
+        2088,
+        2087
+      ]
+    ],
+    "limits_mm": [
+      6.5,
+      0.95,
+      0.54
+    ]
+  }
+}
