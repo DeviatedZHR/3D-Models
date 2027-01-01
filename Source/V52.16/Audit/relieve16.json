@@ -1,0 +1,233 @@
+{
+  "version": "V52.15-B3 H2 + relieve16.apply only. The final V52.16 fit and cuff changes are excluded from this isolated control run.",
+  "method": "Native B3 F1 mesh edges longer than 2 mm. P95 is the highest per-frame 95th percentile stretch factor over 170 frames. Counts use ratio greater than 2. The sampled frames include shoulder-height, both arms overhead, forward reach and elbow flexion. Geometry is evaluated in Blender each frame. No simulation.",
+  "source_sha256": "ff573f3c5420ac5be628afb35a3df2557cca639c62af6e3e7086fa98d4260451",
+  "module_sha256": "357dfabe4b284932b1c0c9d596e571cf7ce66b442d902f63a45dcd98e06bf489",
+  "reported_offsets_mm": {
+    "外展上举": {
+      "0938L": 10.9739,
+      "0939R": 10.9697,
+      "0940L": 13.432,
+      "0940R": 13.4267,
+      "0943L": 6.4011,
+      "0943R": 7.5125
+    },
+    "肩高展臂": {
+      "0938L": 9.3557,
+      "0939R": 9.3697,
+      "0940L": 9.3089,
+      "0940R": 9.3064,
+      "0943L": 4.1573,
+      "0943R": 4.6052
+    },
+    "双肩前伸": {
+      "0938L": 6.6575,
+      "0939R": 7.1128,
+      "0940L": 5.9484,
+      "0940R": 7.6765,
+      "0943L": 6.4441,
+      "0943R": 5.4535
+    },
+    "肘窝松量": {
+      "0938L": 8.4431,
+      "0939R": 9.7013
+    }
+  },
+  "sampled_pairs": {
+    "coat": "0940/Dress",
+    "skinCoat": "0940/0972",
+    "skinL": "0938/0972",
+    "skinR": "0939/0972",
+    "skinCollar": "0937/0972",
+    "hookRibbon": "0937/0958",
+    "hookArm": "0939/0958",
+    "cuff": "0940/0941",
+    "armL": "0938/0938",
+    "armR": "0939/0939",
+    "waist": "0940/0953",
+    "coatSelf": "0940/0940",
+    "coatMiddle": "0940/Middle",
+    "coatSide": "0940/Cascade",
+    "collar": "0937/0937",
+    "coatTurn": "0940/Turn",
+    "collarMetal": "0937/Metal",
+    "collarSeat": "0937/Seat",
+    "seamClip": "0937/0940",
+    "sleeveB": "0940/0942",
+    "badge": "0937/0954",
+    "seal": "0974/0974",
+    "seal2": "0937/0943",
+    "seal3": "0940/0943",
+    "seal4": "0943/0974",
+    "armcoatL": "0938/0940",
+    "armcoatR": "0939/0940",
+    "hookCuffL": "0935/0938",
+    "hookCuffR": "0936/0939",
+    "badgeSleeve": "0939/0954",
+    "panelL": "0938/0974",
+    "panelR": "0939/0974",
+    "stitchL": "0938/0943",
+    "stitchR": "0939/0943",
+    "clipL": "0937/0938",
+    "clipR": "0937/0939",
+    "cuffL": "0938/0941",
+    "cuffR": "0939/0942",
+    "sleeveDressL": "0938/Dress",
+    "sleeveDressR": "0939/Dress",
+    "trimL": "0938/0955",
+    "stitchSelf": "0943/0943"
+  },
+  "seam_count": 282,
+  "max_seam_gap_mm": 0.0,
+  "issues": {},
+  "initial_max_diff_mm": 0.0,
+  "strain": {
+    "upper": {
+      "edges": 5906,
+      "B3": {
+        "p95": 1.68135,
+        "p95_frame": 37,
+        "max": 4.23667,
+        "max_frame": 130,
+        "over_2_frames": 145,
+        "over_2_peak_count": 74,
+        "over_2_total_count": 4112
+      },
+      "relief": {
+        "p95": 1.49375,
+        "p95_frame": 37,
+        "max": 2.81914,
+        "max_frame": 137,
+        "over_2_frames": 128,
+        "over_2_peak_count": 16,
+        "over_2_total_count": 408
+      }
+    },
+    "axilla": {
+      "edges": 1199,
+      "B3": {
+        "p95": 1.90353,
+        "p95_frame": 35,
+        "max": 3.0119,
+        "max_frame": 121,
+        "over_2_frames": 113,
+        "over_2_peak_count": 39,
+        "over_2_total_count": 1618
+      },
+      "relief": {
+        "p95": 1.67614,
+        "p95_frame": 37,
+        "max": 2.2015,
+        "max_frame": 140,
+        "over_2_frames": 48,
+        "over_2_peak_count": 3,
+        "over_2_total_count": 93
+      }
+    },
+    "coatAxilla": {
+      "edges": 409,
+      "B3": {
+        "p95": 2.03804,
+        "p95_frame": 37,
+        "max": 2.94739,
+        "max_frame": 35,
+        "over_2_frames": 94,
+        "over_2_peak_count": 24,
+        "over_2_total_count": 895
+      },
+      "relief": {
+        "p95": 1.80494,
+        "p95_frame": 37,
+        "max": 2.2015,
+        "max_frame": 140,
+        "over_2_frames": 48,
+        "over_2_peak_count": 3,
+        "over_2_total_count": 93
+      }
+    },
+    "sleeveCap": {
+      "edges": 1041,
+      "B3": {
+        "p95": 1.84275,
+        "p95_frame": 34,
+        "max": 3.0119,
+        "max_frame": 121,
+        "over_2_frames": 106,
+        "over_2_peak_count": 19,
+        "over_2_total_count": 878
+      },
+      "relief": {
+        "p95": 1.47607,
+        "p95_frame": 36,
+        "max": 1.94814,
+        "max_frame": 150,
+        "over_2_frames": 0,
+        "over_2_peak_count": 0,
+        "over_2_total_count": 0
+      }
+    },
+    "sleeveAxilla": {
+      "edges": 569,
+      "B3": {
+        "p95": 1.80657,
+        "p95_frame": 37,
+        "max": 3.0119,
+        "max_frame": 121,
+        "over_2_frames": 107,
+        "over_2_peak_count": 19,
+        "over_2_total_count": 558
+      },
+      "relief": {
+        "p95": 1.59144,
+        "p95_frame": 36,
+        "max": 1.94814,
+        "max_frame": 150,
+        "over_2_frames": 0,
+        "over_2_peak_count": 0,
+        "over_2_total_count": 0
+      }
+    },
+    "fold18": {
+      "edges": 60,
+      "B3": {
+        "p95": 1.62283,
+        "p95_frame": 37,
+        "max": 1.91943,
+        "max_frame": 14,
+        "over_2_frames": 0,
+        "over_2_peak_count": 0,
+        "over_2_total_count": 0
+      },
+      "relief": {
+        "p95": 1.51237,
+        "p95_frame": 35,
+        "max": 1.65724,
+        "max_frame": 19,
+        "over_2_frames": 0,
+        "over_2_peak_count": 0,
+        "over_2_total_count": 0
+      }
+    },
+    "collar": {
+      "edges": 2608,
+      "B3": {
+        "p95": 1.44784,
+        "p95_frame": 150,
+        "max": 2.0216,
+        "max_frame": 37,
+        "over_2_frames": 5,
+        "over_2_peak_count": 2,
+        "over_2_total_count": 8
+      },
+      "relief": {
+        "p95": 1.44784,
+        "p95_frame": 150,
+        "max": 2.0216,
+        "max_frame": 37,
+        "over_2_frames": 5,
+        "over_2_peak_count": 2,
+        "over_2_total_count": 8
+      }
+    }
+  }
+}

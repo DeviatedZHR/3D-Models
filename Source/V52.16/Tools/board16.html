@@ -1,0 +1,28 @@
+<!doctype html><meta charset=utf-8><style>
+*{box-sizing:border-box}body{margin:0;padding:30px 36px;background:#eff3f7;color:#163550;font:20px "Microsoft YaHei",sans-serif}b{color:#00786c;font:700 20px Consolas;letter-spacing:2px}h1{margin:6px 0 20px;font-size:37px}aside{position:absolute;right:36px;top:68px;color:#43617d}main,section{display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}article,figure{border-radius:13px;overflow:hidden;background:white;border:1px solid #cbdbe6}header{font-size:22px;font-weight:700;padding:12px 18px}article:nth-child(3) header{background:#d3eee9;color:#00625b}svg{display:block;width:100%}article svg{background:#e8eef5}footer{padding:12px 20px 15px;line-height:1.62;font-size:20px}span{float:right;font:700 23px/32px Consolas;color:#0b6062}section{grid-template-columns:1fr 1fr}figure{margin:0;padding:9px 13px 0}i{font-style:normal;font-size:18px}h2{margin:18px 0 14px;font-size:25px}small{float:right;font-size:19px;font-weight:400;line-height:33px}p{font-size:18px;margin:14px 0;color:#45617a}</style>
+<b>KEYSTONE　/　V52.16　　 F171　·　H2</b>
+<h1>肩颈留白与袖部拉伸</h1><aside>正交同尺度　　<i style="color:#b14c38">━　原版下巴</i>　　<i style="color:#007c74">┄　小刻肩面</i>　　单位 mm</aside>
+<main id="panel"></main>
+<h2>动作中衣片的拉伸　<i>F001 – F170</i><small><i style="color:#b85a3a">━　C0 原版</i>　　 <i style="color:#007c74">━　C3 抬肩合领</i></small></h2>
+<section id="curves"></section>
+<p>上图的竖线位于中线两侧 90 mm 处。女管理员颈肩下方缺少连续皮肤，相关数值留空。下图逐帧统计区域内原网格边相对 F001 长度的第 95 百分位，排除初始长度不超过 2 mm 的边。</p>
+<script>
+const db=__DATA__,names=['女管理员','C0　上版 B3 + H2','C3　抬肩合领','小刻'];
+let fmt=v=>v==null?'—':v.toFixed(1);
+for(let [i,k] of ['D','C0','C3','X'].entries()){
+ let n=db.neck[k],ref=k.length===1;
+ const image=ref?'<image x="-310.685686" y="-46.484375" width="1441.37137" height="2483.59375" href="'+db.images[k]+'"/>':'<image width="820" height="850" href="'+db.images[k]+'"/>';
+ const picture='<svg viewBox="0 28 820 796">'+image+'<path d="M20 454.6 H800" stroke="#cb5c45" stroke-width="2"/><path d="M20 514 H800 M290.5 445 V552 M529.5 445 V552" stroke="#00867f" stroke-width="2.4" stroke-dasharray="9 6"/></svg>';
+ document.getElementById('panel').innerHTML+='<article><header>'+names[i]+'</header>'+picture+'<footer>下巴至肩面<span>'+fmt(n.chin_to_x90)+'</span><br>颈宽 · Z1425<span>'+fmt(n.neck_by_Z[1425].closed?n.neck_by_Z[1425].span:null)+'</span><br>下巴至前领<span>'+fmt(n.front.chin_to_front_collar)+'</span></footer></article>'
+}
+for(let [key,cap] of [['sleeveCap','袖山'],['axilla','腋下衣片']]){
+ let x=i=>68+(i-1)*4.12,y=r=>221-(r-1)*152;
+ let plot='<svg viewBox="0 0 795 265" style="font:17px Consolas,Microsoft YaHei;fill:#46647c">';
+ for(let j of [1,1.25,1.5,1.75,2])plot+='<text x="7" y="'+(y(j)+5)+'">'+j.toFixed(2)+'×</text><path d="M68 '+y(j)+'H767" stroke="#dce6ed"/>';
+ for(let f of [1,37,85,120,150,170])plot+='<text x="'+x(f)+'" y="249" text-anchor="middle">F'+f+'</text><path d="M'+x(f)+' 63V221" stroke="#dce6ed"/>';
+ let stats=[];
+ for(let [k,c] of [['C0','#bc5d3c'],['C3','#007b72']]){
+ let t=db.data[k][key];stats.push(t.peak_p95.toFixed(3));plot+='<polyline fill="none" stroke="'+c+'" stroke-linejoin="round" stroke-width="3" points="'+t.frames.map(a=>x(a[0])+','+y(a[2])).join(' ')+'"/>'}
+ document.getElementById('curves').innerHTML+='<figure>'+plot+'<text x="10" y="31" font-size="23" font-weight="700" fill="#13304d">'+cap+'　P95 峰值</text><text x="770" y="31" font-size="23" text-anchor="end" font-weight="700" fill="#07645e">'+stats.join(' ×　→　')+' ×</text></svg></figure>'
+}
+</script>

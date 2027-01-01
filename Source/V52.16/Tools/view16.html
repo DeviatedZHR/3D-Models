@@ -1,0 +1,173 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>基石少女 · V52.16 肩袖与腋下重建</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f0f3f8;color:#142f46;font:14px/1.58 "Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1900px;margin:auto;padding:20px clamp(12px,2.4vw,54px) 48px}h1,h2,p{margin:0}h1{font-size:clamp(22px,2.1vw,32px);letter-spacing:.04em;line-height:1.25}h2{font-size:18px;margin-bottom:10px}p,.dim{color:#566e82}header,nav,.bar,.row,#opts,#sel{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:16px}header i{font:600 12px/1.9 Consolas,monospace;letter-spacing:.14em;color:#00796f}nav{border-bottom:1px solid #d1dce6;gap:10px;padding-bottom:11px}button,input,select{cursor:pointer;font:inherit;color:inherit;accent-color:#007e79}button,select{border:1px solid #c4d2de;background:#fff;border-radius:7px;padding:6px 13px}button:hover,button:focus{border-color:#35847e}button.on{background:#113958;color:#fff;border-color:#113958}#sel button.on{background:#e0f5f1;border-color:#83bdb6;color:#155c58}#opts button{padding:4px 11px}.bar{justify-content:space-between;margin:13px 0}#grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:10px}article,.panel{background:white;border:1px solid #d9e2eb;border-radius:13px;overflow:hidden}article{position:relative}article header{margin:0;padding:9px 12px;background:#fafdff;font-weight:600;border-bottom:1px solid #d9e2eb}article.hot header{background:#d9efed;color:#115c55}article header b{font:600 15px/1.5 Consolas,monospace}figure{position:relative;margin:0 auto;background:#f0f3f9;cursor:zoom-in}figure img,figure svg{display:block;width:100%}figure svg{position:absolute;inset:0;pointer-events:none}article footer{padding:8px 12px;font-size:13px}#remark{padding:12px 0 0}section.panel{padding:16px;margin-top:14px;overflow:auto}table{border-collapse:collapse;min-width:100%;font-size:14px}td,th{padding:7px 11px;text-align:right;white-space:nowrap;border-bottom:1px solid #e4ebf2}th{color:#567084;font-weight:500}td:first-child,th:first-child{text-align:left}tr.hi{background:#ebf7f4}label{display:inline-flex;align-items:center;gap:4px}input[type=range]{width:clamp(150px,24vw,500px)}.pill{font:600 13px Consolas;padding:4px 9px;background:#e6f4f2;color:#016c69;border-radius:5px}dialog{border:none;background:#fff;padding:8px;border-radius:12px;max-width:96vw;max-height:96vh}dialog img{display:block;max-width:91vw;max-height:86vh;object-fit:contain;cursor:zoom-out}dialog::backdrop{background:#061c32be}dialog div{text-align:center;margin-bottom:5px}em{font-style:normal;color:#a74b34}#tip{font-size:13px;margin:7px 0}#zoom button{float:right}.help{display:flex;gap:8px;align-items:center}small{color:#637b90}#notes p{margin:4px 0}#grid.wide{grid-template-columns:repeat(min(2,var(--n)),minmax(0,1fr))}@media(max-width:1000px){#grid{grid-template-columns:repeat(min(3,var(--n)),minmax(0,1fr))}}@media(max-width:650px){#grid{grid-template-columns:repeat(min(2,var(--n)),minmax(0,1fr))}article header{padding:5px 8px;font-size:12px}article footer{font-size:12px;padding:6px}nav{gap:6px}button{padding:5px 9px}.help{display:none}#grid.wide{grid-template-columns:1fr}}
+</style><body><main>
+<header><div><i>KEYSTONE &nbsp; / &nbsp; V52.16</i><h1>肩颈比例、袖身连接与袖饰安装</h1></div><div class="help"><span class="dim">左右方向键换角度或帧号 · 单击图片放大</span><button id="guide">Blender 操作指引</button></div></header>
+<nav id="modes"></nav><div class="bar"><div id="sel"></div><div id="opts"></div></div><div id="grid"></div>
+<p id="remark"></p><div id="info"></div>
+<section id="notes" class="panel"><h2>在 Blender 里查看</h2><p>解压完整工程包，双击 Start-V52.16.cmd。预览工具默认打开 C3 和材质预览。顶栏可切换版本、肩袖、腋下或脸部，点“灰模”隐藏颏缘层，点“材质”恢复。单独打开 .blend 可从顶部场景列表切版，按 Z 选择材质预览。</p><p>F001–170 是连续动作，F171 为自然垂臂。F173 和 F174 保留原 H2、H3 检查姿态。四版均以 H2 验证。MCP 的四版并排场景采用 F171 简化材质网格。看材质请以本页八向图和原工程为准。</p></section>
+</main><script type="application/octet-stream" id="bin">__GLB__</script><dialog id="zoom"><div></div><img alt="放大图"></dialog><script>
+const db=__DATA__,pics=__PICS__;
+const $=id=>document.getElementById(id),names={C0:'B3 + H2 对照',C1:'袖根与安装',C2:'抬肩收宽',C3:'抬肩合领',D:'女管理员',X:'小刻',H0:'原比例',H1:'上移 · 100%',H2:'上移 · 98%',H3:'上移 · 96%'};
+const orig=['C0','C1','C2','C3'],all=[...orig,'D','X'],heads=['H2','H3'],modes=['穿衣八向','袖线实测','肩袖近景','肩颈同距','人体灰模','着装灰模','分层试穿','局部布线','连续形变','检测结果','3D 同步旋转','局部剖面','脸部预览'];
+const wire={sh:'肩袖',ax:'举臂腋下',arm:'肘窝',neck:'颈肩',waist:'腰部',hem:'裙摆',pin:'胸扣',knee:'膝部',hand:'手部'};
+let localArm=0,headChoice='C3',guides=true;let mode=0,ang=0,sel=orig.slice(),f=1,topo='sh',layer=1,level=1180,overlay=1,timer=0,speed=12;
+function button(txt,on,action){let b=document.createElement('button');b.textContent=txt;b.className=on?'on':'';b.onclick=action;return b}
+function pick(id,obj,cur,fn){let s=document.createElement('select');for(let [a,b] of Object.entries(obj))s.add(new Option(b,a,false,String(cur)==a));s.onchange=()=>fn(s.value);$(id).append(s)}
+function buttons(id,items,cur,fn){items.forEach((x,i)=>$(id).append(button(x,i===cur,()=>fn(i))))}
+function table(cols,rows){return '<table><thead><tr>'+cols.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr class="'+(r[0].includes('C3')||r[0].includes('H2')?'hi':'')+'">'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+const panel=(title,v)=>'<section class="panel"><h2>'+title+'</h2>'+v+'</section>';
+function get(k,z){return db.profile[k].find(d=>d[0]==z)||[z,NaN,NaN]}
+const fmt=x=>Number.isFinite(x)?x.toFixed(1):'—',width=(k,z)=>get(k,z)[2]-get(k,z)[1],jump=k=>get(k,1220)[2]-get(k,1260)[2];
+function lines(k){
+ let s=1120/1870,x=t=>325-t*s,y=z=>560-(z-880)*s;
+ let path=(t,i,c,a)=>'<path d="'+db.profile[t].filter(r=>r[i]>0).map((r,j)=>(j?'L':'M')+x(r[i])+','+y(r[0])).join('')+'" fill="none" stroke="'+c+'" stroke-width="3" '+a+'/>';
+ let L=get(k,level);
+ return '<svg viewBox="0 0 650 1120">'+[1,2].map(i=>(overlay&&k!='D'?path('D',i,'#ef9149','stroke-dasharray="7 4"'):'')+path(k,i,'#00bcb4','')).join('')+'<path d="M35 '+y(level)+'H305" stroke="#d73856" stroke-width="2"/><text x="38" y="'+(y(level)-13)+'" fill="#ad2b44" font-size="19" font-weight="600">'+fmt(L[2]-L[1])+' mm</text></svg>'
+}
+const src=id=>pics[id]?'data:image/webp;base64,'+pics[id]:'';
+function stop(){if(timer)clearInterval(timer);timer=0;if($('play'))$('play').textContent='播放'}
+function tick(t){f=t<1?170:t>170?1:+t;$('seek').value=f;$('fno').textContent='F'+String(f).padStart(3,0);for(let k of selected()){let el=$('img'+k);el.src=src(k+(localArm===2?'W-':localArm?'Z-':'-')+f);let m=db.film[k];$('ft'+k).innerHTML=localArm===2?'右袖安装位 · F'+f:'上身 '+m.torso[f-1].toFixed(2)+'% &nbsp; 下装 '+m.lower[f-1].toFixed(2)+'%'}}
+function play(){if(timer)return stop();$('play').textContent='暂停';timer=setInterval(()=>tick(f+1),1000/speed)}
+function opts(){return mode==3?[0,45,90]:[2,6].includes(mode)?[0,45,90,180]:[0,45,90,135,180,225,270,315]}
+function allowed(){return mode==3?['C0',headChoice]:(mode==8&&localArm)||[2,4,6,10].includes(mode)||mode==7&&!pics['D-wire'+topo]?orig:all}
+function selected(){let ks=allowed();if(mode==3||mode==9)return ks;let a=ks.filter(k=>sel.includes(k));return a.length?a:orig}
+function setMode(i){mode=i;if(mode==1)ang=0;if(!opts().includes(ang))ang=0;draw()}
+function shift(d){if(mode==8){stop();tick(f+d);return}let o=opts();if(mode==1)level=Math.max(1020,Math.min(1280,level+d*5));else ang=o[(o.indexOf(ang)+d+o.length)%o.length];draw()}
+function draw(){
+ stop();for(let id of ['modes','opts','sel','grid','remark','info'])$(id).replaceChildren();
+ for(let j of [0,3,2,1,11,8,10,4,5,6,7,12,9])$('modes').append(button(modes[j],mode===j,()=>setMode(j)));
+ let ks=selected(),op=$('opts');
+ if(mode===12){detailFace();return} if(![3,9].includes(mode)){
+  allowed().forEach(k=>$('sel').append(button(k.length==1?names[k]:k,ks.includes(k),()=>{if(ks.includes(k)&&ks.length===1)return;sel=ks.includes(k)?ks.filter(n=>n!=k):ks.concat(k);draw()})));
+  $('sel').append(button('四版并排',false,()=>{sel=orig;draw()}),button(allowed().length==4?'对照与 C3':'对照参考',false,()=>{sel=['C0','C3','D','X'];draw()}))
+ }
+ if(mode===11){sections(ks);return}if(mode==10){orbital();return}
+ if(mode==3){$('sel').innerHTML='<b>固定 H2 及镜头</b>';buttons('sel',['C2 抬肩收宽','C3 抬肩合领'],headChoice=='C3'?1:0,i=>{headChoice=i?'C3':'C2';draw()});$('sel').append(button(guides?'隐藏参考线':'显示参考线',guides,()=>{guides=!guides;draw()}))}
+ if(mode==6)buttons('opts',['人体','白裙','加外衣','全装'],layer,i=>{layer=i;draw()});
+ if([0,2,3,4,5,6].includes(mode))buttons('opts',opts().map(a=>a+'°'),opts().indexOf(ang),i=>{ang=opts()[i];draw()});
+ if(mode==7)pick('opts',wire,topo,x=>{topo=x;draw()});
+ if(mode==1){
+  op.innerHTML='<label><input id="refline" type="checkbox" '+(overlay?'checked':'')+'> 女管理员虚线</label><b id="zz">Z '+level+'</b><input id="sl" type="range" min="1020" max="1280" step="5" value="'+level+'">';
+  $('refline').onchange=e=>{overlay=e.target.checked;draw()};
+  $('sl').oninput=e=>{level=+e.target.value;$('zz').textContent='Z '+level;for(let k of ks){$('over'+k).innerHTML=lines(k);$('ft'+k).innerHTML=prof(k)}}; $('sl').onchange=()=>stats(ks)
+ }
+ if(mode==8){
+  op.innerHTML='<button id="play">播放</button><span class="pill" id="fno"></span><input aria-label="帧号" id="seek" type="range" min="1" max="170" value="'+f+'">';
+  for(let i=0;i<3;i++)op.append(button(['全身热图','肩袖近景','右袖饰近景'][i],localArm===i,()=>{localArm=i;draw()}));
+  $('play').onclick=play;$('seek').oninput=e=>{stop();tick(+e.target.value)};
+  pick('opts',{6:'慢速 6 fps',12:'12 fps',24:'24 fps'},speed,v=>{let p=timer;stop();speed=+v;if(p)play()});
+  pick('opts',{1:'F001',13:'F013',25:'F025',37:'F037',85:'F085',105:'F105',120:'F120',130:'F130',140:'F140',150:'F150',160:'F160'},f,v=>{stop();tick(+v)})
+ }
+ let g=$('grid');g.style.setProperty('--n',ks.length);g.className=[2,7].includes(mode)?'wide':'';
+ if(mode!=9)for(let k of ks){
+  let ref=k.length==1,id=[k+'-'+(ref?'wear':'natural')+ang,k+'-'+(ref?'wear0':'natural0'),k+'-sleeve171_'+ang,k+'-H2_'+ang,k+'-relaxbody'+ang,k+'-'+(ref?'clay':'relaxclay')+ang,k+'-layer'+layer+'_'+ang,k+'-wire'+topo,k+'-'+f][mode];
+  let a=document.createElement('article');a.className=['C3','H2'].includes(k)?'hot':'';
+  let foot=mode==1?prof(k):mode==3?'下巴至前领 '+fmt(db.neck[k].front.chin_to_front_collar)+' mm':'';
+  a.innerHTML='<header><b>'+k+'</b>'+names[k]+'</header><figure><img alt="'+names[k]+'" id="img'+k+'" src="'+src(id)+'"><div id="over'+k+'">'+(mode==1?lines(k):'')+'</div></figure><footer id="ft'+k+'" '+(foot||mode==8?'':'hidden')+'>'+foot+'</footer>';
+  a.querySelector('figure').onclick=()=>{stop();let z=$('zoom');z.querySelector('div').textContent=names[k]+'  /  '+modes[mode]+'   ·   单击关闭';z.querySelector('img').src=$('img'+k).src;z.showModal()};g.append(a)
+ }
+ if(mode==8)tick(f);
+ if(mode==3&&ang===0){
+ let items=Array.from(g.children);g.style.setProperty('--n',4);
+ for(let k of ['D','X']){let a=document.createElement('article');a.innerHTML='<header><b>'+k+'</b>'+names[k]+'</header><figure><svg style="position:static;display:block" viewBox="0 0 820 850"><image x="-310.68568638392856" y="-46.484375" width="1441.371372767857" height="2483.59375" href="'+src(k+'-wear0')+'"/></svg></figure><footer>参考站姿 · 同尺度</footer>';if(k==='D')g.prepend(a);else g.append(a)}
+ if(guides)for(let el of g.querySelectorAll('figure'))el.insertAdjacentHTML('beforeend','<svg style="position:absolute;inset:0;pointer-events:none;width:100%;height:100%" viewBox="0 0 820 850"><path d="M 30 454.6 H790" stroke="#c95942" fill="none" stroke-width="2" opacity=".88"/><path d="M 30 514 H790" stroke="#078e94" fill="none" stroke-width="2.4" stroke-dasharray="10 5"/><path d="M290.5 448 V570 M529.5 448 V570" stroke="#078e94" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/></svg>')
+ }
+ $('remark').innerHTML=['C0 保留 V52.15-B3，C1 调整袖身与安装，C2 抬肩，C3 同步收颈、抬白领。可点选任意组合或切换到女管理员与小刻，参考图采用简化着色，仅对照形体。','青线为右袖，橙色虚线为女管理员主袖，红线选取当前测量高度。开口统计包含躯干和袖片的叠合。','同一灯光与正交相机。观察肩峰何处开始下落、翻领如何包住上臂和袖内侧何处与衣身分离。','红线沿用 C0 下巴高度。青线为小刻横距 90 mm 处的肩面高度。两条竖线标记距中线 90 mm 的位置，左右滑动切换角度时仅保留基石少女。','自然垂臂，隐藏衣物。两位参考缺少部分衣下人体，未将残缺网格作为人体灰模展示。','同尺度着装灰模。女管理员和小刻采用对齐后的参考站姿。','按部件分组显色，实际材质见穿衣八向。','线框来自网格原边。四版保留相同连接关系，观察不同姿态下的密度与折线。',localArm===2?'只显示右袖与袖口，金色为金属带及星饰。相机跟随右袖口平移，保持固定视角。':localArm?'只看主要肩袖衣片与人体。统一斜向相机，裁去头发、脸和部分饰件。下方仍保留全身热图的区间比例。':'布料三角边相对 F001 伸长，蓝色低于 1.12 倍，绿、黄、橙、红依次从 1.12、1.25、1.5、2 倍起。图下为分区内超过 2 倍的有效边占比。','动作测试 F001–170，包含过顶、招手、屈肘、交臂、迈步和坐起。使用骨骼驱动与修形，未叠加布料物理。'][mode];
+ stats(ks)
+}
+function prof(k){let [z,l,r]=get(k,level);return '内 '+fmt(l)+'　外 '+fmt(r)+'　宽 '+fmt(r-l)}
+let holder=null;
+function orbital(){
+ const g=$('grid'),op=$('opts');g.style.setProperty('--n',1);
+ let models=selected().filter(k=>k.startsWith('C'));
+ if(!holder){
+  const canvas=document.createElement('canvas');canvas.style='width:100%;display:block;cursor:grab;touch-action:none;background:#e8eff6';
+  const gl=canvas.getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true});
+  if(!gl){g.innerHTML=panel('当前浏览器未启用 WebGL 2','请用“穿衣八向”或在 Blender 中查看。');return}
+  const code=document.getElementById('bin').textContent.trim();
+  let bytes=Uint8Array.from(atob(code),c=>c.charCodeAt(0)),dv=new DataView(bytes.buffer),length=dv.getUint32(12,true);
+  let asset=JSON.parse(new TextDecoder().decode(bytes.subarray(20,20+length))),start=28+length;
+  let program=gl.createProgram();
+  function shader(ty,source){let sh=gl.createShader(ty);gl.shaderSource(sh,source);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(program,sh)}
+  shader(gl.VERTEX_SHADER,`#version 300 es
+  layout(location=0) in vec3 p;
+  layout(location=1) in vec3 n;
+  layout(location=2) in vec4 c;
+  uniform vec2 rot,ctr,amp;
+  out vec3 norm;out vec3 color;
+  vec3 spin(vec3 a){
+   float s=sin(rot.x),w=cos(rot.x),t=sin(rot.y),v=cos(rot.y);
+   vec3 b=vec3(a.x*w+a.z*s,a.y,a.z*w-a.x*s);
+   return vec3(b.x,b.y*v-b.z*t,b.z*v+b.y*t);
+  }
+  void main(){vec3 v=spin(p-vec3(0.,ctr.y,0.));gl_Position=vec4((v.xy+vec2(ctr.x,0.))*amp,-v.z*0.6,1.);norm=spin(n);color=c.rgb;}`);
+  shader(gl.FRAGMENT_SHADER,`#version 300 es
+  precision highp float;
+  in vec3 norm;in vec3 color;uniform vec4 base;uniform float clay;
+  out vec4 outColor;
+  void main(){
+    vec3 n=normalize(norm);if(!gl_FrontFacing)n=-n;
+    float d=.55+.47*max(dot(n,normalize(vec3(-.45,.82,.85))),0.)+.12*max(dot(n,normalize(vec3(.8,.55,-.45))),0.);
+    vec3 a=mix(base.rgb*color,vec3(.55,.63,.71),clay);
+    float spec=pow(max(dot(n,normalize(vec3(.35,.42,1.))),0.),24.);
+    vec3 col=a*d+vec3((.025+.42*base.w)*spec);
+    outColor=vec4(pow(max(col,vec3(0.)),vec3(.45455)),1.);
+  }`);
+  gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);
+  const at=t=>gl.getUniformLocation(program,t);
+  function upload(id,idx){
+   let a=asset.accessors[id],b=asset.bufferViews[a.bufferView],t=idx<0?gl.ELEMENT_ARRAY_BUFFER:gl.ARRAY_BUFFER;
+   gl.bindBuffer(t,gl.createBuffer());gl.bufferData(t,bytes.subarray(start+b.byteOffset,start+b.byteOffset+b.byteLength),gl.STATIC_DRAW);
+   if(idx>=0){gl.vertexAttribPointer(idx,a.type==='VEC4'?4:3,gl.FLOAT,false,0,0);gl.enableVertexAttribArray(idx)}
+   return a.count
+  }
+  let batches=asset.meshes.map(m=>m.primitives.map(p=>{
+   let vao=gl.createVertexArray();gl.bindVertexArray(vao);
+   upload(p.attributes.POSITION,0);upload(p.attributes.NORMAL,1);if(p.attributes.COLOR_0!=null)upload(p.attributes.COLOR_0,2);
+   let count=upload(p.indices,-1),mat=asset.materials[p.material].pbrMetallicRoughness;
+   return {vao,count,color:[...mat.baseColorFactor.slice(0,3),mat.metallicFactor]}
+  }));
+  bytes=null;gl.enable(gl.DEPTH_TEST);gl.vertexAttrib4f(2,1,1,1,1);
+  const vm=holder={canvas,rot:0,tilt:0,cx:0,cy:.87,scale:1.93,clay:1,models};
+  function paint(){
+   if(!canvas.isConnected)return;
+   let w=canvas.clientWidth,h=Math.round(Math.min(window.innerHeight*.71, Math.max(390,w/vm.models.length*1.95))),dpi=Math.min(devicePixelRatio||1,1.6);
+   canvas.style.height=h+'px';
+   let ww=Math.round(w*dpi),hh=Math.round(h*dpi);if(ww<1||hh<1)return;
+   if(canvas.width!=ww||canvas.height!=hh){canvas.width=ww;canvas.height=hh}
+   gl.clearColor(.91,.935,.965,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.SCISSOR_TEST);
+   let sw=ww/vm.models.length,scale=vm.scale*Math.max(1,hh/sw*.475);
+   gl.uniform2f(at('rot'),vm.rot,vm.tilt);gl.uniform2f(at('ctr'),vm.cx,vm.cy);
+   gl.uniform2f(at('amp'),2*hh/(sw*scale),2/scale);gl.uniform1f(at('clay'),vm.clay);
+   vm.models.forEach((k,i)=>{
+    let l=Math.round(i*sw),rw=Math.round((i+1)*sw)-l;
+    gl.viewport(l,0,rw,hh);gl.scissor(l,0,rw-1,hh);gl.clearColor(.94,.958,.98,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+    for(let b of batches[+k[1]]){gl.uniform4fv(at('base'),b.color);gl.bindVertexArray(b.vao);gl.drawElements(gl.TRIANGLES,b.count,gl.UNSIGNED_INT,0)}
+   });gl.disable(gl.SCISSOR_TEST)
+  }
+  let prev=null,scheduled=0;
+  function plan(){if(!scheduled)scheduled=requestAnimationFrame(()=>{scheduled=0;paint()})}
+  canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);prev=[e.clientX,e.clientY];canvas.style.cursor='grabbing'};
+  canvas.onpointermove=e=>{if(!prev)return;let dx=e.clientX-prev[0],dy=e.clientY-prev[1];prev=[e.clientX,e.clientY];
+   if(e.shiftKey||e.buttons===2){vm.cx+=dx*vm.scale/canvas.clientHeight;vm.cy+=dy*vm.scale/canvas.clientHeight}
+   else{vm.rot+=dx*.011;vm.tilt=Math.min(1.45,Math.max(-1.45,vm.tilt+dy*.009))}plan()};
+  canvas.oncontextmenu=e=>e.preventDefault();
+  canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=()=>{prev=null;canvas.style.cursor='grab'};
+  canvas.onwheel=e=>{e.preventDefault();vm.scale=Math.max(.24,Math.min(3.8,vm.scale*Math.exp(e.deltaY*.001)));plan()};
+  vm.paint=paint;window.addEventListener('resize',plan);
+ }
+ let v=holder;v.models=models;let box=document.createElement('article');
+ box.innerHTML='<header style="display:grid;text-align:center;grid-template-columns:repeat('+models.length+',1fr)">'+models.map(k=>'<b>'+k+' · '+names[k]+'</b>').join('')+'</header>';
+ box.appendChild(v.canvas);g.append(box);
+ for(let [label,a,y] of [['全身',1.93,.87],['肩袖',.96,1.26],['肩颈',.72,1.4]])op.append(button(label,false,()=>{v.rot=v.tilt=v.cx=0;v.cy=y;v.scale=a;v.paint()}));
+ for(let i of [0,45,90,180])op.append(button(i+'°',false,()=>{v.rot=-i*Math.PI/180;v.tilt=0;v.paint()}));
+ op.append(button('灰模 / 分色',false,()=>{v.clay=1-v.clay;v.paint()}));
+ $('remark').textContent='按住拖动可同步旋转，滚轮缩放，Shift + 拖动可平移。取四版 F171 实际网格，按部件近似着色。真实材质和动作请看穿衣八向及连续形变。';
+ v.paint()
+}
+__SECTIONS__
+$('guide').onclick=()=>$('notes').scrollIntoView({behavior:'smooth'});$('zoom').onclick=()=>$('zoom').close();
+document.addEventListener('keydown',e=>{if($('zoom').open||['INPUT','SELECT'].includes(e.target.tagName))return;if(e.key=='ArrowLeft'||e.key=='ArrowRight'){e.preventDefault();shift(e.key=='ArrowLeft'?-1:1)}if(e.code=='Space'&&mode==8&&e.target.tagName!='BUTTON'){e.preventDefault();play()}});
+if(location.hash=='#all')sel=orig;
+setMode(Math.max(0,Math.min(12,parseInt(location.hash.slice(1))||0)))
+</script></body></html>
