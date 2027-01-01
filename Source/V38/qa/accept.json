@@ -1,0 +1,1341 @@
+{
+ "v37": {
+  "scene": "01 · 基石少女 V37 · 表情与视线",
+  "rig": {
+   "RIG_FEMEND": 1017,
+   "RIG_FEMEND_HEAD": 326
+  },
+  "edge": {
+   "1": {
+    "length_mm": 3.1359241008758545,
+    "xyz_mm": [
+     [
+      -127.52303314208984,
+      20.40778160095215,
+      1231.85009765625
+     ],
+     [
+      -124.54107666015625,
+      21.103687286376953,
+      1231.173583984375
+     ]
+    ]
+   },
+   "70": {
+    "length_mm": 13.95256519317627,
+    "xyz_mm": [
+     [
+      -135.1824951171875,
+      -13.527670860290527,
+      1255.70166015625
+     ],
+     [
+      -130.53146362304688,
+      -3.0172243118286133,
+      1247.7913818359375
+     ]
+    ]
+   },
+   "85": {
+    "length_mm": 17.705514907836914,
+    "xyz_mm": [
+     [
+      -105.3067855834961,
+      -30.0817813873291,
+      1256.0751953125
+     ],
+     [
+      -109.21129608154297,
+      -14.840071678161621,
+      1247.9554443359375
+     ]
+    ]
+   },
+   "385": {
+    "length_mm": 3.1359241008758545,
+    "xyz_mm": [
+     [
+      -127.52303314208984,
+      20.40778160095215,
+      1231.85009765625
+     ],
+     [
+      -124.54107666015625,
+      21.103687286376953,
+      1231.173583984375
+     ]
+    ]
+   }
+  },
+  "PMX_armature_on": 31,
+  "face": {
+   "401": "70b02605a97a62c4a42754723128dfc6b79762cd2be460993b6f782e5a52b935",
+   "440": "07e4e9963c8475b7dd6915da6abd049d4c0e5df02d864301f6df034d701e3ca5",
+   "474": "96c3d23024ecf6b266cd02cd4b9c368603b92dd5b9dfbef8213571216f5001b0",
+   "584": "af86575c2c3dc30926ce859e4451bd9d4f922d6f3abea9fa8473ca62c383139e",
+   "664": "70b02605a97a62c4a42754723128dfc6b79762cd2be460993b6f782e5a52b935"
+  }
+ },
+ "v38": {
+  "scene": "01 · V38 基石少女 · 人体与衣装动态",
+  "rig": {
+   "RIG_FEMEND": 1017,
+   "RIG_FEMEND_HEAD": 326
+  },
+  "edge": {
+   "1": {
+    "length_mm": 3.1359241008758545,
+    "xyz_mm": [
+     [
+      -127.52303314208984,
+      20.40778160095215,
+      1231.85009765625
+     ],
+     [
+      -124.54107666015625,
+      21.103687286376953,
+      1231.173583984375
+     ]
+    ]
+   },
+   "70": {
+    "length_mm": 3.5017614364624023,
+    "xyz_mm": [
+     [
+      -134.5186767578125,
+      -9.08332347869873,
+      1252.714599609375
+     ],
+     [
+      -131.90328979492188,
+      -7.4980387687683105,
+      1251.009033203125
+     ]
+    ]
+   },
+   "85": {
+    "length_mm": 3.3513023853302,
+    "xyz_mm": [
+     [
+      -109.43229675292969,
+      -23.767345428466797,
+      1251.995361328125
+     ],
+     [
+      -107.27269744873047,
+      -21.73328971862793,
+      1250.4365234375
+     ]
+    ]
+   },
+   "385": {
+    "length_mm": 3.1359241008758545,
+    "xyz_mm": [
+     [
+      -127.52303314208984,
+      20.40778160095215,
+      1231.85009765625
+     ],
+     [
+      -124.54107666015625,
+      21.103687286376953,
+      1231.173583984375
+     ]
+    ]
+   },
+   "701": {
+    "length_mm": 3.1359241008758545,
+    "xyz_mm": [
+     [
+      -127.52303314208984,
+      20.40778160095215,
+      1231.85009765625
+     ],
+     [
+      -124.54107666015625,
+      21.103687286376953,
+      1231.173583984375
+     ]
+    ]
+   },
+   "718": {
+    "length_mm": 3.5017614364624023,
+    "xyz_mm": [
+     [
+      -134.5186767578125,
+      -9.08332347869873,
+      1252.714599609375
+     ],
+     [
+      -131.90328979492188,
+      -7.4980387687683105,
+      1251.009033203125
+     ]
+    ]
+   },
+   "727": {
+    "length_mm": 3.3513023853302,
+    "xyz_mm": [
+     [
+      -109.43229675292969,
+      -23.767345428466797,
+      1251.995361328125
+     ],
+     [
+      -107.27269744873047,
+      -21.73328971862793,
+      1250.4365234375
+     ]
+    ]
+   },
+   "980": {
+    "length_mm": 3.1359241008758545,
+    "xyz_mm": [
+     [
+      -127.52303314208984,
+      20.40778160095215,
+      1231.85009765625
+     ],
+     [
+      -124.54107666015625,
+      21.103687286376953,
+      1231.173583984375
+     ]
+    ]
+   }
+  },
+  "PMX_armature_on": 31,
+  "face": {
+   "401": "70b02605a97a62c4a42754723128dfc6b79762cd2be460993b6f782e5a52b935",
+   "440": "07e4e9963c8475b7dd6915da6abd049d4c0e5df02d864301f6df034d701e3ca5",
+   "474": "96c3d23024ecf6b266cd02cd4b9c368603b92dd5b9dfbef8213571216f5001b0",
+   "584": "af86575c2c3dc30926ce859e4451bd9d4f922d6f3abea9fa8473ca62c383139e",
+   "664": "70b02605a97a62c4a42754723128dfc6b79762cd2be460993b6f782e5a52b935"
+  },
+  "rest_max_mm": 0.0,
+  "rest_per_object_mm": {
+   "视频补件 · 白色三角肩章": 0.0,
+   "腰袢座 · 腰袢 · 蓝黑皮革": 0.0,
+   "腰袢座 · 腰袢 · 银丝": 0.0,
+   "腰袢座 · 腰袢 · 星结": 0.0,
+   "腰袢座 · 腰袢 · 蓝黑皮革.001": 0.0,
+   "腰袢座 · 腰袢 · 银丝.001": 0.0,
+   "腰袢座 · 腰袢 · 星结.001": 0.0,
+   "腰袢座 · 背部合扣": 0.0,
+   "腰袢座 · 背部合扣 · 蓝珐琅": 0.0,
+   "S_actor_endminf_body_01_lod0": 0.0,
+   "S_actor_endminf_face_01_lod0": 0.0,
+   "轮廓 · 下颌描边": 0.0,
+   "WGT-Axes_6.002": 0.0,
+   "WGT-Cogwheel_Y": 0.0,
+   "WGT-Sphere_Half.002": 0.0,
+   "WGT-Sphere.003": 0.0,
+   "WGT-Circle_Spiked_2.002": 0.0,
+   "WGT-Torso_Master.003": 0.0,
+   "WGT-Hyperbola.002": 0.0,
+   "WGT-Circle.002": 0.0,
+   "WGT-Arrow_Head.002": 0.0,
+   "WGT-Cube.003": 0.0,
+   "WGT-Foot.002": 0.0,
+   "WGT-Line.002": 0.0,
+   "WGT-Squares_2.002": 0.0,
+   "WGT-Roll_Flat.002": 0.0,
+   "WGT-Clavicle.003": 0.0,
+   "WGT-Root": 0.0,
+   "WGT-Arrow_Two-way.002": 0.0,
+   "WGT-Gear.001": 0.0,
+   "WGT-FingerRot": 0.0,
+   "WGT-rig_upper_arm_ik.L.002": 0.0,
+   "WGT-Clavicle.005": 0.0,
+   "WGT-Cogwheel_Y.002": 0.0,
+   "WGT-Cube.005": 0.0,
+   "WGT-FingerRot.002": 0.0,
+   "WGT-Gear.005": 0.0,
+   "WGT-rig_upper_arm_ik.L.003": 0.0,
+   "WGT-Root.002": 0.0,
+   "WGT-Torso_Master.005": 0.0,
+   "WGT-Glasses": 0.0,
+   "WGT-Square.004": 0.0,
+   "WGT-Cogwheel_Y.001": 0.0,
+   "WGT-Root.001": 0.0,
+   "WGT-Torso_Master.001": 0.0,
+   "WGT-FingerRot.001": 0.0,
+   "WGT-Gear.003": 0.0,
+   "WGT-rig_upper_arm_ik.L.001": 0.0,
+   "WGT-Clavicle.001": 0.0,
+   "WGT-Cube.002": 0.0,
+   "WGT-Square.002": 0.0,
+   "WGT-Cube.006": 0.0,
+   "WGT-Jitter": 0.0,
+   "WGT-Arrowdown": 0.0,
+   "WGT-Wrist.002": 0.0,
+   "WGT-Palm.002": 0.0,
+   "WGT-Palm.003": 0.0,
+   "WGT-PalmFinger.002": 0.0,
+   "WGT-Arrow.002": 0.0,
+   "WGT-Expressions": 0.0,
+   "WGT-Axes_6.003": 0.0,
+   "WGT-Sphere_Half.001": 0.0,
+   "WGT-Sphere.002": 0.0,
+   "WGT-Circle_Spiked_2.001": 0.0,
+   "WGT-Torso_Master.002": 0.0,
+   "WGT-Hyperbola.001": 0.0,
+   "WGT-Square.003": 0.0,
+   "WGT-Arrow.001": 0.0,
+   "WGT-Arrow_Head.001": 0.0,
+   "WGT-Arrow_Two-way.001": 0.0,
+   "WGT-Foot.001": 0.0,
+   "WGT-Line.001": 0.0,
+   "WGT-Roll_Flat.001": 0.0,
+   "WGT-Cube.001": 0.0,
+   "WGT-Squares_2.001": 0.0,
+   "WGT-Clavicle.002": 0.0,
+   "WGT-Pivot": 0.0,
+   "WGT-Axes_6": 0.0,
+   "WGT-Sphere_Half": 0.0,
+   "WGT-Sphere": 0.0,
+   "WGT-Circle_Spiked_2": 0.0,
+   "WGT-Torso_Master": 0.0,
+   "WGT-Hyperbola": 0.0,
+   "WGT-Square": 0.0,
+   "WGT-Arrow": 0.0,
+   "WGT-Arrow_Head": 0.0,
+   "WGT-Arrow_Two-way": 0.0,
+   "WGT-Foot": 0.0,
+   "WGT-Line": 0.0,
+   "WGT-Roll_Flat": 0.0,
+   "WGT-Cube": 0.0,
+   "WGT-Squares_2": 0.0,
+   "WGT-Clavicle": 0.0,
+   "WGT-Arrow_Two-way.003": 0.0,
+   "WGT-Arrows-HW.001": 0.0,
+   "WGT-Arrows-Rot.001": 0.0,
+   "WGT-Ball.001": 0.0,
+   "WGT-BrowProfileShift.001": 0.0,
+   "WGT-Circle": 0.0,
+   "WGT-Circle.003": 0.0,
+   "WGT-Circle.004": 0.0,
+   "WGT-Circle_Spiked_2.003": 0.0,
+   "WGT-Cogwheel.001": 0.0,
+   "WGT-Cogwheel_Y.004": 0.0,
+   "WGT-Cogwheel_Y.005": 0.0,
+   "WGT-Cogwheel_Y.006": 0.0,
+   "WGT-Corner.001": 0.0,
+   "WGT-Cube.007": 0.0,
+   "WGT-Cube.008": 0.0,
+   "WGT-Cube.009": 0.0,
+   "WGT-Cube.010": 0.0,
+   "WGT-Cube.011": 0.0,
+   "WGT-CurvedPlane.001": 0.0,
+   "WGT-Extra.001": 0.0,
+   "WGT-EyeBrow.001": 0.0,
+   "WGT-EyeLash.001": 0.0,
+   "WGT-EyeProfileShift.001": 0.0,
+   "WGT-Face.001": 0.0,
+   "WGT-Glasses.001": 0.0,
+   "WGT-HideTeeth.001": 0.0,
+   "WGT-Highlights": 0.0,
+   "WGT-Jaw.002": 0.0,
+   "WGT-Jaw.003": 0.0,
+   "WGT-LatticeBox.001": 0.0,
+   "WGT-LatticeSwitch.001": 0.0,
+   "WGT-Lip.001": 0.0,
+   "WGT-LipCorner.001": 0.0,
+   "WGT-LipTip.001": 0.0,
+   "WGT-MouthProfile.001": 0.0,
+   "WGT-mouthProfileProxy.001": 0.0,
+   "WGT-Phoneme Box.001": 0.0,
+   "WGT-PhonemeBall.001": 0.0,
+   "WGT-ProfileShift.001": 0.0,
+   "WGT-RiggingMode.001": 0.0,
+   "WGT-Root.004": 0.0,
+   "WGT-Rotation Jaw.001": 0.0,
+   "WGT-Rotator.001": 0.0,
+   "WGT-Sphere.004": 0.0,
+   "WGT-Sphere.005": 0.0,
+   "WGT-Sphere.006": 0.0,
+   "WGT-Sphere_Half.003": 0.0,
+   "WGT-Sphere_Half.004": 0.0,
+   "WGT-Sphere_Half.005": 0.0,
+   "WGT-Square.005": 0.0,
+   "WGT-Square.006": 0.0,
+   "WGT-Square.007": 0.0,
+   "WGT-Switches.001": 0.0,
+   "WGT-TeethBot.001": 0.0,
+   "WGT-TeethTop.001": 0.0,
+   "WGT-Tounge.001": 0.0,
+   "WGT-Root.003": 0.0,
+   "WGT-Cube.012": 0.0,
+   "WGT-Jaw.001": 0.0,
+   "WGT-Cogwheel_Y.003": 0.0,
+   "WGT-Circle.006": 0.0,
+   "WGT-Square.001": 0.0,
+   "WGT-Sphere_Half.007": 0.0,
+   "WGT-Sphere.008": 0.0,
+   "WGT-Cube.013": 0.0,
+   "WGT-CurvedPlane.002": 0.0,
+   "WGT-Phoneme Box.002": 0.0,
+   "WGT-Rotation Jaw.002": 0.0,
+   "WGT-Arrows-HW.002": 0.0,
+   "WGT-LipTip.002": 0.0,
+   "WGT-LipCorner.002": 0.0,
+   "WGT-Arrows-Rot.002": 0.0,
+   "WGT-EyeBrow.002": 0.0,
+   "WGT-Switches.002": 0.0,
+   "WGT-ProfileShift.002": 0.0,
+   "WGT-EyeProfileShift.002": 0.0,
+   "WGT-mouthProfileProxy.002": 0.0,
+   "WGT-EyeLash.002": 0.0,
+   "WGT-MouthProfile.002": 0.0,
+   "WGT-BrowProfileShift.002": 0.0,
+   "WGT-PhonemeBall.002": 0.0,
+   "WGT-TeethBot.002": 0.0,
+   "WGT-TeethTop.002": 0.0,
+   "WGT-Tounge.002": 0.0,
+   "WGT-Extra.002": 0.0,
+   "WGT-HideTeeth.002": 0.0,
+   "WGT-Ball.002": 0.0,
+   "WGT-RiggingMode.002": 0.0,
+   "WGT-Rotator.002": 0.0,
+   "WGT-Lip.002": 0.0,
+   "WGT-Cogwheel.002": 0.0,
+   "WGT-Face.002": 0.0,
+   "WGT-Jaw.004": 0.0,
+   "WGT-Sphere_Half.008": 0.0,
+   "WGT-Sphere.009": 0.0,
+   "WGT-Cube.015": 0.0,
+   "WGT-Cogwheel_Y.008": 0.0,
+   "WGT-Circle.005": 0.0,
+   "WGT-LatticeBox.002": 0.0,
+   "WGT-LatticeSwitch.002": 0.0,
+   "WGT-Corner.002": 0.0,
+   "WGT-Highlights.001": 0.0,
+   "WGT-Sphere_Half.009": 0.0,
+   "WGT-Sphere.010": 0.0,
+   "WGT-Cube.016": 0.0,
+   "WGT-Cogwheel_Y.009": 0.0,
+   "WGT-Circle.007": 0.0,
+   "WGT-Square.009": 0.0,
+   "WGT-Arrow_Two-way.005": 0.0,
+   "WGT-Glasses.002": 0.0,
+   "WGT-Cube.017": 0.0,
+   "WGT-Square.010": 0.0,
+   "WGT-Circle_Spiked_2.005": 0.0,
+   "WGT-Cogwheel": 0.0,
+   "WGT-Sphere_Half.006": 0.0,
+   "WGT-Sphere.001": 0.0,
+   "WGT-Cube.004": 0.0,
+   "WGT-Circle.001": 0.0,
+   "WGT-Square.008": 0.0,
+   "WGT-Sphere_Half.010": 0.0,
+   "WGT-Sphere.011": 0.0,
+   "WGT-Circle_Spiked_2.006": 0.0,
+   "WGT-Root.006": 0.0,
+   "WGT-Sphere_Half.011": 0.0,
+   "WGT-Circle_Spiked_3": 0.0,
+   "WGT-Root.007": 0.0,
+   "WGT-HalfCircle": 0.0,
+   "WGT-Pyra": 0.0,
+   "WGT-CircleArrows": 0.0,
+   "WGT-ShadingPalette": 0.0,
+   "WGT-ShadingPanel": 0.0,
+   "WGT-Curve_Point": 0.0,
+   "WGT-Curve_Handle": 0.0,
+   "WGT-Sun": 0.0,
+   "WGT-Lineart Palette": 0.0,
+   "WGT-Axes_6.005": 0.0,
+   "WGT-Torso_Master.007": 0.0,
+   "WGT-Hyperbola.004": 0.0,
+   "WGT-Arrow_Head.004": 0.0,
+   "WGT-Foot.004": 0.0,
+   "WGT-Line.004": 0.0,
+   "WGT-Squares_2.004": 0.0,
+   "WGT-Roll_Flat.004": 0.0,
+   "WGT-Clavicle.006": 0.0,
+   "WGT-Gear": 0.0,
+   "WGT-FingerRot.004": 0.0,
+   "WGT-rig_upper_arm_ik.L.005": 0.0,
+   "WGT-Clavicle.007": 0.0,
+   "WGT-Cogwheel_Y.010": 0.0,
+   "WGT-Cube.018": 0.0,
+   "WGT-FingerRot.005": 0.0,
+   "WGT-Gear.004": 0.0,
+   "WGT-rig_upper_arm_ik.L.006": 0.0,
+   "WGT-Root.008": 0.0,
+   "WGT-Torso_Master.008": 0.0,
+   "WGT-Cogwheel_Y.011": 0.0,
+   "WGT-Root.009": 0.0,
+   "WGT-Torso_Master.009": 0.0,
+   "WGT-FingerRot.006": 0.0,
+   "WGT-Gear.006": 0.0,
+   "WGT-rig_upper_arm_ik.L.007": 0.0,
+   "WGT-Clavicle.008": 0.0,
+   "WGT-Cube.019": 0.0,
+   "WGT-Jitter.001": 0.0,
+   "WGT-Arrowdown.001": 0.0,
+   "WGT-Wrist": 0.0,
+   "WGT-Palm": 0.0,
+   "WGT-Palm.004": 0.0,
+   "WGT-PalmFinger": 0.0,
+   "眼睫 · 13 .R": 0.0,
+   "眼睫 · 13 .L": 0.0,
+   "银发 · 11 主体 / 颞侧 / 后颈": 0.0,
+   "银发 · 11 额角内衬": 0.0,
+   "发卡 · 11 双夹托": 0.0,
+   "长棱 · 星芒": 0.0,
+   "四芒银心": 0.0,
+   "长棱 · 星芒.001": 0.0,
+   "四芒银心.001": 0.0,
+   "肩颈 · 挂领内侧": 0.0,
+   "腰部悬扣": 0.0,
+   "腰扣 · 星芒": 0.0,
+   "光羽 · 上部": 0.0,
+   "光羽 · 下部": 0.0,
+   "碎片 · 上翎": 0.0,
+   "碎片 · 外弧": 0.0,
+   "碎片 · 内弧": 0.0,
+   "腰部悬扣.001": 0.0,
+   "腰扣 · 星芒.001": 0.0,
+   "光羽 · 上部.001": 0.0,
+   "光羽 · 下部.001": 0.0,
+   "碎片 · 上翎.001": 0.0,
+   "碎片 · 外弧.001": 0.0,
+   "碎片 · 内弧.001": 0.0,
+   "手掌与前臂.R": 0.0,
+   "海蓝指环.R": 0.0,
+   "手掌与前臂.L": 0.0,
+   "双腿 · 原始轮廓": 0.0,
+   "35 · 安全裤 · 靛蓝贴身内层": 0.0,
+   "31 · 白色内袖.L": 0.0,
+   "31 · 白色内袖.R": 0.0,
+   "31 · 肩部翻领与兜帽": 0.0,
+   "31 · 连肩长袖.L": 0.0,
+   "31 · 连肩长袖.R": 0.0,
+   "31 · 钴蓝开襟与后腰": 0.0,
+   "31 · 阔口袖筒.L": 0.0,
+   "31 · 阔口袖筒.R": 0.0,
+   "35 · 肩缝 · 肩袖与开襟内侧衔接": 0.0,
+   "31 · 侧裙与深色拼接": 0.0,
+   "31 · 挂领刺绣与内扣": 0.0,
+   "31 · 挂颈内裙与裙摆": 0.0,
+   "31 · 立领与挂颈胸片": 0.0,
+   "31 · 右叶 · 双折领巾": 0.0,
+   "31 · 左叶 · 双折领巾": 0.0,
+   "31 · 蓝缎飘带": 0.0,
+   "31 · 下摆铆钉及衬条": 0.0,
+   "31 · 侧腰银星连接件": 0.0,
+   "31 · 斜襟链与扣结": 0.0,
+   "31 · 肩袖吊扣.R": 0.0,
+   "31 · 袖箍与星扣.L": 0.0,
+   "31 · 袖箍与星扣.R": 0.0,
+   "31 · 银星胸针与穿环": 0.0,
+   "31 · 领缘肩扣": 0.0,
+   "31 · 及膝袜.L": 0.0,
+   "31 · 及膝袜.R": 0.0,
+   "31 · 皮鞋.L": 0.0,
+   "31 · 皮鞋.L · 鞋底": 0.0,
+   "31 · 皮鞋.R": 0.0,
+   "31 · 皮鞋.R · 鞋底": 0.0,
+   "31 · 袜侧星饰.L": 0.0,
+   "31 · 袜侧星饰.R": 0.0,
+   "33 · 银星冠片": 0.0,
+   "33 · 胸针榫座": 0.0,
+   "38 · 座垫": 0.0,
+   "38 · 支座": 0.0,
+   "38 · 银边": 0.0,
+   "38 · 椅腿": 0.0,
+   "38 · 脚套": 0.0,
+   "38 · 椅腿.001": 0.0,
+   "38 · 脚套.001": 0.0,
+   "38 · 椅腿.002": 0.0,
+   "38 · 脚套.002": 0.0,
+   "38 · 椅腿.003": 0.0,
+   "38 · 脚套.003": 0.0
+  }
+ },
+ "same_face": true,
+ "PMX": {
+  "pieces": [],
+  "images": [],
+  "source": []
+ },
+ "counts": {
+  "pieces": 31,
+  "images": 4,
+  "source": 2
+ },
+ "sha": {
+  "v37": {
+   "pieces": {
+    "31 · 白色内袖.L": [
+     270,
+     465,
+     "96dba3be9917cb67a62fdad780788b23e68535792e56e9eb6a3c563fbd136a84",
+     [
+      "80aff66c7299745b0c01122601f0c674aa186aafa05b1b81394758e25c05d1eb"
+     ],
+     "5b30d76f6613b7c67061f01a48a74c4f2da62e292f7cf31ffbd72b44058f42a8",
+     [
+      "34 · 31 · 上装 / linen"
+     ]
+    ],
+    "31 · 白色内袖.R": [
+     270,
+     465,
+     "e7c700199a4cf25854847dd9c7def34035f7bfe2bb9fbf6b4ad1e1e44bf00576",
+     [
+      "fb36e898a84adc44a6b94e113a0df3a4bb1e759c961c76dc69006f8a02892890"
+     ],
+     "5b30d76f6613b7c67061f01a48a74c4f2da62e292f7cf31ffbd72b44058f42a8",
+     [
+      "34 · 31 · 上装 / linen"
+     ]
+    ],
+    "31 · 肩部翻领与兜帽": [
+     1195,
+     2002,
+     "571a6e5227b1b93255f4f07638affe07c43ce5f8212039641da3ecb79eb95379",
+     [
+      "2a700ed0936c8d64969f64e9ef4651413f4356f52f226d20222c91b2fbb9d83c"
+     ],
+     "6ef7cad281b0f497955a2b3ee60c8285fcc186eec9b6aae6d0af7bbb115366de",
+     [
+      "34 · 31 · 上装 / hood"
+     ]
+    ],
+    "31 · 连肩长袖.L": [
+     937,
+     1587,
+     "6cfd258f06a3e1f2572965cef8a4653e7ff0b7b7bd499451dd43b57de7aa2ab6",
+     [
+      "df9a90d17ec2f46ee5e62f64063bc160ad03754d4740dbcd9c0ecc337dfcfb7f"
+     ],
+     "7e69092083d07a06866846b78b4d4ce9b0f1c5f1d9304d51a78b65ac4ffb0f79",
+     [
+      "34 · 31 · 上装 / sleeve"
+     ]
+    ],
+    "31 · 连肩长袖.R": [
+     924,
+     1573,
+     "233a6a62ece319c2ad2d67488b9011a454673688396f669f636ac44426d6538f",
+     [
+      "d1facf47970756d2f247b2fc988652b16d3f2e6af7f606a1eaa5a8a1ee4d5534"
+     ],
+     "5de3d1d3539f12ffb7c19f18961405a200464dcd27be790b53de43c6762ec17b",
+     [
+      "34 · 31 · 上装 / sleeve"
+     ]
+    ],
+    "31 · 钴蓝开襟与后腰": [
+     2530,
+     4366,
+     "d7f2949dc114d51db22d5b8771dfcf7b917a4d83fa35333e0f8dee2f53cfe2d8",
+     [
+      "d7689d4ad5ca640d2a40fd9e1f10b4a18b1c5b6f76ab10b032658317e938aeeb"
+     ],
+     "14027a1570d350bcaab93f7f03f1b3b129b5f974cf9573bc965f94f35fd07c75",
+     [
+      "34 · 31 · 上装 / coat"
+     ]
+    ],
+    "31 · 阔口袖筒.L": [
+     297,
+     468,
+     "8a95b4c1c85911dbf0a44f7e09787b8b33805f14a25aba81d5e4bd780efaadc8",
+     [
+      "01910cfda13566be78acb3a1244a5873e4c580f3d66fbb34341eeb84ae0037ee"
+     ],
+     "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+     [
+      "34 · 31 · 上装 / cuff"
+     ]
+    ],
+    "31 · 阔口袖筒.R": [
+     297,
+     468,
+     "b2456d770d885e3724b6f0254105cd959cc61a4cfd79602468ca841c8bbca89f",
+     [
+      "3c12b8b006a8e667c87ba320ddf10120ef20d92ff4ade024d64d0277a734431f"
+     ],
+     "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+     [
+      "34 · 31 · 上装 / cuff"
+     ]
+    ],
+    "31 · 侧裙与深色拼接": [
+     1498,
+     2646,
+     "9a4c27ebb57d26dc0454a84346beba4e88a7a2a044e7b206c9fe0da57b0a5763",
+     [
+      "3e85679344a37b0ac548d95749cd4ae456e8884326d19c51eb058e357e015d56"
+     ],
+     "5653245968f2b72cba85fe001ef4ec413bd57ea73e3dc471930505746c268076",
+     [
+      "34 · 31 · 下装 / inset"
+     ]
+    ],
+    "31 · 挂领刺绣与内扣": [
+     634,
+     891,
+     "d12802d2eea71292e1434767310ea662c995edaa8fa731c13b945c7c8b026d18",
+     [
+      "946fd03182bdd0678f3264acd0625afca75eef58ae3f7ee1684f641229600495"
+     ],
+     "24a58b6411c0fe398fd096fb6af94c6250063a92fd6d7403af9c76d90ac34baf",
+     [
+      "34 · 31 · 上装 / lace"
+     ]
+    ],
+    "31 · 挂颈内裙与裙摆": [
+     2492,
+     4446,
+     "eee4154c772924c5eb1ba0d96027286f5c719153090031bc3fea9d1f40031271",
+     [
+      "d2349d102b3e446f8b3fbda3c585a422d6b9a8737d3e8f5be3a99a7f11ecf826"
+     ],
+     "fe99d205d109a7203a8c3b303b581a7453b5382d900cb7ddf78dffe7f6c23ab3",
+     [
+      "34 · 31 · 下装 / dress"
+     ]
+    ],
+    "31 · 立领与挂颈胸片": [
+     441,
+     683,
+     "eab1ebba8217b719b4a29711bb65ababa12e38388b61eef35ac75780c0ca891a",
+     [
+      "73ef773faf7cdeb3b4690cad6c53e6ff371c2015fbc4b056e66db66e98448e6e"
+     ],
+     "85c1ba9fb4439f4b52342b7d89e6f3018ec3752463c838486a24b790a050db0b",
+     [
+      "34 · 31 · 上装 / collar"
+     ]
+    ],
+    "31 · 右叶 · 双折领巾": [
+     225,
+     352,
+     "f97a93a6edb5d5fea3bc30b8dbf2b5c17a56daa369cefdaf98bc4b52e1cf4886",
+     [
+      "2b5ea13330b21c096e426dc2304e3b29ee209b1dea76826d19fab80347fb08c5"
+     ],
+     "bffeeb2d12ba6108806a508082dee2f5ce23d1edeaf81acd4feb8c0d08038978",
+     [
+      "34 · 31 · 上装 / silk"
+     ]
+    ],
+    "31 · 左叶 · 双折领巾": [
+     198,
+     300,
+     "5e361af0d9a8e7977120ff713ff2859f8da196ff3b5ee16b1cf01b6622ab59d1",
+     [
+      "186bbbaead4903a0f8e0f132822ea2b2e32b2dc54139992be04e920ae0931682"
+     ],
+     "655a3ef0465a9f30fddf25f4dde0c19a05c6f9069b83961800c1944165955273",
+     [
+      "34 · 31 · 上装 / silk"
+     ]
+    ],
+    "31 · 蓝缎飘带": [
+     264,
+     417,
+     "23efebed1fff98115253740dd9504b5398b2d2fb5d716d576ea84648b8439d57",
+     [
+      "7d93015a3606615fc734d1ba8a56d196ebfd99dc7a614c204af4e79d457bfa78"
+     ],
+     "dfd4fa3f90407b099654a8b124110b69a720fd900ef9d6c0470819c5531f8eb1",
+     [
+      "34 · 31 · 上装 / ribbon"
+     ]
+    ],
+    "31 · 下摆铆钉及衬条": [
+     210,
+     263,
+     "d41a9856d846f99f86fb32baec98640ce5afe2174ee42fbca29bcdf994a94e4c",
+     [
+      "b92036d6dbf7905d0e0f642fee73dfbed1bd15dd1780b0cb215ccbe9a09287a3"
+     ],
+     "d6369598c0846422df1f6e1029041784e34d3b6fcc12a3ba0fc1613a0f80530a",
+     [
+      "34 · 31 · 下装 / metal"
+     ]
+    ],
+    "31 · 侧腰银星连接件": [
+     468,
+     664,
+     "abfd3222a19316851fd9d06b3bf45f65f5f5ccf37b312b341285d2fb572292d9",
+     [
+      "53f38c34eae38c9cc23b4a0419a110385d14a8c26baf5675270a637a17208fa8"
+     ],
+     "d8d7fd075803b6883699e3b3f8b30636859f50fb3cd083dfd3a74f36a18ae730",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 斜襟链与扣结": [
+     5440,
+     7073,
+     "787b433f27b940a26d115f3a41301d000b8294a06c38b4a9840c78f0f6dd0813",
+     [
+      "724112e45b42447479bb5af2447cb1c275f4637899a37fde18501f686108d224"
+     ],
+     "9282e467031b7f26cb0f51005fb8be44ae8e492e064f0a9bccfb372eae958e28",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 肩袖吊扣.R": [
+     1189,
+     1874,
+     "c2f1713e4ed0ee727c990cfa7055dc4a51df50ddf081be9389c90f63f8a0ea00",
+     [
+      "20a0b3dabdbf5f9b74ba7b5e648e89969036e7241673756e541a241fd9b2cd5f"
+     ],
+     "dfb7a8166fe213ec2d3c9cf7a7f7022b748258652fc4c38d49f61279ea636964",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 袖箍与星扣.L": [
+     453,
+     720,
+     "ea254ab1f37f5e26412ea8f9d8be9f775314ba3cb78107f95ebf92f4ed1dc2a7",
+     [
+      "3750643b182490451fb0bd3cbf9b8e462f02c73e09268d2ea4f49d06cea3c3f0"
+     ],
+     "39a68c2004ed4a20edb148b72e5aabd663f15cce54b30d2ea1c106e839761ed5",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 袖箍与星扣.R": [
+     1066,
+     1706,
+     "8d63d3d8b18f4f7df58e3cbde69764052891e4e36a0ca3989067feeb8722bb0d",
+     [
+      "210aaa5edf8c9f157e81fb198c0a86fbb05866c428984fa76e807c7c5127d52f"
+     ],
+     "57f943e0d5529f00a83317962699bf473c934234e7d0ed2446294f64503118c4",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 银星胸针与穿环": [
+     3011,
+     4868,
+     "34472ed8d4388f2662563aa619689726e31f670bdd476b1914f4fb5b167d5db2",
+     [
+      "02a57891b544a7ebbd10f49de2d6066b2823cf6dce85c1abf7e6c94dd7e976ac"
+     ],
+     "c01be238c2e29214639f7944e5ae9c4e2438c488242228ef7cf00b6d17498e8c",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 领缘肩扣": [
+     613,
+     1066,
+     "800c4de583cc0f4eb49f741cb3ee9ac234a3978cdb4ee07ca72ccecaf5f82548",
+     [
+      "9f3093bd7a135d256b0432c332a33d652ccc56d058b81b2b37f2791028ac17c4"
+     ],
+     "6389684b4c4ad12dc53c8cbbce4cf65f283c8fb4d8b98d90df7485a9424873fa",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 及膝袜.L": [
+     314,
+     551,
+     "dc5e5072f97848ead26ec9762fc59753e82e96b0ed99b579c1289c302c53d746",
+     [
+      "d9485d0a140fdbf8c7dcd712d023f3440aed71276fdcc938b4700f800a3f8bcb"
+     ],
+     "b0e21d402e6b2444a6809e16498e95706b5db8b1286839c2ede9a567f6c5cd22",
+     [
+      "34 · 31 · 下装 / sock"
+     ]
+    ],
+    "31 · 及膝袜.R": [
+     313,
+     550,
+     "f10545bccdfc016497e58e74d40ca36f18f3af3774e6ae1affbd6917b2e72105",
+     [
+      "16d5e7f27fe7f26f1ecc8f5dee0a0a83d135c6f1af2c8ed2d548e492140f8fa3"
+     ],
+     "2b63efc11f049529eb9b9876a5396ba3a5af8b73f813836efd844c114bb29834",
+     [
+      "34 · 31 · 下装 / sock"
+     ]
+    ],
+    "31 · 皮鞋.L": [
+     862,
+     1502,
+     "94c8788291c8020ca93761651072895fefb970fcad9ce2e01b6fab93d6513a22",
+     [
+      "b9578ef957b0eb73c4a139e8e0ee84f14b5b61bc55f0254247d56f74736b3728"
+     ],
+     "1673542ff67b3780e55cc73012d5943dab14be787e922b092d0b66cb432de125",
+     [
+      "34 · 31 · 下装 / leather"
+     ]
+    ],
+    "31 · 皮鞋.L · 鞋底": [
+     252,
+     313,
+     "821c3020cebc6e93f27cd9451aa394aa2bea851db6270d33c23361c19572f84f",
+     [
+      "a0e9bb664b0a569012b5070acd9c462b7f02c8242ccc681fa90cf04b5beab2d5"
+     ],
+     "c8480951197fbce4ebab9923b03fecb68cd29cc03a8aec33566ca90b604f19b0",
+     [
+      "34 · 31 · 下装 / sole"
+     ]
+    ],
+    "31 · 皮鞋.R": [
+     909,
+     1506,
+     "11e42f5479bd459684084ae7acfb5127fd98ec274e834fb0da4f8d02a7b045c6",
+     [
+      "ae670b8774eee18474067fc43ce6c4218fe5c641fb8cdc2ae051bb94bf41fafc"
+     ],
+     "68edea5d8750c61ff3368a917d9f4e006ad8da6470ebf2ce03a7ac4f319589ad",
+     [
+      "34 · 31 · 下装 / leather"
+     ]
+    ],
+    "31 · 皮鞋.R · 鞋底": [
+     252,
+     313,
+     "37080cf4b98a601c185baf47d0bd6e48fa2aa320f066205c37f5b5423396c6f4",
+     [
+      "cb6be3499d4bf3dc8eb5916118847cbbf16c8d0c05e7c6d4949978fe528e73d9"
+     ],
+     "c8480951197fbce4ebab9923b03fecb68cd29cc03a8aec33566ca90b604f19b0",
+     [
+      "34 · 31 · 下装 / sole"
+     ]
+    ],
+    "31 · 袜侧星饰.L": [
+     42,
+     56,
+     "64b2ed3ca365a74d8800005843d931f1a25dafc77ade81d70913aed433ede313",
+     [
+      "8bafc79f14d7ecb1b40eb358bf41003a33cb6def00188f42c74ec1cc9af2871d"
+     ],
+     "6eb69e26de2a26eda48af77d4cec893aa0cf4748a64cbefcfe11a22c1e680ad9",
+     [
+      "34 · 31 · 下装 / metal"
+     ]
+    ],
+    "31 · 袜侧星饰.R": [
+     21,
+     28,
+     "6dff713ed12897619d664890e10fb1dbd595314c3635e780524c085f292e30e3",
+     [
+      "9a4db4c5f710a72124e058b2c353e63606581756360072cacea9e1586e0ee706"
+     ],
+     "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa",
+     [
+      "34 · 31 · 下装 / metal"
+     ]
+    ]
+   },
+   "images": {
+    "31 · Material_lower_body": "f2c276a2f8115e0db728d1e69f30b373bf9d04d6b3176c5f0742455a417cb6cc",
+    "31 · Material_upper_body": "9eddde3bf1edac67e4495ed14fbeae34912d67282c55a5d8eb99a0df22e77ffc",
+    "T_actor_endminf_face_01_D.png": "9c1cceac63015627d62908229f240830bd0e1a7985c0895d6132b623e21e5ac7",
+    "T_actor_endminf_hair_01_D.png": "4dc1c2157424250493141194a457007bb314f40ec68ec744716ca1451d8e0fd9"
+   },
+   "source": {
+    "31W · 原始服装权重.jsonl": "517e152204294d3b370bb2439b274f25a809404223a6474178381b5a04e57c5e",
+    "31W · 骨骼映射与裙摆物理.json": "5aebf9d5c8cfe1ada1f212fcaf4d553a407c3644536616d99dcf3880ab096132"
+   }
+  },
+  "v38": {
+   "pieces": {
+    "31 · 白色内袖.L": [
+     270,
+     465,
+     "96dba3be9917cb67a62fdad780788b23e68535792e56e9eb6a3c563fbd136a84",
+     [
+      "80aff66c7299745b0c01122601f0c674aa186aafa05b1b81394758e25c05d1eb"
+     ],
+     "5b30d76f6613b7c67061f01a48a74c4f2da62e292f7cf31ffbd72b44058f42a8",
+     [
+      "34 · 31 · 上装 / linen"
+     ]
+    ],
+    "31 · 白色内袖.R": [
+     270,
+     465,
+     "e7c700199a4cf25854847dd9c7def34035f7bfe2bb9fbf6b4ad1e1e44bf00576",
+     [
+      "fb36e898a84adc44a6b94e113a0df3a4bb1e759c961c76dc69006f8a02892890"
+     ],
+     "5b30d76f6613b7c67061f01a48a74c4f2da62e292f7cf31ffbd72b44058f42a8",
+     [
+      "34 · 31 · 上装 / linen"
+     ]
+    ],
+    "31 · 肩部翻领与兜帽": [
+     1195,
+     2002,
+     "571a6e5227b1b93255f4f07638affe07c43ce5f8212039641da3ecb79eb95379",
+     [
+      "2a700ed0936c8d64969f64e9ef4651413f4356f52f226d20222c91b2fbb9d83c"
+     ],
+     "6ef7cad281b0f497955a2b3ee60c8285fcc186eec9b6aae6d0af7bbb115366de",
+     [
+      "34 · 31 · 上装 / hood"
+     ]
+    ],
+    "31 · 连肩长袖.L": [
+     937,
+     1587,
+     "6cfd258f06a3e1f2572965cef8a4653e7ff0b7b7bd499451dd43b57de7aa2ab6",
+     [
+      "df9a90d17ec2f46ee5e62f64063bc160ad03754d4740dbcd9c0ecc337dfcfb7f"
+     ],
+     "7e69092083d07a06866846b78b4d4ce9b0f1c5f1d9304d51a78b65ac4ffb0f79",
+     [
+      "34 · 31 · 上装 / sleeve"
+     ]
+    ],
+    "31 · 连肩长袖.R": [
+     924,
+     1573,
+     "233a6a62ece319c2ad2d67488b9011a454673688396f669f636ac44426d6538f",
+     [
+      "d1facf47970756d2f247b2fc988652b16d3f2e6af7f606a1eaa5a8a1ee4d5534"
+     ],
+     "5de3d1d3539f12ffb7c19f18961405a200464dcd27be790b53de43c6762ec17b",
+     [
+      "34 · 31 · 上装 / sleeve"
+     ]
+    ],
+    "31 · 钴蓝开襟与后腰": [
+     2530,
+     4366,
+     "d7f2949dc114d51db22d5b8771dfcf7b917a4d83fa35333e0f8dee2f53cfe2d8",
+     [
+      "d7689d4ad5ca640d2a40fd9e1f10b4a18b1c5b6f76ab10b032658317e938aeeb"
+     ],
+     "14027a1570d350bcaab93f7f03f1b3b129b5f974cf9573bc965f94f35fd07c75",
+     [
+      "34 · 31 · 上装 / coat"
+     ]
+    ],
+    "31 · 阔口袖筒.L": [
+     297,
+     468,
+     "8a95b4c1c85911dbf0a44f7e09787b8b33805f14a25aba81d5e4bd780efaadc8",
+     [
+      "01910cfda13566be78acb3a1244a5873e4c580f3d66fbb34341eeb84ae0037ee"
+     ],
+     "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+     [
+      "34 · 31 · 上装 / cuff"
+     ]
+    ],
+    "31 · 阔口袖筒.R": [
+     297,
+     468,
+     "b2456d770d885e3724b6f0254105cd959cc61a4cfd79602468ca841c8bbca89f",
+     [
+      "3c12b8b006a8e667c87ba320ddf10120ef20d92ff4ade024d64d0277a734431f"
+     ],
+     "e3dd750851eba7858adfb137b83d9e071e938c668ba3fe36d54f8fd68fff10d4",
+     [
+      "34 · 31 · 上装 / cuff"
+     ]
+    ],
+    "31 · 侧裙与深色拼接": [
+     1498,
+     2646,
+     "9a4c27ebb57d26dc0454a84346beba4e88a7a2a044e7b206c9fe0da57b0a5763",
+     [
+      "3e85679344a37b0ac548d95749cd4ae456e8884326d19c51eb058e357e015d56"
+     ],
+     "5653245968f2b72cba85fe001ef4ec413bd57ea73e3dc471930505746c268076",
+     [
+      "34 · 31 · 下装 / inset"
+     ]
+    ],
+    "31 · 挂领刺绣与内扣": [
+     634,
+     891,
+     "d12802d2eea71292e1434767310ea662c995edaa8fa731c13b945c7c8b026d18",
+     [
+      "946fd03182bdd0678f3264acd0625afca75eef58ae3f7ee1684f641229600495"
+     ],
+     "24a58b6411c0fe398fd096fb6af94c6250063a92fd6d7403af9c76d90ac34baf",
+     [
+      "34 · 31 · 上装 / lace"
+     ]
+    ],
+    "31 · 挂颈内裙与裙摆": [
+     2492,
+     4446,
+     "eee4154c772924c5eb1ba0d96027286f5c719153090031bc3fea9d1f40031271",
+     [
+      "d2349d102b3e446f8b3fbda3c585a422d6b9a8737d3e8f5be3a99a7f11ecf826"
+     ],
+     "fe99d205d109a7203a8c3b303b581a7453b5382d900cb7ddf78dffe7f6c23ab3",
+     [
+      "34 · 31 · 下装 / dress"
+     ]
+    ],
+    "31 · 立领与挂颈胸片": [
+     441,
+     683,
+     "eab1ebba8217b719b4a29711bb65ababa12e38388b61eef35ac75780c0ca891a",
+     [
+      "73ef773faf7cdeb3b4690cad6c53e6ff371c2015fbc4b056e66db66e98448e6e"
+     ],
+     "85c1ba9fb4439f4b52342b7d89e6f3018ec3752463c838486a24b790a050db0b",
+     [
+      "34 · 31 · 上装 / collar"
+     ]
+    ],
+    "31 · 右叶 · 双折领巾": [
+     225,
+     352,
+     "f97a93a6edb5d5fea3bc30b8dbf2b5c17a56daa369cefdaf98bc4b52e1cf4886",
+     [
+      "2b5ea13330b21c096e426dc2304e3b29ee209b1dea76826d19fab80347fb08c5"
+     ],
+     "bffeeb2d12ba6108806a508082dee2f5ce23d1edeaf81acd4feb8c0d08038978",
+     [
+      "34 · 31 · 上装 / silk"
+     ]
+    ],
+    "31 · 左叶 · 双折领巾": [
+     198,
+     300,
+     "5e361af0d9a8e7977120ff713ff2859f8da196ff3b5ee16b1cf01b6622ab59d1",
+     [
+      "186bbbaead4903a0f8e0f132822ea2b2e32b2dc54139992be04e920ae0931682"
+     ],
+     "655a3ef0465a9f30fddf25f4dde0c19a05c6f9069b83961800c1944165955273",
+     [
+      "34 · 31 · 上装 / silk"
+     ]
+    ],
+    "31 · 蓝缎飘带": [
+     264,
+     417,
+     "23efebed1fff98115253740dd9504b5398b2d2fb5d716d576ea84648b8439d57",
+     [
+      "7d93015a3606615fc734d1ba8a56d196ebfd99dc7a614c204af4e79d457bfa78"
+     ],
+     "dfd4fa3f90407b099654a8b124110b69a720fd900ef9d6c0470819c5531f8eb1",
+     [
+      "34 · 31 · 上装 / ribbon"
+     ]
+    ],
+    "31 · 下摆铆钉及衬条": [
+     210,
+     263,
+     "d41a9856d846f99f86fb32baec98640ce5afe2174ee42fbca29bcdf994a94e4c",
+     [
+      "b92036d6dbf7905d0e0f642fee73dfbed1bd15dd1780b0cb215ccbe9a09287a3"
+     ],
+     "d6369598c0846422df1f6e1029041784e34d3b6fcc12a3ba0fc1613a0f80530a",
+     [
+      "34 · 31 · 下装 / metal"
+     ]
+    ],
+    "31 · 侧腰银星连接件": [
+     468,
+     664,
+     "abfd3222a19316851fd9d06b3bf45f65f5f5ccf37b312b341285d2fb572292d9",
+     [
+      "53f38c34eae38c9cc23b4a0419a110385d14a8c26baf5675270a637a17208fa8"
+     ],
+     "d8d7fd075803b6883699e3b3f8b30636859f50fb3cd083dfd3a74f36a18ae730",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 斜襟链与扣结": [
+     5440,
+     7073,
+     "787b433f27b940a26d115f3a41301d000b8294a06c38b4a9840c78f0f6dd0813",
+     [
+      "724112e45b42447479bb5af2447cb1c275f4637899a37fde18501f686108d224"
+     ],
+     "9282e467031b7f26cb0f51005fb8be44ae8e492e064f0a9bccfb372eae958e28",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 肩袖吊扣.R": [
+     1189,
+     1874,
+     "c2f1713e4ed0ee727c990cfa7055dc4a51df50ddf081be9389c90f63f8a0ea00",
+     [
+      "20a0b3dabdbf5f9b74ba7b5e648e89969036e7241673756e541a241fd9b2cd5f"
+     ],
+     "dfb7a8166fe213ec2d3c9cf7a7f7022b748258652fc4c38d49f61279ea636964",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 袖箍与星扣.L": [
+     453,
+     720,
+     "ea254ab1f37f5e26412ea8f9d8be9f775314ba3cb78107f95ebf92f4ed1dc2a7",
+     [
+      "3750643b182490451fb0bd3cbf9b8e462f02c73e09268d2ea4f49d06cea3c3f0"
+     ],
+     "39a68c2004ed4a20edb148b72e5aabd663f15cce54b30d2ea1c106e839761ed5",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 袖箍与星扣.R": [
+     1066,
+     1706,
+     "8d63d3d8b18f4f7df58e3cbde69764052891e4e36a0ca3989067feeb8722bb0d",
+     [
+      "210aaa5edf8c9f157e81fb198c0a86fbb05866c428984fa76e807c7c5127d52f"
+     ],
+     "57f943e0d5529f00a83317962699bf473c934234e7d0ed2446294f64503118c4",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 银星胸针与穿环": [
+     3011,
+     4868,
+     "34472ed8d4388f2662563aa619689726e31f670bdd476b1914f4fb5b167d5db2",
+     [
+      "02a57891b544a7ebbd10f49de2d6066b2823cf6dce85c1abf7e6c94dd7e976ac"
+     ],
+     "c01be238c2e29214639f7944e5ae9c4e2438c488242228ef7cf00b6d17498e8c",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 领缘肩扣": [
+     613,
+     1066,
+     "800c4de583cc0f4eb49f741cb3ee9ac234a3978cdb4ee07ca72ccecaf5f82548",
+     [
+      "9f3093bd7a135d256b0432c332a33d652ccc56d058b81b2b37f2791028ac17c4"
+     ],
+     "6389684b4c4ad12dc53c8cbbce4cf65f283c8fb4d8b98d90df7485a9424873fa",
+     [
+      "34 · 31 · 上装 / metal"
+     ]
+    ],
+    "31 · 及膝袜.L": [
+     314,
+     551,
+     "dc5e5072f97848ead26ec9762fc59753e82e96b0ed99b579c1289c302c53d746",
+     [
+      "d9485d0a140fdbf8c7dcd712d023f3440aed71276fdcc938b4700f800a3f8bcb"
+     ],
+     "b0e21d402e6b2444a6809e16498e95706b5db8b1286839c2ede9a567f6c5cd22",
+     [
+      "34 · 31 · 下装 / sock"
+     ]
+    ],
+    "31 · 及膝袜.R": [
+     313,
+     550,
+     "f10545bccdfc016497e58e74d40ca36f18f3af3774e6ae1affbd6917b2e72105",
+     [
+      "16d5e7f27fe7f26f1ecc8f5dee0a0a83d135c6f1af2c8ed2d548e492140f8fa3"
+     ],
+     "2b63efc11f049529eb9b9876a5396ba3a5af8b73f813836efd844c114bb29834",
+     [
+      "34 · 31 · 下装 / sock"
+     ]
+    ],
+    "31 · 皮鞋.L": [
+     862,
+     1502,
+     "94c8788291c8020ca93761651072895fefb970fcad9ce2e01b6fab93d6513a22",
+     [
+      "b9578ef957b0eb73c4a139e8e0ee84f14b5b61bc55f0254247d56f74736b3728"
+     ],
+     "1673542ff67b3780e55cc73012d5943dab14be787e922b092d0b66cb432de125",
+     [
+      "34 · 31 · 下装 / leather"
+     ]
+    ],
+    "31 · 皮鞋.L · 鞋底": [
+     252,
+     313,
+     "821c3020cebc6e93f27cd9451aa394aa2bea851db6270d33c23361c19572f84f",
+     [
+      "a0e9bb664b0a569012b5070acd9c462b7f02c8242ccc681fa90cf04b5beab2d5"
+     ],
+     "c8480951197fbce4ebab9923b03fecb68cd29cc03a8aec33566ca90b604f19b0",
+     [
+      "34 · 31 · 下装 / sole"
+     ]
+    ],
+    "31 · 皮鞋.R": [
+     909,
+     1506,
+     "11e42f5479bd459684084ae7acfb5127fd98ec274e834fb0da4f8d02a7b045c6",
+     [
+      "ae670b8774eee18474067fc43ce6c4218fe5c641fb8cdc2ae051bb94bf41fafc"
+     ],
+     "68edea5d8750c61ff3368a917d9f4e006ad8da6470ebf2ce03a7ac4f319589ad",
+     [
+      "34 · 31 · 下装 / leather"
+     ]
+    ],
+    "31 · 皮鞋.R · 鞋底": [
+     252,
+     313,
+     "37080cf4b98a601c185baf47d0bd6e48fa2aa320f066205c37f5b5423396c6f4",
+     [
+      "cb6be3499d4bf3dc8eb5916118847cbbf16c8d0c05e7c6d4949978fe528e73d9"
+     ],
+     "c8480951197fbce4ebab9923b03fecb68cd29cc03a8aec33566ca90b604f19b0",
+     [
+      "34 · 31 · 下装 / sole"
+     ]
+    ],
+    "31 · 袜侧星饰.L": [
+     42,
+     56,
+     "64b2ed3ca365a74d8800005843d931f1a25dafc77ade81d70913aed433ede313",
+     [
+      "8bafc79f14d7ecb1b40eb358bf41003a33cb6def00188f42c74ec1cc9af2871d"
+     ],
+     "6eb69e26de2a26eda48af77d4cec893aa0cf4748a64cbefcfe11a22c1e680ad9",
+     [
+      "34 · 31 · 下装 / metal"
+     ]
+    ],
+    "31 · 袜侧星饰.R": [
+     21,
+     28,
+     "6dff713ed12897619d664890e10fb1dbd595314c3635e780524c085f292e30e3",
+     [
+      "9a4db4c5f710a72124e058b2c353e63606581756360072cacea9e1586e0ee706"
+     ],
+     "b5fdab78d8947eacc864bfeecb4d2100780e5afe1cd8efafb124887913ac49fa",
+     [
+      "34 · 31 · 下装 / metal"
+     ]
+    ]
+   },
+   "images": {
+    "31 · Material_lower_body": "f2c276a2f8115e0db728d1e69f30b373bf9d04d6b3176c5f0742455a417cb6cc",
+    "31 · Material_upper_body": "9eddde3bf1edac67e4495ed14fbeae34912d67282c55a5d8eb99a0df22e77ffc",
+    "T_actor_endminf_face_01_D.png": "9c1cceac63015627d62908229f240830bd0e1a7985c0895d6132b623e21e5ac7",
+    "T_actor_endminf_hair_01_D.png": "4dc1c2157424250493141194a457007bb314f40ec68ec744716ca1451d8e0fd9"
+   },
+   "source": {
+    "31W · 原始服装权重.jsonl": "517e152204294d3b370bb2439b274f25a809404223a6474178381b5a04e57c5e",
+    "31W · 骨骼映射与裙摆物理.json": "5aebf9d5c8cfe1ada1f212fcaf4d553a407c3644536616d99dcf3880ab096132"
+   }
+  }
+ }
+}
