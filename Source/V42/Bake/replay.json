@@ -1,0 +1,75 @@
+{
+ "source": "基石少女-V42-游戏运行版.blend",
+ "sha256": "d51f748a8e09efa223857f004f96ec640e619c79075e3f91e1cae556679373a4",
+ "blender": "5.3.1",
+ "scene": "40 | Keystone · Game · LOD0",
+ "frame": 1,
+ "active_keys": {
+  "Basis": 1.0
+ },
+ "source_points": 10791,
+ "source_faces": 19431,
+ "base_material": "34 · 肌肤 · 软分界",
+ "export_node": {
+  "name": "V42 · FaceNeutral · web base",
+  "space": "sRGB",
+  "packed": true,
+  "linked": false,
+  "sha256": "999c97d4b2492b21679c707d61f10da14600550aff732b2b1569851b1c151257"
+ },
+ "skin_faces": 12682,
+ "ear_faces": 1952,
+ "rejected_plusX": 976,
+ "ear_policy": "keep -X only",
+ "active_meshes": [
+  "V42_SKIN_ONLY"
+ ],
+ "removed": [
+  [
+   "Mix (Legacy).011",
+   ""
+  ],
+  [
+   "Mix (Legacy).012",
+   ""
+  ],
+  [
+   "Mix (Legacy).002",
+   ""
+  ],
+  [
+   "Mix (Legacy).021",
+   "左颊天光"
+  ],
+  [
+   "Mix (Legacy).023",
+   "13 · 逆光漫射"
+  ],
+  [
+   "Mix (Legacy).025",
+   "夜空 · 皮肤反射"
+  ]
+ ],
+ "active_nodes": 181,
+ "coords": {
+  "Texture Coordinate.006": "Game_0538",
+  "Texture Coordinate.005": "Game_0538",
+  "Texture Coordinate.004": "Game_0538",
+  "Texture Coordinate.003": "发丝光带 · 坐标",
+  "Texture Coordinate.002": "发丝光带 · 坐标",
+  "Texture Coordinate": "self",
+  "Texture Coordinate.001": "发丝光带 · 坐标"
+ },
+ "images": [
+  [
+   "T_actor_endminf_face_01_D.png",
+   "sRGB"
+  ]
+ ],
+ "cast_or_camera_nodes": [],
+ "challenge": "Camera and light transforms, world color changed in the isolated session",
+ "target_faces": 11706,
+ "target_vertices": 6046,
+ "image": "replay.png",
+ "sha256_output": "999c97d4b2492b21679c707d61f10da14600550aff732b2b1569851b1c151257"
+}

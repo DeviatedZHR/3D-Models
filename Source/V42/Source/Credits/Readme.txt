@@ -1,0 +1,1 @@
+基石少女 · 本地个人学习研究限定。禁止公开发布、转售、训练或单独分发源素材。白毛少女 PMX 原作者 宁嗲我叫那路多，须保留原条款。女管理员模型与纹理归《明日方舟：终末地》鹰角网络及相关权利人，另见 Textures/FaceSDF-Credit.txt。动捕参考 Bandai Namco Research Motion Dataset、CMU Graphics Lab Motion Capture Database、HOLD，授权条款和上游链接见本目录。
