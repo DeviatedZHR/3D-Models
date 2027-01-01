@@ -1,6 +1,0 @@
-﻿00:00.468  blend            | Read blend: "D:\model\V55-Delivery\Work\基石少女-V55-GameReady-Work.blend"
-00:02.468  render           | Saved: 'D:\model\V55-Delivery\Docs\isolate_Dress.png'
-isolated: Dress
-Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
-
-Blender quit

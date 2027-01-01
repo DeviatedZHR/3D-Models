@@ -1,9 +1,0 @@
-﻿00:00.422  blend            | Read blend: "D:\model\V55-Delivery\Work\基石少女-V55-GameReady-Work.blend"
-00:09.375  render           | Saved: 'D:\model\V55-Delivery\Docs\pre_cleanup.png'
-scene: 01　B1 · 织纹、翻领与星饰 frame= 171 engine= BLENDER_EEVEE
-camera: AH2T3 / 镜头.001
-visible meshes: 129
-saved pre_cleanup.png
-Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
-
-Blender quit

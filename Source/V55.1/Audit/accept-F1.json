@@ -1,0 +1,246 @@
+{
+  "scope": "Blender B1 and Cycles. Motion and secondary hair contact checks limited to sample set.",
+  "source": "8867268aabcaea762bcf025073fb294721f6f6ee70a0b8ad07221a20cfb79892",
+  "candidate": "cf15011c2b13f51f827f18fb029aac1e5cfc5a45bf546b773d7d4e97c729c6a4",
+  "packed_images": 26,
+  "preserved_actions": {
+    "count": 79,
+    "curves": 10146,
+    "keys": 867902,
+    "sha256": "b4df6b095e12923746edb66ed0991787a3af6b7d9e30f19faab1ba15e79f585d"
+  },
+  "seam_max_mm": [
+    0.0,
+    0.000119456415957391,
+    0.0
+  ],
+  "changed_original": [
+    "K2 / 0538.001"
+  ],
+  "added": [
+    "K2 / F1.SideLocks"
+  ],
+  "aperture_mm": {
+    "V34": [
+      23.732142857142858,
+      23.732142857142858
+    ],
+    "V42game": [
+      23.732142857142858,
+      23.732142857142858
+    ],
+    "candidate_F171": [
+      23.732142857142858,
+      23.732142857142858
+    ]
+  },
+  "unchanged_face_eyelash_shapes": true,
+  "original_pose_frames": 172,
+  "sleeve_pairs_in_172_base_frames": {
+    "0954": [
+      25,
+      0
+    ],
+    "0974": [
+      214,
+      0
+    ]
+  },
+  "all_188_cases": {
+    "cases": 188,
+    "pins": 17,
+    "columns": [
+      "before",
+      "after",
+      "new_pair",
+      "resolved_pair"
+    ],
+    "max_displacement_mm": 16.869794845581055,
+    "flips": 0,
+    "collapse": 0,
+    "pairs": {
+      "0000": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0009": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0010": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0012": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0422": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0423": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0539": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0937": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0938": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0939": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0940": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0943": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0954": [
+        61,
+        0,
+        0,
+        61
+      ],
+      "0958": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0972": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "0974": [
+        278,
+        0,
+        0,
+        278
+      ],
+      "self": [
+        413972,
+        412468,
+        0,
+        1504
+      ]
+    },
+    "locks_max": {
+      "between_locks": 0,
+      "0538": 549
+    },
+    "locks_min_root_links": [
+      46,
+      72,
+      202,
+      96,
+      133
+    ],
+    "locks_min_area_um2": 29.275054931640625
+  },
+  "matched_shots": 19,
+  "videos": {
+    "动态对照": {
+      "width": 1400,
+      "height": 928,
+      "fps": 24,
+      "decoded": 96,
+      "max_diff": 3.3337560885947983,
+      "median_diff": 1.6608399963238674
+    },
+    "挥手与笑眼": {
+      "width": 900,
+      "height": 1200,
+      "fps": 24,
+      "decoded": 144,
+      "max_diff": 13.345366666666667,
+      "median_diff": 5.821366666666667
+    }
+  },
+  "review_sha256": {
+    "F1-back.png": "c6d858c5b5e6a90f0066ff770e10b6bb2e6d9c8802e5398074e9c860b1fef9a0",
+    "F1-closed.png": "5c7968d9946d267e91368dfb0f0191ecb26e104fc959a0c43877582ad5820655",
+    "F1-cover.png": "8132ddbbf95aa7edc899d679f653329201a6682608a4b3c474cc38fe21b81ef3",
+    "F1-cross.png": "d03e144a28a8125f0e419b3b0cfc460aecf14516f0f31057669417842e9bebbb",
+    "F1-front.png": "1f6deb1dbb2456f3c9ffaea100acd815e8f0fd2defe37bf34fc3b74ff63d9c86",
+    "F1-full.png": "5240aecc9ea688203216e5ce19df7708fe9530b094134d7794cef46a8e81226d",
+    "F1-happy.png": "7ec4ce5175e8196bfc8084c34305f3c48f0097bd33cf1ea6cdc3d33462d7a4b5",
+    "F1-mid.png": "a1b0e13728d60ecc12553ce06379f59922e788e3d8acbd4321c1f8f1f68e6666",
+    "F1-open.png": "2633f0479651b535de851c2844871f1afc1f27da984a6e16989221425d74a223",
+    "F1-other.png": "6ddd251d0cd6f767e26dd311c4ca61aed77e6918e5fd6df78e3b174e23e4300c",
+    "F1-portrait.png": "220a941bf0861b0431d1a380130126293097c288857b52c0995d2a2042a2f70f",
+    "F1-profile.png": "b8a0dc85fd8add461e828ef2046523b4613fea733dfaab2c1adedd5b59db47fb",
+    "F1-reach.png": "62499d8e426dbd62d6018a68b4538f0f3309159e5de00380d58544e8f1623670",
+    "F1-reverse.png": "1a26f6a678f81df0c5baec6af6bd4cda34a1c36f8b60ec3b41bef43c6acd99e3",
+    "F1-seat.png": "b79d6e6c67e7390e6933e51160c006d2382316abc29d165857bec3c01f9d5fc9",
+    "F1-self.png": "64095d115da7874a7bd712a18f1a5275b9df8eae1fdd7eb808dd4cf68ed4b7a6",
+    "F1-smile.png": "bceff981b0912d06ee26529ad3ae79ef8ccc90ece62c5b93cb11d2f99a399779",
+    "F1-soft.png": "6ea0f7d5455f52fb3f9e6dd3211d2d3205944535ae30d766c41615069e03eb5b",
+    "F1-wave.png": "e8f964cc7b6b002f3158a1ef146cedbb84dca1de987ea833c53ab6eb1d1b1499",
+    "基石少女-V55.1-动态对照.mp4": "9ebf8d0e85988d3cee87b57adfeb0ad4b600738158d809286d2c260bbfd81ec5",
+    "基石少女-V55.1-原片对照.jpg": "3268ad7c63a4f3e47bf0ebe99814d4ce5fbf339d1689e42cfdf8fc563533ed47",
+    "基石少女-V55.1-挥手与笑眼.mp4": "27f95992a348b0f8c587a27b2e9f4754ba76c7c780332142df16c099bfd1e89f",
+    "基石少女-V55.1-看图.html": "08b967952c12ef837c792ef7009a28c4ad1b7d19dafb506e547ba4e1cf426ad9",
+    "Sources/closed_crop.png": "e7a83eb36db84335c83a6b3734ee53c012e01c02702de209c18859c272dbdbf1",
+    "Sources/cross_crop.png": "8603fadc1624d43872ead743ca9cee4cb663372b770fcb2432280293f48d4321",
+    "Sources/H2-back.png": "26532a1654c0293e78ebadc76d5dbc4d5c0df53e322d124015adcb5ba72c2252",
+    "Sources/H2-closed.png": "635eacf2d486168a9a1038e0b2a5d310c68f27622887bb16b9e89120256c8868",
+    "Sources/H2-cover.png": "75cf668ca76a5130486448c4c7546aa14b425cc0271e2b5d85cd122a2ec63d19",
+    "Sources/H2-cross.png": "23f099ea89dee57d8499330dabedc8700e56e339cfc9006760af26cf5a5bb3f4",
+    "Sources/H2-front.png": "a5217379d04a5af6dfcd836e4dd964ddfa46eb76ed4c4e47afec3badfb00a925",
+    "Sources/H2-full.png": "3fccb34db2ce8148f471f478b92fbaaba32bed70633b3a42c894b95cc899eddb",
+    "Sources/H2-happy.png": "d6dcb31847970456143dc1d743e0a249424f4dcfdd54dd849c6388fb8fabbf0d",
+    "Sources/H2-mid.png": "7e8eddaaee9099469e22bba3529cc89ad31f46f11bbc3e48bf35a923ee446ec2",
+    "Sources/H2-open.png": "fe094bc5e4fdc358986386a3593e69c268a37843b350898249b3fd3d56c5ac23",
+    "Sources/H2-other.png": "e7215ee61217a4aefd08fa667b9713b460716c08f28d0566bab0128bbe0ad694",
+    "Sources/H2-portrait.png": "2af6e7f896e15d6aa8dc453f135bc0fbbf2f8e32cd7938a45b389893e2a4fa18",
+    "Sources/H2-profile.png": "feec1d204b61a2e71c1baeb5ed113b0e2751cdcceb5468b7b32833efde9f97e1",
+    "Sources/H2-reach.png": "5d4a57da2df7b7c7b7386233d353280f748f9628f51c70b4067d71cba3c1f8c2",
+    "Sources/H2-reverse.png": "900c8404c4655120e8f83d7d1ba46350c42a9113217ec43001bd7c9f29335c8c",
+    "Sources/H2-seat.png": "beae198aec7085d20988be68eb15a4ce4f46cfe4c6494a4e8cc9a7481177110c",
+    "Sources/H2-self.png": "745c3306609be76f29c49dbc366cd4437a1aa6bddb73d0ceecbb6ca7764fb105",
+    "Sources/H2-smile.png": "c6354c82dc9b5b84f2c43e67d86fc2bb3f60eaa68bb0b822d4c46055d714316a",
+    "Sources/H2-soft.png": "069d9946886f4c83dab1f801a1113f483b98f41ec45730e3f22c6bf2e6b59e91",
+    "Sources/H2-wave.png": "2d03e3c0140abea1477f07bb986dd3fa905baaf09f6856c5dc341542495cf93e",
+    "Sources/halfref.png": "6eca8293aac91911d4e6be500b8906904cee2b028bbb462cd399c731d092dd39",
+    "Sources/open_crop.png": "d3cbf26ea7e22101e7e15d9da7f7c35b9bf17710c190448c3e2918dee35ab849",
+    "Sources/self_crop.png": "5509405a6864c40dbaf8e4f0f271959c5f0a07d741aba0ecd938aaf22648b34d"
+  }
+}

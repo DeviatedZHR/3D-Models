@@ -1,7 +1,0 @@
-﻿00:00.422  blend            | Read blend: "D:\model\V55-Delivery\Work\基石少女-V55-GameReady-Work.blend"
-修改器类型分布: {'NODES': 233, 'ARMATURE': 136, 'VERTEX_WEIGHT_MIX': 12, 'MASK': 1, 'TRIANGULATE': 4, 'WELD': 4, 'SMOOTH': 1}
-NODES 修改器数: 233
-带 ARMATURE 修改器网格: 131
-Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
-
-Blender quit

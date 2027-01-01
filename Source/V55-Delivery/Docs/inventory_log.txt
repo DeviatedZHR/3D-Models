@@ -1,9 +1,0 @@
-﻿00:02.844  blend            | Read blend: "D:\model\V55-Delivery\Work\基石少女-V55-GameReady-Work.blend"
-===INV_BEGIN===
-00　A1 · 双面料对照 objects= 148 meshes= 135
-01　B1 · 织纹、翻领与星饰 objects= 148 meshes= 135
-meta: 287 mesh blocks; 139 mats; 27 imgs
-===INV_END===
-Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
-
-Blender quit
