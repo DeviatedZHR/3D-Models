@@ -1,0 +1,286 @@
+{
+ "source": "8dce76de2fafe0a24096ba1cec52dafd56421968ef9937f88b72dc562a780c20",
+ "order": [
+  {
+   "name": "blind1",
+   "start": 1900,
+   "end": 1995
+  },
+  {
+   "name": "blind2",
+   "start": 1996,
+   "end": 2091
+  },
+  {
+   "name": "blind3",
+   "start": 2092,
+   "end": 2187
+  },
+  {
+   "name": "fresh1",
+   "start": 2188,
+   "end": 2283
+  },
+  {
+   "name": "fresh2",
+   "start": 2284,
+   "end": 2379
+  },
+  {
+   "name": "fresh3",
+   "start": 2380,
+   "end": 2475
+  }
+ ],
+ "sim": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 257,
+   "peak_proxy_strain": 0.03819699490130679,
+   "max_hem_mm": 9.211150505548282,
+   "rms_hem_mm": 2.6336266924830314,
+   "waist_peak": 0.6444834163340549
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 501,
+   "peak_proxy_strain": 0.07852767427667717,
+   "max_hem_mm": 13.840798557422378,
+   "rms_hem_mm": 4.439158115968252,
+   "waist_peak": 2.4
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 497,
+   "peak_proxy_strain": 0.13188059509291072,
+   "max_hem_mm": 12.71562550522491,
+   "rms_hem_mm": 4.409910754684573,
+   "waist_peak": 2.1
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 729,
+   "peak_proxy_strain": 0.13068241296650407,
+   "max_hem_mm": 13.551509900271508,
+   "rms_hem_mm": 5.728211037936102,
+   "waist_peak": 2.15
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 316,
+   "peak_proxy_strain": 0.03474498522755298,
+   "max_hem_mm": 9.413259589954036,
+   "rms_hem_mm": 2.287967869511741,
+   "waist_peak": 2.1
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 578,
+   "peak_proxy_strain": 0.06869414899450244,
+   "max_hem_mm": 13.551668629313715,
+   "rms_hem_mm": 5.030491199113816,
+   "waist_peak": 0.0
+  }
+ ],
+ "cuff": {
+  "R1 · 内袖随前臂 L": {
+   "ids": [
+    "0935"
+   ],
+   "offset_mm": 4.45
+  },
+  "R1 · 反折与袖筒随前臂 L": {
+   "ids": [
+    "0938",
+    "0941"
+   ],
+   "offset_mm": 8.2
+  },
+  "R1 · 内袖随前臂 R": {
+   "ids": [
+    "0936"
+   ],
+   "offset_mm": 4.45
+  },
+  "R1 · 反折与袖筒随前臂 R": {
+   "ids": [
+    "0939",
+    "0942"
+   ],
+   "offset_mm": 8.2
+  }
+ },
+ "seam": {
+  "0938": {
+   "rails": [
+    [
+     100,
+     99,
+     105,
+     0.24,
+     0.76
+    ],
+    [
+     104,
+     99,
+     105,
+     0.48,
+     0.76
+    ]
+   ],
+   "inside_facing": [],
+   "mm": 0.0,
+   "underarm_edge": [],
+   "collar_relief_id": null
+  },
+  "0939": {
+   "rails": [
+    [
+     748,
+     747,
+     753,
+     0.24,
+     0.76
+    ],
+    [
+     752,
+     747,
+     753,
+     0.48,
+     0.76
+    ]
+   ],
+   "inside_facing": [],
+   "mm": 0.0,
+   "underarm_edge": [
+    715,
+    744
+   ],
+   "collar_relief_id": null
+  },
+  "0940": {
+   "rails": [
+    [
+     2234,
+     2231,
+     2239,
+     0.24,
+     0.76
+    ],
+    [
+     2235,
+     2231,
+     2239,
+     0.48,
+     0.76
+    ],
+    [
+     105,
+     85,
+     109,
+     0.24,
+     0.76
+    ],
+    [
+     106,
+     85,
+     109,
+     0.48,
+     0.76
+    ],
+    [
+     2229,
+     2228,
+     2231,
+     0.61,
+     0.85
+    ],
+    [
+     2231,
+     2228,
+     2234,
+     0.48,
+     0.42
+    ]
+   ],
+   "inside_facing": [
+    117,
+    121,
+    122,
+    125
+   ],
+   "mm": 0.84,
+   "underarm_edge": [],
+   "collar_relief_id": 169
+  }
+ },
+ "guard": {
+  "group": "Q1 · 步幅净空与四区衣摆",
+  "relief_mm": [
+   12.8,
+   9.0,
+   2.6
+  ],
+  "front_mm": 6.0,
+  "new_nodes": 90
+ },
+ "overlap": {
+  "name": "R1 · 受力折边与腋后余量",
+  "left_back_mm": 0.72,
+  "left_under_mm": [
+   0,
+   0.66,
+   -0.56
+  ],
+  "right_fold_mm": [
+   0,
+   -1.5,
+   1.5
+  ],
+  "right_band_mm": [
+   0,
+   -4,
+   0
+  ],
+  "right_under_mm": [
+   0,
+   1.55,
+   -1
+  ],
+  "left_pull_mm": [
+   0,
+   2.3,
+   -1.75
+  ],
+  "left_trim_mm": [
+   0,
+   -0.51,
+   -0.28
+  ]
+ },
+ "sha256": "c16e9952f71d4891908ce286ad11bc3709275903ac999625b69f0de6add60b4d"
+}

@@ -1,0 +1,40 @@
+from pathlib import Path
+p=Path(__file__).resolve().parent
+exec((p/'seamCapture.py').read_text('utf8').split('sample=')[0].replace('V56/Blender','V56.1/Temp').replace("'*.blend'","'*T5.blend'").replace("if len(args)>1","if False"))
+for k in keys[:3]:
+ o=obj[k]
+ for m in list(o.modifiers):
+  if m.name.startswith(('R1 · 袖窿','R1 · 受力折边')):o.modifiers.remove(m)
+exec((p.parent/'Tools/seam.py').read_text('utf8')); install_seam(s)
+if len(args)>1:
+ exec((p.parent/'Tools/overlap.py').read_text('utf8'));install_overlap(s)
+frames=[354]+list(range(2098,2114))
+data={}
+for f in frames:
+ s.frame_set(f);dg=bpy.context.evaluated_depsgraph_get()
+ v={};t={};trees={}
+ for k in keys:
+  m=obj[k].evaluated_get(dg).data
+  x=v[k]=np.empty((len(m.vertices),3),'f');m.vertices.foreach_get('co',x.ravel())
+  if f==354:
+   tri=np.empty((len(m.loop_triangles),3),'i');m.loop_triangles.foreach_get('vertices',tri.ravel());data[k+'t']=tri
+   if k in ['0940','Dress']:data[k+'r']=np.array([i.vector for i in m.attributes['P1_garment'].data])
+  tri=t[k]=data[k+'t']
+  trees[k]=BV.FromPolygons(x.tolist(),tri.tolist(),all_triangles=True)
+  data[k+str(f)]=x
+ print('height',f,np.round((v['0940'][171]-v['0940'][170])*1e3,2))
+ for k,l in [('0939','0943'),('0940','0943'),('0940','Dress'),('0940','0972'),('0940','0938'),('0940','0939')]:
+  h=trees[k].overlap(trees[l])
+  if not h:continue
+  i,j=np.array(h).T;u,w=t[k][i],t[l][j]
+  if l=='0943':
+   m=np.linalg.norm(v[k][u][:,:,None]-v[l][w][:,None],axis=-1).min((1,2))>1e-6;u,w=u[m],w[m]
+  if len(u)>0:
+   print(f,k,l,len(u),np.unique(u)[:32],np.unique(w)[:32])
+   print('mapped',np.round(data[k+'354'][u].mean((0,1))*1000,2),'posed',np.round(v[k][u].mean((0,1))*1000,2))
+   for trykey,K,U in [(k,l,u),(l,k,w)]:
+    points=v[trykey][np.unique(U)];norms=[trees[K].find_nearest(x)for x in points]
+    print('n',np.round(np.mean([np.array(j[1]) for j in norms],0),2),'dist',np.round(np.array([np.dot(np.array(y)-x,n)*1000 for x,(y,n,_,_) in zip(points,norms)]),2)[:12])
+np.savez(p/'seamComp5.npz',**data)
+
+

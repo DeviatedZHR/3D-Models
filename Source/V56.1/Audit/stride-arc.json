@@ -1,0 +1,91 @@
+{
+  "L": {
+    "ik_error_mm": 6.810379167370735e-06,
+    "peak_knee_deg": 72.57283666594742,
+    "knee_delta_deg": 8.336659124427129,
+    "peak_foot_delta_deg": 12.959164989996577,
+    "slip_mm": 0.09138434823576252,
+    "lift_mm": 90.76698703190804,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        10,
+        24
+      ],
+      [
+        37,
+        51
+      ],
+      [
+        65,
+        78
+      ],
+      [
+        91,
+        95
+      ]
+    ]
+  },
+  "R": {
+    "ik_error_mm": 3.479701036190718e-06,
+    "peak_knee_deg": 68.91323852817614,
+    "knee_delta_deg": 8.603003200680682,
+    "peak_foot_delta_deg": 13.916015640466755,
+    "slip_mm": 0.09217193809846191,
+    "lift_mm": 67.8719739713361,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        11
+      ],
+      [
+        24,
+        38
+      ],
+      [
+        50,
+        65
+      ],
+      [
+        78,
+        91
+      ]
+    ]
+  },
+  "airborne": [],
+  "min_shoe_distance_mm": 51.21,
+  "min_knee_distance_mm": 125.75,
+  "peak_yaw_change_deg": 3.66,
+  "source": "D:\\model\\V49\\Motion\\sources\\hold\\S0_normal_walk_0.bvh",
+  "sha256": "eeb5177978352827450be7f8612c039cfad2b36a1d3bb054136a91b8fbbb762b",
+  "script_sha256": "acd1604dce0b3639aada62b4eca682d07e3db9f8b163b10bdfa27adfc1578a23",
+  "source_range": [
+    5100,
+    5575
+  ],
+  "fps": 24,
+  "output_frames": 96,
+  "end_yaw_deg": -92.94709172053312,
+  "end_m": [
+    -1.90919916895635,
+    -2.4822850648802173,
+    -0.015072306440292633
+  ],
+  "leg_length_ratio": 0.9344034020175741,
+  "solver": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "iterations": 286,
+  "width_factor": 0.7579062607872866,
+  "original_path_m": 4.320109232459593,
+  "path_m": 4.036724763897777,
+  "separation": {
+    "counter_guard_mm": 93.17538753151894,
+    "pivot_turn": false,
+    "transverse_weight": 0.0,
+    "transverse_scale": 1.0,
+    "peak_abduction_difference": 0.1347372635820402,
+    "original_sole_mm": 30.261311508164027,
+    "original_ankle_mm": 50.645205736685696,
+    "peak_translation_mm": 121.77072763501396
+  }
+}

@@ -1,0 +1,257 @@
+{
+ "source": "8dce76de2fafe0a24096ba1cec52dafd56421968ef9937f88b72dc562a780c20",
+ "order": [
+  {
+   "name": "转身走近 · 挥手问候",
+   "start": 1900,
+   "end": 2159
+  },
+  {
+   "name": "起步与侧转",
+   "start": 2160,
+   "end": 2255
+  },
+  {
+   "name": "大角度转身",
+   "start": 2256,
+   "end": 2351
+  },
+  {
+   "name": "弧线行走",
+   "start": 2352,
+   "end": 2447
+  }
+ ],
+ "sim": [
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 260,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1038,
+   "peak_proxy_strain": 0.07936480424131331,
+   "max_hem_mm": 13.345222489741847,
+   "rms_hem_mm": 3.846235081254004,
+   "waist_peak": 2.4
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 489,
+   "peak_proxy_strain": 0.05487581616460324,
+   "max_hem_mm": 12.564539579147043,
+   "rms_hem_mm": 3.7587844441872345,
+   "waist_peak": 1.4670734178530687
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 457,
+   "peak_proxy_strain": 0.07873727433392119,
+   "max_hem_mm": 13.852435584122727,
+   "rms_hem_mm": 4.873690108048763,
+   "waist_peak": 2.1
+  },
+  {
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 698,
+   "peak_proxy_strain": 0.08147399939068212,
+   "max_hem_mm": 14.110896504762957,
+   "rms_hem_mm": 5.536618032528771,
+   "waist_peak": 2.1
+  }
+ ],
+ "cuff": {
+  "R1 · 内袖随前臂 L": {
+   "ids": [
+    "0935"
+   ],
+   "offset_mm": 4.45
+  },
+  "R1 · 反折与袖筒随前臂 L": {
+   "ids": [
+    "0938",
+    "0941"
+   ],
+   "offset_mm": 8.2
+  },
+  "R1 · 内袖随前臂 R": {
+   "ids": [
+    "0936"
+   ],
+   "offset_mm": 4.45
+  },
+  "R1 · 反折与袖筒随前臂 R": {
+   "ids": [
+    "0939",
+    "0942"
+   ],
+   "offset_mm": 8.2
+  }
+ },
+ "seam": {
+  "0938": {
+   "rails": [
+    [
+     100,
+     99,
+     105,
+     0.24,
+     0.76
+    ],
+    [
+     104,
+     99,
+     105,
+     0.48,
+     0.76
+    ]
+   ],
+   "inside_facing": [],
+   "mm": 0.0,
+   "underarm_edge": [],
+   "collar_relief_id": null
+  },
+  "0939": {
+   "rails": [
+    [
+     748,
+     747,
+     753,
+     0.24,
+     0.76
+    ],
+    [
+     752,
+     747,
+     753,
+     0.48,
+     0.76
+    ]
+   ],
+   "inside_facing": [],
+   "mm": 0.0,
+   "underarm_edge": [
+    715,
+    744
+   ],
+   "collar_relief_id": null
+  },
+  "0940": {
+   "rails": [
+    [
+     2234,
+     2231,
+     2239,
+     0.24,
+     0.76
+    ],
+    [
+     2235,
+     2231,
+     2239,
+     0.48,
+     0.76
+    ],
+    [
+     105,
+     85,
+     109,
+     0.24,
+     0.76
+    ],
+    [
+     106,
+     85,
+     109,
+     0.48,
+     0.76
+    ],
+    [
+     2229,
+     2228,
+     2231,
+     0.61,
+     0.85
+    ],
+    [
+     2231,
+     2228,
+     2234,
+     0.48,
+     0.42
+    ]
+   ],
+   "inside_facing": [
+    117,
+    121,
+    122,
+    125
+   ],
+   "mm": 0.84,
+   "underarm_edge": [],
+   "collar_relief_id": 169
+  }
+ },
+ "guard": {
+  "group": "Q1 · 步幅净空与四区衣摆",
+  "relief_mm": [
+   12.8,
+   9.0,
+   2.6
+  ],
+  "front_mm": 6.0,
+  "new_nodes": 90
+ },
+ "overlap": {
+  "name": "R1 · 受力折边与腋后余量",
+  "left_back_mm": 0.72,
+  "left_under_mm": [
+   0,
+   0.66,
+   -0.56
+  ],
+  "right_fold_mm": [
+   0,
+   -1.5,
+   1.5
+  ],
+  "right_band_mm": [
+   0,
+   -4,
+   0
+  ],
+  "right_under_mm": [
+   0,
+   1.55,
+   -1
+  ],
+  "left_pull_mm": [
+   0,
+   2.3,
+   -1.75
+  ],
+  "left_trim_mm": [
+   0,
+   -0.51,
+   -0.28
+  ]
+ },
+ "charm": {
+  "centre": 5158,
+  "max_mm": 6.3,
+  "gate_mm": 11.0
+ },
+ "sha256": "5110b111bb91f25f49b134eec2eee9b35c1ad71275b2c3453e4afe6e12c4db5e"
+}
