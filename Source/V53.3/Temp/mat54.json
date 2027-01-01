@@ -1,0 +1,424 @@
+{
+  "stage": "V54-M1",
+  "source": "all5.blend",
+  "sha256_source": "8ab1387dfd8ec22e78877fd5a7fc1a32f3fb4fe7abf4ca3cb5dcc00511f735e5",
+  "geometry_sha256": "d945509499543d4021ee53eecf8aa25350e3bdbcb69b7ded7e1053e6965b936e",
+  "original_uv_count": 101,
+  "mesh_count": 127,
+  "fingerprint": "S1 mesh names, F0 world matrices, coordinates, edge & polygon topology, face material indices, all shape key coordinates and all vertex weights.",
+  "criteria": "Basis in mm. Panel charts fit a vertical warp or sleeve axis using iterative as-rigid-as-possible minimization. Fixed diagonal where specified. Area-weighted percentiles. Scale uses square root of the UV Jacobian determinant. Anisotropy is its singular value ratio. Angle excludes nearly horizontal patches with axis projection <0.5.",
+  "limitations": "Weave54 is an overlapping repeating coordinate field for a 32 mm sample, not a baking atlas. Phase can change across seams. It moves with cloth; stretching in poses changes pitch. Skin54 is a separate 0–1 unwrap. 0973 retains its original matte knit shader. Thin white edge piping, ribbons, lining, dark side skirt, metal and hair are unmodified.",
+  "shading": "Linear gain = mix(1,2*Variation,level) on both original Emission and Principled colors. Principled only: roughness interpolation 0.72*level, additive Fiber sheen, NormalGL feeds existing Bump Normal or directly feeds Principled. Original shader mixture unchanged. BaseColor and Weave are not layered again.",
+  "uv": {
+    "Dress": {
+      "uv_name": "Weave54",
+      "repeat_mm": 32.0,
+      "charts": 147,
+      "surface_mm2": 841620.9223700791,
+      "triangles": 6471,
+      "old_layers": [
+        [
+          "Panel",
+          true,
+          true
+        ],
+        [
+          "Cut",
+          false,
+          false
+        ]
+      ],
+      "flipped": 0,
+      "degenerate": 0,
+      "mm_per_repeat_p05_p50_p95": [
+        31.719384699320557,
+        32.0000034771172,
+        32.3209416922198
+      ],
+      "direction_error_deg_p05_p50_p95": [
+        0.1496740440487547,
+        1.7646425696958914,
+        10.218735739031928
+      ],
+      "anisotropy_p05_p50_p95": [
+        1.0013808303147724,
+        1.0089318995012044,
+        1.0501428416676126
+      ],
+      "anisotropy_max": 1.6104310995550424,
+      "repeat_32mm_within_10pct_surface_pct": 99.99862728342806
+    },
+    "0937": {
+      "uv_name": "Weave54",
+      "repeat_mm": 32.0,
+      "charts": 182,
+      "surface_mm2": 174298.53012661025,
+      "triangles": 2002,
+      "old_layers": [
+        [
+          "PMX_UV",
+          true,
+          true
+        ],
+        [
+          "Backup523",
+          false,
+          false
+        ]
+      ],
+      "flipped": 0,
+      "degenerate": 0,
+      "mm_per_repeat_p05_p50_p95": [
+        31.090718872853664,
+        32.00580542176123,
+        33.51073224534362
+      ],
+      "direction_error_deg_p05_p50_p95": [
+        0.16038377989636593,
+        4.816048089939823,
+        31.18309178446012
+      ],
+      "anisotropy_p05_p50_p95": [
+        1.001820291967156,
+        1.0398342053894893,
+        1.194756588503543
+      ],
+      "anisotropy_max": 4.204320217419971,
+      "repeat_32mm_within_10pct_surface_pct": 98.80308162238292
+    },
+    "0938": {
+      "uv_name": "Weave54",
+      "repeat_mm": 32.0,
+      "charts": 38,
+      "surface_mm2": 118585.60999665067,
+      "triangles": 2127,
+      "old_layers": [
+        [
+          "PMX_UV",
+          true,
+          true
+        ],
+        [
+          "V52_Thread",
+          false,
+          false
+        ]
+      ],
+      "flipped": 0,
+      "degenerate": 0,
+      "mm_per_repeat_p05_p50_p95": [
+        31.216346115048378,
+        31.993981705275967,
+        33.41165668550002
+      ],
+      "direction_error_deg_p05_p50_p95": [
+        0.32997742785716383,
+        3.429943762492496,
+        15.314530817086096
+      ],
+      "anisotropy_p05_p50_p95": [
+        1.0063933473853826,
+        1.0373163971377812,
+        1.1332836142390958
+      ],
+      "anisotropy_max": 1.5762975221279096,
+      "repeat_32mm_within_10pct_surface_pct": 99.73700368733785
+    },
+    "0939": {
+      "uv_name": "Weave54",
+      "repeat_mm": 32.0,
+      "charts": 45,
+      "surface_mm2": 118552.38751448829,
+      "triangles": 2113,
+      "old_layers": [
+        [
+          "PMX_UV",
+          true,
+          true
+        ],
+        [
+          "V52_Thread",
+          false,
+          false
+        ]
+      ],
+      "flipped": 0,
+      "degenerate": 0,
+      "mm_per_repeat_p05_p50_p95": [
+        31.217120365581618,
+        31.987005624038147,
+        33.313077721812355
+      ],
+      "direction_error_deg_p05_p50_p95": [
+        0.30375857285401353,
+        3.587565185655268,
+        14.938858543963478
+      ],
+      "anisotropy_p05_p50_p95": [
+        1.0066580435710633,
+        1.0366751856122487,
+        1.1252091261178736
+      ],
+      "anisotropy_max": 1.6272716840910852,
+      "repeat_32mm_within_10pct_surface_pct": 99.68431652067044
+    },
+    "0940": {
+      "uv_name": "Weave54",
+      "repeat_mm": 32.0,
+      "charts": 52,
+      "surface_mm2": 687350.0869536427,
+      "triangles": 4366,
+      "old_layers": [
+        [
+          "PMX_UV",
+          true,
+          true
+        ],
+        [
+          "V52_Thread",
+          false,
+          false
+        ],
+        [
+          "Backup523",
+          false,
+          false
+        ]
+      ],
+      "flipped": 0,
+      "degenerate": 0,
+      "mm_per_repeat_p05_p50_p95": [
+        31.271411147770483,
+        32.00395343945409,
+        32.9976455119193
+      ],
+      "direction_error_deg_p05_p50_p95": [
+        0.5921048766773412,
+        6.144340562756333,
+        23.114493869956867
+      ],
+      "anisotropy_p05_p50_p95": [
+        1.0081473333033444,
+        1.0320289710731203,
+        1.101720756396349
+      ],
+      "anisotropy_max": 1.3812954856905022,
+      "repeat_32mm_within_10pct_surface_pct": 99.99674965601739
+    },
+    "0941": {
+      "uv_name": "Weave54",
+      "repeat_mm": 32.0,
+      "charts": 21,
+      "surface_mm2": 67996.08045032142,
+      "triangles": 468,
+      "old_layers": [
+        [
+          "PMX_UV",
+          true,
+          true
+        ]
+      ],
+      "flipped": 0,
+      "degenerate": 0,
+      "mm_per_repeat_p05_p50_p95": [
+        31.43458902630937,
+        31.99917012571325,
+        32.84135385699785
+      ],
+      "direction_error_deg_p05_p50_p95": [
+        0.09039528397786802,
+        4.396279547895074,
+        12.062537893974579
+      ],
+      "anisotropy_p05_p50_p95": [
+        1.002396018778548,
+        1.0325360314305618,
+        1.0893288719537584
+      ],
+      "anisotropy_max": 1.4640457410518184,
+      "repeat_32mm_within_10pct_surface_pct": 100.0
+    },
+    "0942": {
+      "uv_name": "Weave54",
+      "repeat_mm": 32.0,
+      "charts": 14,
+      "surface_mm2": 65315.13379255535,
+      "triangles": 468,
+      "old_layers": [
+        [
+          "PMX_UV",
+          true,
+          true
+        ]
+      ],
+      "flipped": 0,
+      "degenerate": 0,
+      "mm_per_repeat_p05_p50_p95": [
+        31.352722822841525,
+        31.983928731899702,
+        33.07312327853832
+      ],
+      "direction_error_deg_p05_p50_p95": [
+        0.33396501800657435,
+        5.291538548953868,
+        12.131517205478044
+      ],
+      "anisotropy_p05_p50_p95": [
+        1.0063186252999647,
+        1.034232183398635,
+        1.1002253001618332
+      ],
+      "anisotropy_max": 1.4242818484745337,
+      "repeat_32mm_within_10pct_surface_pct": 100.0
+    },
+    "0973": {
+      "uv_name": "Weave54",
+      "repeat_mm": 32.0,
+      "charts": 26,
+      "surface_mm2": 153533.75880627125,
+      "triangles": 2432,
+      "old_layers": [],
+      "flipped": 0,
+      "degenerate": 0,
+      "mm_per_repeat_p05_p50_p95": [
+        31.354495599335827,
+        32.00116725584921,
+        32.80005263535511
+      ],
+      "direction_error_deg_p05_p50_p95": [
+        0.33685831364433294,
+        3.0823711086538053,
+        8.348218038034693
+      ],
+      "anisotropy_p05_p50_p95": [
+        1.005914608916031,
+        1.0228833076978294,
+        1.0823387714733876
+      ],
+      "anisotropy_max": 1.5147356591431744,
+      "repeat_32mm_within_10pct_surface_pct": 99.96608426229764
+    }
+  },
+  "materials": {
+    "Dress": {
+      "source": "V52.1 · 雪白 · 柔缎",
+      "copy": "M1 · V52.1 · 雪白 · 柔缎",
+      "set": "SnowSatin",
+      "level": 1.0,
+      "group": "M1 · 白缎 · 32 mm"
+    },
+    "0937": {
+      "source": "V52.3 · 钴蓝 / 细缎折边 · G2",
+      "copy": "M1 · V52.3 · 钴蓝 / 细缎折边 · G2",
+      "set": "CobaltTwill",
+      "level": 0.65,
+      "group": "M1 · 蓝斜纹 · 32 mm"
+    },
+    "0938": {
+      "source": "V52.1 · 钴蓝长袖",
+      "copy": "M1 · V52.1 · 钴蓝长袖",
+      "set": "CobaltTwill",
+      "level": 1.0,
+      "group": "M1 · 蓝斜纹 · 32 mm"
+    },
+    "0939": {
+      "source": "V52.1 · 钴蓝长袖",
+      "copy": "M1 · V52.1 · 钴蓝长袖",
+      "set": "CobaltTwill",
+      "level": 1.0,
+      "group": "M1 · 蓝斜纹 · 32 mm"
+    },
+    "0940": {
+      "source": "V52.1 · 钴蓝外裙",
+      "copy": "M1 · V52.1 · 钴蓝外裙",
+      "set": "CobaltTwill",
+      "level": 1.0,
+      "group": "M1 · 蓝斜纹 · 32 mm"
+    },
+    "0941": {
+      "source": "34 · 31 · 上装 / cuff",
+      "copy": "M1 · 34 · 31 · 上装 / cuff",
+      "set": "CobaltTwill",
+      "level": 0.8,
+      "group": "M1 · 蓝斜纹 · 32 mm"
+    },
+    "0942": {
+      "source": "34 · 31 · 上装 / cuff",
+      "copy": "M1 · 34 · 31 · 上装 / cuff",
+      "set": "CobaltTwill",
+      "level": 0.8,
+      "group": "M1 · 蓝斜纹 · 32 mm"
+    }
+  },
+  "packed": {
+    "SnowSatin_NormalGL.png": "73e30c3211f2ea456829bcd0c2baa7359b87df231fc6382ad917623c1901fa9c",
+    "SnowSatin_Variation.png": "bf7b2c81278783d39d89b8124b7e7b256b4e02cbd49eb5cfb47c2ae2efe38c2f",
+    "SnowSatin_Fiber.png": "b984bb9008b51a2f1155ead48e96c827d7c5131a25ff335177296a2a6c960ee2",
+    "SnowSatin_Roughness.png": "6e2e0cd10e48cdc38dffcee5c03664381cad2db81fc044899789c0ee6b474337",
+    "CobaltTwill_NormalGL.png": "0f860c117f3af8774e0a3b085561ca8c5a05e4ac327edd150d59fd04e8620c03",
+    "CobaltTwill_Variation.png": "5155bb752b48a8c5af8b3bcdecdf4c964c4596a104c7aa7af4b4435212a8dff9",
+    "CobaltTwill_Fiber.png": "25579624e4c9c965ccc727f0e42e48d9628752144122b77488d22e5bab22cce5",
+    "CobaltTwill_Roughness.png": "ca2d38da3a91ab7b636ea57f26c6180bd748d9d66cd1b46903d58443adbce4a4"
+  },
+  "skin": {
+    "uv_name": "Skin54",
+    "method": "ANGLE_BASED",
+    "pack": "CONCAVE / CARDINAL",
+    "islands": 23,
+    "faces_per_island": [
+      64,
+      196,
+      196,
+      197,
+      198,
+      199,
+      204,
+      205,
+      207,
+      208,
+      208,
+      546,
+      546,
+      802,
+      830,
+      908,
+      911,
+      916,
+      923,
+      1201,
+      1202,
+      1918,
+      1941
+    ],
+    "seam_edges": 1365,
+    "triangles": 24910,
+    "overlap_pairs": 0,
+    "flipped": 0,
+    "degenerate": 0,
+    "coverage_pct": 60.63440184202874,
+    "min_uv_area": 2.2397030459420098e-08,
+    "stretch_median": 1.0294631149533233,
+    "stretch_p95": 1.140931968149484,
+    "stretch_max": 1.5809665889298448,
+    "uv_min": [
+      0.002332954900339246,
+      0.002462344244122505
+    ],
+    "uv_max": [
+      0.9976963400840759,
+      0.8886456489562988
+    ],
+    "texels_per_mm_2k_p05_p50_p95": [
+      1.2563935339563856,
+      1.5229892198401846,
+      1.7810589459461634
+    ],
+    "criteria": "Basis loop triangles. Positive area UV overlap by separating axes. Stretch is max/min singular value of triangle UV to surface mapping."
+  },
+  "geometry_unchanged": true,
+  "old_uv_and_active_unchanged": true,
+  "file_images_unpacked": [],
+  "sha256": "35089e6980eeade4115f2ca89532313f5c0ceed884d96762128046df2c2129dd",
+  "destination": "testM1.blend",
+  "verified_reopen": true
+}

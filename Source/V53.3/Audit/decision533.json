@@ -1,0 +1,53 @@
+{
+ "method": "F171. Horizontal projected width strictly between Z=1355 and Z=1418 mm. Includes 0937 0938 0939 0940. Excludes metal trim, hair and skin. Vertex sample for both sides.",
+ "sample": "F171",
+ "guide_equal": true,
+ "S0": {
+  "extents": [
+   -168.784912109375,
+   166.30642700195312
+  ],
+  "span": 335.0913391113281,
+  "tight": [
+   35,
+   36,
+   37,
+   38,
+   39,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   138,
+   139,
+   140,
+   141,
+   142,
+   149,
+   150,
+   151,
+   152
+  ],
+  "skin": 277.94
+ },
+ "S1": {
+  "extents": [
+   -160.3053436279297,
+   157.9859619140625
+  ],
+  "span": 318.29132080078125,
+  "tight": [
+   128,
+   129,
+   130,
+   131,
+   132
+  ],
+  "skin": 267.14
+ }
+}

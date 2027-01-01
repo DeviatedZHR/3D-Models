@@ -1,0 +1,176 @@
+{
+  "stage": "V54 cloth study / standalone, not applied to the character",
+  "size_px": 1024,
+  "tile_mm": 32.0,
+  "yarns_per_axis": 80,
+  "pitch_mm": 0.4,
+  "subpixel_grid": [
+    3,
+    3
+  ],
+  "sampling": "UV mapped in metres divided by 0.032 per repeat. Repeat / linear interpolation. U right, V up. Use the same UV set for Normal Map tangent generation.",
+  "units": "depth, crimp and fiber in mm. strength is the recommended Blender Normal Map strength. rough is linear roughness.",
+  "color": "BaseColor is sRGB. Other images are linear Non-Color. For overlay preserve old color and multiply it by 2 * Variation in linear space instead of using BaseColor. Avoid applying both gains.",
+  "normal": "Tangent space OpenGL +Y. Feed NormalGL to a Blender Tangent Normal Map. For a DirectX target invert green once.",
+  "masks": "Weave indicates warp coverage (white = warp crossing on top along V). Fiber indicates yarn filament glints (white = local bright strand). Roughness already incorporates a subdued version of both.",
+  "sets": {
+    "SnowSatin": {
+      "parameters": {
+        "srgb": "F5F1F6",
+        "thread": "5-end warp satin, step 2, 4 over and 1 under",
+        "depth": 0.013,
+        "crimp": 0.0062,
+        "fiber": 0.00078,
+        "rough": 0.39,
+        "strength": 0.55
+      },
+      "base_linear_rgb": [
+        0.9130986517934192,
+        0.8796223968878317,
+        0.9215818562772946
+      ],
+      "checks": {
+        "periodic_max_error": 6.659117701701689e-13,
+        "normal_length_max_error": 1.7404556274414062e-05,
+        "normal_z_min": 0.987025260925293,
+        "peak_to_peak_microns": 18.60210147534044,
+        "max_srgb_clamp": 0.0
+      },
+      "maps": {
+        "NormalGL": {
+          "file": "SnowSatin_NormalGL.png",
+          "sha256": "73e30c3211f2ea456829bcd0c2baa7359b87df231fc6382ad917623c1901fa9c",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 3
+        },
+        "Roughness": {
+          "file": "SnowSatin_Roughness.png",
+          "sha256": "6e2e0cd10e48cdc38dffcee5c03664381cad2db81fc044899789c0ee6b474337",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 1,
+          "min": 0.32643693685531616,
+          "max": 0.4626811742782593,
+          "mean": 0.3900001049041748
+        },
+        "Weave": {
+          "file": "SnowSatin_Weave.png",
+          "sha256": "ea3a5fbd70cc3046839e8923136bb6784961bb01fac0fb4abe8a1915f1d876b0",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 1,
+          "min": 0.003316046204417944,
+          "max": 0.9986564517021179,
+          "mean": 0.8031648397445679
+        },
+        "Fiber": {
+          "file": "SnowSatin_Fiber.png",
+          "sha256": "b984bb9008b51a2f1155ead48e96c827d7c5131a25ff335177296a2a6c960ee2",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 1,
+          "min": 0.05885275453329086,
+          "max": 0.9436699151992798,
+          "mean": 0.50523442029953
+        },
+        "Variation": {
+          "file": "SnowSatin_Variation.png",
+          "sha256": "bf7b2c81278783d39d89b8124b7e7b256b4e02cbd49eb5cfb47c2ae2efe38c2f",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 1,
+          "min": 0.479923278093338,
+          "max": 0.5187660455703735,
+          "mean": 0.5000000596046448
+        },
+        "BaseColor": {
+          "file": "SnowSatin_BaseColor.png",
+          "sha256": "dc129e41cf6d32966e6153fa284198533f6bb638c6bba011aa2f78ae02a4ff31",
+          "space": "sRGB",
+          "bits": 16,
+          "channels": 3
+        }
+      }
+    },
+    "CobaltTwill": {
+      "parameters": {
+        "srgb": "203775",
+        "thread": "2/2 twill advancing one step per pick",
+        "depth": 0.018,
+        "crimp": 0.008,
+        "fiber": 0.00105,
+        "rough": 0.52,
+        "strength": 0.7
+      },
+      "base_linear_rgb": [
+        0.014443843596092545,
+        0.0382043715953465,
+        0.17788841598362912
+      ],
+      "checks": {
+        "periodic_max_error": 7.083222897108499e-13,
+        "normal_length_max_error": 1.823902130126953e-05,
+        "normal_z_min": 0.9764312505722046,
+        "peak_to_peak_microns": 25.20929596920846,
+        "max_srgb_clamp": 0.0
+      },
+      "maps": {
+        "NormalGL": {
+          "file": "CobaltTwill_NormalGL.png",
+          "sha256": "0f860c117f3af8774e0a3b085561ca8c5a05e4ac327edd150d59fd04e8620c03",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 3
+        },
+        "Roughness": {
+          "file": "CobaltTwill_Roughness.png",
+          "sha256": "ca2d38da3a91ab7b636ea57f26c6180bd748d9d66cd1b46903d58443adbce4a4",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 1,
+          "min": 0.4499443769454956,
+          "max": 0.5913965702056885,
+          "mean": 0.5199999213218689
+        },
+        "Weave": {
+          "file": "CobaltTwill_Weave.png",
+          "sha256": "80cf1bec1815768c5dcc0fd53a143007f714e143b0ae6af4557d70db01fef466",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 1,
+          "min": 0.0014415844343602657,
+          "max": 0.998550534248352,
+          "mean": 0.49999916553497314
+        },
+        "Fiber": {
+          "file": "CobaltTwill_Fiber.png",
+          "sha256": "25579624e4c9c965ccc727f0e42e48d9628752144122b77488d22e5bab22cce5",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 1,
+          "min": 0.05554908514022827,
+          "max": 0.9473631978034973,
+          "mean": 0.5061125159263611
+        },
+        "Variation": {
+          "file": "CobaltTwill_Variation.png",
+          "sha256": "5155bb752b48a8c5af8b3bcdecdf4c964c4596a104c7aa7af4b4435212a8dff9",
+          "space": "Non-Color",
+          "bits": 16,
+          "channels": 1,
+          "min": 0.4625188708305359,
+          "max": 0.5360395312309265,
+          "mean": 0.4999999403953552
+        },
+        "BaseColor": {
+          "file": "CobaltTwill_BaseColor.png",
+          "sha256": "6170517ed765c60b5115228ffb83dade32b6840a8a95174674a2776f72d8d54f",
+          "space": "sRGB",
+          "bits": 16,
+          "channels": 3
+        }
+      }
+    }
+  }
+}

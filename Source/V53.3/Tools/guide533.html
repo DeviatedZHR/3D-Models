@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><title>基石少女 V53.3 ／ 裙摆与袖线</title>
+<style>
+*{box-sizing:border-box} body{margin:0;width:2384px;height:2448px;background:#edf2f6;color:#142e47;font:25px/1.35 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+main{margin:0 56px}
+header{height:146px;border-bottom:2px solid #c8d5df;display:flex;align-items:center;justify-content:space-between}
+.k{color:#08756f;font:bold 20px Arial;letter-spacing:4px}h1{font-size:47px;line-height:1.3;margin:5px 0 0;letter-spacing:1.8px}aside{text-align:right;font-size:23px;color:#4d6680}aside b{font:600 26px/1.7 'Microsoft YaHei';color:#183750}
+.legend{display:flex;height:64px;align-items:center;justify-content:space-between;font-weight:600;font-size:25px}.links{display:flex;gap:23px;align-items:center}
+i{display:inline-block;width:57px;vertical-align:middle;border-top:5px solid #087f79;margin-right:11px}i.q0{border-top:5px dashed #64529c}
+.cols,.row{display:grid;grid-template-columns:740px 740px 744px;gap:24px}
+.cols>div{height:60px;background:#e0e7f0;border-radius:10px;display:flex;align-items:center;padding:0 24px;justify-content:space-between;font-weight:bold}.cols>div:nth-child(1){background:#e8e5f5;color:#504180}.cols>div:nth-child(2){background:#d1e9e7;color:#06655e}.cols .label{font:700 25px Arial;letter-spacing:2px}
+h2{height:75px;font-size:30px;margin:0;display:flex;align-items:center;gap:16px;letter-spacing:.7px}h2 span{font-size:24px;font-weight:normal;color:#425e75;letter-spacing:0px}h2 em{font:700 28px Arial;color:#007d78;margin-right:5px}h2 aside{margin-left:auto;font-size:22px;letter-spacing:0;font-weight:normal}
+figure{position:relative;margin:0;background:linear-gradient(154deg,#fbfcfd,#e1eaf0);overflow:hidden;border-radius:14px;box-shadow:0 0 0 1px #d1dfe8 inset}
+figure:nth-child(3){background:white}figure>img,figure>svg{position:absolute;left:0;top:0;width:100%;height:100%}
+svg text{fill:#4d647a;font-size:21px;}svg text.hot{font-weight:bold;font-size:24px;fill:#143956}svg text.num{font-size:32px;fill:#087d78;font-weight:bold}svg text.del{fill:#9d552f;font-size:23px}
+footer{margin:25px 0 0;border-top:2px solid #ccd8e0;line-height:1.55;color:#4d667e;font-size:22px;padding-top:11px}footer b{color:#122f4b;margin-right:12px}
+svg text.num0,svg text.num1{font-size:34px;fill:#64529c;font-weight:bold}svg text.num1{fill:#087e73}
+.row{height:600px}#white figure:not(:last-child){background:linear-gradient(145deg,#e5edf3,#c6d5e0)}
+</style>
+<body><main>
+<header><div><div class="k">KEYSTONE　 /　 V53.3</div><h1>裙摆与袖线</h1></div><aside><b>F171　自然垂臂 · 正交前视</b><br>角色右侧，画面左侧　 /　 同一行使用相同的取景范围</aside></header>
+<div class="legend"><div>基石少女　<span style="color:#56748c;font-weight:400">／　实模与手绘参考对照</span></div><div class="links"><span><i class="q0"></i>S0 · 原轮廓</span><span><i></i>S1 · 调整后</span><span><i style="border-top:5px dotted #d92e4f"></i>手绘参考线</span></div></div>
+<div class="cols"><div><strong class="label">S0</strong>V53.2 · R1 对照</div><div><strong class="label">S1</strong>V53.3 调整后</div><div><strong>三条轮廓叠加</strong><span style="font-size:22px;color:#48637c;font-weight:400">等比例坐标　mm</span></div></div>
+<h2><em>01</em> 白裙右侧轮廓　<span>单独展示白裙，观察腰部到裙摆的过渡</span><aside></aside></h2>
+<div class="row" id="white"></div>
+<h2><em>02</em> 蓝色外衣轮廓　<span>保留白裙，隐藏手臂、袖子与饰件。侧缘止于下摆转角，未计入底边</span><aside></aside></h2>
+<div class="row" id="blue"></div>
+<h2><em>03</em> 右袖内缘　<span>画面左侧为主袖，右侧为衣身，观察两者间的空隙</span><aside></aside></h2>
+<div class="row" id="arm"></div>
+<footer><b>测量说明</b>沿手绘线覆盖的高度每隔 1 mm 取样。白裙与外衣取模型右侧的最外点，主袖取最靠近躯干的点。统计各高度上实模与手绘线的水平距离。<br><b>读图方法</b>横坐标为到身体中线的距离，向左增大。纵坐标为离地高度。红色虚线根据截图中的手绘点换算，仅供判断轮廓走向。</footer>
+</main>
+<script>
+const M=__MODEL__,ks=['S0','S1'],c=['#64529c','#007f79'],hand='#d92e4f';
+const text=(x,y,s,cls='',anchor='start')=>'<text x="'+x+'" y="'+y+'" class="'+cls+'" text-anchor="'+anchor+'">'+s+'</text>';
+const line=(x,y,a,b,stroke='#dbe4eb',width=1.5,dash='')=>'<path d="M'+x+' '+y+'L'+a+' '+b+'" stroke="'+stroke+'" stroke-width="'+width+'" stroke-dasharray="'+dash+'"/>';
+const poly=(data,X,Y,color,thick,dash='',opacity=1)=>'<polyline fill="none" stroke="'+color+'" stroke-width="'+thick+'" opacity="'+opacity+'" stroke-dasharray="'+dash+'" stroke-linejoin="round" stroke-linecap="round" points="'+data.map(([x,z])=>X(x).toFixed(2)+','+Y(z).toFixed(2)).join(' ')+'"/>';
+function panel(id,k,a){
+ const m=M[k],p=m.camera[id],d=m.data[id];
+ const X=x=>370+(p.cx-x)*p.scale,Y=z=>300+(p.cz-z)*p.scale;
+ const path=poly(d.trace,X,Y,'white',7.7,a?'':'12 7',.95)+poly(d.trace,X,Y,c[a],4.3,a?'':'12 7')
+      +poly(d.hand,X,Y,'white',7,'2 11',.95)+poly(d.hand,X,Y,hand,4.8,'2 11');
+ return '<figure><img src="data:image/png;base64,'+p.img+'"><svg viewBox="0 0 740 600">'+path+'</svg></figure>'
+}
+function chart(id){
+ const [x0,x1,z0,z1,sc,dx,dy]={white:[280,40,1180,820,1.39,40,40],blue:[300,60,1250,800,1.13,40,50],arm:[230,90,1220,1020,2.48,20,20]}[id];
+ const w=(x0-x1)*sc,h=(z0-z1)*sc,top=286-h*.5,left=255-w*.5;
+ const X=x=>left+(x0-x)*sc,Y=z=>top+(z0-z)*sc;
+ let art='';
+ for(let x=x0;x>=x1;x-=dx)art+=line(X(x),top,X(x),top+h)+text(X(x),top+h+33,String(x),'','middle');
+ for(let z=z0;z>=z1;z-=dy)art+=line(left,Y(z),left+w,Y(z))+text(left-10,Y(z)+7,String(z),'','end');
+ for(let a=0;a<=1;a++)art+=poly(M[ks[a]].data[id].trace,X,Y,c[a],a?4.3:4.1,a?'':'10 7');
+ art+=poly(M.S0.data[id].hand,X,Y,'white',6.4,'2 9')+poly(M.S0.data[id].hand,X,Y,hand,4.4,'2 9');
+ art+=line(468,61,468,525)+text(506,104,'与手绘线的','hot')+text(506,142,'平均水平距离');
+ for(let a=0;a<2;a++){
+  const met=M[ks[a]].metrics[id],y=204+162*a;
+  art+=line(507,y-7,551,y-7,c[a],5,a?'':'9 6')+text(567,y,ks[a],'hot')
+      +text(505,y+49,met.mean.toFixed(1)+' mm','num'+a)+text(506,y+90,'最大 '+met.max.toFixed(1)+' mm');
+ }
+ return '<figure><svg viewBox="0 0 744 600">'+art+'</svg></figure>'
+}
+for(let id of ['white','blue','arm']){
+ const e=document.getElementById(id),met=M.S0.metrics[id];
+ e.previousElementSibling.querySelector('aside').textContent='测量范围　Z '+met.z.join('–')+' mm';
+ e.innerHTML=ks.map((k,i)=>panel(id,k,i)).join('')+chart(id);
+}
+</script></body></html>
