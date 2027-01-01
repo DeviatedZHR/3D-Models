@@ -1,12 +1,11 @@
 {
-  "tag": "V68",
-  "motion": "V68",
-  "output": "基石少女-V68-互动.html",
+  "tag": "V69",
+  "motion": "V69",
+  "output": "基石少女-V69-互动.html",
   "source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3",
-  "sha256": "e849b76d42b78d2a790d8939888d2eddecff0880f8718cb83548ba204e4b5de9",
-  "size": 289721824,
+  "sha256": "be07b0ddfe88310ff75e7259a3aaf8d6a02f2627c567e23416d9f447d922533a",
+  "size": 305830468,
   "baseline": "be37dcd5673c6bdc0bbd2a1a2195b368d92d036457f1513fcec6c71698d436a7",
-  "samples": 1627,
-  "clips": 8,
-  "page_source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3"
+  "samples": 1703,
+  "clips": 9
 }

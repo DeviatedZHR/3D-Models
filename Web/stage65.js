@@ -91,16 +91,17 @@ function stage65(T,scene,play,engine,p){
   const tar=p.focus;
   wisp.visible=u.key===3&&!!tar.xyz;
   if(wisp.visible){
-   const t=u.frame,k=tar.at,b=s((t-k)/4),a=s((t-5)/9)*(1-s((t-k-23)/15));
+   const t=u.frame,k=tar.at,b=s((t-k+6)/13),a=s((t-5)/9)*(1-s((u.progress-.82)/.14));
    const [x,y,z]=tar.xyz;
    let hand=new V();
    for(const i of tar.ids){hand.x+=pos[i*3];hand.y+=pos[i*3+1];hand.z+=pos[i*3+2]}
    hand.multiplyScalar(1/tar.ids.length);
    wisp.position.set(x,y,z).lerp(hand.add(new V(...tar.offset)),b);
-   wisp.position.z+=.14*s((t-k-18)/23);
+   // The light hovers just beyond the open hand. Keep a moving visual focus on each reach.
+   wisp.position.z+=b*(.052+.022*Math.sin(u.time*3.2));wisp.position.y-=b*(.039+.014*Math.cos(u.time*2.6));
    spark.material.opacity=a;glow.material.opacity=a;spark.rotation.z=u.time*2.8;
    for(let i=0;i<dots.length;i++){
-    const q=i*2.4+u.time,rr=.026+.009*(i%4)+.075*s((t-k-12)/32);
+    const q=i*2.4+u.time,rr=.026+.009*(i%4)+.019*s((t-k-12)/32);
     dots[i].position.set(rr*Math.cos(q),rr*Math.sin(q),rr*Math.cos(q*.7));
     dots[i].material.opacity=a
    }

@@ -1,0 +1,110 @@
+{
+ "greet": [
+  "name",
+  "title",
+  "start",
+  "count",
+  "sha",
+  "blocks",
+  "input",
+  "max_axis_mm",
+  "top",
+  "bytes"
+ ],
+ "talk": [
+  "name",
+  "title",
+  "start",
+  "count",
+  "sha",
+  "blocks",
+  "input",
+  "bytes",
+  "max_axis_mm",
+  "top"
+ ],
+ "bow": [
+  "name",
+  "title",
+  "start",
+  "count",
+  "sha",
+  "blocks",
+  "input",
+  "bytes",
+  "max_axis_mm",
+  "top"
+ ],
+ "bend": [
+  "name",
+  "title",
+  "start",
+  "count",
+  "sha",
+  "blocks",
+  "input",
+  "bytes",
+  "max_axis_mm",
+  "top"
+ ],
+ "turn": [
+  "name",
+  "title",
+  "start",
+  "count",
+  "sha",
+  "blocks",
+  "input",
+  "max_axis_mm",
+  "top",
+  "bytes"
+ ],
+ "seat": [
+  "name",
+  "title",
+  "start",
+  "count",
+  "sha",
+  "blocks",
+  "input",
+  "max_axis_mm",
+  "top",
+  "bytes"
+ ],
+ "idle": [
+  "name",
+  "title",
+  "start",
+  "count",
+  "sha",
+  "blocks",
+  "input",
+  "max_axis_mm",
+  "top",
+  "bytes"
+ ],
+ "soft": [
+  "name",
+  "title",
+  "start",
+  "count",
+  "sha",
+  "blocks",
+  "input",
+  "max_axis_mm",
+  "top",
+  "bytes"
+ ],
+ "drink": [
+  "name",
+  "title",
+  "start",
+  "count",
+  "sha",
+  "blocks",
+  "input",
+  "bytes",
+  "max_axis_mm",
+  "top"
+ ]
+}

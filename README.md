@@ -1,10 +1,10 @@
-# 基石少女 · V68　流萤，前倾取物
+# 基石少女 · V69　听澜
 
-当前标签为 **V68**，按现存历史顺序补录。各版能力见 [版本索引](版本索引.md)。
+当前标签为 **V69**，按现存历史顺序补录。各版能力见 [版本索引](版本索引.md)。
 
 在 Windows 上双击「恢复版本.cmd」并输入版本号，或运行以下命令。恢复会校验每个文件，在仓库旁的 Restored 中新建独立目录。已有文件和当前检出分支保持不变。脚本需要 Python 3.12、Git 与 Git LFS。
 
-    python -B -X utf8 history.py V68 --fetch
+    python -B -X utf8 history.py V69 --fetch
 
 从 GitHub 新克隆时请保留完整历史与标签。只有本机缺少所选版的大文件时，带 --fetch 才会从 origin 下载。使用 --verify 仅核验，使用 --models 仅还原 Blender 文件。列出本地标签可用 --list。新目录为工作副本，需另行保存新修改。
 

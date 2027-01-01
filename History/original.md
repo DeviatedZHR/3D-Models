@@ -1,58 +1,43 @@
-# 基石少女 V68 · 流萤
+# 基石少女 V69 「听澜」
 
-2027 年 1 月 1 日。基于 V67 的独立网页候选版。动作重定向明显改善了前倾，衣料仍未达到通用动作验收标准。保留 V54.1-B1 定档、V62-X2 源文件和 V67。未替换母版或在线站点。
+D:\model\V69 是从 V68 派生的网页预览分支。保留 V62-X2 的静态网格、发型和 V34 眼型。未改写 Blender 母版。V68 的 Unseen/Temp 中 takes-reach.npy、takes-reach.json 和 Unseen/Audit 中 joints68-reach.json 在排查时被重算，核对文件指纹未变，时间戳有变化。
 
 ## 观看
 
-Review 内三段无声视频均为本机 Edge WebGL 实际计算，物理按 60 Hz 推进，按 30 fps 编码为 1440 × 900。分段录制从相同初态推进，拼接前重叠画面差值为零。离线录制速度不代表设备的实时帧率。
+Review 中有三个 1440 × 900、30 fps 的无声实录和一个可离线打开的网页。均为同一角色的真实 WebGL 网格。主片为固定时间步录制，播放流畅度不代表本机交互帧率。
 
-- 基石少女-V67与V68-同动作对照.mp4，9.2 秒。CMU 15_06 原文件 1–961，双方各 221 个姿态，机位、照明与播放进度相同。左侧 V67，右侧 V68。
-- 基石少女-V68-流萤-双机位.mp4，33 秒。落座起身、交谈、抱臂、取物和转步。左侧看全身，右侧看衣料和身体的相对运动。
-- 基石少女-V68-独立动捕实测.mp4，30.27 秒。前倾拾取、侧身穿衣、行走右转、饮水和套头穿衣。橙色标记仅表示两次采样中至少一次出现跨部件相交。标记不包括同片自交、白裙折边与裙身的固定结构重叠。手势无实体道具。
-- 基石少女-V68-互动.html，约 290 MB。适用于桌面 Edge 本地打开，需启用 WebGL。含近景、陪伴、视线和动作切换。单选「探手」可查看额外的大幅度躯干动作，深弯腰仍容易挤压衣层。
+| 文件 | 内容 |
+| --- | --- |
+| 基石少女-V69-听澜-双机位.mp4 | 31 秒，轻步、致意、交谈、探手取光、落座起身、倾听。同步正面与侧面 |
+| 基石少女-V68与V69-同动作对照.mp4 | 11.4 秒，左旧右新，0 秒俯身拾取，5.7 秒饮水手势。两版采用相同原片区间，分别重定向和解算 |
+| 基石少女-V69-独立动捕实测.mp4 | 25.67 秒，俯身拾物、轻抿咖啡、缝纫。画面标出同片自交和跨部件相交。一个视频帧涵盖最多两个 60 Hz 采样步，其中任一步检出即标记 |
+| 基石少女-V69-互动.html | 用 Edge 或 Chrome 本机打开，可选 9 个动作。拖动环视，滚轮缩放，双击复位。点选下一动作会排队衔接 |
 
-## 本版处理
+主片沿用 V45 轻步、开心鞠躬的原始动捕选择，分别采用 Bandai Namco Research 的 dataset-2_walk_feminine_001 和 dataset-1_bow_happy_001。取物的光点用于提示目标。饮水和缝纫演示手势，未加入杯子或针线。网页授权记录中提到的抱臂、探手等历史条目不代表本版菜单。可播放的动作以 Temp/web.json 为准。
 
-**M · 模型和动作**　V67 和 V68 的绑定网格文件逐字节一致，保持 V34 眼型与现有头发轮廓。V62-X2 源文件指纹见 Audit/web68.json。沿用招手、转步、落座与倾听。交谈、抱臂、取物和探手以同一方法重新从 BVH 映射。按髋到颈的方向提取躯干倾角，分配给腰与胸，保留骨盆移动、两脚支撑和肩带先导，在胸部局部坐标系处理手臂。没有给个别测试动作添加逐帧补偿。取物时角色脊柱至颈部标记在矢状面的前倾峰值由 9.10° 增至 41.01°，见 Motion/Audit/motion68.json。
+## 变更
 
-**C · 衣料接触**　根据躯干前倾、大腿支撑和下摆倾角调节前后片的重力下垂。根据压缩程度将接触修正分散到邻近衣料，减弱坐姿腰侧的过度避让。保留袖根约束，在相连的近直线材料路径上增加抗拉修正。所有处理都由姿态和实时几何驱动。短段修正为有限次数的迭代，存在残余拉伸。
+- 用两侧髋关节的中点到颈根估计躯干方向，近脸手腕按手臂长度与肩宽作软 IK。未使用衣料结果反向压低动作幅度。仍保留既有站姿重定向中的支撑和大角度过渡。
+- 将给裙片用的座面承托限定在蓝外衣合适的绑定高度。深弯腰时前襟不再跟随裙摆被拉向座面。薄壳同片的两面用绑定关系配对，按邻域旋转和多轴分离检测局部推开重叠，缝边保持相连。通用解算不按片名或时间码修补姿态。
+- 依据 Motion/Audit 的 24 Hz 无过渡主姿态，饮水躯干峰值从 16.62° 回到 9.74°，原始动捕为 10.16°。俯身拾取从 43.50° 变为 47.05°，原始动捕为 47.59°。采用整体相对竖直方向的三维倾角。近脸腕距误差改进不能证明手与嘴唇或道具接触。
 
-**R · 网页运行**　网页内含 8 段共 1,627 个主姿态，实时计算二次运动。交互页在 Edge 上通过 16 项功能检查。三段成片共 2,174 帧，已解码核对画面和采样顺序。连续表演回归 2,000 步中有 7 步额外相交，其中左右手 1 步、蓝色外衣与白裙 6 步。165 个缝点闭合。座凳可见的 2,136 步中未检出座凳穿入。交付物核验通过，物理零额外相交条件未通过，见 Audit/release.json 和 Audit/proof-release.json。
+## 两种对照
 
-## 复测结果
+下表为同步左右画面各自的完整解算。每段 341 步，几何相交计数不等同于可见破面次数。检查 6 个衣片内部和 1,013 组跨部件组合，扣除原有的白裙折边重合。局部伸长取 35 mm 材料线窗口的最大值。
 
-CMU 13_05 坐下起身共 404 步，取 32 条固定材料线。跨部件额外相交为 0 步，裙片自交由 30 步增至 42 步。整线相对起始姿态的最大伸长由 6.68% 降至 4.24%，35 mm 窗口相对中性网格的最大伸长由 20.96% 降至 17.70%。见 ClothQA/final-comparison.json 与 Regression/V68-self-seat-checked.json。
+| 动作 | 同片自交步数 | 跨部件相交步数 | 局部最大伸长 |
+| --- | ---: | ---: | ---: |
+| CMU 111_18 俯身拾取 | 177 → 0 | 186 → 155 | 27.64% → 27.94% |
+| CMU 79_38 饮水手势 | 85 → 15 | 0 → 25 | 18.59% → 17.39% |
 
-下表比较同一批五段动捕。A 组三段在初次测量后转作回归，B 组两段预先锁定，结果未参与调参。全部以相同的 60 Hz 口径统计。第 2 行用于隔离物理变化，使用与第 3 行相同的量化动作。第 1 行和第 3 行是两版直接对比。
+另取完整的 CMU 111_17、79_41 和 79_05，未逐段调整。左右实验都读取相同的 V69 新姿态和相同的衣片输入，单独比较 V68 与 V69 网页物理。1,539 步内，同片自交由 155 步降至 6 步，自交三角形对累计由 15,881 降至 15。跨部件相交仍为 328 步。局部峰值由 55.07% 降至 44.31%，整条材料线的最大伸长由 15.54% 降至 15.17%。165 个缝点的偏差为零。独立拾物原片倾角 86.48°，角色只有 54.71°，极限俯身的还原仍有明显差距。遮挡抽查不能证明所有相交都不可见。
 
-| 组合 | 跨部件相交步数 | 同片自交步数 | 整线最大伸长 | 35 mm 最大伸长 |
-| --- | ---: | ---: | ---: | ---: |
-| V67 原动作与物理 | 38 / 1813 | 52 / 1813 | 9.86% | 33.29% |
-| V68 动作与 V67 物理 | 414 / 1813 | 264 / 1813 | 9.86% | 34.76% |
-| V68 动作与物理 | 234 / 1813 | 478 / 1813 | 10.23% | 34.10% |
+连续连播回归共 1,906 步，覆盖主片并延长检查尾段。其中 123 步同片自交，113 步涉及蓝色外衣。250 步有跨部件相交，包含鞠躬时的双手。单独落座回归 404 步中同片自交 5 步，跨部件相交 0 步。尚未达到通用动作免检，保留原始失败标记。
 
-V68 的跨部件相交集中于前倾拾取 186 步和侧身穿衣 48 步。全组双脚与衣料按各自原始时序评估。五段检查覆盖 1,013 组配对和六片裙料，步数不等于肉眼可见帧数或穿透深度。统计未覆盖共面重合、未列配对和步间瞬态。完整数据及指纹见 Audit/combined.json、Unseen/README.md 和 UnseenB/README.md。
+## 复核和来源
 
-独立片中躯干由双髋中点指向颈根，以三维倾角评估。拾取峰值原片 47.59°，V67 为 7.09°，V68 为 43.50°。套头穿衣平均绝对误差由 5.43° 降至 2.52°。饮水峰值原片 10.16°，V68 为 16.62°，轻微前倾仍有放大。此口径与同动作对照片的矢状面角度不同。
+从 D:\model 运行 Python 的 -B -X utf8 模式，按顺序执行 V69/Tools/verify-proof.py、V69/Tools/verify69.py 和 V69/Tools/check69.py。Audit/index69.json 记录四份成品的指纹。零相交检查与成品完整性分开保存。Motion、Folds、Unseen 三个目录中的 README.md 各自说明重定向、固定旧姿态试验和留出验证。固定旧姿态的数值不作为左右对照影片的结果。
 
-下一轮优先处理深弯腰时的腰侧、胸前饰带及白裙大腿接触，把同片防折入和相邻层间距一起约束。小幅饮水动作应复核骨架中性姿态。继续保留大幅度屈髋。未验证移动端、任意实时输入和长时间运行稳定性。
-
-## 复建与核对
-
-在 D 盘 model 根目录执行，保留既有分支依赖。仅复核时运行下列命令。重拍会更新本版视频与记录，应使用独立工作副本。
-
-~~~powershell
-python -B -X utf8 V68/Tools/verify68.py
-python -B -X utf8 V68/Tools/verify-proof.py
-python -B -X utf8 V68/Tools/check68.py
-~~~
-
-1. 动作入口为 V68/Motion/Tools/transfer68.py。Blender 5.3.1 后台离线执行 -P V68/Motion/Tools/export68.py -- V68/Motion talk cross bend reach。资料来自 V58、V62、V64、V65、V67 和 V54.1 网页共用资源。保留 Audit/greet.json 和各版本的源数据。
-2. 本版 Tools 内依次运行 props.py、pack68.py、strain68.py、join68.py、web68.py，使用默认参数。拍摄主页面运行 web68.py --test --film。对比和实测页面分别由 duo68.py 和 proof68.py 生成，后者依赖两组验证数据。旧版装配与验证脚本副本隔离于 Temp/legacyTools。
-3. run-capture.ps1 使用独立的新 Tag 录制。分段录制通过 CAP_FIRST 和 CAP_END 指定左闭右开区间，主片 Tag 以 part 起始，实测以 proofPart 起始，重叠两帧，用 stitch68.py 检查合并。对照片用 duo 开头的 Tag 录制 276 帧。Blender 后台用 -P V68/Tools/reel.py -- 拍摄目录名 编码。交互检查加 -TestUI。物理测试需同时更新 Regression、ClothQA、SeatQA 和两组独立测试记录。
-
-## 素材与参考
-
-动作采用本地已有的 [CMU Graphics Lab](https://mocap.cs.cmu.edu/) 数据，NSF EIA-0196217 资助，Bruce Hahne 转为 MotionBuilder BVH。招手沿用 Bandai Namco Research Motiondataset 素材。出处、片段、许可和变更见 Tools/credits.txt、Motion/Audit/upper65-sources.json 与两组 Audit/provenance.json。供本机非商业学习预览。
-
-参考 [ozz-animation 双骨骼 IK](https://github.com/guillaumeblanc/ozz-animation/tree/master/samples/two_bone_ik) 和 [PositionBasedDynamics](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics) 的约束思路，结合项目已有骨架与网页解算实现。未引入外部运行时依赖。
+- [Bandai Namco Research Motiondataset](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset) © 2022 Bandai Namco Research Inc. All Rights Reserved. [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。已选段、重采样并重定向，仅供个人非商业学习与预览。
+- [CMU Graphics Lab Motion Capture Database](https://mocap.cs.cmu.edu/)。The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. BVH 转换由 Bruce Hahne 完成。各片段与来源指纹见 Motion 与 Unseen 的 Audit 目录。
+- 物理参考 [PositionBasedDynamics 布料碰撞示例](https://github.com/InteractiveComputerGraphics/PositionBasedDynamics/blob/master/pyPBD/examples/cloth_collision.py)、XPBD 与 [three-vrm](https://github.com/pixiv/three-vrm)。网页薄壳和折叠处理为本工程实现，未直接移植完整布料引擎。
