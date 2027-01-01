@@ -1,0 +1,33 @@
+{
+ "sha256": "e744b4c86727f08b7bd6ede51e0d91d0a660d750109200c4c9587f4d00cd3567",
+ "models": {
+  "P0": {
+   "tracked": 94683,
+   "frames": 175,
+   "error_mm": 0.0,
+   "sewn_frames": 0,
+   "sewn_error_mm": 0.0
+  },
+  "P1": {
+   "tracked": 94683,
+   "frames": 175,
+   "error_mm": 0.0,
+   "sewn_frames": 0,
+   "sewn_error_mm": 0.0
+  },
+  "P2": {
+   "tracked": 94683,
+   "frames": 175,
+   "error_mm": 0.0,
+   "sewn_frames": 0,
+   "sewn_error_mm": 0.0
+  },
+  "P3": {
+   "tracked": 94683,
+   "frames": 175,
+   "error_mm": 0.0,
+   "sewn_frames": 172,
+   "sewn_error_mm": 6.103515625e-05
+  }
+ }
+}

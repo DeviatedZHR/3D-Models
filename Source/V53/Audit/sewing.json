@@ -1,0 +1,45 @@
+{
+ "error_mm": 0.0002561341361797531,
+ "host_error_mm": 6.103515625e-05,
+ "peak": 1.4394520153910668,
+ "contacts": {},
+ "vertices": 1455,
+ "quads": 1193,
+ "segments": [
+  [
+   0,
+   423
+  ],
+  [
+   423,
+   519
+  ],
+  [
+   519,
+   615
+  ],
+  [
+   615,
+   711
+  ],
+  [
+   711,
+   807
+  ],
+  [
+   807,
+   903
+  ],
+  [
+   903,
+   999
+  ],
+  [
+   999,
+   1455
+  ]
+ ],
+ "uv": "eight non-overlapping islands",
+ "max_surface_relief_mm": 1.3743773776959816,
+ "checked": "F000:171. Self + skin / torso coat / lapel / metal / side / chain / ribbons / head. Base Dress shares the sewn surface, excluded."
+}
