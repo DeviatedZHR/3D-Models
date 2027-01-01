@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>基石少女 · V53.10　衣层与全身形变</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f6;color:#182f48;font:15px/1.6 'Microsoft YaHei UI','Segoe UI',sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1640px;margin:auto;padding:22px 32px 10px}header,.flex,h2,footer,.bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header,h2,footer{justify-content:space-between}header{margin:0 0 15px}h1,h2,h3,p{margin:0}h1{letter-spacing:.2px;font-size:27px;font-weight:700}small{color:#096e71;font-weight:bold;letter-spacing:2.4px}button{background:#fff;border:1px solid #c9d6e2;color:#294662;border-radius:6px;padding:8px 12px;cursor:pointer;font:inherit;line-height:1.25}button:hover{background:#edf6fa;border-color:#489992}button.on{background:#007772;color:white;border-color:#007772}nav{display:flex;flex-wrap:wrap;gap:3px;background:#dfe7ef;border-radius:10px;padding:5px}nav button{background:none;border:0;font-weight:600}nav button.on{background:#183554}article,section,.bar,.info{background:white;border:1px solid #cdd9e5;border-radius:11px;overflow:hidden}.bar,.info{padding:12px 15px;margin:0 0 13px}.info{margin:13px 0 0;color:#425b70}.info b,p b{color:#026d6b}
+.grid{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:15px;align-items:start}
+h2{font-size:19px;line-height:1.5;padding:10px 15px}h2 span{font-size:14px;font-weight:400;color:#516780}.win{border-color:#65b6a9}.win h2{background:#dff2ef}
+img{display:block;cursor:zoom-in;max-width:100%;margin:auto;object-fit:contain}.scene{background:linear-gradient(155deg,#f7f9fd,#e3eaf2);position:relative}.scene img{width:100%;height:min(60vh,670px)}.scene.tall img{height:min(69vh,850px)}.four .scene img{height:min(56vh,735px)}.row{display:flex;justify-content:space-around;text-align:center;padding:10px 4px;color:#50677e;font-size:13px}.row b{display:block;color:#114b54;font:600 21px/1.6 Consolas,monospace}section{padding:16px 20px}section p{margin:.6em 0;font-size:14px}h3{font-size:18px;padding-bottom:9px}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}th,td{padding:6px 8px;border-bottom:1px solid #e6edf1}th{background:#f1f5fa}th:first-child,td:first-child{text-align:left}td:nth-child(3){color:#00736e;font-weight:600}
+footer{color:#627791;font-size:13px;margin-top:12px}
+#slider{flex:1;min-width:180px;accent-color:#007873}input{cursor:pointer}#f{font-family:Consolas;font-weight:bold}dialog{border:0;padding:8px;border-radius:12px;background:#eef3f8;max-width:97vw;max-height:98vh}dialog::backdrop{background:rgba(8,29,44,.78)}dialog img{width:auto;max-height:94vh;height:91vh;cursor:zoom-out}.frame{display:block;width:100%;border:0;height:866px}svg.rig{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+@media(max-width:1070px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}.four .scene img{height:40vh}main{padding:14px}.wide{grid-template-columns:100%}.wide section{overflow:auto}}@media(max-width:670px){.grid{gap:7px}button{padding:6px;font-size:12px}header{margin-bottom:8px}h1{font-size:22px}h2{font-size:16px;padding:6px}h2 span{font-size:11px}.scene img{height:30vh}.scene.tall img{height:40vh}main{padding:8px}.row{font-size:10px;flex-wrap:wrap}.row b{font-size:15px}.info{font-size:13px}.bar{padding:8px}section{padding:10px}td,th{font-size:12px;padding:4px}nav{gap:1px}}
+</style></head>
+<body><main><header><div><small>基石少女　 /　 V53.10　　试版复核</small><h1 id="title">衣层贴合与全身形变</h1></div><nav id="nav"></nav></header>
+<div id="out"></div><footer><span>W2　V53.9 对照　　 X1　本轮候选　　 D　女管理员　　 X　小刻</span><span>点击图像放大　 ·　左右键切换　 ·　Esc 退出放大</span></footer></main>
+<dialog id="zoom" onclick="this.close()"><img id="big" alt="放大效果"></dialog>
+<script>
+const photos=@@PHOTOS@@,info=@@INFO@@,motion=@@MOTION@@,sections5310=@@SECTIONS@@;
+const $=s=>document.getElementById(s),out=$('out'),titles={fit:'衣层贴合',knee:'屈膝对照',round:'八向全身',cut:'纵横剖面',film:'连续动作',rig:'骨架对照',audit:'绑定实测'},tags={D:'女管理员',X:'小刻',W2:'V53.9 · 对照',X1:'V53.10 · 本轮'},both=['W2','X1'],all=['D','W2','X1','X']
+let tab='fit',i=0,at={fit:0,knee:0,rig:9,round:0,audit:0},mode='w',frame=160,seg=5,playing=null,fps=12,layer=false,step=()=>{},movie='m'
+const btn=(t,f,on=false)=>'<button class="'+(on?'on':'')+'" onclick="'+f+'">'+t+'</button>',bar=s=>'<div class="bar">'+s+'</div>',grid=(s,n=2,cl='')=>'<div class="grid '+cl+'" style="--n:'+n+'">'+s+'</div>',col=(n,s)=>'<article class="'+(n==='X1'?'win':'')+'"><h2>'+n+'<span>'+tags[n]+'</span></h2>'+s+'</article>',note=t=>'<div class="info">'+t+'</div>',box=t=>'<section>'+t+'</section>',table=(h,r)=>'<table><thead><tr>'+h.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+r.map(a=>'<tr>'+a.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>',line=r=>'<div class="row">'+r.map(([a,b])=>'<div><b>'+a+'</b>'+b+'</div>').join('')+'</div>'
+function url(k){if(!photos[k])throw Error('missing '+k);return 'data:image/webp;base64,'+photos[k]}
+function pic(k,cl='',extra=''){return '<div class="scene '+cl+'"><img alt="'+k+'" src="'+url(k)+'" onclick="zoomIn(this)">'+extra+'</div>'}
+function zoomIn(el){stop();$('big').src=el.src;$('zoom').showModal()}
+function stop(){clearInterval(playing);playing=null;if($('go'))$('go').innerText='▶ 播放'}
+function pick(id){at[tab]=id;show()}
+function tabs(a){let j=at[tab];step=d=>pick((j+d+a.length)%a.length);return bar(a.map((s,k)=>btn(s,'pick('+k+')',k===j)).join(''))}
+const fit=[[31,'衣身斜前'],[1,'正面'],[21,'斜侧 61°'],[2,'侧面'],[28,'后背'],[0,'胸前裁片'],[12,'内搭侧面'],[11,'内搭斜前'],[34,'初始姿态'],[23,'左袖根'],[24,'右袖根'],[18,'双臂上举'],[32,'挥手'],[6,'交臂']]
+const knee=[[26,'坐姿侧面'],[29,'坐姿对侧'],[30,'坐姿后侧'],[14,'坐姿斜前'],[25,'半蹲侧面'],[16,'半蹲斜前'],[33,'半蹲后侧'],[17,'起身'],[9,'坐姿全身']]
+function detail(){
+ const ks=tab==='knee',a=ks?knee:fit,idx=at[tab],id=a[idx][0],f=ks?(idx>=4&&idx<=6?150:160):171
+ return tabs(a.map(q=>q[1]))+grid(both.map((n,j)=>{
+ let rows=ks?(id===17?[]:info.knee[f][n]):(idx<=7?(idx===6||idx===7?info.inner[n]:info.fit[n]):[])
+ return col(n,pic(n+'-d'+id)+(rows.length?line(rows):''))}).join(''))+
+ note(ks?'<b>膝窝剖面</b>　从膝心分别沿股骨向髋 90 mm、沿胫骨向踝 66 mm，再向后量至皮肤。误差为左膝 233 个对应点与小刻的均方根距离。'+(id===17?'起身帧为 F163。':'当前 F'+f+'，小刻两处半厚度为 '+info.knee[f].X[0][0]+' 和 '+info.knee[f].X[1][0]+' mm。'):'<b>同机位</b>　站姿 F171 的固定采样点中位数见图下。内搭侧视隐藏外套和装饰。胸扣、翻领和腋下开口附近保留活动余量。衣层实测表包含其他动作和各区域的 90 分位数。')
+}
+function round(){let fs=[0,13,37,85,130,140,150,160,163],dyn=mode==='b',a=dyn?fs[at.round]:at.round*45;return bar([['w','穿衣 · 原材质'],['c','穿衣 · 灰模'],['g','人体 · 灰模'],['b','动作 · 人体灰模']].map(([k,t])=>btn(t,"mode='"+k+"';if(at.round>7)at.round=0;show()",mode===k)).join(''))+tabs(dyn?fs.map(i=>'F'+('00'+i).slice(-3)):Array.from({length:8},(_,j)=>j*45+'°'))+grid(both.map(n=>col(n,pic(n+'-'+mode+a,'tall'))).join(''))+note('八个方位均按同一尺度。人体灰模取 F000，穿衣灰模和原材质取 F171。X1 保留 W2 人体初始外形，衣身按内外层间距调整。切换动作灰模可比较相同姿态下的形变。')}
+const segs=[['全程',0,171],['举臂',13,60],['挥手',61,110],['交臂',111,131],['迈步',132,148],['坐下与起身',149,170],['膝部近景',144,170]]
+function skeleton(n){
+ let p=motion[n][frame],s=''
+ for(let [ids,c] of [[[0,1,2,3,4],'#114887'],[[0,10,11,12,13],'#b33f25'],[[0,19,20,21,22],'#00766d'],[[3,5,6,7,8,9],'#b33f25'],[[3,14,15,16,17,18],'#00766d']]){
+ let pts=ids.map(i=>p[i].slice(0,2).join(',')).join(' ')
+ for(let [color,w] of [['white',4.5],[c,2.6]])s+='<polyline points="'+pts+'" stroke="'+color+'" stroke-width="'+w+'" fill="none"/>'
+ s+=ids.map(i=>'<circle cx="'+p[i][0]+'" cy="'+p[i][1]+'" r="3.4" stroke="white" stroke-width="1.4" fill="'+c+'"/>').join('')
+ }
+ return s
+}
+function reset(k,m){seg=k;movie=m;let [t,a,b]=segs[k];if(frame<a||frame>b)frame=a;show()}
+function seek(x){
+ let [t,a,b]=segs[seg];frame=x<a?b:x>b?a:+x;$('f').textContent='F'+('00'+frame).slice(-3);$('slider').value=frame
+ out.querySelectorAll('article img').forEach((im,j)=>{const n=(movie==='m'?all:both)[j],key=n+'-'+movie+frame;im.src=url(key);im.alt=key;if(im.nextElementSibling)im.nextElementSibling.innerHTML=skeleton(n)})
+}
+function play(){if(playing)return stop();$('go').innerText='Ⅱ 暂停';playing=setInterval(()=>seek(frame+1),1000/fps)}
+function film(){
+ const [t,a,b]=segs[seg],four=movie==='m',grp=four?all:both
+ step=d=>{stop();seek(frame+d)}
+ return bar(segs.slice(0,6).map((it,k)=>btn(it[0],"reset("+k+",'m')",four&&seg===k)).join('')+'　'+btn('膝部近景',"reset(6,'k')",!four)+(four?btn('叠加骨架','layer=!layer;show()',layer):'')+'　'+[6,12,24].map(v=>btn(v+' fps','fps='+v+';show()',fps===v)).join(''))+
+ grid(grp.map(n=>col(n,pic(n+'-'+movie+frame,'',four&&layer?'<svg class="rig" viewBox="0 0 448 663">'+skeleton(n)+'</svg>':''))).join(''),grp.length,four?'four':'')+
+ bar('<button id="go" onclick="play()">▶ 播放</button>'+btn('−1','step(-1)')+'<b id="f">F'+('00'+frame).slice(-3)+'</b><input id="slider" type="range" min="'+a+'" max="'+b+'" value="'+frame+'" oninput="stop();seek(this.value)">'+btn('+1','step(1)')+[13,37,85,130,140,150,160,163,171].filter(q=>a<=q&&q<=b).map(q=>btn('F'+q,'stop();seek('+q+')')).join(''))+note('全身对照使用同组项目动作，膝部近景截取 F144 至 F170。女管理员和小刻由对应动作重新求解，使用参考模型自身的绑定。分色回放简化了光照和材质，局部细节请看原材质特写。')
+}
+const checkpoints=[0,1,13,25,37,85,120,130,140,150,160,163,171]
+at.rig=10
+function rig(){
+ let f=checkpoints[at.rig];return tabs(checkpoints.map(f=>'F'+('00'+f).slice(-3)))+grid(all.map(n=>col(n,pic(n+'-s'+f))).join(''),4,'four')+note('橙色为角色右侧，青绿色为左侧，深蓝为中轴。选取 23 个可对应关节，在统一世界坐标下投影。投影线连接解剖关节点，完整层级与辅助骨数据见复核包。')
+}
+let frow=171,whole=true,which=-1
+function audit(){
+ const i=at.audit,r=info.rig,s=r.summary,th=t=>'<h3>'+t+'</h3>'
+ let head=tabs(['衣层间距','膝窝与小腿','骨架映射','各段形变','56 通道','权重与碰撞','全程 · 关节周边'])
+ if(i===0)return head+bar(Object.keys(info.gaps).map(f=>btn('F'+('00'+f).slice(-3),'frow='+f+';show()',frow==f)).join(''))+
+ grid(box(th('衣物到下层表面的距离　·　mm')+table(['区域','点数','X1 中位','W2 中位','X1 P90','W2 P90'],info.gaps[frow]))+
+ box(th('固定测点与设计边界')+'<p>沿用 V53.9 的控制点编号。对每个点计算到下层三角面的三维最近距离。白色内搭以身体为下层，蓝色外衣以内搭为下层。P90 是 90% 采样点不超过的距离。</p><p>蓝衣前片包含折边。侧面含袖根、臂孔和白衣没有覆盖的位置，举臂时到白衣边界的斜距会随姿势变大。该数值不能用于判断袖缝是否露肤。</p><p>两个版本在 F035 和 F037 分别对正负 39° 与 72° 的袖根采样。W2 和 X1 的可见皮肤采样共 '+info.rays.join(' 与 ')+' 个。</p><p>点击纵横剖面，可按衣层开关查看实际轮廓。</p>'),2,'wide')
+ if(i===1)return head+grid([150,160].map(f=>box(th(f===150?'F150　半蹲':'F160　坐姿')+table(['测量 · mm','W2','X1','小刻'],info.km[f])+pic('X1-d'+(f===150?'25':'26')))).join(''))+note('以前代保留的 233 个左膝同源点计算到小刻的世界坐标距离，未额外配准。在小刻同姿态骨轴上取相同起点，向后量至各自皮肤。膝窝斜向深度从膝心沿指向髋部与脚踝的夹角平分线量到首次碰到的皮肤表面，容易受折叠影响。X1 坐姿斜向深度已接近小刻，半蹲仍差约 20 mm。')
+ if(i===2)return head+grid(box(th('13 个姿态 · 56 条通道')+table(['区域','通道','对 D 峰差','对 X 峰差','5° 驱动误差'],r.joint.map(q=>[q[0],q[1],q[2].toFixed(3),q[3].toFixed(3),q[5].toFixed(6)])))+box(th('172 帧 · 23 个关节')+table(['关节','对 D 峰差','对 X 峰差','D 与 X 峰差'],info.track)),2,'wide')+note('位置单位 mm，旋转误差单位 °。两表基于同一组项目动作。各参考保留自身骨长，根骨、头部和手指的关节中心定义存在差异。位置差和旋转传递误差分开统计。')
+ if(i===3)return head+box(th('小刻同源皮肤 · 蒙皮与边长变化')+table(['区域','同源边','X1 权重差','W2 权重差','X1 形变','W2 形变','小刻形变'],info.zone)+'<p>权重差取 F160 的平均总变差距离，按对应肢段合并扭转骨。0% 表示相同，100% 表示没有相同组。形变为相对 F000 的边长变化绝对值在其余 12 个姿态的 95 分位。单位均为 %。</p><p>上臂的 88 条同源边仍有明显拉伸。分区数值按初始坐标近似划分，只用小刻与本版保留的同源皮肤点及共用边。衣下缺失的皮肤不补零，女管理员不做跨拓扑逐点对应。</p>')
+ if(i===4)return head+box(th('F171 独立驱动 · 各通道分别增加 5°')+table(['区域','小刻源骨','目标骨','W2 峰移','X1 峰移','转角误差 °','还原偏差'],info.ctrl)+'<p>位移为全身皮肤顶点的最大位移，单位为 mm。独立转动后立即还原。衣物碰撞由其他测试覆盖。</p>')
+ if(i===6){
+ const d=info.regional,field=n=>d[(whole?'all_':'')+n]
+ const rows=d.names.map((name,j)=>[name,d.radii_mm[j],...all.map(n=>{let a=field(n)[j];return a.p95==null?'—':(which<0?a.p95:a.by_frame[which-1]).toFixed(2)})])
+ const nav=bar([['穿衣网格',true],['身体皮肤',false]].map(([n,v])=>btn(n,'whole='+v+';show()',v===whole)).join('')+'　'+[-1,13,37,85,130,140,150,160,163,171].map(f=>btn(f<0?'全程':'F'+('00'+f).slice(-3),'which='+f+';show()',f===which)).join(''))
+ return head+nav+grid(box(th('关节周边的边长变化　·　P95　%')+table(['关节','半径 mm','女管理员','W2','X1','小刻'],rows))+
+ box(th('如何读这组数据')+'<p>按 F000 每条边中点离哪一个关节最近划区，再限制到表中所列半径，排除初长不超过 0.5 mm 的短边。穿衣网格包括内部衣层、身体和装饰，蓝色外衣只用所有姿态下都存在的边。身体皮肤取躯干及肢体的皮肤网格，头部附近只覆盖颈部延伸区域。</p><p>取边长相对 F000 变化的绝对值，在所选帧或 F001 至 F171 全部样本上算第 95 百分位。数值越高，区域内较大的拉伸或压缩越明显。各模型的衣物设计和网格密度有差别，绝对值仅用于对照。</p><p>少于 20 条边的区域以横线表示。对照角色在衣下缺少部分皮肤。这里保留了所有可测边，和“各段形变”中基于小刻同源点的 13 个姿态使用不同样本。</p><p><b>值得回看</b>　双膝形变有所减小，左右肘的穿衣网格仍有较大形变。上臂同源边的拉伸得到改善，肩部更大范围内的皮肤形变略有增加。</p>'+btn('查看当前帧骨架与动作',"frame="+(which<0?160:which)+";seg=0;movie='m';layer=true;location.hash='film'")),2,'wide')
+ }
+ return head+grid(box(th('全身绑定覆盖')+table(['项目','W2','X1'],info.stats)+'<p>主骨架保留基石少女专用控制，源骨和目标骨按功能映射。复核包包含源骨、目标骨、局部坐标轴、父链和各部件权重。两套参考人体均有衣下缺网，无法做全身逐点相等比较。</p>')+
+ box(th('验证边界')+'<p>'+info.bound+'</p><p>56 条通道的单独回零测试、40 组附加输入的衣物碰撞测试及前掌正负 5° 至 15° 测试分别进行。F160 左右膝各加深 0.25° 至 10°，每侧 40 步，膝周 7 项检测均未检出相交。常规动作来自项目测试片段，没有游戏原生全身动画。</p><p>以下部件有顶点受超过四根骨骼影响。当前 Blender 母版保留这些权重。若目标运行环境限制为四影响，需要另做裁剪和回归测试。</p>'+table(['网格','顶点数','超四影响'],info.over)),2,'wide')
+}
+function board(){
+ document.querySelector('nav').remove();$('title').innerText='贴合与屈膝　/　同机位复核'
+ const css=document.createElement('style');css.textContent='.scene img{height:365px;object-fit:cover}footer{display:none}main{max-width:1420px}.row{padding:7px 4px}';document.head.append(css)
+ return grid([21,26].map((d,j)=>both.map(n=>col(n,pic(n+'-d'+d)+line(j?info.knee[160][n]:info.fit[n]))).join('')).join(''))+note('<b>上排　F171</b>　站姿衣层的固定测点中位数。<b>　下排　F160</b>　坐姿膝部的后侧半厚度，左膝误差按与小刻对应的 233 个点计算。')
+}
+function show(){stop();step=()=>{};tab=location.hash.slice(1)||'fit'
+ if(tab==='board'){out.innerHTML=board();return}
+ $('nav').innerHTML=Object.entries(titles).map(([k,t])=>btn(t,"location.hash='"+k+"'",k===tab)).join('')
+ if(tab==='cut'){cuts5310(out,sections5310);return}
+ out.innerHTML=tab==='film'?film():tab==='audit'?audit():tab==='rig'?rig():tab==='round'?round():detail()
+}
+onhashchange=show;onkeydown=e=>{if($('zoom').open||e.target.tagName==='INPUT'||tab==='cut')return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)}
+@@CUTJS@@
+show()
+</script></body></html>
