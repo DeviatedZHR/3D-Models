@@ -1,0 +1,51 @@
+{
+ "source": "40d7fec4a539ec0f9c0ebafee665747c09d8d74e2ae82cca988211a9d32035e7",
+ "order": [
+  {
+   "name": "foldD8",
+   "start": 3750,
+   "end": 3845,
+   "file": "foldD8"
+  },
+  {
+   "name": "foldDeepD8",
+   "start": 3846,
+   "end": 4027,
+   "file": "foldDeepD8"
+  }
+ ],
+ "files": {
+  "foldD8": "235f0e8294388e6f3c1f4b31243ccece6e3d7df3fcb91db2df14320532607178",
+  "foldDeepD8": "ad956c135eaaf386a5c3012eaa3e5934a3fdfac32c1b5f242f5c7d4b237972cd"
+ },
+ "sim": [
+  {
+   "hinges": 12,
+   "pivot_deg_s": 0.0,
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 1224,
+   "peak_proxy_strain": 0.7891937560247373,
+   "max_hem_mm": 15.101877473429585,
+   "rms_hem_mm": 6.541869973106106,
+   "waist_peak": 0.0
+  },
+  {
+   "hinges": 12,
+   "pivot_deg_s": 0.0,
+   "vertices": 36,
+   "links": 120,
+   "n": 182,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 895,
+   "peak_proxy_strain": 0.7861319314743063,
+   "max_hem_mm": 15.157638744853504,
+   "rms_hem_mm": 4.2767005071115305,
+   "waist_peak": 0.0
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+  "source": "arms-dataset-2_raise-up-both-hands_normal_001.bvh",
+  "sha256": "62bc5c25c25dee38b70b0a7cfefbd88b1928578bf385f374651bd0c22c23b31a",
+  "frames": 41,
+  "source_count": 51,
+  "source_rate_hz": 30.000030000029998,
+  "torso_pitch_before_deg": [
+    -1.83,
+    0.764
+  ],
+  "torso_pitch_after_deg": [
+    -1.162,
+    0.485
+  ],
+  "L_tip_z_mm": 1731.71,
+  "L": {
+    "elbow_raw_deg": [
+      17.839,
+      108.154
+    ],
+    "elbow_out_deg": [
+      18.245,
+      95.888
+    ],
+    "shoulder_raw_deg": [
+      10.735,
+      94.639
+    ],
+    "shoulder_out_deg": [
+      27.839,
+      94.401
+    ],
+    "wrist_raw_deg": [
+      3.518,
+      22.724
+    ],
+    "wrist_out_deg": [
+      10.457,
+      20.376
+    ],
+    "hand_roll_deg": [
+      12.948,
+      52.022
+    ],
+    "arm_roll_deg": [
+      -72.831,
+      6.455
+    ],
+    "hanging_wrist_x_min_mm": 272.59
+  },
+  "R_tip_z_mm": 1776.48,
+  "R": {
+    "elbow_raw_deg": [
+      16.685,
+      105.656
+    ],
+    "elbow_out_deg": [
+      16.881,
+      94.575
+    ],
+    "shoulder_raw_deg": [
+      13.811,
+      108.006
+    ],
+    "shoulder_out_deg": [
+      28.8,
+      107.921
+    ],
+    "wrist_raw_deg": [
+      0.684,
+      21.137
+    ],
+    "wrist_out_deg": [
+      2.793,
+      13.909
+    ],
+    "hand_roll_deg": [
+      -57.62,
+      -16.266
+    ],
+    "arm_roll_deg": [
+      -7.183,
+      70.355
+    ],
+    "hanging_wrist_x_min_mm": 275.67
+  },
+  "fingertip_gap_mm": 387.48,
+  "local_peak_delta_deg": {
+    "\u4e0a\u534a\u8eab1": 0.27,
+    "\u4e0a\u534a\u8eab2": 0.22,
+    "\u9996": 0.5,
+    "\u982d": 0.43,
+    "\u5de6\u80a9": 1.11,
+    "\u5de6\u8155": 15.25,
+    "\u5de6\u8155\u6369": 0.0,
+    "\u5de6\u3072\u3058": 22.97,
+    "\u5de6\u624b\u6369": 11.24,
+    "\u5de6\u624b\u9996": 10.02,
+    "\u53f3\u80a9": 1.4,
+    "\u53f3\u8155": 15.51,
+    "\u53f3\u8155\u6369": 0.0,
+    "\u53f3\u3072\u3058": 25.07,
+    "\u53f3\u624b\u6369": 11.82,
+    "\u53f3\u624b\u9996": 9.97
+  }
+}

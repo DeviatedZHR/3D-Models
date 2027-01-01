@@ -1,0 +1,220 @@
+{
+ "source": "© 2022 Bandai Namco Research Inc. All Rights Reserved. CC BY-NC 4.0",
+ "method": "Full-length BVH FK, 24 fps body-relative swing/twist, clavicle elevation follows arm angle, end blends over five frames, no frame-index changes to clothing.",
+ "takes": {
+  "High": {
+   "source": "dataset-2_raise-up-both-hands_masculine_050.bvh",
+   "sha256": "8571c6d4e4307b799b17ef7b0a8f8d8bc78087233231c3a5d629c47c95e1d2c9",
+   "frames": 85,
+   "source_count": 106,
+   "source_rate_hz": 30.000030000029998,
+   "torso_pitch_before_deg": [
+    -3.135,
+    0.139
+   ],
+   "torso_pitch_after_deg": [
+    -1.991,
+    0.088
+   ],
+   "L_tip_z_mm": 1806.17,
+   "L": {
+    "elbow_raw_deg": [
+     22.598,
+     66.492
+    ],
+    "elbow_out_deg": [
+     21.138,
+     67.583
+    ],
+    "shoulder_raw_deg": [
+     15.559,
+     129.539
+    ],
+    "shoulder_out_deg": [
+     28.189,
+     120.353
+    ],
+    "wrist_raw_deg": [
+     9.85,
+     26.175
+    ],
+    "wrist_out_deg": [
+     6.486,
+     17.344
+    ],
+    "hand_roll_deg": [
+     13.285,
+     37.125
+    ],
+    "arm_roll_deg": [
+     -64.852,
+     3.301
+    ],
+    "hanging_wrist_x_min_mm": 284.86
+   },
+   "R_tip_z_mm": 1819.04,
+   "R": {
+    "elbow_raw_deg": [
+     21.346,
+     57.826
+    ],
+    "elbow_out_deg": [
+     20.75,
+     62.44
+    ],
+    "shoulder_raw_deg": [
+     11.121,
+     140.99
+    ],
+    "shoulder_out_deg": [
+     27.736,
+     125.063
+    ],
+    "wrist_raw_deg": [
+     15.342,
+     32.972
+    ],
+    "wrist_out_deg": [
+     8.226,
+     20.775
+    ],
+    "hand_roll_deg": [
+     -36.388,
+     -9.343
+    ],
+    "arm_roll_deg": [
+     -3.51,
+     59.858
+    ],
+    "hanging_wrist_x_min_mm": 282.24
+   },
+   "fingertip_gap_mm": 346.47,
+   "local_peak_delta_deg": {
+    "上半身1": 0.29,
+    "上半身2": 0.23,
+    "首": 0.5,
+    "頭": 0.43,
+    "左肩": 0.93,
+    "左腕": 10.18,
+    "左腕捩": 0.0,
+    "左ひじ": 4.6,
+    "左手捩": 2.75,
+    "左手首": 7.86,
+    "右肩": 1.2,
+    "右腕": 10.75,
+    "右腕捩": 0.0,
+    "右ひじ": 4.0,
+    "右手捩": 2.12,
+    "右手首": 8.36
+   },
+   "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/master/dataset/Bandai-Namco-Research-Motiondataset-2/data/dataset-2_raise-up-both-hands_masculine_050.bvh"
+  },
+  "Reach": {
+   "source": "dataset-2_raise-up-right-hand_youthful_001.bvh",
+   "sha256": "33f27ba4ca30d286b0285858c1df2e0628389950887052dc4c970ef4cfe1f69c",
+   "frames": 43,
+   "source_count": 54,
+   "source_rate_hz": 30.000030000029998,
+   "torso_pitch_before_deg": [
+    -3.996,
+    0.286
+   ],
+   "torso_pitch_after_deg": [
+    -2.538,
+    0.181
+   ],
+   "L_tip_z_mm": 871.89,
+   "L": {
+    "elbow_raw_deg": [
+     19.053,
+     29.033
+    ],
+    "elbow_out_deg": [
+     10.989,
+     24.694
+    ],
+    "shoulder_raw_deg": [
+     8.859,
+     30.012
+    ],
+    "shoulder_out_deg": [
+     27.569,
+     31.091
+    ],
+    "wrist_raw_deg": [
+     4.839,
+     12.715
+    ],
+    "wrist_out_deg": [
+     3.767,
+     11.176
+    ],
+    "hand_roll_deg": [
+     10.235,
+     17.908
+    ],
+    "arm_roll_deg": [
+     -17.758,
+     6.342
+    ],
+    "hanging_wrist_x_min_mm": 279.65
+   },
+   "R_tip_z_mm": 1777.56,
+   "R": {
+    "elbow_raw_deg": [
+     1.013,
+     88.145
+    ],
+    "elbow_out_deg": [
+     10.302,
+     86.594
+    ],
+    "shoulder_raw_deg": [
+     10.687,
+     140.244
+    ],
+    "shoulder_out_deg": [
+     27.673,
+     126.343
+    ],
+    "wrist_raw_deg": [
+     3.84,
+     41.873
+    ],
+    "wrist_out_deg": [
+     2.033,
+     25.639
+    ],
+    "hand_roll_deg": [
+     -30.784,
+     5.645
+    ],
+    "arm_roll_deg": [
+     0.335,
+     77.067
+    ],
+    "hanging_wrist_x_min_mm": 294.36
+   },
+   "fingertip_gap_mm": 628.05,
+   "local_peak_delta_deg": {
+    "上半身1": 0.72,
+    "上半身2": 0.59,
+    "首": 0.94,
+    "頭": 0.8,
+    "左肩": 0.24,
+    "左腕": 3.76,
+    "左腕捩": 0.0,
+    "左ひじ": 1.74,
+    "左手捩": 3.25,
+    "左手首": 4.47,
+    "右肩": 2.43,
+    "右腕": 20.42,
+    "右腕捩": 0.0,
+    "右ひじ": 26.9,
+    "右手捩": 7.65,
+    "右手首": 11.14
+   },
+   "url": "https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/master/dataset/Bandai-Namco-Research-Motiondataset-2/data/dataset-2_raise-up-right-hand_youthful_001.bvh"
+  }
+ }
+}

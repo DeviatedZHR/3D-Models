@@ -1,0 +1,51 @@
+{
+ "source": "40d7fec4a539ec0f9c0ebafee665747c09d8d74e2ae82cca988211a9d32035e7",
+ "order": [
+  {
+   "name": "fold",
+   "start": 3750,
+   "end": 3845,
+   "file": "fold"
+  },
+  {
+   "name": "foldDeep",
+   "start": 3846,
+   "end": 4027,
+   "file": "foldDeep"
+  }
+ ],
+ "files": {
+  "fold": "cbb3d9cb446675b8183f5e3344c0df95ac585fcdfa374a21011977ffcd33bb9e",
+  "foldDeep": "36d7f26b08e096ef3c6e116afa6af6e101a15366eb0bcb8732657941b7ab7a8a"
+ },
+ "sim": [
+  {
+   "hinges": 12,
+   "pivot_deg_s": 0.0,
+   "vertices": 36,
+   "links": 120,
+   "n": 96,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 945,
+   "peak_proxy_strain": 0.8435977084090975,
+   "max_hem_mm": 16.790601005104993,
+   "rms_hem_mm": 6.473389074862717,
+   "waist_peak": 0.0
+  },
+  {
+   "hinges": 12,
+   "pivot_deg_s": 0.0,
+   "vertices": 36,
+   "links": 120,
+   "n": 182,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 859,
+   "peak_proxy_strain": 0.8452455486356145,
+   "max_hem_mm": 17.299725889709595,
+   "rms_hem_mm": 4.449181237461132,
+   "waist_peak": 0.0
+  }
+ ]
+}

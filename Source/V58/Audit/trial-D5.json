@@ -1,0 +1,30 @@
+{
+ "source": "40d7fec4a539ec0f9c0ebafee665747c09d8d74e2ae82cca988211a9d32035e7",
+ "order": [
+  {
+   "name": "spinFast",
+   "start": 3750,
+   "end": 3833,
+   "file": "spinFast"
+  }
+ ],
+ "files": {
+  "spinFast": "dda9b1a798a93b7cde896dc70942e96d26f8fcf19ed5b2aa7211783339cb6e4c"
+ },
+ "sim": [
+  {
+   "hinges": 12,
+   "pivot_deg_s": 191.03470178749922,
+   "vertices": 36,
+   "links": 120,
+   "n": 84,
+   "substeps": 4,
+   "iterations": 5,
+   "contacts": 230,
+   "peak_proxy_strain": 0.036129808865610125,
+   "max_hem_mm": 12.106702169180684,
+   "rms_hem_mm": 3.8678776854131582,
+   "waist_peak": 2.4
+  }
+ ]
+}

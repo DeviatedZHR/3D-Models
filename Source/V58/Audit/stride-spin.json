@@ -1,0 +1,83 @@
+{
+  "L": {
+    "ik_error_mm": 6.54786668140956e-06,
+    "peak_knee_deg": 68.15412654185361,
+    "knee_delta_deg": 7.137454156745008,
+    "peak_foot_delta_deg": 10.079219827530663,
+    "slip_mm": 0.011721762824311957,
+    "lift_mm": 84.57884802489914,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        9,
+        22
+      ],
+      [
+        28,
+        43
+      ],
+      [
+        57,
+        81
+      ]
+    ]
+  },
+  "R": {
+    "ik_error_mm": 3.4614302075895138e-06,
+    "peak_knee_deg": 45.7298171663599,
+    "knee_delta_deg": 6.6547909414072635,
+    "peak_foot_delta_deg": 10.011402662212387,
+    "slip_mm": 0.017778990704539522,
+    "lift_mm": 25.527631001697717,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        30
+      ],
+      [
+        43,
+        61
+      ],
+      [
+        68,
+        81
+      ]
+    ]
+  },
+  "airborne": [],
+  "min_shoe_distance_mm": 49.58,
+  "min_knee_distance_mm": 165.49,
+  "peak_yaw_change_deg": 5.53,
+  "source": "D:\\model\\V49\\Motion\\sources\\hold\\S0_normal_walk_0.bvh",
+  "sha256": "eeb5177978352827450be7f8612c039cfad2b36a1d3bb054136a91b8fbbb762b",
+  "script_sha256": "acd1604dce0b3639aada62b4eca682d07e3db9f8b163b10bdfa27adfc1578a23",
+  "source_range": [
+    9030,
+    9435
+  ],
+  "fps": 24,
+  "output_frames": 82,
+  "end_yaw_deg": 169.19633194284296,
+  "end_m": [
+    -0.037644739717627794,
+    -0.44045719717472603,
+    -0.011581721865454746
+  ],
+  "leg_length_ratio": 0.9344034020175742,
+  "solver": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "iterations": 159,
+  "width_factor": 0.7579062607872866,
+  "original_path_m": 0.7363695510107879,
+  "path_m": 0.688066213606634,
+  "separation": {
+    "counter_guard_mm": 93.17538753151894,
+    "pivot_turn": true,
+    "transverse_weight": 0.0,
+    "transverse_scale": 1.0,
+    "peak_abduction_difference": 0.19119101707942732,
+    "original_sole_mm": 49.57779628932311,
+    "original_ankle_mm": 133.77567352710676,
+    "peak_translation_mm": 0.0
+  }
+}
