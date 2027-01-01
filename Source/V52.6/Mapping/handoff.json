@@ -1,0 +1,4193 @@
+{
+ "version": "V52.6",
+ "parent": "3df329dc80f52b976a2628d7eeb7798d9818ffa48bf31cb3d7733e96db3a26be",
+ "blend": "43e0e411f272efa87b06eb21108c3d36c8ebbff4158e5b6dc52c6f7125717417",
+ "scenes": {
+  "RH0": "01  垂臂 / H0 原版",
+  "RH21": "02  垂臂 / H2.1 上版",
+  "RK1": "03  垂臂 / K1 · 90%",
+  "RK2": "04  垂臂 / K2 · 86%",
+  "RK3": "05  垂臂 / K3 · 82%",
+  "RP1": "06  垂臂 / P1 支撑",
+  "RP2": "07  垂臂 / P2 柔弧",
+  "RP3": "08  垂臂 / P3 牵褶",
+  "AH0": "09  A 字 / H0 原版",
+  "AH21": "10  A 字 / H2.1 上版",
+  "AK1": "11  A 字 / K1 · 90%",
+  "AK2": "12  A 字 / K2 · 86%",
+  "AK3": "13  A 字 / K3 · 82%",
+  "AP1": "14  A 字 / P1 支撑",
+  "AP2": "15  A 字 / P2 柔弧",
+  "AP3": "16  A 字 / P3 牵褶",
+  "UH0": "17  举臂 / H0 原版",
+  "UH21": "18  举臂 / H2.1 上版",
+  "UK1": "19  举臂 / K1 · 90%",
+  "UK2": "20  举臂 / K2 · 86%",
+  "UK3": "21  举臂 / K3 · 82%",
+  "UP1": "22  举臂 / P1 支撑",
+  "UP2": "23  举臂 / P2 柔弧",
+  "UP3": "24  举臂 / P3 牵褶"
+ },
+ "default": "RP3",
+ "body": "G0",
+ "collar": "G2",
+ "material": "V52.3 satin",
+ "bones": 156,
+ "pick": "K3",
+ "scales": {
+  "K1": 0.9,
+  "K2": 0.86,
+  "K3": 0.82
+ },
+ "frame": 1,
+ "poses_exported": [
+  "R"
+ ],
+ "panels": {
+  "RK1": {
+   "Metal": {
+    "prefix": "RK1_Metal",
+    "object": "RK1 · Metal",
+    "mesh": "RK1 / Metal",
+    "slots": [
+     "34 · 31 · 上装 / metal",
+     "524 · 金属 / 靛蓝釉",
+     "524 · 金属 / 浅金",
+     "524 · 金属 / 凹线"
+    ],
+    "parts": {
+     "0": "原版穿带环",
+     "1": "靛蓝衬底",
+     "2": "外圈双槽",
+     "3": "带环底座",
+     "4": "上冠中脊",
+     "5": "星肩 -1",
+     "6": "掠翼 -1",
+     "7": "翼间短销 -1",
+     "8": "下耳 -1",
+     "9": "星肩 1",
+     "10": "掠翼 1",
+     "11": "翼间短销 1",
+     "12": "下耳 1",
+     "13": "中脊刻线",
+     "14": "鎏金小钩"
+    },
+    "origin": "RH21.Metal",
+    "source": "0957 0969 0970",
+    "vertices": 8060,
+    "edges": 16239,
+    "loops": 32368,
+    "polygons": 8204,
+    "triangles": 15960,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "H21_part": {
+      "key": "attr_H21_part",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "Seat": {
+    "prefix": "RK1_Seat",
+    "object": "RK1 / 左右贴片 · 短铆柱 · 后托梁",
+    "mesh": "RK1 / 三点托架",
+    "slots": [
+     "524 · 金属 / 凹线",
+     "524 · 金属 / 浅金"
+    ],
+    "parts": {
+     "1": "-X 贴片和短铆柱",
+     "2": "+X 贴片和短铆柱",
+     "3": "横向后托梁",
+     "4": "穿带环后方中央柱"
+    },
+    "origin": "V52.6",
+    "source": "",
+    "vertices": 1808,
+    "edges": 3488,
+    "loops": 6976,
+    "polygons": 1688,
+    "triangles": 3600,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "MountPart": {
+      "key": "attr_MountPart",
+      "type": "INT",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0948": {
+    "prefix": "RK1_0948",
+    "object": "RK1 · 0948",
+    "mesh": "RK1 / 0948",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0948",
+    "source": "31 · 右叶 · 双折领巾",
+    "vertices": 225,
+    "edges": 575,
+    "loops": 1056,
+    "polygons": 352,
+    "triangles": 352,
+    "groups": [
+     "DEF-RibCage",
+     "V36-Rigid-Chest",
+     "V36-Scarf.L",
+     "Silk_948_1",
+     "Silk_948_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "c44": {
+      "key": "attr_c44",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0948_00",
+      "key": "delta_Fit_0948_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_01",
+      "key": "delta_Fit_0948_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_02",
+      "key": "delta_Fit_0948_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_03",
+      "key": "delta_Fit_0948_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_04",
+      "key": "delta_Fit_0948_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_05",
+      "key": "delta_Fit_0948_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     },
+     {
+      "name": "44 · 局部接触 | 0948",
+      "type": "NODES",
+      "render": false
+     }
+    ]
+   },
+   "0949": {
+    "prefix": "RK1_0949",
+    "object": "RK1 · 0949",
+    "mesh": "RK1 / 0949",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0949",
+    "source": "31 · 左叶 · 双折领巾",
+    "vertices": 198,
+    "edges": 496,
+    "loops": 900,
+    "polygons": 300,
+    "triangles": 300,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Rigid-Chest",
+     "V36-Scarf.R",
+     "Silk_949_1",
+     "Silk_949_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0949_00",
+      "key": "delta_Fit_0949_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_01",
+      "key": "delta_Fit_0949_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_02",
+      "key": "delta_Fit_0949_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_03",
+      "key": "delta_Fit_0949_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_04",
+      "key": "delta_Fit_0949_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_05",
+      "key": "delta_Fit_0949_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0950": {
+    "prefix": "RK1_0950",
+    "object": "RK1 · 0950",
+    "mesh": "RK1 / 0950",
+    "slots": [
+     "34 · 31 · 上装 / ribbon"
+    ],
+    "parts": {},
+    "origin": "RH0.0950",
+    "source": "31 · 蓝缎飘带",
+    "vertices": 264,
+    "edges": 679,
+    "loops": 1251,
+    "polygons": 417,
+    "triangles": 417,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Ribbon",
+     "V36-Rigid-Chest",
+     "Silk_950_1",
+     "Silk_950_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0950_00",
+      "key": "delta_Fit_0950_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_01",
+      "key": "delta_Fit_0950_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_02",
+      "key": "delta_Fit_0950_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_03",
+      "key": "delta_Fit_0950_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_04",
+      "key": "delta_Fit_0950_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_05",
+      "key": "delta_Fit_0950_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   }
+  },
+  "RK2": {
+   "Metal": {
+    "prefix": "RK2_Metal",
+    "object": "RK2 · Metal",
+    "mesh": "RK2 / Metal",
+    "slots": [
+     "34 · 31 · 上装 / metal",
+     "524 · 金属 / 靛蓝釉",
+     "524 · 金属 / 浅金",
+     "524 · 金属 / 凹线"
+    ],
+    "parts": {
+     "0": "原版穿带环",
+     "1": "靛蓝衬底",
+     "2": "外圈双槽",
+     "3": "带环底座",
+     "4": "上冠中脊",
+     "5": "星肩 -1",
+     "6": "掠翼 -1",
+     "7": "翼间短销 -1",
+     "8": "下耳 -1",
+     "9": "星肩 1",
+     "10": "掠翼 1",
+     "11": "翼间短销 1",
+     "12": "下耳 1",
+     "13": "中脊刻线",
+     "14": "鎏金小钩"
+    },
+    "origin": "RH21.Metal",
+    "source": "0957 0969 0970",
+    "vertices": 8060,
+    "edges": 16239,
+    "loops": 32368,
+    "polygons": 8204,
+    "triangles": 15960,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "H21_part": {
+      "key": "attr_H21_part",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "Seat": {
+    "prefix": "RK2_Seat",
+    "object": "RK2 / 左右贴片 · 短铆柱 · 后托梁",
+    "mesh": "RK2 / 三点托架",
+    "slots": [
+     "524 · 金属 / 凹线",
+     "524 · 金属 / 浅金"
+    ],
+    "parts": {
+     "1": "-X 贴片和短铆柱",
+     "2": "+X 贴片和短铆柱",
+     "3": "横向后托梁",
+     "4": "穿带环后方中央柱"
+    },
+    "origin": "V52.6",
+    "source": "",
+    "vertices": 1808,
+    "edges": 3488,
+    "loops": 6976,
+    "polygons": 1688,
+    "triangles": 3600,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "MountPart": {
+      "key": "attr_MountPart",
+      "type": "INT",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0948": {
+    "prefix": "RK2_0948",
+    "object": "RK2 · 0948",
+    "mesh": "RK2 / 0948",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0948",
+    "source": "31 · 右叶 · 双折领巾",
+    "vertices": 225,
+    "edges": 575,
+    "loops": 1056,
+    "polygons": 352,
+    "triangles": 352,
+    "groups": [
+     "DEF-RibCage",
+     "V36-Rigid-Chest",
+     "V36-Scarf.L",
+     "Silk_948_1",
+     "Silk_948_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "c44": {
+      "key": "attr_c44",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0948_00",
+      "key": "delta_Fit_0948_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_01",
+      "key": "delta_Fit_0948_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_02",
+      "key": "delta_Fit_0948_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_03",
+      "key": "delta_Fit_0948_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_04",
+      "key": "delta_Fit_0948_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_05",
+      "key": "delta_Fit_0948_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     },
+     {
+      "name": "44 · 局部接触 | 0948",
+      "type": "NODES",
+      "render": false
+     }
+    ]
+   },
+   "0949": {
+    "prefix": "RK2_0949",
+    "object": "RK2 · 0949",
+    "mesh": "RK2 / 0949",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0949",
+    "source": "31 · 左叶 · 双折领巾",
+    "vertices": 198,
+    "edges": 496,
+    "loops": 900,
+    "polygons": 300,
+    "triangles": 300,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Rigid-Chest",
+     "V36-Scarf.R",
+     "Silk_949_1",
+     "Silk_949_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0949_00",
+      "key": "delta_Fit_0949_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_01",
+      "key": "delta_Fit_0949_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_02",
+      "key": "delta_Fit_0949_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_03",
+      "key": "delta_Fit_0949_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_04",
+      "key": "delta_Fit_0949_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_05",
+      "key": "delta_Fit_0949_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0950": {
+    "prefix": "RK2_0950",
+    "object": "RK2 · 0950",
+    "mesh": "RK2 / 0950",
+    "slots": [
+     "34 · 31 · 上装 / ribbon"
+    ],
+    "parts": {},
+    "origin": "RH0.0950",
+    "source": "31 · 蓝缎飘带",
+    "vertices": 264,
+    "edges": 679,
+    "loops": 1251,
+    "polygons": 417,
+    "triangles": 417,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Ribbon",
+     "V36-Rigid-Chest",
+     "Silk_950_1",
+     "Silk_950_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0950_00",
+      "key": "delta_Fit_0950_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_01",
+      "key": "delta_Fit_0950_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_02",
+      "key": "delta_Fit_0950_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_03",
+      "key": "delta_Fit_0950_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_04",
+      "key": "delta_Fit_0950_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_05",
+      "key": "delta_Fit_0950_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   }
+  },
+  "RK3": {
+   "Metal": {
+    "prefix": "RK3_Metal",
+    "object": "RK3 · Metal",
+    "mesh": "RK3 / Metal",
+    "slots": [
+     "34 · 31 · 上装 / metal",
+     "524 · 金属 / 靛蓝釉",
+     "524 · 金属 / 浅金",
+     "524 · 金属 / 凹线"
+    ],
+    "parts": {
+     "0": "原版穿带环",
+     "1": "靛蓝衬底",
+     "2": "外圈双槽",
+     "3": "带环底座",
+     "4": "上冠中脊",
+     "5": "星肩 -1",
+     "6": "掠翼 -1",
+     "7": "翼间短销 -1",
+     "8": "下耳 -1",
+     "9": "星肩 1",
+     "10": "掠翼 1",
+     "11": "翼间短销 1",
+     "12": "下耳 1",
+     "13": "中脊刻线",
+     "14": "鎏金小钩"
+    },
+    "origin": "RH21.Metal",
+    "source": "0957 0969 0970",
+    "vertices": 8060,
+    "edges": 16239,
+    "loops": 32368,
+    "polygons": 8204,
+    "triangles": 15960,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "H21_part": {
+      "key": "attr_H21_part",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "Seat": {
+    "prefix": "RK3_Seat",
+    "object": "RK3 / 左右贴片 · 短铆柱 · 后托梁",
+    "mesh": "RK3 / 三点托架",
+    "slots": [
+     "524 · 金属 / 凹线",
+     "524 · 金属 / 浅金"
+    ],
+    "parts": {
+     "1": "-X 贴片和短铆柱",
+     "2": "+X 贴片和短铆柱",
+     "3": "横向后托梁",
+     "4": "穿带环后方中央柱"
+    },
+    "origin": "V52.6",
+    "source": "",
+    "vertices": 1808,
+    "edges": 3488,
+    "loops": 6976,
+    "polygons": 1688,
+    "triangles": 3600,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "MountPart": {
+      "key": "attr_MountPart",
+      "type": "INT",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0948": {
+    "prefix": "RK3_0948",
+    "object": "RK3 · 0948",
+    "mesh": "RK3 / 0948",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0948",
+    "source": "31 · 右叶 · 双折领巾",
+    "vertices": 225,
+    "edges": 575,
+    "loops": 1056,
+    "polygons": 352,
+    "triangles": 352,
+    "groups": [
+     "DEF-RibCage",
+     "V36-Rigid-Chest",
+     "V36-Scarf.L",
+     "Silk_948_1",
+     "Silk_948_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "c44": {
+      "key": "attr_c44",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0948_00",
+      "key": "delta_Fit_0948_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_01",
+      "key": "delta_Fit_0948_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_02",
+      "key": "delta_Fit_0948_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_03",
+      "key": "delta_Fit_0948_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_04",
+      "key": "delta_Fit_0948_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_05",
+      "key": "delta_Fit_0948_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     },
+     {
+      "name": "44 · 局部接触 | 0948",
+      "type": "NODES",
+      "render": false
+     }
+    ]
+   },
+   "0949": {
+    "prefix": "RK3_0949",
+    "object": "RK3 · 0949",
+    "mesh": "RK3 / 0949",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0949",
+    "source": "31 · 左叶 · 双折领巾",
+    "vertices": 198,
+    "edges": 496,
+    "loops": 900,
+    "polygons": 300,
+    "triangles": 300,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Rigid-Chest",
+     "V36-Scarf.R",
+     "Silk_949_1",
+     "Silk_949_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0949_00",
+      "key": "delta_Fit_0949_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_01",
+      "key": "delta_Fit_0949_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_02",
+      "key": "delta_Fit_0949_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_03",
+      "key": "delta_Fit_0949_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_04",
+      "key": "delta_Fit_0949_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_05",
+      "key": "delta_Fit_0949_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0950": {
+    "prefix": "RK3_0950",
+    "object": "RK3 · 0950",
+    "mesh": "RK3 / 0950",
+    "slots": [
+     "34 · 31 · 上装 / ribbon"
+    ],
+    "parts": {},
+    "origin": "RH0.0950",
+    "source": "31 · 蓝缎飘带",
+    "vertices": 264,
+    "edges": 679,
+    "loops": 1251,
+    "polygons": 417,
+    "triangles": 417,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Ribbon",
+     "V36-Rigid-Chest",
+     "Silk_950_1",
+     "Silk_950_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0950_00",
+      "key": "delta_Fit_0950_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_01",
+      "key": "delta_Fit_0950_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_02",
+      "key": "delta_Fit_0950_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_03",
+      "key": "delta_Fit_0950_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_04",
+      "key": "delta_Fit_0950_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_05",
+      "key": "delta_Fit_0950_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   }
+  },
+  "RP1": {
+   "Metal": {
+    "prefix": "RP1_Metal",
+    "object": "RP1 · Metal",
+    "mesh": "RP1 / Metal",
+    "slots": [
+     "34 · 31 · 上装 / metal",
+     "524 · 金属 / 靛蓝釉",
+     "524 · 金属 / 浅金",
+     "524 · 金属 / 凹线"
+    ],
+    "parts": {
+     "0": "原版穿带环",
+     "1": "靛蓝衬底",
+     "2": "外圈双槽",
+     "3": "带环底座",
+     "4": "上冠中脊",
+     "5": "星肩 -1",
+     "6": "掠翼 -1",
+     "7": "翼间短销 -1",
+     "8": "下耳 -1",
+     "9": "星肩 1",
+     "10": "掠翼 1",
+     "11": "翼间短销 1",
+     "12": "下耳 1",
+     "13": "中脊刻线",
+     "14": "鎏金小钩"
+    },
+    "origin": "RH21.Metal",
+    "source": "0957 0969 0970",
+    "vertices": 8060,
+    "edges": 16239,
+    "loops": 32368,
+    "polygons": 8204,
+    "triangles": 15960,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "H21_part": {
+      "key": "attr_H21_part",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "Seat": {
+    "prefix": "RP1_Seat",
+    "object": "RP1 / 左右贴片 · 短铆柱 · 后托梁",
+    "mesh": "RP1 / 三点托架",
+    "slots": [
+     "524 · 金属 / 凹线",
+     "524 · 金属 / 浅金"
+    ],
+    "parts": {
+     "1": "-X 贴片和短铆柱",
+     "2": "+X 贴片和短铆柱",
+     "3": "横向后托梁",
+     "4": "穿带环后方中央柱"
+    },
+    "origin": "V52.6",
+    "source": "",
+    "vertices": 2288,
+    "edges": 4448,
+    "loops": 8896,
+    "polygons": 2168,
+    "triangles": 4560,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "MountPart": {
+      "key": "attr_MountPart",
+      "type": "INT",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0948": {
+    "prefix": "RP1_0948",
+    "object": "RP1 · 0948",
+    "mesh": "RP1 / 0948",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0948",
+    "source": "31 · 右叶 · 双折领巾",
+    "vertices": 225,
+    "edges": 575,
+    "loops": 1056,
+    "polygons": 352,
+    "triangles": 352,
+    "groups": [
+     "DEF-RibCage",
+     "V36-Rigid-Chest",
+     "V36-Scarf.L",
+     "Silk_948_1",
+     "Silk_948_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "c44": {
+      "key": "attr_c44",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0948_00",
+      "key": "delta_Fit_0948_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_01",
+      "key": "delta_Fit_0948_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_02",
+      "key": "delta_Fit_0948_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_03",
+      "key": "delta_Fit_0948_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_04",
+      "key": "delta_Fit_0948_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_05",
+      "key": "delta_Fit_0948_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     },
+     {
+      "name": "44 · 局部接触 | 0948",
+      "type": "NODES",
+      "render": false
+     }
+    ]
+   },
+   "0949": {
+    "prefix": "RP1_0949",
+    "object": "RP1 · 0949",
+    "mesh": "RP1 / 0949",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0949",
+    "source": "31 · 左叶 · 双折领巾",
+    "vertices": 198,
+    "edges": 496,
+    "loops": 900,
+    "polygons": 300,
+    "triangles": 300,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Rigid-Chest",
+     "V36-Scarf.R",
+     "Silk_949_1",
+     "Silk_949_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0949_00",
+      "key": "delta_Fit_0949_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_01",
+      "key": "delta_Fit_0949_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_02",
+      "key": "delta_Fit_0949_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_03",
+      "key": "delta_Fit_0949_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_04",
+      "key": "delta_Fit_0949_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_05",
+      "key": "delta_Fit_0949_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0950": {
+    "prefix": "RP1_0950",
+    "object": "RP1 · 0950",
+    "mesh": "RP1 / 0950",
+    "slots": [
+     "34 · 31 · 上装 / ribbon"
+    ],
+    "parts": {},
+    "origin": "RH0.0950",
+    "source": "31 · 蓝缎飘带",
+    "vertices": 264,
+    "edges": 679,
+    "loops": 1251,
+    "polygons": 417,
+    "triangles": 417,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Ribbon",
+     "V36-Rigid-Chest",
+     "Silk_950_1",
+     "Silk_950_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0950_00",
+      "key": "delta_Fit_0950_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_01",
+      "key": "delta_Fit_0950_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_02",
+      "key": "delta_Fit_0950_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_03",
+      "key": "delta_Fit_0950_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_04",
+      "key": "delta_Fit_0950_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_05",
+      "key": "delta_Fit_0950_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   }
+  },
+  "RP2": {
+   "Metal": {
+    "prefix": "RP2_Metal",
+    "object": "RP2 · Metal",
+    "mesh": "RP2 / Metal",
+    "slots": [
+     "34 · 31 · 上装 / metal",
+     "524 · 金属 / 靛蓝釉",
+     "524 · 金属 / 浅金",
+     "524 · 金属 / 凹线"
+    ],
+    "parts": {
+     "0": "原版穿带环",
+     "1": "靛蓝衬底",
+     "2": "外圈双槽",
+     "3": "带环底座",
+     "4": "上冠中脊",
+     "5": "星肩 -1",
+     "6": "掠翼 -1",
+     "7": "翼间短销 -1",
+     "8": "下耳 -1",
+     "9": "星肩 1",
+     "10": "掠翼 1",
+     "11": "翼间短销 1",
+     "12": "下耳 1",
+     "13": "中脊刻线",
+     "14": "鎏金小钩"
+    },
+    "origin": "RH21.Metal",
+    "source": "0957 0969 0970",
+    "vertices": 8060,
+    "edges": 16239,
+    "loops": 32368,
+    "polygons": 8204,
+    "triangles": 15960,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "H21_part": {
+      "key": "attr_H21_part",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "Seat": {
+    "prefix": "RP2_Seat",
+    "object": "RP2 / 左右贴片 · 短铆柱 · 后托梁",
+    "mesh": "RP2 / 三点托架",
+    "slots": [
+     "524 · 金属 / 凹线",
+     "524 · 金属 / 浅金"
+    ],
+    "parts": {
+     "1": "-X 贴片和短铆柱",
+     "2": "+X 贴片和短铆柱",
+     "3": "横向后托梁",
+     "4": "穿带环后方中央柱"
+    },
+    "origin": "V52.6",
+    "source": "",
+    "vertices": 2288,
+    "edges": 4448,
+    "loops": 8896,
+    "polygons": 2168,
+    "triangles": 4560,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "MountPart": {
+      "key": "attr_MountPart",
+      "type": "INT",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0948": {
+    "prefix": "RP2_0948",
+    "object": "RP2 · 0948",
+    "mesh": "RP2 / 0948",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0948",
+    "source": "31 · 右叶 · 双折领巾",
+    "vertices": 225,
+    "edges": 575,
+    "loops": 1056,
+    "polygons": 352,
+    "triangles": 352,
+    "groups": [
+     "DEF-RibCage",
+     "V36-Rigid-Chest",
+     "V36-Scarf.L",
+     "Silk_948_1",
+     "Silk_948_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "c44": {
+      "key": "attr_c44",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0948_00",
+      "key": "delta_Fit_0948_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_01",
+      "key": "delta_Fit_0948_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_02",
+      "key": "delta_Fit_0948_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_03",
+      "key": "delta_Fit_0948_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_04",
+      "key": "delta_Fit_0948_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_05",
+      "key": "delta_Fit_0948_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     },
+     {
+      "name": "44 · 局部接触 | 0948",
+      "type": "NODES",
+      "render": false
+     }
+    ]
+   },
+   "0949": {
+    "prefix": "RP2_0949",
+    "object": "RP2 · 0949",
+    "mesh": "RP2 / 0949",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0949",
+    "source": "31 · 左叶 · 双折领巾",
+    "vertices": 198,
+    "edges": 496,
+    "loops": 900,
+    "polygons": 300,
+    "triangles": 300,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Rigid-Chest",
+     "V36-Scarf.R",
+     "Silk_949_1",
+     "Silk_949_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0949_00",
+      "key": "delta_Fit_0949_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_01",
+      "key": "delta_Fit_0949_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_02",
+      "key": "delta_Fit_0949_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_03",
+      "key": "delta_Fit_0949_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_04",
+      "key": "delta_Fit_0949_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_05",
+      "key": "delta_Fit_0949_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0950": {
+    "prefix": "RP2_0950",
+    "object": "RP2 · 0950",
+    "mesh": "RP2 / 0950",
+    "slots": [
+     "34 · 31 · 上装 / ribbon"
+    ],
+    "parts": {},
+    "origin": "RH0.0950",
+    "source": "31 · 蓝缎飘带",
+    "vertices": 264,
+    "edges": 679,
+    "loops": 1251,
+    "polygons": 417,
+    "triangles": 417,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Ribbon",
+     "V36-Rigid-Chest",
+     "Silk_950_1",
+     "Silk_950_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0950_00",
+      "key": "delta_Fit_0950_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_01",
+      "key": "delta_Fit_0950_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_02",
+      "key": "delta_Fit_0950_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_03",
+      "key": "delta_Fit_0950_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_04",
+      "key": "delta_Fit_0950_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_05",
+      "key": "delta_Fit_0950_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   }
+  },
+  "RP3": {
+   "Metal": {
+    "prefix": "RP3_Metal",
+    "object": "RP3 · Metal",
+    "mesh": "RP3 / Metal",
+    "slots": [
+     "34 · 31 · 上装 / metal",
+     "524 · 金属 / 靛蓝釉",
+     "524 · 金属 / 浅金",
+     "524 · 金属 / 凹线"
+    ],
+    "parts": {
+     "0": "原版穿带环",
+     "1": "靛蓝衬底",
+     "2": "外圈双槽",
+     "3": "带环底座",
+     "4": "上冠中脊",
+     "5": "星肩 -1",
+     "6": "掠翼 -1",
+     "7": "翼间短销 -1",
+     "8": "下耳 -1",
+     "9": "星肩 1",
+     "10": "掠翼 1",
+     "11": "翼间短销 1",
+     "12": "下耳 1",
+     "13": "中脊刻线",
+     "14": "鎏金小钩"
+    },
+    "origin": "RH21.Metal",
+    "source": "0957 0969 0970",
+    "vertices": 8060,
+    "edges": 16239,
+    "loops": 32368,
+    "polygons": 8204,
+    "triangles": 15960,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "H21_part": {
+      "key": "attr_H21_part",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "Seat": {
+    "prefix": "RP3_Seat",
+    "object": "RP3 / 左右贴片 · 短铆柱 · 后托梁",
+    "mesh": "RP3 / 三点托架",
+    "slots": [
+     "524 · 金属 / 凹线",
+     "524 · 金属 / 浅金"
+    ],
+    "parts": {
+     "1": "-X 贴片和短铆柱",
+     "2": "+X 贴片和短铆柱",
+     "3": "横向后托梁",
+     "4": "穿带环后方中央柱"
+    },
+    "origin": "V52.6",
+    "source": "",
+    "vertices": 2288,
+    "edges": 4448,
+    "loops": 8896,
+    "polygons": 2168,
+    "triangles": 4560,
+    "groups": [
+     "V36-Rigid-Chest"
+    ],
+    "skin": [
+     0
+    ],
+    "attributes": {
+     "MountPart": {
+      "key": "attr_MountPart",
+      "type": "INT",
+      "domain": "FACE"
+     }
+    },
+    "shape_keys": [],
+    "uv_layers": [],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0948": {
+    "prefix": "RP3_0948",
+    "object": "RP3 · 0948",
+    "mesh": "RP3 / 0948",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0948",
+    "source": "31 · 右叶 · 双折领巾",
+    "vertices": 225,
+    "edges": 575,
+    "loops": 1056,
+    "polygons": 352,
+    "triangles": 352,
+    "groups": [
+     "DEF-RibCage",
+     "V36-Rigid-Chest",
+     "V36-Scarf.L",
+     "Silk_948_1",
+     "Silk_948_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "c44": {
+      "key": "attr_c44",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0948_00",
+      "key": "delta_Fit_0948_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_01",
+      "key": "delta_Fit_0948_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_02",
+      "key": "delta_Fit_0948_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_03",
+      "key": "delta_Fit_0948_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_04",
+      "key": "delta_Fit_0948_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0948_05",
+      "key": "delta_Fit_0948_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     },
+     {
+      "name": "44 · 局部接触 | 0948",
+      "type": "NODES",
+      "render": false
+     }
+    ]
+   },
+   "0949": {
+    "prefix": "RP3_0949",
+    "object": "RP3 · 0949",
+    "mesh": "RP3 / 0949",
+    "slots": [
+     "34 · 31 · 上装 / silk"
+    ],
+    "parts": {},
+    "origin": "RH0.0949",
+    "source": "31 · 左叶 · 双折领巾",
+    "vertices": 198,
+    "edges": 496,
+    "loops": 900,
+    "polygons": 300,
+    "triangles": 300,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Rigid-Chest",
+     "V36-Scarf.R",
+     "Silk_949_1",
+     "Silk_949_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0949_00",
+      "key": "delta_Fit_0949_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_01",
+      "key": "delta_Fit_0949_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_02",
+      "key": "delta_Fit_0949_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_03",
+      "key": "delta_Fit_0949_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_04",
+      "key": "delta_Fit_0949_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0949_05",
+      "key": "delta_Fit_0949_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   },
+   "0950": {
+    "prefix": "RP3_0950",
+    "object": "RP3 · 0950",
+    "mesh": "RP3 / 0950",
+    "slots": [
+     "34 · 31 · 上装 / ribbon"
+    ],
+    "parts": {},
+    "origin": "RH0.0950",
+    "source": "31 · 蓝缎飘带",
+    "vertices": 264,
+    "edges": 679,
+    "loops": 1251,
+    "polygons": 417,
+    "triangles": 417,
+    "groups": [
+     "DEF-Chest",
+     "DEF-RibCage",
+     "DEF-Spine",
+     "V36-Ribbon",
+     "V36-Rigid-Chest",
+     "Silk_950_1",
+     "Silk_950_2"
+    ],
+    "skin": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "attributes": {
+     "sharp_face": {
+      "key": "attr_sharp_face",
+      "type": "BOOLEAN",
+      "domain": "FACE"
+     },
+     "PMX31_triangle": {
+      "key": "attr_PMX31_triangle",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_island": {
+      "key": "attr_PMX31_island",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "PMX31_component": {
+      "key": "attr_PMX31_component",
+      "type": "INT",
+      "domain": "FACE"
+     },
+     "custom_normal": {
+      "key": "attr_custom_normal",
+      "type": "INT16_2D",
+      "domain": "CORNER"
+     },
+     "sharp_edge": {
+      "key": "attr_sharp_edge",
+      "type": "BOOLEAN",
+      "domain": "EDGE"
+     },
+     "PMX31_source_id": {
+      "key": "attr_PMX31_source_id",
+      "type": "INT",
+      "domain": "POINT"
+     },
+     "PMX31_bdef": {
+      "key": "attr_PMX31_bdef",
+      "type": "INT",
+      "domain": "POINT"
+     }
+    },
+    "shape_keys": [
+     {
+      "name": "Fit_0950_00",
+      "key": "delta_Fit_0950_00",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_01",
+      "key": "delta_Fit_0950_01",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_02",
+      "key": "delta_Fit_0950_02",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_03",
+      "key": "delta_Fit_0950_03",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_04",
+      "key": "delta_Fit_0950_04",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     },
+     {
+      "name": "Fit_0950_05",
+      "key": "delta_Fit_0950_05",
+      "relative": "Basis",
+      "value": 0.0,
+      "mute": false
+     }
+    ],
+    "uv_layers": [
+     {
+      "name": "PMX_UV",
+      "key": "uv_PMX_UV",
+      "render": true
+     }
+    ],
+    "matrix_world": [
+     [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "modifiers": [
+     {
+      "name": "Skin",
+      "type": "ARMATURE",
+      "render": true
+     }
+    ]
+   }
+  }
+ },
+ "corrections": {
+  "RP2": {
+   "0972": {
+    "prefix": "RP2_0972",
+    "object": "RP2 / 0972",
+    "mesh": "RP2 / 0972",
+    "vertices": 18319,
+    "slots": [
+     "V52.2 · 肩颈皮肤 · F2"
+    ],
+    "key": "V526_P2",
+    "relative": "Basis",
+    "value": 1.0,
+    "changed": 394,
+    "max_mm": 3.041017,
+    "pressure": null,
+    "inherited": [
+     "V523_RelaxFit"
+    ],
+    "reference": "RH21.0972",
+    "basis_sha256": "3db4d279ac9ece3eb900e488f894d79123ff8a678a320a139f76253fd4988a43"
+   },
+   "Dress": {
+    "prefix": "RP2_Dress",
+    "object": "RP2 / Dress",
+    "mesh": "RP2 / Dress",
+    "vertices": 3339,
+    "slots": [
+     "V52.1 · 雪白 · 柔缎"
+    ],
+    "key": "V526_P2",
+    "relative": "Basis",
+    "value": 1.0,
+    "changed": 214,
+    "max_mm": 2.5731,
+    "pressure": null,
+    "inherited": [],
+    "reference": "RH21.Dress",
+    "basis_sha256": "a429e9de3b78820f824a8e7fdd61eb5f8656a0923076028301025463e0ad505b"
+   },
+   "0937": {
+    "prefix": "RP2_0937",
+    "object": "RP2 / 0937",
+    "mesh": "RP2 / 0937",
+    "vertices": 1195,
+    "slots": [
+     "V52.3 · 钴蓝 / 细缎折边 · G2"
+    ],
+    "key": "V526_P2",
+    "relative": "Basis",
+    "value": 1.0,
+    "changed": 98,
+    "max_mm": 1.031638,
+    "pressure": null,
+    "inherited": [
+     "V523_RelaxFit"
+    ],
+    "reference": "RH21.0937",
+    "basis_sha256": "159639b7e29e030d0c4651b9738708be8789df5f1b61f9e53a3c36970b37bd27"
+   },
+   "0940": {
+    "prefix": "RP2_0940",
+    "object": "RP2 / 0940",
+    "mesh": "RP2 / 0940",
+    "vertices": 2530,
+    "slots": [
+     "V52.1 · 钴蓝外裙"
+    ],
+    "key": "V526_P2",
+    "relative": "Basis",
+    "value": 1.0,
+    "changed": 84,
+    "max_mm": 2.954098,
+    "pressure": null,
+    "inherited": [
+     "V523_RelaxFit"
+    ],
+    "reference": "RH21.0940",
+    "basis_sha256": "3ee2bc4e7dd761ae1ec0ee367585c1f3d23b0c11178ff428a1dca57aef247bc9"
+   }
+  },
+  "RP3": {
+   "0972": {
+    "prefix": "RP3_0972",
+    "object": "RP3 / 0972",
+    "mesh": "RP3 / 0972",
+    "vertices": 18319,
+    "slots": [
+     "V52.2 · 肩颈皮肤 · F2"
+    ],
+    "key": "V526_P3",
+    "relative": "Basis",
+    "value": 1.0,
+    "changed": 394,
+    "max_mm": 3.041017,
+    "pressure": null,
+    "inherited": [
+     "V523_RelaxFit"
+    ],
+    "reference": "RH21.0972",
+    "basis_sha256": "3db4d279ac9ece3eb900e488f894d79123ff8a678a320a139f76253fd4988a43"
+   },
+   "Dress": {
+    "prefix": "RP3_Dress",
+    "object": "RP3 / Dress",
+    "mesh": "RP3 / Dress",
+    "vertices": 3339,
+    "slots": [
+     "V52.6 · P3 / V52.1 · 雪白 · 柔缎.001"
+    ],
+    "key": "V526_P3",
+    "relative": "Basis",
+    "value": 1.0,
+    "changed": 214,
+    "max_mm": 2.570341,
+    "pressure": "attr_V526_Pressure",
+    "inherited": [],
+    "reference": "RH21.Dress",
+    "basis_sha256": "a429e9de3b78820f824a8e7fdd61eb5f8656a0923076028301025463e0ad505b"
+   },
+   "0937": {
+    "prefix": "RP3_0937",
+    "object": "RP3 / 0937",
+    "mesh": "RP3 / 0937",
+    "vertices": 1195,
+    "slots": [
+     "V52.6 · P3 / V52.3 · 钴蓝 / 细缎折边 · G2.001"
+    ],
+    "key": "V526_P3",
+    "relative": "Basis",
+    "value": 1.0,
+    "changed": 131,
+    "max_mm": 2.164618,
+    "pressure": "attr_V526_Pressure",
+    "inherited": [
+     "V523_RelaxFit"
+    ],
+    "reference": "RH21.0937",
+    "basis_sha256": "159639b7e29e030d0c4651b9738708be8789df5f1b61f9e53a3c36970b37bd27"
+   },
+   "0940": {
+    "prefix": "RP3_0940",
+    "object": "RP3 / 0940",
+    "mesh": "RP3 / 0940",
+    "vertices": 2530,
+    "slots": [
+     "V52.6 · P3 / V52.1 · 钴蓝外裙.001"
+    ],
+    "key": "V526_P3",
+    "relative": "Basis",
+    "value": 1.0,
+    "changed": 111,
+    "max_mm": 3.350754,
+    "pressure": "attr_V526_Pressure",
+    "inherited": [
+     "V523_RelaxFit"
+    ],
+    "reference": "RH21.0940",
+    "basis_sha256": "3ee2bc4e7dd761ae1ec0ee367585c1f3d23b0c11178ff428a1dca57aef247bc9"
+   }
+  }
+ },
+ "seam_targets": {
+  "RP2": {
+   "0937": [
+    "RP2 / 0943"
+   ],
+   "0938": [
+    "RP2 / 0943"
+   ],
+   "0939": [
+    "RP2 / 0943"
+   ],
+   "0940": [
+    "RP2 / 0943"
+   ],
+   "0943": [],
+   "0974": [
+    "RP2 / 0937",
+    "RP2 / 0938",
+    "RP2 / 0939",
+    "RP2 / 0940"
+   ]
+  },
+  "RP3": {
+   "0937": [
+    "RP3 / 0943"
+   ],
+   "0938": [
+    "RP3 / 0943"
+   ],
+   "0939": [
+    "RP3 / 0943"
+   ],
+   "0940": [
+    "RP3 / 0943"
+   ],
+   "0943": [],
+   "0974": [
+    "RP3 / 0937",
+    "RP3 / 0938",
+    "RP3 / 0939",
+    "RP3 / 0940"
+   ]
+  }
+ },
+ "rest": {
+  "name": "Rest.npz",
+  "sha256": "19f35fcfa07fdd93976c8c4b28b54019e6438664ff652d9a8bf7807bd830f9af",
+  "arrays": 761
+ },
+ "coordinates": "Blender 物体局部空间，单位米，索引从 0 起。原始网格取自修改器前，未烘焙姿态。",
+ "schema": {
+  "path": "NPZ 键为 prefix + 下划线 + 字段。各面板独立，使用 numpy.load(..., allow_pickle=False) 读取。",
+  "vertices": "position 为顶点坐标。edges 为顶点对。loops、loop_edges 按面角索引指向顶点、边。",
+  "polygons": "poly_start 与 poly_length 定义原始多边形的面角段。material_index、smooth 按原始面排列。",
+  "faces": "faces 是三角形顶点。tri_loops 是对应面角，tri_poly 指向原始面。parts 按三角形排列。",
+  "attributes": "attr_ 前缀保留用户属性及锐边、锐面、自定义法线。UV 数组与解码后的 corner_normal 按面角排列。省略临时选择标志。",
+  "weights": "weights 为所有顶点组的稠密矩阵，列顺序见 groups。skin 给出骨骼对应列。",
+  "corrections": "P2 与 P3 的 delta 分别相对 RH21 同拓扑 Basis，保留原有激活键。二者互斥，不能叠加。P3 三件衣物另有逐点 V526_Pressure 着色遮罩。",
+  "metal": "Metal 接续 H2.1 拓扑。H0_source、H0_copy 成对记录 0957 原版带环到 Metal 的顶点来源。各版本已调整宽度与深度。",
+  "mount": "Seat 为新增双侧贴片、短铆柱、后托梁和中央柱。MountPart 取 1 至 4。沿用金属凹线、浅金材质，无 UV，按 V36-Rigid-Chest 刚性绑定。K 与 P 两组的底座拓扑不同。",
+  "ribbons": "0948、0949 白带与 0950 浅蓝飘带恢复 RH0 的原始网格、PMX_UV、蒙皮和材质。position 保留原始网格，实际适配后的静止坐标使用 basis。delta_H0 为相对 RH0 的 Basis 差分，不可在 basis 上重复叠加。V52.5 新版丝带的顶点序号、H0_Atlas、H0_Mask 和 524_Anchor 等映射不适用。"
+ },
+ "protection": "保留 0937 至 0940 与 0943、0974 的缝合关系。修改共用对象与材质前先复制数据。材质节点、贴图、骨架与几何节点依赖保留在原工程。",
+ "old_cache_valid": false,
+ "dynamics": false,
+ "transfer": "仅供第 1 帧静态造型交接。承托、压褶与遮罩为建模效果。A、U 含姿态适配，不能直接由此文件恢复。运动前需重建接触、约束与动作缓存。",
+ "release": {
+  "M": "static candidates",
+  "C": "see separate static audit",
+  "R": "not exported"
+ }
+}
