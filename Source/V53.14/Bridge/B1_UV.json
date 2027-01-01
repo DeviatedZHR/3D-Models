@@ -1,0 +1,204 @@
+{
+ "Y3 / Facing.001": {
+  "key": "Facing",
+  "triangles": 623,
+  "planes": {
+   "Facing5311": {
+    "triangles": 623,
+    "UV_zero_triangles": 0,
+    "UV_zero_area_share": 0.0,
+    "cm2": 355.28,
+    "px_per_cm_area_P10_50_90": [
+     11.5855,
+     31.1656,
+     40.7684
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   }
+  }
+ },
+ "V53.13 / 内藏腰衬.001": {
+  "key": "",
+  "triangles": 1700,
+  "planes": {}
+ },
+ "B1 / Dress · 体表外扩": {
+  "key": "Dress",
+  "triangles": 16861,
+  "planes": {
+   "Panel": {
+    "triangles": 16861,
+    "UV_zero_triangles": 9,
+    "UV_zero_area_share": 3.9e-05,
+    "cm2": 8433.349,
+    "px_per_cm_area_P10_50_90": [
+     21.34,
+     25.4951,
+     31.7385
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   },
+   "Cut": {
+    "triangles": 16861,
+    "UV_zero_triangles": 4122,
+    "UV_zero_area_share": 0.851596,
+    "cm2": 8433.349,
+    "px_per_cm_area_P10_50_90": [
+     23.6978,
+     31.0462,
+     36.2049
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   }
+  }
+ },
+ "K2 / 0973.001": {
+  "key": "0973",
+  "triangles": 3972,
+  "planes": {}
+ },
+ "K2 / 0972.001": {
+  "key": "0972",
+  "triangles": 19196,
+  "planes": {
+   "X1 原面 UV": {
+    "triangles": 19196,
+    "UV_zero_triangles": 11895,
+    "UV_zero_area_share": 0.462843,
+    "cm2": 10196.829,
+    "px_per_cm_area_P10_50_90": [
+     18.6132,
+     25.2701,
+     37.2692
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   }
+  }
+ },
+ "K2 / Cascade.001": {
+  "key": "Cascade",
+  "triangles": 5612,
+  "planes": {
+   "Panel": {
+    "triangles": 5612,
+    "UV_zero_triangles": 0,
+    "UV_zero_area_share": 0.0,
+    "cm2": 921.795,
+    "px_per_cm_area_P10_50_90": [
+     84.8676,
+     94.2418,
+     109.1066
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   }
+  }
+ },
+ "K2 / 0940.001": {
+  "key": "0940",
+  "triangles": 4428,
+  "planes": {
+   "PMX_UV": {
+    "triangles": 4428,
+    "UV_zero_triangles": 1,
+    "UV_zero_area_share": 8.4e-05,
+    "cm2": 6632.7,
+    "px_per_cm_area_P10_50_90": [
+     11.3825,
+     14.7215,
+     18.4059
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   },
+   "V52_Thread": {
+    "triangles": 4428,
+    "UV_zero_triangles": 0,
+    "UV_zero_area_share": 0.0,
+    "cm2": 6632.7,
+    "px_per_cm_area_P10_50_90": [
+     19.2547,
+     24.2651,
+     30.9841
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   },
+   "Backup523": {
+    "triangles": 4428,
+    "UV_zero_triangles": 1,
+    "UV_zero_area_share": 8.4e-05,
+    "cm2": 6632.7,
+    "px_per_cm_area_P10_50_90": [
+     11.4776,
+     14.7277,
+     18.4076
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   }
+  }
+ },
+ "K2 / 0943.001": {
+  "key": "0943",
+  "triangles": 199,
+  "planes": {
+   "衔接带": {
+    "triangles": 199,
+    "UV_zero_triangles": 0,
+    "UV_zero_area_share": 0.0,
+    "cm2": 59.357,
+    "px_per_cm_area_P10_50_90": [
+     19.8292,
+     40.2194,
+     60.5242
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   }
+  }
+ },
+ "K2 / 0614.001": {
+  "key": "0614",
+  "triangles": 94,
+  "planes": {
+   "UVMap": {
+    "triangles": 94,
+    "UV_zero_triangles": 0,
+    "UV_zero_area_share": 0.0,
+    "cm2": 24.508,
+    "px_per_cm_area_P10_50_90": [
+     271.5628,
+     380.6622,
+     526.4317
+    ],
+    "dimensions": [
+     2048,
+     2048
+    ]
+   }
+  }
+ }
+}

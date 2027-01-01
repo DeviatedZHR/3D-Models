@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>基石少女 · V53.14 体表裁片与动态对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f6;color:#173047;font:15px/1.62 "Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main,nav{margin:auto;max-width:1190px;padding:0 19px}nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding-block:12px}nav b{margin-right:auto;font-size:18px;letter-spacing:.04em}nav b em{font:700 15px monospace;color:#7bdbcb}
+header{background:#112d41;color:white}nav a{color:#d9e9ef;font-weight:600;text-decoration:none;padding:6px 8px;border-radius:7px;font-size:14px}
+nav a.on{color:#122f3f;background:#a0e1d4}nav a:hover{outline:1px solid #73bcbb}
+main{padding-block:18px 40px}section{display:none}section.live{display:block}
+article{background:white;border:1px solid #d6e2e7;border-radius:14px;padding:20px 24px;margin-bottom:15px}
+h1,h2,h3,p{margin:0}h1{font-size:27px;letter-spacing:.025em;line-height:1.35}h2{font-size:20px}h3{font-size:17px}p{color:#496172;line-height:1.75;margin-top:7px}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row>:first-child{margin-right:auto}
+button,select{border:1px solid #c2d4df;background:white;padding:7px 13px;border-radius:7px;color:#173047;cursor:pointer;font:600 14px "Microsoft YaHei UI",sans-serif}button:hover{background:#dcefe9}
+select{min-width:218px}button.hit{background:#11665e;color:white;border-color:#11665e}
+.pair,.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 9px}.panel{background:radial-gradient(ellipse at 50% 48%,white,#e9eef5);border-radius:12px;border:1px solid #d5dfe7;overflow:hidden}
+.panel strong{font-size:15px;display:flex;justify-content:space-between;background:#f7f9fb;padding:9px 16px}.panel:last-child strong{background:#daf0ea;color:#175b54}
+.panel img{width:100%;height:clamp(320px,46vh,495px);object-fit:contain;display:block;cursor:zoom-in}
+.pair.close img{height:auto}.pair.single{grid-template-columns:1fr}
+small,.note{color:#587185;font-size:13px}small{font-size:12px;margin-left:6px;font-weight:400}
+table{width:100%;border-collapse:collapse;margin:12px 0}th,td{text-align:right;padding:8px 10px;border-bottom:1px solid #e2ebef}
+th:first-child,td:first-child{text-align:left}th{font-size:13px;background:#f1f5f8;color:#496172}
+#board td:nth-child(3),#board td:nth-child(5),#audit td:nth-child(3){font-weight:700;color:#07655d;background:#f2faf8}
+.badge{font-weight:700;color:#126860;letter-spacing:.04em;margin-bottom:5px;font-size:13px}
+.notice{background:#fff8e9;padding:12px 16px;border-radius:8px;color:#7e4e1b;margin-top:14px}
+svg{width:100%;font-size:12px;fill:#385669}a{color:#0a695e}footer{text-align:center;color:#6b8090;font-size:13px;margin-top:14px}
+@media(max-width:800px){.pair,.charts{grid-template-columns:1fr}nav b{width:100%}main{padding:11px}article{padding:14px;overflow:auto}h1{font-size:22px}th,td{font-size:12px;padding:6px}nav a{padding:5px}small{display:block}}
+#seat-maps img{height:auto;max-height:none} #seat-maps .panel{min-height:0}</style><header><nav>
+<b>基石少女　<em>V53.14</em></b>
+<a href="#board">贴合特写</a><a href="#profile">纵横剖面</a><a href="#show">动作与骨架</a><a href="#eight">八向视图</a><a href="#check">遮挡检测</a><a href="#audit">形变校核</a><a href="#bridge">材质准备</a>
+</nav></header>
+<main>
+<section id="board">
+<article>
+<div class="row"><div><div class="badge">A1 → B1　/　体表外扩与渐薄收口</div><h1>白色内搭与外衣前片</h1></div>
+<div class="row"><button id="last" aria-label="上一张">‹</button><select id="pick" aria-label="局部视角"></select><button id="next" aria-label="下一张">›</button><button id="large">放大</button></div></div>
+<div class="pair" id="pair"><div class="panel"><strong>A1　V53.13 对照<span class="id"></span></strong><img id="old" alt="A1 原版"></div><div class="panel"><strong>B1　V53.14 调整后<span class="id"></span></strong><img id="updated" alt="B1 调整后"></div></div>
+<div class="row"><div id="jump"></div><div class="note">两图同机位。点击画面可放大查看。</div></div>
+</article>
+<article><h2>贴身范围有多大</h2>
+<p>白色上身通过身体三角面的顶点和法线逐帧生成。袖窿与领口沿约 9.5 mm 的宽度渐薄，连接到原白裙。A1 垂直收口的独立贴边已移除。白搭单独预览仅显示身体与白色连衣裙，保留 A1 自有的旧贴边。</p>
+%%fit%%
+<p class="note">F171 站姿，单位为毫米。每个三角面的中心测至最近表面，按面片面积加权。P90 表示 90% 的采样面积位于该距离内。衣身全周按站姿高度 1165–1400 mm 统计，立领与腰裙过渡单列。</p>
+<p class="notice">%%limits%%　<a href="#profile">查看衣层剖面</a></p></article>
+<article><h2>边缘与视线</h2>%%edge%%<p><a href="#check">逐帧查看可见性</a>　<a href="#audit">查看参考角色与子帧复核</a></p></article></section>
+<section id="show">%%show%%</section>
+<section id="profile">%%profile%%</section><section id="bridge">%%bridge%%</section>
+<section id="audit"><article><div class="badge">V53.14　/　Blender 工程复读</div><h1>连续动作与子帧检查</h1>%%audit%%</article>
+<article><h2>参考角色的上身形变</h2>%%reference%%</article><article><h2>坐起区间的布长与局部拉伸</h2>%%summary%%<p class="note">F130–171 整帧峰值。沿初始网格固定裁线，累加各段的三维弧长。以下摆高度低于 1080 mm 的区域为主，长、宽按所有有效采样线的总长计算。局部边单独统计，排除初长不大于 1 mm 的短边。</p></article>
+<article><h2>工程与预览</h2><p>Blender 的 00、01 为 A1、B1 穿衣场景，10、11 为相应人体灰模。B1 的隐藏白裙下摆与外衣驱动是几何节点的输入，编辑时请保留。调整身体拓扑或改变顶点编号后需要更新对应关系。</p>
+<p>当前使用工程测试动作。MCP 为 14 组并排静态视图，左 A1、右 B1。检查动画、材质或修改器请用 Blender 母版。网页迁移前仍需把体表随动关系转换为运行时可用的数据。</p><p><a href="#bridge">核对 UV、贴图通道及材质桥前置条件</a></p></article></section>
+</main>
+<script>
+(()=>{
+const imgs=%%images%%,el=id=>document.getElementById(id),pk=el('pick');
+imgs.forEach(([j,f,t],i)=>pk.add(new Option('F'+f+'　'+t,i)));
+function select(i){i=(i+imgs.length)%imgs.length;pk.value=i;const [j,f,t,y,z]=imgs[i];el('old').src=y;el('updated').src=z;document.querySelectorAll('.id').forEach(n=>n.textContent='F'+f);document.querySelectorAll('#jump button').forEach(n=>n.classList.toggle('hit',+n.value===j))}
+for(const [j,txt] of [[0,'右侧'],[1,'斜前'],[3,'后领'],[4,'举臂'],[6,'交臂'],[7,'坐稳'],[8,'外衣'],[9,'袖窿'],[11,'灰模']]){
+ const b=document.createElement('button');b.textContent=txt;b.value=j;b.style='margin:2px';b.onclick=()=>select(imgs.findIndex(x=>x[0]===j));el('jump').append(b)}
+pk.onchange=()=>select(+pk.value);el('last').onclick=()=>select(+pk.value-1);el('next').onclick=()=>select(+pk.value+1);select(0);
+el('pair').onclick=el('large').onclick=()=>{const big=el('pair').classList.toggle('close');el('pair').classList.toggle('single',big);el('large').textContent=big?'并排':'放大'};
+function page(){
+ const tab=location.hash.slice(1)||'board',key=['check','eight'].includes(tab)?'show':tab;
+ document.querySelectorAll('main>section').forEach(p=>p.classList.toggle('live',p.id===key));
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+tab));
+ const root=el('ks12show').shadowRoot;if(key==='show'){root.querySelector('#tabs button[value="'+(tab==='show'?'film':tab)+'"]').click()}else if(root.getElementById('play').textContent==='暂停')root.getElementById('play').click();
+ requestAnimationFrame(()=>{window.scrollTo(0,0);window.dispatchEvent(new Event('resize'))})
+}
+window.onhashchange=page;window.onload=page;page();
+})();
+</script></html>

@@ -1,0 +1,404 @@
+{
+  "B1_inputs": {
+    "B1.npy": "99711d9fdc425515c4ab572a9c74e4a0f70b154d701c8b7358dba4e2b8e5c3a6",
+    "B1_coat.npz": "adaf81ead85b6275f9ab17c92899867c1fed900f12bab3095aa8d60ab93a79fb",
+    "B1_dress.npz": "59b70a8ba4dcd4e1d042cc692b536b96143ce594556c03ea6b7b9994be580586",
+    "B1_extra.npz": "9d47e514e78e678dcbdc2b62e13203564091979a5be7618ce43d09ddfb831bf0",
+    "B1_bones.npz": "ca83907883b7ff66b174a385505c8ae40cf1736550cbd9319efe4fffb0eaba14"
+  },
+  "source": "Orthographic geometry and calibrated PMX engineering poses. References use the V53.10 project cache. These are not native game clips.",
+  "views": {
+    "D": {
+      "full_frames": 172,
+      "joints": 23
+    },
+    "A1": {
+      "full_frames": 172,
+      "joints": 23,
+      "upper_frames": 172,
+      "turntable_views": 32,
+      "visibility": {
+        "upper_only": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 170,
+          "visible_views": 10422,
+          "peak": 8.0,
+          "first_peak": [
+            23,
+            [
+              -180,
+              25
+            ]
+          ]
+        },
+        "shoulder_worn": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "waist_worn": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "waist_low_subframe": {
+          "times": 57,
+          "directions": 72,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "thigh_open_hem": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 172,
+          "visible_views": 4802,
+          "peak": 72.0,
+          "first_peak": [
+            148,
+            [
+              0,
+              -35
+            ]
+          ]
+        },
+        "shorts_projected_mm2": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 172,
+          "visible_views": 11603,
+          "peak": 23371.808,
+          "first_peak": [
+            160,
+            [
+              45,
+              -50
+            ]
+          ]
+        }
+      },
+      "upper_grazing": {
+        "offset_mm": 0.001,
+        "reference": "Inclination to the tangent plane of the sampled skin triangle, degrees. 0 is parallel to skin, 90 is normal. No grazing hits are omitted.",
+        "rays": 31975,
+        "unique_samples": 42,
+        "direction_times": 10422,
+        "frames": 170,
+        "angles_deg_median_p95_max": [
+          33.399107,
+          73.419725,
+          85.509502
+        ],
+        "threshold_exceedance": {
+          "1": 31201,
+          "3": 30254,
+          "5": 29525,
+          "10": 27418,
+          "20": 21858
+        }
+      },
+      "normal_gap_mm": {
+        "pool": 3135,
+        "scope": "F171 A1 skin triangle centroids in |x|<130 mm, 1180<=z<1350 mm. Outward normal intersects inner garment at 0.025..20 mm and nearest failing centroid >10 mm. Same body IDs both versions.",
+        "max_per_frame_p95": 5.571,
+        "max_misses_per_frame": 8,
+        "F171": [
+          0.0525,
+          1.0522,
+          5.4066,
+          16.224,
+          3135.0,
+          0.0
+        ],
+        "F037": [
+          0.0966,
+          1.0822,
+          5.4006,
+          16.3283,
+          3127.0,
+          8.0
+        ],
+        "F130": [
+          0.0591,
+          1.0457,
+          5.5042,
+          16.1185,
+          3134.0,
+          1.0
+        ]
+      }
+    },
+    "B1": {
+      "full_frames": 172,
+      "joints": 23,
+      "upper_frames": 172,
+      "turntable_views": 32,
+      "visibility": {
+        "upper_only": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 85,
+          "visible_views": 168,
+          "peak": 2.0,
+          "first_peak": [
+            167,
+            [
+              -180,
+              60
+            ]
+          ]
+        },
+        "shoulder_worn": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "waist_worn": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "waist_low_subframe": {
+          "times": 57,
+          "directions": 72,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "thigh_open_hem": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 172,
+          "visible_views": 4802,
+          "peak": 72.0,
+          "first_peak": [
+            148,
+            [
+              0,
+              -35
+            ]
+          ]
+        },
+        "shorts_projected_mm2": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 172,
+          "visible_views": 11603,
+          "peak": 23371.808,
+          "first_peak": [
+            160,
+            [
+              45,
+              -50
+            ]
+          ]
+        }
+      },
+      "upper_grazing": {
+        "offset_mm": 0.001,
+        "reference": "Inclination to the tangent plane of the sampled skin triangle, degrees. 0 is parallel to skin, 90 is normal. No grazing hits are omitted.",
+        "rays": 169,
+        "unique_samples": 13,
+        "direction_times": 168,
+        "frames": 85,
+        "angles_deg_median_p95_max": [
+          0.114613,
+          0.558065,
+          0.754656
+        ],
+        "threshold_exceedance": {
+          "1": 0,
+          "3": 0,
+          "5": 0,
+          "10": 0,
+          "20": 0
+        }
+      },
+      "normal_gap_mm": {
+        "pool": 3135,
+        "scope": "F171 A1 skin triangle centroids in |x|<130 mm, 1180<=z<1350 mm. Outward normal intersects inner garment at 0.025..20 mm and nearest failing centroid >10 mm. Same body IDs both versions.",
+        "max_per_frame_p95": 0.5997,
+        "max_misses_per_frame": 0,
+        "F171": [
+          0.0853,
+          0.5988,
+          0.5997,
+          10.3999,
+          3135.0,
+          0.0
+        ],
+        "F037": [
+          0.0854,
+          0.5988,
+          0.5997,
+          10.5568,
+          3135.0,
+          0.0
+        ],
+        "F130": [
+          0.0853,
+          0.5988,
+          0.5997,
+          10.2582,
+          3135.0,
+          0.0
+        ]
+      }
+    },
+    "X": {
+      "full_frames": 172,
+      "joints": 23
+    }
+  },
+  "static_pairs": [
+    {
+      "file": "stand14.glb",
+      "frame": 171,
+      "angle": 90,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "db08358b28cc751abd425779ce1a3ab8668d752cccd9d82d3d840961287129e9"
+    },
+    {
+      "file": "squat14.glb",
+      "frame": 150,
+      "angle": 55,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "3b2a6d2e1091c82ff9b3041fac2da4f535f0b0a7b3491522e785d10963f5a061"
+    },
+    {
+      "file": "rise14.glb",
+      "frame": 165,
+      "angle": 123,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "62e9dff767084e9eb95cb566893cc22837855f24118fc2de15dc1773b4329bbc"
+    },
+    {
+      "file": "contact14.glb",
+      "frame": 157,
+      "angle": 100,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "57de032e4a76912f08f846f43a52bb691bca52ca58d37176d923772920e2132f"
+    },
+    {
+      "file": "sitting14.glb",
+      "frame": 160,
+      "angle": 90,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "ba0e832cf64aa0e5abca62430460ca9326bd8b595f2259e58b9aac9697e33ec0"
+    },
+    {
+      "file": "back14.glb",
+      "frame": 144,
+      "angle": 145,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "52a6657c5715974a837c7040c6bfe53b006f3e77d78a6c924476c87036ca72df"
+    },
+    {
+      "file": "gray14.glb",
+      "frame": 160,
+      "angle": 90,
+      "triangles": [
+        84291,
+        84291
+      ],
+      "sha256": "6d4a69111b2353bc56a0ed1f54069247b7e7943fcf0ce7d6ab3935638c64adad"
+    },
+    {
+      "file": "front14.glb",
+      "frame": 171,
+      "angle": 0,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "40b41c26bb600cd882f3c975835028ef3879a86d6f7c778fe2c26325d2dd38a7"
+    },
+    {
+      "file": "inner14.glb",
+      "frame": 171,
+      "angle": 90,
+      "triangles": [
+        96621,
+        102883
+      ],
+      "sha256": "96c153aeb42212e210bb51b9ddcd839b74730153b0088d07fa14e0a2475b76e3"
+    },
+    {
+      "file": "oblique14.glb",
+      "frame": 171,
+      "angle": 52,
+      "triangles": [
+        96621,
+        102883
+      ],
+      "sha256": "6eaf0b7f377f4d39566b6ac9999cbc32603961b221d9d79ace83ee9873b872a3"
+    },
+    {
+      "file": "upper14.glb",
+      "frame": 37,
+      "angle": 96,
+      "triangles": [
+        96621,
+        102883
+      ],
+      "sha256": "0a9dff67456321e95cecafa61697b587bf777888489eef085995c559a8794964"
+    },
+    {
+      "file": "cross14.glb",
+      "frame": 130,
+      "angle": 75,
+      "triangles": [
+        96621,
+        102883
+      ],
+      "sha256": "6fba45327954f2a702218dc2b1f5531b839643265aaa59b974a59d91509b319f"
+    },
+    {
+      "file": "rear14.glb",
+      "frame": 160,
+      "angle": 138,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "58aa9a81d21749c1964148b42daedda8f7eda33af5a7d14104833b3d7b27dae8"
+    },
+    {
+      "file": "leaving14.glb",
+      "frame": 163,
+      "angle": 151,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "7a3f531ef1d77cb16c56ba588488065d51f0c9d05b9940c900126025b383d96a"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+ "source_hash": "3e3c9472d6cfe9b0a4275317b029756b71752364b0e0e61f0f51335b53e30824",
+ "frame": 171,
+ "upper_vertices": 6666,
+ "total_vertices": 8790,
+ "total_triangles": 16861,
+ "layers": {
+  "Panel": {
+   "upper": {
+    "triangles": 12487,
+    "min": [
+     0.0,
+     0.595652
+    ],
+    "max": [
+     1.300262,
+     0.985714
+    ],
+    "outside_01": 66,
+    "outside_01_share3D": 0.0363009,
+    "degenerate": 0,
+    "degenerate_share3D": 0.0,
+    "negative_signed_area": 262,
+    "negative_signed_area_share3D": 0.0156258
+   },
+   "join": {
+    "triangles": 252,
+    "min": [
+     1e-06,
+     0.562009
+    ],
+    "max": [
+     1.000966,
+     0.595675
+    ],
+    "outside_01": 5,
+    "outside_01_share3D": 0.0233904,
+    "degenerate": 0,
+    "degenerate_share3D": 0.0,
+    "negative_signed_area": 0,
+    "negative_signed_area_share3D": 0.0
+   },
+   "lower": {
+    "triangles": 4122,
+    "min": [
+     0.000691,
+     0.000615
+    ],
+    "max": [
+     1.020339,
+     0.574818
+    ],
+    "outside_01": 47,
+    "outside_01_share3D": 0.0245145,
+    "degenerate": 9,
+    "degenerate_share3D": 4.56e-05,
+    "negative_signed_area": 1600,
+    "negative_signed_area_share3D": 0.4308522
+   }
+  },
+  "Cut": {
+   "upper": {
+    "triangles": 12487,
+    "min": [
+     0.0,
+     0.595652
+    ],
+    "max": [
+     1.300262,
+     0.985714
+    ],
+    "outside_01": 66,
+    "outside_01_share3D": 0.0363009,
+    "degenerate": 0,
+    "degenerate_share3D": 0.0,
+    "negative_signed_area": 262,
+    "negative_signed_area_share3D": 0.0156258
+   },
+   "join": {
+    "triangles": 252,
+    "min": [
+     1e-06,
+     0.562009
+    ],
+    "max": [
+     1.000966,
+     0.595675
+    ],
+    "outside_01": 5,
+    "outside_01_share3D": 0.0233904,
+    "degenerate": 0,
+    "degenerate_share3D": 0.0,
+    "negative_signed_area": 0,
+    "negative_signed_area_share3D": 0.0
+   },
+   "lower": {
+    "triangles": 4122,
+    "min": [
+     0.2,
+     -0.219443
+    ],
+    "max": [
+     0.2,
+     0.2
+    ],
+    "outside_01": 918,
+    "outside_01_share3D": 0.2339921,
+    "degenerate": 4122,
+    "degenerate_share3D": 1.0,
+    "negative_signed_area": 0,
+    "negative_signed_area_share3D": 0.0
+   }
+  }
+ }
+}

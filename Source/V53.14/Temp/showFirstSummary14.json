@@ -1,0 +1,357 @@
+{
+  "source": "Orthographic geometry and calibrated PMX engineering poses. References use the V53.10 project cache. These are not native game clips.",
+  "views": {
+    "D": {
+      "full_frames": 172,
+      "joints": 23
+    },
+    "A1": {
+      "full_frames": 172,
+      "joints": 23,
+      "upper_frames": 172,
+      "turntable_views": 32,
+      "visibility": {
+        "upper_only": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 143,
+          "visible_views": 10225,
+          "peak": 8.0,
+          "first_peak": [
+            23,
+            [
+              -180,
+              25
+            ]
+          ]
+        },
+        "shoulder_worn": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "waist_worn": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "waist_low_subframe": {
+          "times": 57,
+          "directions": 72,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "thigh_open_hem": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 172,
+          "visible_views": 4802,
+          "peak": 72.0,
+          "first_peak": [
+            148,
+            [
+              0,
+              -35
+            ]
+          ]
+        },
+        "shorts_projected_mm2": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 172,
+          "visible_views": 11603,
+          "peak": 23371.808,
+          "first_peak": [
+            160,
+            [
+              45,
+              -50
+            ]
+          ]
+        }
+      },
+      "normal_gap_mm": {
+        "pool": 3135,
+        "scope": "F171 A1 skin triangle centroids in |x|<130 mm, 1180<=z<1350 mm. Outward normal intersects inner garment at 0.025..20 mm and nearest failing centroid >10 mm. Same body IDs both versions.",
+        "max_per_frame_p95": 5.571,
+        "max_misses_per_frame": 8,
+        "F171": [
+          0.0525,
+          1.0522,
+          5.4066,
+          16.224,
+          3135.0,
+          0.0
+        ],
+        "F037": [
+          0.0966,
+          1.0822,
+          5.4006,
+          16.3283,
+          3127.0,
+          8.0
+        ],
+        "F130": [
+          0.0591,
+          1.0457,
+          5.5042,
+          16.1185,
+          3134.0,
+          1.0
+        ]
+      }
+    },
+    "B1": {
+      "full_frames": 172,
+      "joints": 23,
+      "upper_frames": 172,
+      "turntable_views": 32,
+      "visibility": {
+        "upper_only": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 167,
+          "visible_views": 523,
+          "peak": 2.0,
+          "first_peak": [
+            139,
+            [
+              -180,
+              60
+            ]
+          ]
+        },
+        "shoulder_worn": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "waist_worn": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "waist_low_subframe": {
+          "times": 57,
+          "directions": 72,
+          "visible_times": 0,
+          "visible_views": 0,
+          "peak": 0.0
+        },
+        "thigh_open_hem": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 172,
+          "visible_views": 4802,
+          "peak": 72.0,
+          "first_peak": [
+            148,
+            [
+              0,
+              -35
+            ]
+          ]
+        },
+        "shorts_projected_mm2": {
+          "times": 172,
+          "directions": 168,
+          "visible_times": 172,
+          "visible_views": 11603,
+          "peak": 23371.808,
+          "first_peak": [
+            160,
+            [
+              45,
+              -50
+            ]
+          ]
+        }
+      },
+      "normal_gap_mm": {
+        "pool": 3135,
+        "scope": "F171 A1 skin triangle centroids in |x|<130 mm, 1180<=z<1350 mm. Outward normal intersects inner garment at 0.025..20 mm and nearest failing centroid >10 mm. Same body IDs both versions.",
+        "max_per_frame_p95": 0.5997,
+        "max_misses_per_frame": 0,
+        "F171": [
+          0.2292,
+          0.5988,
+          0.5997,
+          10.3999,
+          3135.0,
+          0.0
+        ],
+        "F037": [
+          0.2294,
+          0.5988,
+          0.5997,
+          10.5568,
+          3135.0,
+          0.0
+        ],
+        "F130": [
+          0.2294,
+          0.5988,
+          0.5997,
+          10.2582,
+          3135.0,
+          0.0
+        ]
+      }
+    },
+    "X": {
+      "full_frames": 172,
+      "joints": 23
+    }
+  },
+  "static_pairs": [
+    {
+      "file": "stand14.glb",
+      "frame": 171,
+      "angle": 90,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "55b5a43b61ca9518ae58d27ae03b8997b491c0106ec6258afa9604de572e0bd3"
+    },
+    {
+      "file": "squat14.glb",
+      "frame": 150,
+      "angle": 55,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "a9306c42853f9c0aedbfb7c9c7eb95c9633ed1f14f9d38eec9a2bdc36d886990"
+    },
+    {
+      "file": "rise14.glb",
+      "frame": 165,
+      "angle": 123,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "d66f10219fdb2ff91b095093a4c3a2d165b41a1ff0bc55afd2f38a7b0a95b9ec"
+    },
+    {
+      "file": "contact14.glb",
+      "frame": 157,
+      "angle": 100,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "99199ac021a71c44ec7111bb26469343565697c8bae34c48be1c30578375fe2d"
+    },
+    {
+      "file": "sitting14.glb",
+      "frame": 160,
+      "angle": 90,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "c88fb5e7b2a2db25cf76f3d104404a722e91254825d4bdfead2144c66926bb8d"
+    },
+    {
+      "file": "back14.glb",
+      "frame": 144,
+      "angle": 145,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "c5f1c92bd9c4b4de852a8db7a3db64316a39f5191e8637e680706763624a141e"
+    },
+    {
+      "file": "gray14.glb",
+      "frame": 160,
+      "angle": 90,
+      "triangles": [
+        84291,
+        84291
+      ],
+      "sha256": "6d4a69111b2353bc56a0ed1f54069247b7e7943fcf0ce7d6ab3935638c64adad"
+    },
+    {
+      "file": "front14.glb",
+      "frame": 171,
+      "angle": 0,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "c36fe12d85226faf9d2598aa2c32e549a1867194c33e036bfda6c6fa92b7088a"
+    },
+    {
+      "file": "inner14.glb",
+      "frame": 171,
+      "angle": 90,
+      "triangles": [
+        96621,
+        102883
+      ],
+      "sha256": "3a0ba0c20ab0deac485e7d65af79e9e5250e5bbcee674ff1ddfbeb3b5b5d57ed"
+    },
+    {
+      "file": "oblique14.glb",
+      "frame": 171,
+      "angle": 52,
+      "triangles": [
+        96621,
+        102883
+      ],
+      "sha256": "9da3734f285f13a91aac2ed7267cea4a9d2aa7283a8b482feff538eeff439cc3"
+    },
+    {
+      "file": "upper14.glb",
+      "frame": 37,
+      "angle": 96,
+      "triangles": [
+        96621,
+        102883
+      ],
+      "sha256": "bdd49b022895b661a941669c7bf35e7d21a59a4a740151711b464ac85864a27b"
+    },
+    {
+      "file": "cross14.glb",
+      "frame": 130,
+      "angle": 75,
+      "triangles": [
+        96621,
+        102883
+      ],
+      "sha256": "90f4215bfadaee042fec17e69ff7800cc66628b2354bcf3459599fcab058c7b8"
+    },
+    {
+      "file": "rear14.glb",
+      "frame": 160,
+      "angle": 138,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "eb48c706119eb94edc0e250ad1d8c43410f4bcc9f0918afb996d83fe77332a40"
+    },
+    {
+      "file": "leaving14.glb",
+      "frame": 163,
+      "angle": 151,
+      "triangles": [
+        167825,
+        174087
+      ],
+      "sha256": "59d02a08a95d2ce61d1d5eea18665b1e75ebe55b638b911996b7f3144cbd994b"
+    }
+  ]
+}
