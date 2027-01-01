@@ -1,0 +1,124 @@
+{
+ "interval": [
+  "720",
+  "776"
+ ],
+ "n": 57,
+ "seamPairs": 168,
+ "sha256": "0f6a375be62629ab8e6e8a7dd6b2cb2a62e577b919f7ec69727e54c23ebbd691",
+ "units": "All lengths measured in world mm. Shoulder and elbow errors are relative to matching V38.5 B. Strain reported as max absolute extra length compared with F1, (l+1)/(l0+1), max framewise norm of positive elongation, length edge 842/396/0. Tree indices 0 main hair,1 face,2 left sleeve,3 left cuff,4 left hand & forearm,5 shoulder seam,6 shoulder insignia,8 hood.",
+ "D": {
+  "bone_norm_max": [
+   70.088,
+   56.5493,
+   10.7207
+  ],
+  "shoulder_down": 46.7099,
+  "wristMaxZ": 1745.74113,
+  "pose_delta_peak_vs_D": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "arm_length": 0.0002818277384619705,
+  "seamGap": 0.0,
+  "badgeDelta": 0.00168,
+  "sleeve": [
+   32.01364,
+   3.13189,
+   226.59598,
+   46.91096
+  ],
+  "seam": [
+   21.20398,
+   2.56215,
+   56.66572,
+   11.63894
+  ],
+  "collar": [
+   20.35044,
+   1.79334,
+   163.40303,
+   17.21825
+  ],
+  "bridge": 2.87764,
+  "max_frame_travel": [
+   10.42627,
+   61.33747,
+   111.06988
+  ],
+  "max_frame_travel_frame": [
+   724,
+   726,
+   726
+  ],
+  "max_second_diff": [
+   3.96483,
+   34.00517,
+   30.66591
+  ],
+  "max_second_diff_frame": [
+   771,
+   728,
+   736
+  ],
+  "hits": {}
+ },
+ "E": {
+  "bone_norm_max": [
+   57.4385,
+   55.4182,
+   20.7665
+  ],
+  "shoulder_down": 34.73,
+  "wristMaxZ": 1745.74113,
+  "pose_delta_peak_vs_D": [
+   13.757787,
+   15.965775,
+   10.233423
+  ],
+  "arm_length": 0.0003634342511986688,
+  "seamGap": 0.0,
+  "badgeDelta": 0.00141,
+  "sleeve": [
+   26.64363,
+   2.89042,
+   178.29372,
+   34.46444
+  ],
+  "seam": [
+   9.91413,
+   2.4854,
+   33.54984,
+   7.7201
+  ],
+  "collar": [
+   18.36086,
+   1.66022,
+   161.42581,
+   17.15891
+  ],
+  "bridge": 2.87798,
+  "max_frame_travel": [
+   10.78242,
+   61.68026,
+   111.0684
+  ],
+  "max_frame_travel_frame": [
+   725,
+   726,
+   726
+  ],
+  "max_second_diff": [
+   3.31124,
+   37.4648,
+   30.66592
+  ],
+  "max_second_diff_frame": [
+   771,
+   728,
+   736
+  ],
+  "hits": {}
+ }
+}

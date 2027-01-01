@@ -1,0 +1,2718 @@
+{
+ "wavefull": {
+  "first": 701,
+  "last": 858,
+  "frames": 158,
+  "D": {
+   "trunk_deg": 9.443,
+   "wrist_top_L_mm": 1755.4034,
+   "height_L_mm": 404.8333,
+   "shoulder_up_L_mm": -16.4095,
+   "foot_min_mm": [
+    -0.5448,
+    -0.7144
+   ],
+   "flat_slip_mm": [
+    [
+     157,
+     0.2904,
+     0.8379
+    ],
+    [
+     157,
+     0.2845,
+     0.8367
+    ]
+   ],
+   "reach_mm": [
+    6587.7895,
+    618.8616
+   ],
+   "cuts": {
+    "body": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_L": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_R": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 158,
+     "pairs": 79203,
+     "max_run": 158,
+     "peak_pairs": 2246,
+     "peak_frame": 853
+    },
+    "cuff_pan": {
+     "frames": 158,
+     "pairs": 45638,
+     "max_run": 158,
+     "peak_pairs": 1094,
+     "peak_frame": 701
+    },
+    "sleeve_pan": {
+     "frames": 158,
+     "pairs": 73876,
+     "max_run": 158,
+     "peak_pairs": 1516,
+     "peak_frame": 858
+    },
+    "leg_pan": {
+     "frames": 13,
+     "pairs": 473,
+     "max_run": 11,
+     "peak_pairs": 91,
+     "peak_frame": 858
+    },
+    "scarf": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "fitting": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "wrist_hardware": {
+     "frames": 66,
+     "pairs": 4066,
+     "max_run": 24,
+     "peak_pairs": 170,
+     "peak_frame": 857
+    },
+    "liner": {
+     "frames": 142,
+     "pairs": 1527,
+     "max_run": 137,
+     "peak_pairs": 14,
+     "peak_frame": 800
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 8,
+     "pairs": 227,
+     "max_run": 5,
+     "peak_pairs": 89,
+     "peak_frame": 792
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": []
+  },
+  "V395_check": {
+   "body": 0,
+   "hand_pan": 0,
+   "cuff_pan": 0,
+   "leg_pan": 0
+  },
+  "E": {
+   "trunk_deg": 9.443,
+   "wrist_top_L_mm": 1755.4034,
+   "height_L_mm": 394.1841,
+   "shoulder_up_L_mm": -9.8977,
+   "foot_min_mm": [
+    -0.5448,
+    -0.7144
+   ],
+   "flat_slip_mm": [
+    [
+     157,
+     0.2904,
+     0.8379
+    ],
+    [
+     157,
+     0.2845,
+     0.8367
+    ]
+   ],
+   "reach_mm": [
+    6562.8482,
+    590.5634
+   ],
+   "cuts": {
+    "body": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_L": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_R": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 9,
+     "pairs": 8012,
+     "max_run": 7,
+     "peak_pairs": 1489,
+     "peak_frame": 854
+    },
+    "cuff_pan": {
+     "frames": 14,
+     "pairs": 2953,
+     "max_run": 8,
+     "peak_pairs": 483,
+     "peak_frame": 701
+    },
+    "sleeve_pan": {
+     "frames": 158,
+     "pairs": 35742,
+     "max_run": 158,
+     "peak_pairs": 1260,
+     "peak_frame": 701
+    },
+    "leg_pan": {
+     "frames": 13,
+     "pairs": 473,
+     "max_run": 11,
+     "peak_pairs": 91,
+     "peak_frame": 858
+    },
+    "scarf": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "fitting": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "wrist_hardware": {
+     "frames": 8,
+     "pairs": 198,
+     "max_run": 8,
+     "peak_pairs": 40,
+     "peak_frame": 853
+    },
+    "liner": {
+     "frames": 155,
+     "pairs": 1917,
+     "max_run": 140,
+     "peak_pairs": 33,
+     "peak_frame": 857
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": []
+  },
+  "delta_mm": {
+   "Wrist.L": {
+    "mean": 0.9182,
+    "p95": 5.2315,
+    "peak": 23.7754,
+    "at": 858,
+    "dz_min": -0.0002,
+    "dz_max": 0.0002,
+    "diff_peak": 6.4266
+   },
+   "Wrist.R": {
+    "mean": 2.9575,
+    "p95": 21.2731,
+    "peak": 22.5677,
+    "at": 850,
+    "dz_min": -0.0002,
+    "dz_max": 0.0001,
+    "diff_peak": 4.8969
+   },
+   "UpperArm.L": {
+    "mean": 8.7311,
+    "p95": 13.2668,
+    "peak": 13.9156,
+    "at": 793,
+    "dz_min": -0.0192,
+    "dz_max": 12.2927,
+    "diff_peak": 2.2452
+   },
+   "UpperArm.R": {
+    "mean": 0.2221,
+    "p95": 1.5909,
+    "peak": 1.7137,
+    "at": 850,
+    "dz_min": -0.0002,
+    "dz_max": 1.5594,
+    "diff_peak": 0.373
+   },
+   "Forearm.L": {
+    "mean": 6.3466,
+    "p95": 9.6774,
+    "peak": 39.8922,
+    "at": 858,
+    "dz_min": -3.0811,
+    "dz_max": 5.3329,
+    "diff_peak": 14.5817
+   },
+   "Forearm.R": {
+    "mean": 4.7123,
+    "p95": 34.6221,
+    "peak": 38.0641,
+    "at": 853,
+    "dz_min": -0.0007,
+    "dz_max": 5.3751,
+    "diff_peak": 14.2089
+   },
+   "Thigh.L": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Thigh.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Shoulder.L": {
+    "mean": 0.0,
+    "p95": 0.0001,
+    "peak": 0.0002,
+    "at": 740,
+    "dz_min": -0.0001,
+    "dz_max": 0.0001,
+    "diff_peak": 0.0003
+   },
+   "Shoulder.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Spine": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Neck": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Chest": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   }
+  }
+ },
+ "turnleft": {
+  "first": 701,
+  "last": 782,
+  "frames": 82,
+  "D": {
+   "trunk_deg": 9.1475,
+   "wrist_top_L_mm": 958.0258,
+   "height_L_mm": -320.28,
+   "shoulder_up_L_mm": -66.2268,
+   "foot_min_mm": [
+    -11.5703,
+    -12.8349
+   ],
+   "flat_slip_mm": [
+    [
+     35,
+     2.9996,
+     5.5564
+    ],
+    [
+     33,
+     2.1992,
+     6.4624
+    ]
+   ],
+   "reach_mm": [
+    3662.5722,
+    4033.1916
+   ],
+   "cuts": {
+    "body": {
+     "frames": 4,
+     "pairs": 728,
+     "max_run": 2,
+     "peak_pairs": 232,
+     "peak_frame": 780
+    },
+    "body_L": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_R": {
+     "frames": 4,
+     "pairs": 728,
+     "max_run": 2,
+     "peak_pairs": 232,
+     "peak_frame": 780
+    },
+    "leg": {
+     "frames": 4,
+     "pairs": 728,
+     "max_run": 2,
+     "peak_pairs": 232,
+     "peak_frame": 780
+    },
+    "under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_leg": {
+     "frames": 4,
+     "pairs": 728,
+     "max_run": 2,
+     "peak_pairs": 232,
+     "peak_frame": 780
+    },
+    "digit_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 78,
+     "pairs": 71861,
+     "max_run": 44,
+     "peak_pairs": 2973,
+     "peak_frame": 727
+    },
+    "cuff_pan": {
+     "frames": 79,
+     "pairs": 31169,
+     "max_run": 45,
+     "peak_pairs": 956,
+     "peak_frame": 780
+    },
+    "sleeve_pan": {
+     "frames": 82,
+     "pairs": 52765,
+     "max_run": 82,
+     "peak_pairs": 1459,
+     "peak_frame": 766
+    },
+    "leg_pan": {
+     "frames": 49,
+     "pairs": 4905,
+     "max_run": 14,
+     "peak_pairs": 218,
+     "peak_frame": 779
+    },
+    "scarf": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "fitting": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "wrist_hardware": {
+     "frames": 56,
+     "pairs": 6397,
+     "max_run": 17,
+     "peak_pairs": 308,
+     "peak_frame": 766
+    },
+    "liner": {
+     "frames": 15,
+     "pairs": 53,
+     "max_run": 7,
+     "peak_pairs": 5,
+     "peak_frame": 745
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": [
+    738,
+    755,
+    780,
+    781
+   ]
+  },
+  "V395_check": {
+   "body": 0,
+   "hand_pan": 0,
+   "cuff_pan": 0,
+   "leg_pan": 0
+  },
+  "E": {
+   "trunk_deg": 9.1475,
+   "wrist_top_L_mm": 958.0258,
+   "height_L_mm": -320.2839,
+   "shoulder_up_L_mm": -66.2268,
+   "foot_min_mm": [
+    -11.5703,
+    -12.8349
+   ],
+   "flat_slip_mm": [
+    [
+     35,
+     2.9996,
+     5.5564
+    ],
+    [
+     33,
+     2.1992,
+     6.4624
+    ]
+   ],
+   "reach_mm": [
+    3684.4799,
+    4037.4576
+   ],
+   "cuts": {
+    "body": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_L": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_R": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 62,
+     "pairs": 42893,
+     "max_run": 22,
+     "peak_pairs": 1842,
+     "peak_frame": 766
+    },
+    "cuff_pan": {
+     "frames": 64,
+     "pairs": 14211,
+     "max_run": 21,
+     "peak_pairs": 473,
+     "peak_frame": 712
+    },
+    "sleeve_pan": {
+     "frames": 82,
+     "pairs": 39903,
+     "max_run": 82,
+     "peak_pairs": 1256,
+     "peak_frame": 766
+    },
+    "leg_pan": {
+     "frames": 50,
+     "pairs": 5197,
+     "max_run": 14,
+     "peak_pairs": 231,
+     "peak_frame": 779
+    },
+    "scarf": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "fitting": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "wrist_hardware": {
+     "frames": 23,
+     "pairs": 670,
+     "max_run": 7,
+     "peak_pairs": 87,
+     "peak_frame": 712
+    },
+    "liner": {
+     "frames": 71,
+     "pairs": 917,
+     "max_run": 40,
+     "peak_pairs": 32,
+     "peak_frame": 712
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": []
+  },
+  "delta_mm": {
+   "Wrist.L": {
+    "mean": 6.5645,
+    "p95": 21.345,
+    "peak": 23.0261,
+    "at": 752,
+    "dz_min": -0.0002,
+    "dz_max": 0.0002,
+    "diff_peak": 6.6996
+   },
+   "Wrist.R": {
+    "mean": 6.2846,
+    "p95": 21.2172,
+    "peak": 22.8685,
+    "at": 711,
+    "dz_min": -0.0003,
+    "dz_max": 0.0002,
+    "diff_peak": 6.152
+   },
+   "UpperArm.L": {
+    "mean": 0.4871,
+    "p95": 1.5859,
+    "peak": 1.7483,
+    "at": 752,
+    "dz_min": 0.0,
+    "dz_max": 1.6787,
+    "diff_peak": 0.4902
+   },
+   "UpperArm.R": {
+    "mean": 0.4668,
+    "p95": 1.5909,
+    "peak": 1.7231,
+    "at": 711,
+    "dz_min": -0.0001,
+    "dz_max": 1.6161,
+    "diff_peak": 0.46
+   },
+   "Forearm.L": {
+    "mean": 9.2153,
+    "p95": 30.1832,
+    "peak": 39.9567,
+    "at": 766,
+    "dz_min": -4.3868,
+    "dz_max": 5.7079,
+    "diff_peak": 21.9391
+   },
+   "Forearm.R": {
+    "mean": 7.0287,
+    "p95": 24.2046,
+    "peak": 34.6775,
+    "at": 713,
+    "dz_min": -4.5312,
+    "dz_max": 3.2419,
+    "diff_peak": 16.2033
+   },
+   "Thigh.L": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Thigh.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Shoulder.L": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Shoulder.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Spine": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Neck": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Chest": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   }
+  }
+ },
+ "sit32": {
+  "first": 911,
+  "last": 964,
+  "frames": 54,
+  "D": {
+   "trunk_deg": 36.1876,
+   "wrist_top_L_mm": 855.0533,
+   "height_L_mm": -245.4799,
+   "shoulder_up_L_mm": -33.9539,
+   "foot_min_mm": [
+    -7.2939,
+    -7.1627
+   ],
+   "flat_slip_mm": [
+    [
+     53,
+     1.0906,
+     5.6705
+    ],
+    [
+     53,
+     1.1648,
+     5.695
+    ]
+   ],
+   "reach_mm": [
+    657.0519,
+    751.1142
+   ],
+   "cuts": {
+    "body": {
+     "frames": 24,
+     "pairs": 8914,
+     "max_run": 16,
+     "peak_pairs": 666,
+     "peak_frame": 919
+    },
+    "body_L": {
+     "frames": 24,
+     "pairs": 8818,
+     "max_run": 16,
+     "peak_pairs": 666,
+     "peak_frame": 919
+    },
+    "body_R": {
+     "frames": 1,
+     "pairs": 96,
+     "max_run": 1,
+     "peak_pairs": 96,
+     "peak_frame": 916
+    },
+    "leg": {
+     "frames": 24,
+     "pairs": 7930,
+     "max_run": 16,
+     "peak_pairs": 512,
+     "peak_frame": 943
+    },
+    "under": {
+     "frames": 5,
+     "pairs": 984,
+     "max_run": 5,
+     "peak_pairs": 268,
+     "peak_frame": 919
+    },
+    "digit_leg": {
+     "frames": 24,
+     "pairs": 7674,
+     "max_run": 16,
+     "peak_pairs": 512,
+     "peak_frame": 943
+    },
+    "digit_under": {
+     "frames": 5,
+     "pairs": 984,
+     "max_run": 5,
+     "peak_pairs": 268,
+     "peak_frame": 919
+    },
+    "palm_leg": {
+     "frames": 2,
+     "pairs": 256,
+     "max_run": 2,
+     "peak_pairs": 138,
+     "peak_frame": 945
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 50,
+     "pairs": 171895,
+     "max_run": 40,
+     "peak_pairs": 6068,
+     "peak_frame": 940
+    },
+    "cuff_pan": {
+     "frames": 40,
+     "pairs": 10292,
+     "max_run": 31,
+     "peak_pairs": 627,
+     "peak_frame": 912
+    },
+    "sleeve_pan": {
+     "frames": 27,
+     "pairs": 16550,
+     "max_run": 21,
+     "peak_pairs": 900,
+     "peak_frame": 911
+    },
+    "leg_pan": {
+     "frames": 43,
+     "pairs": 26353,
+     "max_run": 43,
+     "peak_pairs": 1238,
+     "peak_frame": 932
+    },
+    "scarf": {
+     "frames": 3,
+     "pairs": 93,
+     "max_run": 3,
+     "peak_pairs": 44,
+     "peak_frame": 947
+    },
+    "fitting": {
+     "frames": 3,
+     "pairs": 177,
+     "max_run": 3,
+     "peak_pairs": 93,
+     "peak_frame": 949
+    },
+    "wrist_hardware": {
+     "frames": 23,
+     "pairs": 1756,
+     "max_run": 17,
+     "peak_pairs": 296,
+     "peak_frame": 912
+    },
+    "liner": {
+     "frames": 31,
+     "pairs": 85,
+     "max_run": 20,
+     "peak_pairs": 3,
+     "peak_frame": 922
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 13,
+     "pairs": 1501,
+     "max_run": 12,
+     "peak_pairs": 159,
+     "peak_frame": 950
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": [
+    916,
+    917,
+    918,
+    919,
+    920,
+    921,
+    922,
+    923,
+    930,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    938,
+    939,
+    940,
+    941,
+    942,
+    943,
+    944,
+    945
+   ]
+  },
+  "V395_check": {
+   "body": 0,
+   "hand_pan": 0,
+   "cuff_pan": 0,
+   "leg_pan": 0
+  },
+  "E": {
+   "trunk_deg": 36.1876,
+   "wrist_top_L_mm": 855.0532,
+   "height_L_mm": -245.4706,
+   "shoulder_up_L_mm": -33.7489,
+   "foot_min_mm": [
+    -7.2939,
+    -7.1627
+   ],
+   "flat_slip_mm": [
+    [
+     53,
+     1.0906,
+     5.6705
+    ],
+    [
+     53,
+     1.1648,
+     5.695
+    ]
+   ],
+   "reach_mm": [
+    673.8255,
+    784.6377
+   ],
+   "cuts": {
+    "body": {
+     "frames": 1,
+     "pairs": 112,
+     "max_run": 1,
+     "peak_pairs": 112,
+     "peak_frame": 944
+    },
+    "body_L": {
+     "frames": 1,
+     "pairs": 112,
+     "max_run": 1,
+     "peak_pairs": 112,
+     "peak_frame": 944
+    },
+    "body_R": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "leg": {
+     "frames": 1,
+     "pairs": 112,
+     "max_run": 1,
+     "peak_pairs": 112,
+     "peak_frame": 944
+    },
+    "under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_leg": {
+     "frames": 1,
+     "pairs": 112,
+     "max_run": 1,
+     "peak_pairs": 112,
+     "peak_frame": 944
+    },
+    "digit_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 39,
+     "pairs": 125959,
+     "max_run": 38,
+     "peak_pairs": 5286,
+     "peak_frame": 933
+    },
+    "cuff_pan": {
+     "frames": 21,
+     "pairs": 821,
+     "max_run": 15,
+     "peak_pairs": 65,
+     "peak_frame": 954
+    },
+    "sleeve_pan": {
+     "frames": 24,
+     "pairs": 10257,
+     "max_run": 19,
+     "peak_pairs": 714,
+     "peak_frame": 949
+    },
+    "leg_pan": {
+     "frames": 45,
+     "pairs": 26913,
+     "max_run": 43,
+     "peak_pairs": 1250,
+     "peak_frame": 932
+    },
+    "scarf": {
+     "frames": 1,
+     "pairs": 46,
+     "max_run": 1,
+     "peak_pairs": 46,
+     "peak_frame": 947
+    },
+    "fitting": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "wrist_hardware": {
+     "frames": 8,
+     "pairs": 241,
+     "max_run": 5,
+     "peak_pairs": 54,
+     "peak_frame": 911
+    },
+    "liner": {
+     "frames": 52,
+     "pairs": 276,
+     "max_run": 47,
+     "peak_pairs": 19,
+     "peak_frame": 912
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 15,
+     "pairs": 2053,
+     "max_run": 14,
+     "peak_pairs": 181,
+     "peak_frame": 950
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": [
+    944
+   ]
+  },
+  "delta_mm": {
+   "Wrist.L": {
+    "mean": 12.3771,
+    "p95": 33.9702,
+    "peak": 41.5147,
+    "at": 943,
+    "dz_min": -0.2352,
+    "dz_max": 7.581,
+    "diff_peak": 12.8388
+   },
+   "Wrist.R": {
+    "mean": 7.1162,
+    "p95": 24.3184,
+    "peak": 26.1403,
+    "at": 916,
+    "dz_min": -0.0148,
+    "dz_max": 2.2264,
+    "diff_peak": 4.8052
+   },
+   "UpperArm.L": {
+    "mean": 0.9882,
+    "p95": 2.6984,
+    "peak": 3.2448,
+    "at": 944,
+    "dz_min": -0.0113,
+    "dz_max": 2.9307,
+    "diff_peak": 0.9203
+   },
+   "UpperArm.R": {
+    "mean": 0.735,
+    "p95": 2.3163,
+    "peak": 2.5256,
+    "at": 916,
+    "dz_min": 0.0,
+    "dz_max": 1.1322,
+    "diff_peak": 0.563
+   },
+   "Forearm.L": {
+    "mean": 7.7361,
+    "p95": 22.9983,
+    "peak": 29.2205,
+    "at": 943,
+    "dz_min": -1.5515,
+    "dz_max": 9.8172,
+    "diff_peak": 8.7603
+   },
+   "Forearm.R": {
+    "mean": 4.4436,
+    "p95": 15.6015,
+    "peak": 16.1122,
+    "at": 915,
+    "dz_min": -2.2881,
+    "dz_max": 3.7409,
+    "diff_peak": 2.7866
+   },
+   "Thigh.L": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Thigh.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Shoulder.L": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Shoulder.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Spine": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Neck": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Chest": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   }
+  }
+ },
+ "rise32": {
+  "first": 911,
+  "last": 961,
+  "frames": 51,
+  "D": {
+   "trunk_deg": 36.1918,
+   "wrist_top_L_mm": 863.8107,
+   "height_L_mm": -192.8187,
+   "shoulder_up_L_mm": -44.9637,
+   "foot_min_mm": [
+    -9.3519,
+    -6.8783
+   ],
+   "flat_slip_mm": [
+    [
+     50,
+     1.3135,
+     4.5483
+    ],
+    [
+     50,
+     1.0689,
+     5.1997
+    ]
+   ],
+   "reach_mm": [
+    487.7058,
+    511.085
+   ],
+   "cuts": {
+    "body": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_L": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_R": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 39,
+     "pairs": 33644,
+     "max_run": 19,
+     "peak_pairs": 3551,
+     "peak_frame": 949
+    },
+    "cuff_pan": {
+     "frames": 51,
+     "pairs": 23251,
+     "max_run": 51,
+     "peak_pairs": 972,
+     "peak_frame": 954
+    },
+    "sleeve_pan": {
+     "frames": 51,
+     "pairs": 40280,
+     "max_run": 51,
+     "peak_pairs": 1650,
+     "peak_frame": 961
+    },
+    "leg_pan": {
+     "frames": 42,
+     "pairs": 17357,
+     "max_run": 24,
+     "peak_pairs": 682,
+     "peak_frame": 927
+    },
+    "scarf": {
+     "frames": 40,
+     "pairs": 1581,
+     "max_run": 40,
+     "peak_pairs": 112,
+     "peak_frame": 941
+    },
+    "fitting": {
+     "frames": 3,
+     "pairs": 42,
+     "max_run": 2,
+     "peak_pairs": 23,
+     "peak_frame": 958
+    },
+    "wrist_hardware": {
+     "frames": 46,
+     "pairs": 4673,
+     "max_run": 32,
+     "peak_pairs": 258,
+     "peak_frame": 959
+    },
+    "liner": {
+     "frames": 13,
+     "pairs": 42,
+     "max_run": 11,
+     "peak_pairs": 4,
+     "peak_frame": 956
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 27,
+     "pairs": 9944,
+     "max_run": 27,
+     "peak_pairs": 433,
+     "peak_frame": 924
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": []
+  },
+  "V395_check": {
+   "body": 0,
+   "hand_pan": 0,
+   "cuff_pan": 0,
+   "leg_pan": 0
+  },
+  "E": {
+   "trunk_deg": 36.1918,
+   "wrist_top_L_mm": 863.8106,
+   "height_L_mm": -192.8331,
+   "shoulder_up_L_mm": -44.9655,
+   "foot_min_mm": [
+    -9.3519,
+    -6.8783
+   ],
+   "flat_slip_mm": [
+    [
+     50,
+     1.3135,
+     4.5483
+    ],
+    [
+     50,
+     1.0689,
+     5.1997
+    ]
+   ],
+   "reach_mm": [
+    515.232,
+    530.552
+   ],
+   "cuts": {
+    "body": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_L": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_R": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 8,
+     "pairs": 1711,
+     "max_run": 5,
+     "peak_pairs": 698,
+     "peak_frame": 950
+    },
+    "cuff_pan": {
+     "frames": 13,
+     "pairs": 1202,
+     "max_run": 8,
+     "peak_pairs": 200,
+     "peak_frame": 960
+    },
+    "sleeve_pan": {
+     "frames": 51,
+     "pairs": 25407,
+     "max_run": 51,
+     "peak_pairs": 1262,
+     "peak_frame": 961
+    },
+    "leg_pan": {
+     "frames": 43,
+     "pairs": 18047,
+     "max_run": 43,
+     "peak_pairs": 698,
+     "peak_frame": 927
+    },
+    "scarf": {
+     "frames": 8,
+     "pairs": 490,
+     "max_run": 4,
+     "peak_pairs": 88,
+     "peak_frame": 938
+    },
+    "fitting": {
+     "frames": 1,
+     "pairs": 24,
+     "max_run": 1,
+     "peak_pairs": 24,
+     "peak_frame": 959
+    },
+    "wrist_hardware": {
+     "frames": 38,
+     "pairs": 2736,
+     "max_run": 31,
+     "peak_pairs": 152,
+     "peak_frame": 941
+    },
+    "liner": {
+     "frames": 43,
+     "pairs": 581,
+     "max_run": 20,
+     "peak_pairs": 38,
+     "peak_frame": 960
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 27,
+     "pairs": 10331,
+     "max_run": 27,
+     "peak_pairs": 440,
+     "peak_frame": 923
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": []
+  },
+  "delta_mm": {
+   "Wrist.L": {
+    "mean": 5.725,
+    "p95": 25.7993,
+    "peak": 28.0608,
+    "at": 951,
+    "dz_min": -0.3368,
+    "dz_max": 0.6636,
+    "diff_peak": 6.9455
+   },
+   "Wrist.R": {
+    "mean": 6.0248,
+    "p95": 26.4058,
+    "peak": 29.5918,
+    "at": 956,
+    "dz_min": -0.005,
+    "dz_max": 0.3107,
+    "diff_peak": 7.3828
+   },
+   "UpperArm.L": {
+    "mean": 0.6169,
+    "p95": 2.8048,
+    "peak": 3.1367,
+    "at": 951,
+    "dz_min": -0.3062,
+    "dz_max": 0.3503,
+    "diff_peak": 0.8241
+   },
+   "UpperArm.R": {
+    "mean": 0.5974,
+    "p95": 2.4628,
+    "peak": 2.8206,
+    "at": 950,
+    "dz_min": 0.0,
+    "dz_max": 1.3127,
+    "diff_peak": 0.9731
+   },
+   "Forearm.L": {
+    "mean": 4.6003,
+    "p95": 20.6065,
+    "peak": 22.6389,
+    "at": 951,
+    "dz_min": -6.6737,
+    "dz_max": 0.0893,
+    "diff_peak": 5.7143
+   },
+   "Forearm.R": {
+    "mean": 4.7949,
+    "p95": 20.0019,
+    "peak": 22.1969,
+    "at": 956,
+    "dz_min": -5.3326,
+    "dz_max": 0.0453,
+    "diff_peak": 6.5975
+   },
+   "Thigh.L": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Thigh.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Shoulder.L": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Shoulder.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Spine": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Neck": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Chest": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 911,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   }
+  }
+ },
+ "speed396": {
+  "first": 701,
+  "last": 773,
+  "frames": 73,
+  "D": {
+   "trunk_deg": 11.3865,
+   "wrist_top_L_mm": 971.7278,
+   "height_L_mm": -316.001,
+   "shoulder_up_L_mm": -71.5618,
+   "foot_min_mm": [
+    -6.4208,
+    -3.0332
+   ],
+   "flat_slip_mm": [
+    [
+     38,
+     1.5185,
+     5.704
+    ],
+    [
+     35,
+     1.8332,
+     6.6343
+    ]
+   ],
+   "reach_mm": [
+    2090.869,
+    1988.5718
+   ],
+   "cuts": {
+    "body": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_L": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_R": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 73,
+     "pairs": 134819,
+     "max_run": 73,
+     "peak_pairs": 2945,
+     "peak_frame": 735
+    },
+    "cuff_pan": {
+     "frames": 73,
+     "pairs": 38325,
+     "max_run": 73,
+     "peak_pairs": 937,
+     "peak_frame": 735
+    },
+    "sleeve_pan": {
+     "frames": 73,
+     "pairs": 36862,
+     "max_run": 73,
+     "peak_pairs": 807,
+     "peak_frame": 734
+    },
+    "leg_pan": {
+     "frames": 4,
+     "pairs": 180,
+     "max_run": 4,
+     "peak_pairs": 61,
+     "peak_frame": 733
+    },
+    "scarf": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "fitting": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "wrist_hardware": {
+     "frames": 60,
+     "pairs": 4390,
+     "max_run": 32,
+     "peak_pairs": 142,
+     "peak_frame": 733
+    },
+    "liner": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": []
+  },
+  "E": {
+   "trunk_deg": 11.3865,
+   "wrist_top_L_mm": 971.7278,
+   "height_L_mm": -316.0036,
+   "shoulder_up_L_mm": -71.5593,
+   "foot_min_mm": [
+    -6.4208,
+    -3.0332
+   ],
+   "flat_slip_mm": [
+    [
+     38,
+     1.5185,
+     5.704
+    ],
+    [
+     35,
+     1.8332,
+     6.6343
+    ]
+   ],
+   "reach_mm": [
+    2090.783,
+    1997.4236
+   ],
+   "cuts": {
+    "body": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_L": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "body_R": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "digit_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "palm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_leg": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "arm_under": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hands": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hand_pan": {
+     "frames": 72,
+     "pairs": 62153,
+     "max_run": 49,
+     "peak_pairs": 1724,
+     "peak_frame": 733
+    },
+    "cuff_pan": {
+     "frames": 64,
+     "pairs": 14190,
+     "max_run": 24,
+     "peak_pairs": 471,
+     "peak_frame": 745
+    },
+    "sleeve_pan": {
+     "frames": 73,
+     "pairs": 16226,
+     "max_run": 73,
+     "peak_pairs": 499,
+     "peak_frame": 734
+    },
+    "leg_pan": {
+     "frames": 4,
+     "pairs": 180,
+     "max_run": 4,
+     "peak_pairs": 61,
+     "peak_frame": 733
+    },
+    "scarf": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "fitting": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "wrist_hardware": {
+     "frames": 4,
+     "pairs": 82,
+     "max_run": 3,
+     "peak_pairs": 49,
+     "peak_frame": 733
+    },
+    "liner": {
+     "frames": 21,
+     "pairs": 87,
+     "max_run": 6,
+     "peak_pairs": 7,
+     "peak_frame": 732
+    },
+    "sock": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "seat": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "face": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    },
+    "hair_collar": {
+     "frames": 0,
+     "pairs": 0,
+     "max_run": 0,
+     "peak_pairs": 0,
+     "peak_frame": null
+    }
+   },
+   "body_frames": []
+  },
+  "delta_mm": {
+   "Wrist.L": {
+    "mean": 2.6419,
+    "p95": 7.4381,
+    "peak": 11.0607,
+    "at": 718,
+    "dz_min": -0.0001,
+    "dz_max": 0.0002,
+    "diff_peak": 2.7258
+   },
+   "Wrist.R": {
+    "mean": 2.4803,
+    "p95": 8.3722,
+    "peak": 9.7675,
+    "at": 737,
+    "dz_min": -0.0001,
+    "dz_max": 0.0002,
+    "diff_peak": 1.6651
+   },
+   "UpperArm.L": {
+    "mean": 0.1983,
+    "p95": 0.5575,
+    "peak": 0.8348,
+    "at": 718,
+    "dz_min": 0.0,
+    "dz_max": 0.7944,
+    "diff_peak": 0.1985
+   },
+   "UpperArm.R": {
+    "mean": 0.183,
+    "p95": 0.6177,
+    "peak": 0.7221,
+    "at": 737,
+    "dz_min": 0.0004,
+    "dz_max": 0.6862,
+    "diff_peak": 0.12
+   },
+   "Forearm.L": {
+    "mean": 1.5662,
+    "p95": 5.1481,
+    "peak": 5.9786,
+    "at": 718,
+    "dz_min": -0.1371,
+    "dz_max": 1.037,
+    "diff_peak": 1.8299
+   },
+   "Forearm.R": {
+    "mean": 2.1414,
+    "p95": 7.0258,
+    "peak": 7.919,
+    "at": 737,
+    "dz_min": -0.9193,
+    "dz_max": 1.3741,
+    "diff_peak": 2.085
+   },
+   "Thigh.L": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Thigh.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Shoulder.L": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Shoulder.R": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Spine": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Neck": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   },
+   "Chest": {
+    "mean": 0.0,
+    "p95": 0.0,
+    "peak": 0.0,
+    "at": 701,
+    "dz_min": 0.0,
+    "dz_max": 0.0,
+    "diff_peak": 0.0
+   }
+  }
+ }
+}

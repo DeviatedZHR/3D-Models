@@ -1,0 +1,1193 @@
+{
+ "name": "rise32",
+ "source": "ad20c606cd95f235c8f1fe7f126e41734e5069547203d9f5edc39fe291047aa0",
+ "frames": 51,
+ "same_cache_sha": "aeca792e200740f7e83e1b754ce32ae1fdb8823f06ce0c3e727f8ac0e300cde4",
+ "initial_sha": "cdb1704efc53976d1feabb9542d569b3397157fc9d925430206fa094d024cf10",
+ "final_sha": "d30f048d35ce5614f4fd13a13817c95ead2b761a4c76ca65e1b73874adfb2cf9",
+ "code": "5bd0fa83df164324fb4caea8bbac408cec364fd20803ea3d3bed4760ff8f3bf3",
+ "material_delta_mm": {
+  "31 · 阔口袖筒.L": 10.663039207458496,
+  "31 · 阔口袖筒.R": 26.298137664794922,
+  "31 · 连肩长袖.L": 0.0,
+  "31 · 连肩长袖.R": 0.0,
+  "31 · 白色内袖.L": 0.0,
+  "31 · 白色内袖.R": 0.0,
+  "31 · 钴蓝开襟与后腰": 0.0,
+  "31 · 挂颈内裙与裙摆": 0.0,
+  "31 · 侧裙与深色拼接": 0.0,
+  "31 · 左叶 · 双折领巾": 0.0,
+  "31 · 右叶 · 双折领巾": 0.0,
+  "31 · 蓝缎飘带": 0.0,
+  "31 · 袖箍与星扣.L": 4.013199806213379,
+  "31 · 袖箍与星扣.R": 3.156554698944092,
+  "31 · 下摆铆钉及衬条": 0.0
+ },
+ "peak_joint_error_mm": 9.7703922079969e-05,
+ "retest": {
+  "cuff_panel": {
+   "frames": 13,
+   "pairs": 1190,
+   "peak": 216,
+   "at": 961
+  },
+  "cuff_silk": {
+   "frames": 8,
+   "pairs": 517,
+   "peak": 88,
+   "at": 938
+  },
+  "cuff_body": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "cuff_face": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "cuff_ornaments": {
+   "frames": 1,
+   "pairs": 22,
+   "peak": 22,
+   "at": 959
+  },
+  "cuff_collar": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "cuff_hair": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "hardware_panel": {
+   "frames": 36,
+   "pairs": 2704,
+   "peak": 132,
+   "at": 936
+  },
+  "hardware_silk": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "hardware_body": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "hardware_face": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "hardware_ornaments": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "hardware_collar": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "hardware_hair": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  },
+  "left_right_cuffs": {
+   "frames": 0,
+   "pairs": 0,
+   "peak": 0,
+   "at": null
+  }
+ },
+ "body_residual_recheck": [],
+ "rows": [
+  {
+   "frame": 911,
+   "pose_error_mm": 8.64e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 50,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 912,
+   "pose_error_mm": 8.22e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 52,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 913,
+   "pose_error_mm": 8.93e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 53,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 914,
+   "pose_error_mm": 8.64e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 52,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 915,
+   "pose_error_mm": 8.44e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 52,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 916,
+   "pose_error_mm": 8.67e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 50,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 917,
+   "pose_error_mm": 8.01e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 49,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 918,
+   "pose_error_mm": 8.01e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 55,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 919,
+   "pose_error_mm": 7.45e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 57,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 920,
+   "pose_error_mm": 8.01e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 55,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 921,
+   "pose_error_mm": 8.77e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 58,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 922,
+   "pose_error_mm": 8.32e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 64,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 923,
+   "pose_error_mm": 8.44e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 73,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 924,
+   "pose_error_mm": 9.44e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 73,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 925,
+   "pose_error_mm": 8.44e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 72,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 926,
+   "pose_error_mm": 8.22e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 77,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 927,
+   "pose_error_mm": 8.01e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 77,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 928,
+   "pose_error_mm": 8.91e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 63,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 929,
+   "pose_error_mm": 9.44e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 94,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 930,
+   "pose_error_mm": 9.44e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 112,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 931,
+   "pose_error_mm": 7.78e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 116,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 932,
+   "pose_error_mm": 8e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 98,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 933,
+   "pose_error_mm": 8.44e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 102,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 934,
+   "pose_error_mm": 8.93e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 101,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 935,
+   "pose_error_mm": 8.67e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 111,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 936,
+   "pose_error_mm": 8.84e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 132,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 937,
+   "pose_error_mm": 8.62e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 78,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 112,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 938,
+   "pose_error_mm": 9.77e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 88,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 87,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 939,
+   "pose_error_mm": 8.02e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 75,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 90,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 940,
+   "pose_error_mm": 9.31e-05,
+   "pairs": {
+    "cuff_panel": 12,
+    "cuff_silk": 48,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 120,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 941,
+   "pose_error_mm": 7.63e-05,
+   "pairs": {
+    "cuff_panel": 43,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 96,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 942,
+   "pose_error_mm": 9.44e-05,
+   "pairs": {
+    "cuff_panel": 118,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 943,
+   "pose_error_mm": 6.47e-05,
+   "pairs": {
+    "cuff_panel": 143,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 944,
+   "pose_error_mm": 7.9e-05,
+   "pairs": {
+    "cuff_panel": 139,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 945,
+   "pose_error_mm": 8.22e-05,
+   "pairs": {
+    "cuff_panel": 107,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 946,
+   "pose_error_mm": 7.82e-05,
+   "pairs": {
+    "cuff_panel": 65,
+    "cuff_silk": 33,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 947,
+   "pose_error_mm": 7.78e-05,
+   "pairs": {
+    "cuff_panel": 35,
+    "cuff_silk": 40,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 948,
+   "pose_error_mm": 7.82e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 70,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 949,
+   "pose_error_mm": 8.22e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 85,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 950,
+   "pose_error_mm": 8.6e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 951,
+   "pose_error_mm": 7.91e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 952,
+   "pose_error_mm": 7.27e-05,
+   "pairs": {
+    "cuff_panel": 12,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 953,
+   "pose_error_mm": 6.99e-05,
+   "pairs": {
+    "cuff_panel": 30,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 954,
+   "pose_error_mm": 7.97e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 955,
+   "pose_error_mm": 7.63e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 956,
+   "pose_error_mm": 7.36e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 0,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 957,
+   "pose_error_mm": 6.95e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 12,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 958,
+   "pose_error_mm": 8.22e-05,
+   "pairs": {
+    "cuff_panel": 0,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 47,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 959,
+   "pose_error_mm": 8.64e-05,
+   "pairs": {
+    "cuff_panel": 60,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 22,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 62,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 960,
+   "pose_error_mm": 8.29e-05,
+   "pairs": {
+    "cuff_panel": 210,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 61,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  },
+  {
+   "frame": 961,
+   "pose_error_mm": 8.74e-05,
+   "pairs": {
+    "cuff_panel": 216,
+    "cuff_silk": 0,
+    "cuff_body": 0,
+    "cuff_face": 0,
+    "cuff_ornaments": 0,
+    "cuff_collar": 0,
+    "cuff_hair": 0,
+    "hardware_panel": 69,
+    "hardware_silk": 0,
+    "hardware_body": 0,
+    "hardware_face": 0,
+    "hardware_ornaments": 0,
+    "hardware_collar": 0,
+    "hardware_hair": 0,
+    "left_right_cuffs": 0
+   }
+  }
+ ]
+}

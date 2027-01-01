@@ -1,0 +1,12 @@
+<section id=test><h2>05　四段回归与独立变速行走</h2>
+<p>共 418 帧。统一重算，不修改源动作。表中手臂对人体为首次冻结测试，阔袖一列使用最终袖口参数的重测。新片取 HOLD 的 Walk_Random_Speed_Transitions_Take_001.bvh 第 3400–3760 帧，以约 120 Hz 读取，按 24 fps 采样成 73 帧。旧动作库用同一录制的第 315–1135 帧，两段无重叠。它只验证未参与调参的时段，不代表新演员。</p>
+<div class=scroll><table><tr><th>测试</th><th>帧数</th><th>手臂 × 腿或内层 / 帧</th><th>阔袖 × 裙襟 / 对</th></tr><tr><td>完整左手挥手</td><td>158</td><td>0 → 0</td><td>45,638 → 2,972</td></tr><tr><td>左转</td><td>82</td><td>4 → 0</td><td>31,169 → 14,258</td></tr><tr><td>CMU 14_32 坐下</td><td>54</td><td>24 → 1</td><td>10,292 → 833</td></tr><tr><td>CMU 14_32 起身</td><td>51</td><td>0 → 0</td><td>23,251 → 1,190</td></tr><tr><td>独立变速行走</td><td>73</td><td>0 → 0</td><td>38,325 → 14,055</td></tr></table></div>
+<p><strong>第二组坐下未通过承托检查。</strong>首次测试 F944 左指仍有 112 对交线。复测使用局部碰撞保护，腕部峰值补偿 5.65 mm，该片段 54 帧归零。继续应用相同贴掌逻辑，末十帧左掌心距离中位数 12.02 → 8.57 mm，右掌心仍为 18.49 mm，左右手均 0/10 帧同时满足掌指近接。此次复测与首次留出分开记录。</p>
+<p>首次冻结结果中，下肢或内搭与裙襟命中 151 → 155 帧，与座垫相关命中 40 → 42 帧。独立变速行走的手臂与裙襟仍有 72/73 帧相交，长袖为 73/73。内袖在冻结测试中回退，追加的层间压力预测没有完整重烘，未算作通过。以下为首轮图像，未附加主片的发束惯性缓存。</p>
+<details><summary>查看五组独立动作实渲 · 左 D，右首次测试</summary>
+<p>挥手 F792</p><div class=split><img loading=lazy src="data:image/png;base64,@D_wavefull_792.png"><img loading=lazy src="data:image/png;base64,@E_wavefull_792.png"></div><p>左转 F770</p><div class=split><img loading=lazy src="data:image/png;base64,@D_turnleft_770.png"><img loading=lazy src="data:image/png;base64,@E_turnleft_770.png"></div><p>坐下 F957</p><div class=split><img loading=lazy src="data:image/png;base64,@D_sit32_957.png"><img loading=lazy src="data:image/png;base64,@E_sit32_957.png"></div><p>起身 F951</p><div class=split><img loading=lazy src="data:image/png;base64,@D_rise32_951.png"><img loading=lazy src="data:image/png;base64,@E_rise32_951.png"></div><p>独立变速 F739</p><div class=split><img loading=lazy src="data:image/png;base64,@D_speed396_739.png"><img loading=lazy src="data:image/png;base64,@E_speed396_739.png"></div></details></section>
+<section id=method><h2>06　工程与求解边界</h2>
+<p>01 场景为正式可播放的烘焙版本，02 场景供查看低模分区。保留 V39.5 最终 D 的骨架、面部与发型、动捕、发束和衣饰二次运动。验证 31 件原服装的网格面序、UV、材质槽与分区、打包贴图及原署名记录一致。</p>
+<p>肩袖沿用原有肩部接触驱动，恢复 19% 的跟随差额，同步限制袖山、翻领与肩缝应变。双腕与指节按局部近接和速度求解，坐姿按衣面距离增加轻微沉降。裙襟、阔袖、内外长袖、领巾及蓝缎用 12 个共 2,478 点的低模代理。固定区随骨架，活动区按分区质量、拉伸、二阶弦长弯曲、重力、惯性、阻尼、厚度和摩擦做 XPBD 增量求解。每秒 48 子步，每个子步投影 6 轮。压力来自几何分离方向，金属保持刚性。</p>
+<p>通过插值和蒙皮局部逆变换将位移写回原网格，采用降维形态键烘焙。保留 D 的原始姿态驱动和已有片段修正。该系统按轨迹离线计算，没有全布料自碰撞或任意动作的实时解算。更换动作需要重新计算。接触复核页含原速与慢速播放，图像为 Cycles 动作检查采样。</p></section>
+<footer>基石少女　/　V39.6　　原始 PMX《白毛少女》宁嗲我叫那路多。仅供个人本地非商业研究。授权与来源见独立归档。未进入 V40。</footer>

@@ -1,0 +1,83 @@
+{
+ "interval": [
+  "720",
+  "776"
+ ],
+ "n": 57,
+ "seamPairs": 168,
+ "units": "All lengths measured in world mm. Shoulder and elbow errors are relative to matching V38.5 B. Strain reported as max absolute extra length compared with F1, (l+1)/(l0+1), max framewise norm of positive elongation, length edge 842/396/0. Tree indices 0 main hair,1 face,2 left sleeve,3 left cuff,4 left hand & forearm,5 shoulder seam,6 shoulder insignia,8 hood.",
+ "D": {
+  "bone_norm_max": [
+   70.088,
+   56.5493,
+   10.7207
+  ],
+  "shoulder_down": 46.7099,
+  "wristMaxZ": 1745.74113,
+  "pose_delta_peak_vs_D": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "arm_length": 0.0002818277384619705,
+  "seamGap": 0.0,
+  "badgeDelta": 0.00168,
+  "sleeve": [
+   32.01364,
+   3.13189,
+   226.59598,
+   46.91096
+  ],
+  "seam": [
+   21.20398,
+   2.56215,
+   56.66572,
+   11.63894
+  ],
+  "collar": [
+   20.35044,
+   1.79334,
+   163.40303,
+   17.21825
+  ],
+  "bridge": 2.87764,
+  "hits": {}
+ },
+ "E": {
+  "bone_norm_max": [
+   57.4385,
+   55.4182,
+   10.7207
+  ],
+  "shoulder_down": 34.73,
+  "wristMaxZ": 1745.74113,
+  "pose_delta_peak_vs_D": [
+   13.757787,
+   9.334474,
+   0.000244
+  ],
+  "arm_length": 0.0002818016192804862,
+  "seamGap": 0.0,
+  "badgeDelta": 0.00141,
+  "sleeve": [
+   26.64363,
+   2.89042,
+   178.32991,
+   34.46444
+  ],
+  "seam": [
+   9.91413,
+   2.4854,
+   33.54984,
+   7.7201
+  ],
+  "collar": [
+   18.36086,
+   1.66022,
+   160.8943,
+   17.21825
+  ],
+  "bridge": 2.87764,
+  "hits": {}
+ }
+}
