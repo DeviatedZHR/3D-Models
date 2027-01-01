@@ -1,0 +1,557 @@
+{
+ "stats": {
+  "fps": 1.426737052364283,
+  "p95": 1398.5,
+  "p99": 1398.5,
+  "cpu": 2.75,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 2,
+  "pose": 0,
+  "collision": 0,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 1
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 3,
+  "programs": 2,
+  "uploads": 480528,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "tests": [
+  [
+   "stress and unseen only",
+   true,
+   null
+  ],
+  [
+   "continuous skinned body in raw",
+   true,
+   {
+    "vertices": 18319,
+    "triangles": 36634,
+    "enabled": true,
+    "colors": false,
+    "wire": false,
+    "quads": 9808,
+    "shortsVertices": 1287,
+    "shortsTriangles": 2432,
+    "removed": 27148,
+    "layer": "full",
+    "reference": false,
+    "joint": -1,
+    "bodyMs": 1
+   }
+  ],
+  [
+   "shared pose palette",
+   true,
+   null
+  ],
+  [
+   "bind track untouched",
+   true,
+   null
+  ],
+  [
+   "no historical Fit",
+   true,
+   null
+  ],
+  [
+   "step +1",
+   true,
+   null
+  ],
+  [
+   "step −1",
+   true,
+   null
+  ],
+  [
+   "background",
+   true,
+   null
+  ],
+  [
+   "camera side",
+   true,
+   null
+  ],
+  [
+   "no stale patch reach",
+   true,
+   null
+  ],
+  [
+   "palette reach",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton reach",
+   true,
+   null
+  ],
+  [
+   "body packet 0 reach",
+   true,
+   2624
+  ],
+  [
+   "body packet 1 reach",
+   true,
+   1248
+  ],
+  [
+   "colored body wire reach",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track reach",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback reach",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous reach",
+   true,
+   null
+  ],
+  [
+   "no invented special reach",
+   true,
+   null
+  ],
+  [
+   "debug reach",
+   true,
+   null
+  ],
+  [
+   "WebGL reach",
+   true,
+   null
+  ],
+  [
+   "no stale patch squat",
+   true,
+   null
+  ],
+  [
+   "palette squat",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton squat",
+   true,
+   null
+  ],
+  [
+   "body packet 0 squat",
+   true,
+   5791
+  ],
+  [
+   "body packet 1 squat",
+   true,
+   1287
+  ],
+  [
+   "colored body wire squat",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track squat",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback squat",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous squat",
+   true,
+   null
+  ],
+  [
+   "no invented special squat",
+   true,
+   null
+  ],
+  [
+   "debug squat",
+   true,
+   null
+  ],
+  [
+   "WebGL squat",
+   true,
+   null
+  ],
+  [
+   "no stale patch twist",
+   true,
+   null
+  ],
+  [
+   "palette twist",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton twist",
+   true,
+   null
+  ],
+  [
+   "body packet 0 twist",
+   true,
+   2734
+  ],
+  [
+   "body packet 1 twist",
+   true,
+   1274
+  ],
+  [
+   "colored body wire twist",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track twist",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback twist",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous twist",
+   true,
+   null
+  ],
+  [
+   "no invented special twist",
+   true,
+   null
+  ],
+  [
+   "debug twist",
+   true,
+   null
+  ],
+  [
+   "WebGL twist",
+   true,
+   null
+  ],
+  [
+   "no stale patch pivot",
+   true,
+   null
+  ],
+  [
+   "palette pivot",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton pivot",
+   true,
+   null
+  ],
+  [
+   "body packet 0 pivot",
+   true,
+   2271
+  ],
+  [
+   "body packet 1 pivot",
+   true,
+   1286
+  ],
+  [
+   "colored body wire pivot",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track pivot",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback pivot",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous pivot",
+   true,
+   null
+  ],
+  [
+   "no invented special pivot",
+   true,
+   null
+  ],
+  [
+   "debug pivot",
+   true,
+   null
+  ],
+  [
+   "WebGL pivot",
+   true,
+   null
+  ],
+  [
+   "switch start",
+   true,
+   0
+  ],
+  [
+   "switch finish",
+   true,
+   null
+  ],
+  [
+   "clean raw",
+   true,
+   null
+  ],
+  [
+   "last gl",
+   true,
+   null
+  ],
+  [
+   "memory unit all",
+   true,
+   null
+  ],
+  [
+   "memory unit without plus",
+   true,
+   null
+  ],
+  [
+   "memory unit collision",
+   true,
+   null
+  ],
+  [
+   "memory unit pose",
+   true,
+   null
+  ],
+  [
+   "memory unit none",
+   true,
+   null
+  ],
+  [
+   "layer addition reach",
+   true,
+   [
+    4.059984348714352e-09,
+    0.0625181496143341
+   ]
+  ],
+  [
+   "layer addition squat",
+   true,
+   [
+    7.450580596923828e-09,
+    0.21708999574184418
+   ]
+  ],
+  [
+   "layer addition twist",
+   true,
+   [
+    6.984919309616089e-09,
+    0.09445574879646301
+   ]
+  ],
+  [
+   "layer addition pivot",
+   true,
+   [
+    7.2177499532699585e-09,
+    0.0921178013086319
+   ]
+  ],
+  [
+   "same first reach",
+   true,
+   null
+  ],
+  [
+   "same fresh reach",
+   true,
+   null
+  ],
+  [
+   "same first squat",
+   true,
+   null
+  ],
+  [
+   "same fresh squat",
+   true,
+   null
+  ],
+  [
+   "same first twist",
+   true,
+   null
+  ],
+  [
+   "same fresh twist",
+   true,
+   null
+  ],
+  [
+   "same first pivot",
+   true,
+   null
+  ],
+  [
+   "same fresh pivot",
+   true,
+   null
+  ],
+  [
+   "no error after tests",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "last": {
+  "fps": 222.22222222222223,
+  "p95": 14.400000005960464,
+  "p99": 14.400000005960464,
+  "cpu": 4.137499999254942,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 16,
+  "pose": 0.21875,
+  "collision": 0.5125000011175871,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 1.6000000089406967
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 6,
+  "programs": 3,
+  "uploads": 1066464,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "requests": {}
+}

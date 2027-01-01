@@ -1,0 +1,31 @@
+{
+ "time": "2026-12-28T13:08:25.617929+08:00",
+ "fileSHA256": {
+  "Engine/bake48.py": "3405c64a0f555b0cafd24581137effa77d5a0f1e785ff1edbb54c2b375253636",
+  "Engine/build.py": "e2447df9f60b0e64c99c3c10057dc1dcb383514f6ebc4dcd8b6bc8c5db75d470",
+  "Engine/contact.py": "8fa62979dd2c06da09cfc79ff73a94a5fb732a8a1d797833825e74a94e6460a6",
+  "Engine/joint48.py": "183ee94c9e45ff2839f9c5bb43cedfc46c8af76bf2279e22fdfe86e76c4c92f9",
+  "Engine/legacy48.py": "6a95b3c76a9fef1a32bcc721ba01ec36abb94c6f4d8ac80a33ddd3238138bf67",
+  "Engine/membrane.py": "0ba92581b2e1f62c1b7ab59c5a8b30d1458845209ddc2383aca837c14baf1f74",
+  "Engine/pose.py": "1044fb7175fb820acaef63b711552b673b282d41dba6240aa985f0c229118ad8",
+  "Engine/refit.py": "43c3f7f6dd9a745aaa6ea243d4a2d35373d4d8f5f20881490bb42b38c48d25fc",
+  "Engine/seat.py": "e73e42a3679099e95f4f511d1a2e91a0cb3f778221448f6e486b6e50353e086f",
+  "Engine/skin.py": "5ca3e3905c16e774379edc788521278bf710dd2547c51cf323894c52664f1cb6",
+  "Engine/stocking48.py": "5426ac1ce13c49ac5ff3bb3663aa024e39d121b60850a80b1e5c16483218b205",
+  "Engine/surface47.py": "b4aeeb7e414824d3a5e902f5b29c9477ba7d98666679d749ec3cf89879685119",
+  "Engine/tissue.py": "fa6d616e3ca74622a38ecee7882fcb04af1f101e4f4fcb9cd0f25844194b56e6",
+  "Anatomy/drive.py": "9d0ef0de8baa19af16797bddf54ed2cd91a39fb4472076d84a05ba428a6ab9c8",
+  "Anatomy/rings.npz": "b61ce42373e5909f14985900c98a4d7f5df057877c5de66183d8b5fa8df63ea5",
+  "Anatomy/body.npz": "cd368a4164226325cff75b316a347858bbffac3f5d547d16aca5045d122ab6a4",
+  "Anatomy/shorts.npz": "5c22b8b8ec427149c69145fc2ba8befe06b35fc7099c79c4d36b423378c7b99a",
+  "Engine/props.json": "ffc730e2b868c1a717a9db63145228bae8bdd3c4f4ca57b4dc19b088341422a9",
+  "Blind/reserve.json": "11be7672e38b980e92ef547bc844e28509c8e16b4df0eb974ac43bc7fc02629c",
+  "Motion/rig156.json": "9790aa283f8801adbf3b36c44af8ab06d6c1b6f95f8088d892a96366ac7dc1dc",
+  "Site/assets/character.glb.gz": "966f0c9c79b03b13577d1992d186a6df76087e3524d616630d9e644bb9f9c818"
+ },
+ "heldOut": [
+  "113_15",
+  "13_09"
+ ],
+ "tested_at_freeze": false
+}

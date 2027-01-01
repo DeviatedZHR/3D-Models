@@ -1,0 +1,155 @@
+{
+ "tests": [
+  [
+   "F16",
+   true
+  ],
+  [
+   "F64",
+   true
+  ],
+  [
+   "F107",
+   true
+  ],
+  [
+   "F117",
+   true
+  ],
+  [
+   "F125",
+   true
+  ]
+ ],
+ "error": [],
+ "camera": {
+  "x": 0,
+  "y": 0,
+  "yaw": 0,
+  "pitch": 0,
+  "z": 0.825,
+  "span": 1.92,
+  "trackRoot": true
+ },
+ "stats": {
+  "fps": 46.85408299679202,
+  "p95": 55.599999994039536,
+  "p99": 55.599999994039536,
+  "cpu": 7.428571424313954,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 7,
+  "pose": 1.099999996168273,
+  "collision": 1.3142857189689363,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 1.800000011920929
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 3,
+  "programs": 2,
+  "uploads": 1066464,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "requests": {
+  "/lab.html": 200,
+  "/lab-start.js": 200,
+  "/lab.css": 200,
+  "/src/lab.js": 200,
+  "/src/MotionLab.js": 200,
+  "/src/math.js": 200,
+  "/src/CharacterRenderer.js": 200,
+  "/src/CharacterLoader.js": 200,
+  "/src/LabTracks.js": 200,
+  "/src/LabOverlay.js": 200,
+  "/src/Contact.js": 200,
+  "/vendor/three.js": 200,
+  "/src/Anatomy.js": 200,
+  "/src/CharacterMaterial.js": 200,
+  "/src/WingFlow.js": 200,
+  "/src/AnimationController.js": 200,
+  "/src/Turn.js": 200,
+  "/src/Light.js": 200,
+  "/src/SupportBody.js": 200,
+  "/gate.js": 200,
+  "/assets/lab/clips.json": 200,
+  "/assets/model.json": 200,
+  "/assets/character.glb.gz": 200,
+  "/assets/trial/clips.json": 200,
+  "/src/character.vert.glsl": 200,
+  "/src/character.frag.glsl": 200,
+  "/assets/FaceNeutral.png": 200,
+  "/assets/Iris.png": 200,
+  "/assets/FaceSDF.png": 200,
+  "/assets/Material_lower_body.webp": 200,
+  "/assets/Material_upper_body.webp": 200,
+  "/assets/surface.gz": 200,
+  "/assets/wings.bin": 200,
+  "/assets/anatomy.gz": 200,
+  "/assets/support.gz": 200,
+  "/assets/lab/happy.gz": 200,
+  "/assets/lab/happy-pose.gz": 200,
+  "/assets/lab/happy-caps.gz": 200,
+  "/assets/lab/happy-collision.gz": 200,
+  "/assets/lab/happy-body.gz": 200,
+  "/assets/v47/happy-collision.gz": 200,
+  "/assets/v47/happy-body.gz": 200,
+  "/assets/v46/happy-collision.gz": 200,
+  "/assets/lab/seat-caps.gz": 200,
+  "/assets/lab/seat.gz": 200,
+  "/assets/lab/seat-pose.gz": 200,
+  "/assets/lab/seat-collision.gz": 200,
+  "/assets/lab/seat-body.gz": 200,
+  "/assets/v47/seat-body.gz": 200,
+  "/assets/v47/seat-pose.gz": 200,
+  "/assets/v47/seat-collision.gz": 200,
+  "/assets/v46/seat-pose.gz": 200,
+  "/assets/v46/seat-collision.gz": 200,
+  "/favicon.ico": 204
+ }
+}

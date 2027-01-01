@@ -1,0 +1,258 @@
+{
+ "stats": {
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 5.5
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 3,
+  "programs": 2,
+  "uploads": 2258826,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true,
+  "assets": {
+   "files": {
+    "model.json": {
+     "received": 64688,
+     "inflated": 64688,
+     "readMs": 4,
+     "inflateMs": 0.10000000894069672
+    },
+    "character.glb.gz": {
+     "received": 3535067,
+     "inflated": 9349720,
+     "readMs": 19,
+     "inflateMs": 60.1000000089407
+    },
+    "motion.gz": {
+     "received": 4252365,
+     "inflated": 12720690,
+     "readMs": 21.900000005960464,
+     "inflateMs": 57.29999999701977
+    },
+    "wings.bin": {
+     "received": 17780
+    },
+    "surface.gz": {
+     "received": 157762
+    },
+    "anatomy.gz": {
+     "received": 462774
+    },
+    "contacts.gz": {
+     "received": 734129
+    },
+    "interactive-overlay.gz": {
+     "received": 1805815
+    },
+    "interactive-body.gz": {
+     "received": 1880621
+    }
+   },
+   "mode": "V48 GLB",
+   "decodeMs": 20.5,
+   "elapsedMs": 99.90000000596046,
+   "bytes": 12911001,
+   "retainedBytes": 21679962
+  },
+  "readyMs": 1343.6000000089407,
+  "fps": 0,
+  "cpuMs": 1042.2999999970198,
+  "animMs": 9.700000002980232
+ },
+ "tests": [
+  [
+   "V48 live body",
+   true,
+   {
+    "vertices": 18319,
+    "triangles": 36634,
+    "enabled": true,
+    "colors": false,
+    "wire": false,
+    "quads": 9808,
+    "shortsVertices": 1287,
+    "shortsTriangles": 2432,
+    "removed": 27148,
+    "layer": "full",
+    "reference": false,
+    "joint": -1,
+    "bodyMs": 5.5
+   }
+  ],
+  [
+   "gaze+head",
+   true,
+   [
+    0.21787642949888486,
+    0,
+    0.3396460819711837,
+    0.1782561592098546,
+    -0.023113408033387243,
+    0.002579826406717891,
+    0.0684277827280802
+   ]
+  ],
+  [
+   "transparent corner ignored",
+   true,
+   []
+  ],
+  [
+   "body details",
+   true,
+   null
+  ],
+  [
+   "button uncovered",
+   true,
+   {
+    "x": 170,
+    "y": 421.625,
+    "width": 166.09375,
+    "height": 44.390625,
+    "top": 421.625,
+    "right": 336.09375,
+    "bottom": 466.015625,
+    "left": 170
+   }
+  ],
+  [
+   "anchor",
+   true,
+   null
+  ],
+  [
+   "scroll",
+   true,
+   300
+  ],
+  [
+   "greeting",
+   true,
+   null
+  ],
+  [
+   "drag touch",
+   true,
+   null
+  ],
+  [
+   "scale",
+   true,
+   null
+  ],
+  [
+   "hide",
+   true,
+   null
+  ],
+  [
+   "restore",
+   true,
+   null
+  ],
+  [
+   "graphics",
+   true,
+   null
+  ],
+  [
+   "teardown",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "head": [
+  0.5013305235126342,
+  0.1523604110942154,
+  0.07578398163105547
+ ],
+ "requests": {
+  "/mascot.html": 200,
+  "/studio.css": 200,
+  "/start.js": 200,
+  "/src/main.js": 200,
+  "/src/math.js": 200,
+  "/src/CharacterAPI.js": 200,
+  "/src/Companion.js": 200,
+  "/src/CharacterLoader.js": 200,
+  "/src/ExpressionController.js": 200,
+  "/src/CharacterRenderer.js": 200,
+  "/src/InteractionController.js": 200,
+  "/src/PerformanceManager.js": 200,
+  "/src/SecondaryMotion.js": 200,
+  "/vendor/three.js": 200,
+  "/src/WingFlow.js": 200,
+  "/src/Turn.js": 200,
+  "/src/Anatomy.js": 200,
+  "/src/Contact.js": 200,
+  "/src/CharacterMaterial.js": 200,
+  "/src/AnimationController.js": 200,
+  "/src/SupportBody.js": 200,
+  "/src/Light.js": 200,
+  "/gate.js": 200,
+  "/assets/model.json": 200,
+  "/assets/motion.gz": 200,
+  "/assets/character.glb.gz": 200,
+  "/src/character.vert.glsl": 200,
+  "/src/character.frag.glsl": 200,
+  "/assets/Iris.png": 200,
+  "/assets/FaceSDF.png": 200,
+  "/assets/FaceNeutral.png": 200,
+  "/assets/Material_lower_body.webp": 200,
+  "/assets/Material_upper_body.webp": 200,
+  "/assets/surface.gz": 200,
+  "/assets/wings.bin": 200,
+  "/assets/interactive-body.gz": 200,
+  "/assets/interactive-overlay.gz": 200,
+  "/assets/anatomy.gz": 200,
+  "/assets/contacts.gz": 200,
+  "/favicon.ico": 204
+ }
+}

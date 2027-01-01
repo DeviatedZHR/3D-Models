@@ -1,0 +1,394 @@
+{
+ "objects": {
+  "body": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "weightError": 1.1920928955078125e-07,
+   "regionCounts": [
+    0,
+    1695,
+    1216,
+    455,
+    448,
+    448,
+    352,
+    352,
+    4236,
+    4235,
+    800,
+    800,
+    1040,
+    1040,
+    601,
+    601
+   ],
+   "jointList": [
+    1,
+    2,
+    3,
+    4,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    101,
+    102,
+    103,
+    104,
+    107,
+    109,
+    110,
+    111,
+    112,
+    115
+   ],
+   "aoVertices": 1727,
+   "source_sha256": "cd368a4164226325cff75b316a347858bbffac3f5d547d16aca5045d122ab6a4",
+   "editableQuads": 9808,
+   "editableTriangles": 17018
+  },
+  "shorts": {
+   "vertices": 1287,
+   "triangles": 2432,
+   "weightError": 1.1920928955078125e-07,
+   "regionCounts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1287
+   ],
+   "jointList": [
+    1,
+    2,
+    101,
+    102,
+    109,
+    110
+   ],
+   "aoVertices": 0,
+   "source_sha256": "5c22b8b8ec427149c69145fc2ba8befe06b35fc7099c79c4d36b423378c7b99a",
+   "editableQuads": 1216,
+   "editableTriangles": 0
+  }
+ },
+ "layout": "c9e0f29eef54e0535be8d4a89d068140",
+ "rawBytes": 1409336,
+ "zipBytes": 462774,
+ "sha256": "00dba2c68534b14ea1f7a383444a20190df89d46e887d40992d04b8ae9296b09",
+ "tracks": {
+  "both": {
+   "frames": 161,
+   "activeVertices": [
+    2903,
+    1268
+   ],
+   "rawBytes": 4045904,
+   "zipBytes": 1570236,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "f612c9d9e99725a39414e32104733c05461b662837054deefd5fcf65cb478f78",
+   "input_sha256": "b98924614df6f0c56cc4e1c71a20180c75c25bba1f962f44087264ec0118b244"
+  },
+  "happy": {
+   "frames": 111,
+   "activeVertices": [
+    5696,
+    1287
+   ],
+   "rawBytes": 4678644,
+   "zipBytes": 1851805,
+   "maxAxisError_mm": 7.450580596923828e-06,
+   "sha256": "42efb52a5f2a74d2cad6b8dc8b055423801955f4d6baa2757c509ec6f2b94d75",
+   "input_sha256": "bf26759408843782cea0bed36a44f5e4aacb7556a797e7aed4ab8e4e82d3ab4a"
+  },
+  "soft": {
+   "frames": 84,
+   "activeVertices": [
+    5853,
+    1287
+   ],
+   "rawBytes": 3627152,
+   "zipBytes": 1579658,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "94e60d8ece774fa30ccba39961dfb6dc80bf38a36a935b21b7b24de4aff63381",
+   "input_sha256": "6aaea8d8182b0a5c39f2e25e4fab7961ddc7ac5f9aee968c7425b1a1ac3d2822"
+  },
+  "left": {
+   "frames": 82,
+   "activeVertices": [
+    5911,
+    1287
+   ],
+   "rawBytes": 3570240,
+   "zipBytes": 1492814,
+   "maxAxisError_mm": 3.725290298461914e-06,
+   "sha256": "66754eda17971ae82d9063cf5f903bb0bca326177c9201e7cce0cd3e0df59857",
+   "input_sha256": "b19e1d304020a522ed2f91ef643f37031101ee27b51c3ead126a02cd132226a5"
+  },
+  "back": {
+   "frames": 25,
+   "activeVertices": [
+    5603,
+    1287
+   ],
+   "rawBytes": 1061096,
+   "zipBytes": 480184,
+   "maxAxisError_mm": 3.725290298461914e-06,
+   "sha256": "11ab5e1bc362f5cfd8852f5235006484d3c1f7c799f394f2b3c491e47b8ab32c",
+   "input_sha256": "5b8edcd287a265a3fc3cbb9f6935c51dc0ee27224df7f68ea226117085ffe429"
+  },
+  "speed": {
+   "frames": 93,
+   "activeVertices": [
+    5699,
+    1287
+   ],
+   "rawBytes": 3926168,
+   "zipBytes": 1467128,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "a4e9e12a31f1c815879dd1bbd46fa2529bb6bf2661599a6aea20937ae68d2faa",
+   "input_sha256": "942a7fbc8920793b136e6f0bd8e07569ebb30a6441a53d774eb66348d45db7de"
+  },
+  "seat": {
+   "frames": 125,
+   "activeVertices": [
+    6009,
+    1287
+   ],
+   "rawBytes": 5501220,
+   "zipBytes": 4140305,
+   "maxAxisError_mm": 3.725290298461914e-06,
+   "sha256": "3cbf888e3e8ac8e2e44bfe4154398500138713d87f270e41a98c0dbf96318ca7",
+   "input_sha256": "d82f0a4931d16795e183029e08088b25df269ef50d957962f3161b1e13c6577e"
+  },
+  "young": {
+   "frames": 96,
+   "activeVertices": [
+    5799,
+    1287
+   ],
+   "rawBytes": 4109912,
+   "zipBytes": 1804953,
+   "maxAxisError_mm": 3.725290298461914e-06,
+   "sha256": "b66f73f8135b984aac18617a7e9464b6251f9ea78e49b8a4b695724436efd597",
+   "input_sha256": "6b7da1e8b669dc641e3734e7a884735c5ba647e8fcb3e87a1d87cf2d596f6f1b"
+  },
+  "right": {
+   "frames": 80,
+   "activeVertices": [
+    6007,
+    1287
+   ],
+   "rawBytes": 3530328,
+   "zipBytes": 1544401,
+   "maxAxisError_mm": 3.725290298461914e-06,
+   "sha256": "b262f592bbb3c35fcee6c1f321a1d9c0dbd6d675eae783d799272e797486f98e",
+   "input_sha256": "8641d43b00249fb8df9173f7aee8238a8eed01cddd24b9998850d4d5a722fc5e"
+  },
+  "rise": {
+   "frames": 181,
+   "activeVertices": [
+    6049,
+    1287
+   ],
+   "rawBytes": 7996276,
+   "zipBytes": 5532097,
+   "maxAxisError_mm": 7.450580596923828e-06,
+   "sha256": "13664dfe4c18bceac77af405bf78efcf216ef194adb47140edd7fd7ea29e4413",
+   "input_sha256": "36de147bce1159c75c4d6918b015432e9e84ca58d68f8428f977bd45ea69c228"
+  },
+  "bend": {
+   "frames": 111,
+   "activeVertices": [
+    4682,
+    1287
+   ],
+   "rawBytes": 3999264,
+   "zipBytes": 1571401,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "10df3a2b84e0d5dbd522eedf1039617530d092cf0394fe607068cdb96095de44",
+   "input_sha256": "57d529f744a86f7ea47323fcf637fa246ad0f40cbb6389aecd77c36bee419155"
+  },
+  "chair": {
+   "frames": 97,
+   "activeVertices": [
+    5791,
+    1287
+   ],
+   "rawBytes": 4147744,
+   "zipBytes": 2336628,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "5d3335ed2d6427c839e96b7b71e29eabba2e70843704d3a55763d491323e064d",
+   "input_sha256": "45bb06a5ad47a00f70916b7d0581c0c91400976eaf189e5507ef6c547f9c1355"
+  },
+  "lift": {
+   "frames": 65,
+   "activeVertices": [
+    5012,
+    1287
+   ],
+   "rawBytes": 2481840,
+   "zipBytes": 797232,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "6a93396544de3d8a8634227c299015cd89ebcd410c54f14d815aa465a368d730",
+   "input_sha256": "aa49f3a431fb27ce1ae3e7caf3979fb0527bf39ed8276a899d2d5f176f75833f"
+  },
+  "reach": {
+   "frames": 97,
+   "activeVertices": [
+    2624,
+    1248
+   ],
+   "rawBytes": 2269024,
+   "zipBytes": 659464,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "3cd0a7bc08392a9c148f63a264313216f90cf87d500dd28504e78cdf23ebaa31",
+   "input_sha256": "e61d2274105a634fc872943fa3a9fc0a817a44b57c4e2e37d7058682df555ace"
+  },
+  "squat": {
+   "frames": 73,
+   "activeVertices": [
+    5791,
+    1287
+   ],
+   "rawBytes": 3128512,
+   "zipBytes": 1748600,
+   "maxAxisError_mm": 3.725290298461914e-06,
+   "sha256": "6451541ff22da9366a6ceb74c3fbd128358eeb207240a73109711df1d370df36",
+   "input_sha256": "3ff1d50b56e052cf1bc2fb79207cee0a9316437199b127fe7ea305061dc6eabf"
+  },
+  "twist": {
+   "frames": 97,
+   "activeVertices": [
+    2734,
+    1274
+   ],
+   "rawBytes": 2348720,
+   "zipBytes": 707772,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "4ea2e968198e5854cd5ea3484d93248f2dd0c2026981f25ef885e1bf1ff93e2b",
+   "input_sha256": "b0a9ec2c21212a663133227534faa6885758381f565e897a0d58b5692f81dad2"
+  },
+  "pivot": {
+   "frames": 121,
+   "activeVertices": [
+    2271,
+    1286
+   ],
+   "rawBytes": 2596644,
+   "zipBytes": 906993,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "c8de8500e228597497c68733d1533fd12e57c5846b6c17f0cddbcd5e4b0b7bb7",
+   "input_sha256": "67c07304a16d71d793df78b1637c893b4e4b8a1bdd242d3a81af5f5b26646e21"
+  },
+  "overhead": {
+   "frames": 57,
+   "activeVertices": [
+    2633,
+    1248
+   ],
+   "rawBytes": 1342860,
+   "zipBytes": 365507,
+   "maxAxisError_mm": 1.862645149230957e-06,
+   "sha256": "f4cb8cbc89f991a9053e669f05f78a13b2131d5ca461ff73e9e94d19d0507219",
+   "input_sha256": "0a551c3c627278283d33bbeac1f36015c3db34fa9af98ef4c3eab826ca301bf7"
+  },
+  "wrist": {
+   "frames": 125,
+   "activeVertices": [
+    6013,
+    1287
+   ],
+   "rawBytes": 5504236,
+   "zipBytes": 4138228,
+   "maxAxisError_mm": 3.725290298461914e-06,
+   "sha256": "1430b522cba3233bfd20450217c37fc3de851024ad650a914b9fe46638cbd09a",
+   "input_sha256": "2cf18c3a5dae4267df111afa79d6cd1e413960d7facd18f56fa832e335080361"
+  },
+  "guide": {
+   "frames": 57,
+   "activeVertices": [
+    3934,
+    1286
+   ],
+   "rawBytes": 1806152,
+   "zipBytes": 641684,
+   "maxAxisError_mm": 3.725290298461914e-06,
+   "sha256": "cb9065bbbe4f6b93a2a4d84ceea97b09ab31fb2bb0cf6e7a710659078b4fc072",
+   "input_sha256": "9ae40e52b4fc2f9550bf81b95724f3974665349dfd01df2ba5266272a2e217fc"
+  }
+ },
+ "interactive": {
+  "frames": 165,
+  "activeVertices": [
+   4702,
+   1287
+  ],
+  "rawBytes": 5953100,
+  "zipBytes": 1880621,
+  "maxAxisError_mm": 1.862645149230957e-06,
+  "sha256": "6524dd5adc88355ee016f4dafcfe1bd26bd831f17cbb64fd7c6b90c946f8c92f"
+ },
+ "legacy": {
+  "frames": 673,
+  "activeVertices": [
+   5930,
+   1287
+  ],
+  "rawBytes": 29171148,
+  "zipBytes": 12105199,
+  "maxAxisError_mm": 3.725290298461914e-06,
+  "sha256": "e438dd92b06022e26b3378e9c1760eb4e8b4b31f86ea7337825ba2e0bcd9c300",
+  "input_sha256": "907a12cb5a77d3bc1bb3e3cad277df7e78d3a654bafeebb1899808459674c2cd"
+ }
+}

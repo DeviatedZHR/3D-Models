@@ -1,0 +1,29 @@
+{
+  "release": "V47-P1",
+  "frozen": "2026-12-28T12:04:46.890446+08:00",
+  "holdout": "pivot",
+  "protocol": "No holdout dependent edits to shape, skin, contact or drape.",
+  "sha256": {
+    "Research/holdout.lock.json": "04afc3deb9423787679df5d5488ab5c602a2c5e0c8bf9f75566258aeb765c72c",
+    "Anatomy/body.npz": "cd368a4164226325cff75b316a347858bbffac3f5d547d16aca5045d122ab6a4",
+    "Anatomy/shorts.npz": "5c22b8b8ec427149c69145fc2ba8befe06b35fc7099c79c4d36b423378c7b99a",
+    "Anatomy/drive.py": "4784d2f5e6ba525aa0258ccc3274e14fc9ecfea92c441907ed7f8dcaf816bb7b",
+    "Anatomy/form.py": "f25f55780d7e695416527ce47ffc69e003fdf6c7dc0fd483cdfa08edede0d176",
+    "Anatomy/inspect47.py": "9fd82208ecee8cc7605eb6a9036ff65351808960930ade6c2db042431bcbea83",
+    "Engine/build.py": "0e33d7f702b9fedd692dbf83c2c776f1ade274439030d889a89f839648bf5947",
+    "Engine/check47.py": "dc1f6b6b8a0254651251d11d0f507f5a3ad13e82ca4bde1436ba2f38306f9e54",
+    "Engine/contact.py": "64489662dbedeab5abf4d523d1c338780d21cb463f62b4bcd2d4c85c05e98607",
+    "Engine/cross.py": "b49f280dbf852d35246f1fa8e6034aabe9ff79c178c42d0459540faf6b2e3ae2",
+    "Engine/invariance.py": "08c63c0ff56bf08715fca8117c4a0dea6ee1c1b726a735494271c2f39bbdd237",
+    "Engine/legacy47.py": "e51150d44c122c4dfc18f86272cebebd694e0f307c0da8e235ca6bee20a4bfda",
+    "Engine/membrane.py": "0ba92581b2e1f62c1b7ab59c5a8b30d1458845209ddc2383aca837c14baf1f74",
+    "Engine/observe.py": "31f2c4f607a5cf360c026e8b6b0298ef0dc6d6678f2e777553933ab50779af4d",
+    "Engine/pose.py": "1044fb7175fb820acaef63b711552b673b282d41dba6240aa985f0c229118ad8",
+    "Engine/refit.py": "c3c700400c07d61944c8c2bc345204e7b35e3b54601ee7ac0946666f4bc893c1",
+    "Engine/seat.py": "f07947fc1535a0f73f582b044df870d4ba0056505bbfb466373fd45c198ce2ce",
+    "Engine/skin.py": "5ca3e3905c16e774379edc788521278bf710dd2547c51cf323894c52664f1cb6",
+    "Engine/solve47.py": "b5c9309ad0484d2eb0a13c3ccef349afbaec95af4ac0873cab92c5b562b1aa8a",
+    "Engine/surface47.py": "0305a30c52c3f9752902a896910dcd06c9cbfca4e7d2a3e9e63e6bb262eb3216",
+    "Engine/tissue.py": "fa6d616e3ca74622a38ecee7882fcb04af1f101e4f4fcb9cd0f25844194b56e6"
+  }
+}

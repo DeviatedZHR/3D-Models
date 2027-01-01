@@ -1,0 +1,1381 @@
+{
+ "stats": {
+  "fps": 1.2940795858945324,
+  "p95": 1541.300000011921,
+  "p99": 1541.300000011921,
+  "cpu": 3.2999999970197678,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 2,
+  "pose": 0,
+  "collision": 0,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 1.0999999940395355
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 3,
+  "programs": 2,
+  "uploads": 480528,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "tests": [
+  [
+   "continuous skinned body in raw",
+   true,
+   {
+    "vertices": 18319,
+    "triangles": 36634,
+    "enabled": true,
+    "colors": false,
+    "wire": false,
+    "quads": 9808,
+    "shortsVertices": 1287,
+    "shortsTriangles": 2432,
+    "removed": 27148,
+    "layer": "full",
+    "reference": false,
+    "joint": -1,
+    "bodyMs": 1.0999999940395355
+   }
+  ],
+  [
+   "shared pose palette",
+   true,
+   null
+  ],
+  [
+   "bind track untouched",
+   true,
+   null
+  ],
+  [
+   "no historical Fit",
+   true,
+   null
+  ],
+  [
+   "step +1",
+   true,
+   null
+  ],
+  [
+   "step −1",
+   true,
+   null
+  ],
+  [
+   "background",
+   true,
+   null
+  ],
+  [
+   "camera side",
+   true,
+   null
+  ],
+  [
+   "same frame v46",
+   true,
+   null
+  ],
+  [
+   "same frame raw",
+   true,
+   null
+  ],
+  [
+   "same frame auto",
+   true,
+   null
+  ],
+  [
+   "same frame plus",
+   true,
+   null
+  ],
+  [
+   "debug checkboxes",
+   true,
+   null
+  ],
+  [
+   "no stale patch both",
+   true,
+   null
+  ],
+  [
+   "palette both",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton both",
+   true,
+   null
+  ],
+  [
+   "body packet 0 both",
+   true,
+   2903
+  ],
+  [
+   "body packet 1 both",
+   true,
+   1268
+  ],
+  [
+   "colored body wire both",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track both",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback both",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous both",
+   true,
+   null
+  ],
+  [
+   "v46 same frame both",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers both",
+   true,
+   null
+  ],
+  [
+   "v46 to raw both",
+   true,
+   null
+  ],
+  [
+   "clear v46 both",
+   true,
+   null
+  ],
+  [
+   "no invented special both",
+   true,
+   null
+  ],
+  [
+   "debug both",
+   true,
+   null
+  ],
+  [
+   "WebGL both",
+   true,
+   null
+  ],
+  [
+   "no stale patch happy",
+   true,
+   null
+  ],
+  [
+   "palette happy",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton happy",
+   true,
+   null
+  ],
+  [
+   "body packet 0 happy",
+   true,
+   5696
+  ],
+  [
+   "body packet 1 happy",
+   true,
+   1287
+  ],
+  [
+   "colored body wire happy",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track happy",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback happy",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous happy",
+   true,
+   null
+  ],
+  [
+   "v46 same frame happy",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers happy",
+   true,
+   null
+  ],
+  [
+   "v46 to raw happy",
+   true,
+   null
+  ],
+  [
+   "clear v46 happy",
+   true,
+   null
+  ],
+  [
+   "no invented special happy",
+   true,
+   null
+  ],
+  [
+   "debug happy",
+   true,
+   null
+  ],
+  [
+   "WebGL happy",
+   true,
+   null
+  ],
+  [
+   "no stale patch soft",
+   true,
+   null
+  ],
+  [
+   "palette soft",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton soft",
+   true,
+   null
+  ],
+  [
+   "body packet 0 soft",
+   true,
+   5853
+  ],
+  [
+   "body packet 1 soft",
+   true,
+   1287
+  ],
+  [
+   "colored body wire soft",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track soft",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback soft",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous soft",
+   true,
+   null
+  ],
+  [
+   "v46 same frame soft",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers soft",
+   true,
+   null
+  ],
+  [
+   "v46 to raw soft",
+   true,
+   null
+  ],
+  [
+   "clear v46 soft",
+   true,
+   null
+  ],
+  [
+   "no invented special soft",
+   true,
+   null
+  ],
+  [
+   "debug soft",
+   true,
+   null
+  ],
+  [
+   "WebGL soft",
+   true,
+   null
+  ],
+  [
+   "no stale patch left",
+   true,
+   null
+  ],
+  [
+   "palette left",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton left",
+   true,
+   null
+  ],
+  [
+   "body packet 0 left",
+   true,
+   5911
+  ],
+  [
+   "body packet 1 left",
+   true,
+   1287
+  ],
+  [
+   "colored body wire left",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track left",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback left",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous left",
+   true,
+   null
+  ],
+  [
+   "v46 same frame left",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers left",
+   true,
+   null
+  ],
+  [
+   "v46 to raw left",
+   true,
+   null
+  ],
+  [
+   "clear v46 left",
+   true,
+   null
+  ],
+  [
+   "no invented special left",
+   true,
+   null
+  ],
+  [
+   "debug left",
+   true,
+   null
+  ],
+  [
+   "WebGL left",
+   true,
+   null
+  ],
+  [
+   "no stale patch back",
+   true,
+   null
+  ],
+  [
+   "palette back",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton back",
+   true,
+   null
+  ],
+  [
+   "body packet 0 back",
+   true,
+   5603
+  ],
+  [
+   "body packet 1 back",
+   true,
+   1287
+  ],
+  [
+   "colored body wire back",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track back",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback back",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous back",
+   true,
+   null
+  ],
+  [
+   "v46 same frame back",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers back",
+   true,
+   null
+  ],
+  [
+   "v46 to raw back",
+   true,
+   null
+  ],
+  [
+   "clear v46 back",
+   true,
+   null
+  ],
+  [
+   "no invented special back",
+   true,
+   null
+  ],
+  [
+   "debug back",
+   true,
+   null
+  ],
+  [
+   "WebGL back",
+   true,
+   null
+  ],
+  [
+   "no stale patch speed",
+   true,
+   null
+  ],
+  [
+   "palette speed",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton speed",
+   true,
+   null
+  ],
+  [
+   "body packet 0 speed",
+   true,
+   5699
+  ],
+  [
+   "body packet 1 speed",
+   true,
+   1287
+  ],
+  [
+   "colored body wire speed",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track speed",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback speed",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous speed",
+   true,
+   null
+  ],
+  [
+   "v46 same frame speed",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers speed",
+   true,
+   null
+  ],
+  [
+   "v46 to raw speed",
+   true,
+   null
+  ],
+  [
+   "clear v46 speed",
+   true,
+   null
+  ],
+  [
+   "no invented special speed",
+   true,
+   null
+  ],
+  [
+   "debug speed",
+   true,
+   null
+  ],
+  [
+   "WebGL speed",
+   true,
+   null
+  ],
+  [
+   "no stale patch seat",
+   true,
+   null
+  ],
+  [
+   "palette seat",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton seat",
+   true,
+   null
+  ],
+  [
+   "body packet 0 seat",
+   true,
+   6009
+  ],
+  [
+   "body packet 1 seat",
+   true,
+   1287
+  ],
+  [
+   "colored body wire seat",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track seat",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback seat",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous seat",
+   true,
+   null
+  ],
+  [
+   "v46 same frame seat",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers seat",
+   true,
+   null
+  ],
+  [
+   "v46 to raw seat",
+   true,
+   null
+  ],
+  [
+   "clear v46 seat",
+   true,
+   null
+  ],
+  [
+   "no invented special seat",
+   true,
+   null
+  ],
+  [
+   "debug seat",
+   true,
+   null
+  ],
+  [
+   "WebGL seat",
+   true,
+   null
+  ],
+  [
+   "no stale patch young",
+   true,
+   null
+  ],
+  [
+   "palette young",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton young",
+   true,
+   null
+  ],
+  [
+   "body packet 0 young",
+   true,
+   5799
+  ],
+  [
+   "body packet 1 young",
+   true,
+   1287
+  ],
+  [
+   "colored body wire young",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track young",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback young",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous young",
+   true,
+   null
+  ],
+  [
+   "v46 same frame young",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers young",
+   true,
+   null
+  ],
+  [
+   "v46 to raw young",
+   true,
+   null
+  ],
+  [
+   "clear v46 young",
+   true,
+   null
+  ],
+  [
+   "no invented special young",
+   true,
+   null
+  ],
+  [
+   "debug young",
+   true,
+   null
+  ],
+  [
+   "WebGL young",
+   true,
+   null
+  ],
+  [
+   "no stale patch right",
+   true,
+   null
+  ],
+  [
+   "palette right",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton right",
+   true,
+   null
+  ],
+  [
+   "body packet 0 right",
+   true,
+   6007
+  ],
+  [
+   "body packet 1 right",
+   true,
+   1287
+  ],
+  [
+   "colored body wire right",
+   true,
+   null
+  ],
+  [
+   "V47 geometry and track right",
+   true,
+   null
+  ],
+  [
+   "V47 exact playback right",
+   true,
+   null
+  ],
+  [
+   "V47 clear previous right",
+   true,
+   null
+  ],
+  [
+   "v46 same frame right",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers right",
+   true,
+   null
+  ],
+  [
+   "v46 to raw right",
+   true,
+   null
+  ],
+  [
+   "clear v46 right",
+   true,
+   null
+  ],
+  [
+   "no invented special right",
+   true,
+   null
+  ],
+  [
+   "debug right",
+   true,
+   null
+  ],
+  [
+   "WebGL right",
+   true,
+   null
+  ],
+  [
+   "no stale patch overhead",
+   true,
+   null
+  ],
+  [
+   "palette overhead",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton overhead",
+   true,
+   null
+  ],
+  [
+   "body packet 0 overhead",
+   true,
+   2633
+  ],
+  [
+   "body packet 1 overhead",
+   true,
+   1248
+  ],
+  [
+   "colored body wire overhead",
+   true,
+   null
+  ],
+  [
+   "no invented special overhead",
+   true,
+   null
+  ],
+  [
+   "debug overhead",
+   true,
+   null
+  ],
+  [
+   "WebGL overhead",
+   true,
+   null
+  ],
+  [
+   "no stale patch wrist",
+   true,
+   null
+  ],
+  [
+   "palette wrist",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton wrist",
+   true,
+   null
+  ],
+  [
+   "body packet 0 wrist",
+   true,
+   6013
+  ],
+  [
+   "body packet 1 wrist",
+   true,
+   1287
+  ],
+  [
+   "colored body wire wrist",
+   true,
+   null
+  ],
+  [
+   "no invented special wrist",
+   true,
+   null
+  ],
+  [
+   "debug wrist",
+   true,
+   null
+  ],
+  [
+   "WebGL wrist",
+   true,
+   null
+  ],
+  [
+   "no stale patch guide",
+   true,
+   null
+  ],
+  [
+   "palette guide",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton guide",
+   true,
+   null
+  ],
+  [
+   "body packet 0 guide",
+   true,
+   3934
+  ],
+  [
+   "body packet 1 guide",
+   true,
+   1286
+  ],
+  [
+   "colored body wire guide",
+   true,
+   null
+  ],
+  [
+   "no invented special guide",
+   true,
+   null
+  ],
+  [
+   "debug guide",
+   true,
+   null
+  ],
+  [
+   "WebGL guide",
+   true,
+   null
+  ],
+  [
+   "switch start",
+   true,
+   0
+  ],
+  [
+   "switch finish",
+   true,
+   null
+  ],
+  [
+   "clean raw",
+   true,
+   null
+  ],
+  [
+   "last gl",
+   true,
+   null
+  ],
+  [
+   "memory unit all",
+   true,
+   null
+  ],
+  [
+   "memory unit without plus",
+   true,
+   null
+  ],
+  [
+   "memory unit collision",
+   true,
+   null
+  ],
+  [
+   "memory unit pose",
+   true,
+   null
+  ],
+  [
+   "memory unit none",
+   true,
+   null
+  ],
+  [
+   "layer addition both",
+   true,
+   [
+    6.51925802230835e-09,
+    0.07090850174427032
+   ]
+  ],
+  [
+   "layer addition happy",
+   true,
+   [
+    3.725290298461914e-09,
+    0.1154353991150856
+   ]
+  ],
+  [
+   "layer addition soft",
+   true,
+   [
+    6.530171958729625e-09,
+    0.06762439757585526
+   ]
+  ],
+  [
+   "layer addition left",
+   true,
+   [
+    4.6566128730773926e-09,
+    0.07778140157461166
+   ]
+  ],
+  [
+   "layer addition back",
+   true,
+   [
+    3.259629011154175e-09,
+    0.050654999911785126
+   ]
+  ],
+  [
+   "layer addition speed",
+   true,
+   [
+    6.51925802230835e-09,
+    0.09928464889526367
+   ]
+  ],
+  [
+   "layer addition seat",
+   true,
+   [
+    1.30385160446167e-08,
+    0.1908712536096573
+   ]
+  ],
+  [
+   "layer addition young",
+   true,
+   [
+    2.9831426218152046e-09,
+    0.06213679909706116
+   ]
+  ],
+  [
+   "layer addition right",
+   true,
+   [
+    7.0913301897235215e-09,
+    0.07564999908208847
+   ]
+  ],
+  [
+   "layer addition overhead",
+   true,
+   [
+    6.984919309616089e-09,
+    0.11202999949455261
+   ]
+  ],
+  [
+   "layer addition wrist",
+   true,
+   [
+    1.30385160446167e-08,
+    0.1908712536096573
+   ]
+  ],
+  [
+   "layer addition guide",
+   true,
+   [
+    6.51925802230835e-09,
+    0.09068530052900314
+   ]
+  ],
+  [
+   "same first both",
+   true,
+   null
+  ],
+  [
+   "same fresh both",
+   true,
+   null
+  ],
+  [
+   "same first happy",
+   true,
+   null
+  ],
+  [
+   "same fresh happy",
+   true,
+   null
+  ],
+  [
+   "same first soft",
+   true,
+   null
+  ],
+  [
+   "same fresh soft",
+   true,
+   null
+  ],
+  [
+   "same first left",
+   true,
+   null
+  ],
+  [
+   "same fresh left",
+   true,
+   null
+  ],
+  [
+   "same first back",
+   true,
+   null
+  ],
+  [
+   "same fresh back",
+   true,
+   null
+  ],
+  [
+   "same first speed",
+   true,
+   null
+  ],
+  [
+   "same fresh speed",
+   true,
+   null
+  ],
+  [
+   "same first seat",
+   true,
+   null
+  ],
+  [
+   "same fresh seat",
+   true,
+   null
+  ],
+  [
+   "same first young",
+   true,
+   null
+  ],
+  [
+   "same fresh young",
+   true,
+   null
+  ],
+  [
+   "same first right",
+   true,
+   null
+  ],
+  [
+   "same fresh right",
+   true,
+   null
+  ],
+  [
+   "same first overhead",
+   true,
+   null
+  ],
+  [
+   "same fresh overhead",
+   true,
+   null
+  ],
+  [
+   "same first wrist",
+   true,
+   null
+  ],
+  [
+   "same fresh wrist",
+   true,
+   null
+  ],
+  [
+   "same first guide",
+   true,
+   null
+  ],
+  [
+   "same fresh guide",
+   true,
+   null
+  ],
+  [
+   "no error after tests",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "last": {
+  "fps": 239.5209580945184,
+  "p95": 11.400000005960464,
+  "p99": 11.400000005960464,
+  "cpu": 3.668749999254942,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 16,
+  "pose": 0.22499999776482582,
+  "collision": 0.5125000001862645,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 1.7000000029802322
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 7,
+  "programs": 4,
+  "uploads": 1066464,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "requests": {}
+}

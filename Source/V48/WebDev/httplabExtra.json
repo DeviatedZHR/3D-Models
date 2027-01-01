@@ -1,0 +1,345 @@
+{
+ "stats": {
+  "fps": 1.2330456226880395,
+  "p95": 1618.2999999970198,
+  "p99": 1618.2999999970198,
+  "cpu": 3.100000001490116,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 2,
+  "pose": 0,
+  "collision": 0,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 1.2000000029802322
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 3,
+  "programs": 2,
+  "uploads": 480528,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "tests": [
+  [
+   "continuous skinned body in raw",
+   true,
+   {
+    "vertices": 18319,
+    "triangles": 36634,
+    "enabled": true,
+    "colors": false,
+    "wire": false,
+    "quads": 9808,
+    "shortsVertices": 1287,
+    "shortsTriangles": 2432,
+    "removed": 27148,
+    "layer": "full",
+    "reference": false,
+    "joint": -1,
+    "bodyMs": 1.2000000029802322
+   }
+  ],
+  [
+   "shared pose palette",
+   true,
+   null
+  ],
+  [
+   "bind track untouched",
+   true,
+   null
+  ],
+  [
+   "no historical Fit",
+   true,
+   null
+  ],
+  [
+   "step +1",
+   true,
+   null
+  ],
+  [
+   "step −1",
+   true,
+   null
+  ],
+  [
+   "background",
+   true,
+   null
+  ],
+  [
+   "camera side",
+   true,
+   null
+  ],
+  [
+   "no stale patch proof48",
+   true,
+   null
+  ],
+  [
+   "palette proof48",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton proof48",
+   true,
+   null
+  ],
+  [
+   "body packet 0 proof48",
+   true,
+   5603
+  ],
+  [
+   "body packet 1 proof48",
+   true,
+   1287
+  ],
+  [
+   "colored body wire proof48",
+   true,
+   null
+  ],
+  [
+   "no invented special proof48",
+   true,
+   null
+  ],
+  [
+   "debug proof48",
+   true,
+   null
+  ],
+  [
+   "WebGL proof48",
+   true,
+   null
+  ],
+  [
+   "switch start",
+   true,
+   0
+  ],
+  [
+   "switch finish",
+   true,
+   null
+  ],
+  [
+   "clean raw",
+   true,
+   null
+  ],
+  [
+   "last gl",
+   true,
+   null
+  ],
+  [
+   "memory unit all",
+   true,
+   null
+  ],
+  [
+   "memory unit without plus",
+   true,
+   null
+  ],
+  [
+   "memory unit collision",
+   true,
+   null
+  ],
+  [
+   "memory unit pose",
+   true,
+   null
+  ],
+  [
+   "memory unit none",
+   true,
+   null
+  ],
+  [
+   "layer addition proof48",
+   true,
+   [
+    3.259629011154175e-09,
+    0.050654999911785126
+   ]
+  ],
+  [
+   "same first proof48",
+   true,
+   null
+  ],
+  [
+   "same fresh proof48",
+   true,
+   null
+  ],
+  [
+   "no error after tests",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "last": {
+  "fps": 162.10739614505454,
+  "p95": 29.100000008940697,
+  "p99": 29.100000008940697,
+  "cpu": 4.5,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 16,
+  "pose": 0.33750000037252903,
+  "collision": 0.41249999962747097,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 1.1000000089406967
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 6,
+  "programs": 3,
+  "uploads": 1066464,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "requests": {
+  "/lab.html": 200,
+  "/lab-start.js": 200,
+  "/lab.css": 200,
+  "/src/lab.js": 200,
+  "/src/MotionLab.js": 200,
+  "/src/math.js": 200,
+  "/src/CharacterRenderer.js": 200,
+  "/src/CharacterLoader.js": 200,
+  "/src/LabTracks.js": 200,
+  "/src/LabOverlay.js": 200,
+  "/src/WingFlow.js": 200,
+  "/src/Anatomy.js": 200,
+  "/vendor/three.js": 200,
+  "/src/Contact.js": 200,
+  "/src/CharacterMaterial.js": 200,
+  "/src/AnimationController.js": 200,
+  "/src/Turn.js": 200,
+  "/src/SupportBody.js": 200,
+  "/src/Light.js": 200,
+  "/gate.js": 200,
+  "/assets/model.json": 200,
+  "/assets/lab/clips.json": 200,
+  "/assets/character.glb.gz": 200,
+  "/assets/trial/clips.json": 200,
+  "/src/character.vert.glsl": 200,
+  "/src/character.frag.glsl": 200,
+  "/assets/FaceNeutral.png": 200,
+  "/assets/FaceSDF.png": 200,
+  "/assets/Iris.png": 200,
+  "/assets/Material_lower_body.webp": 200,
+  "/assets/surface.gz": 200,
+  "/assets/Material_upper_body.webp": 200,
+  "/assets/wings.bin": 200,
+  "/assets/anatomy.gz": 200,
+  "/assets/support.gz": 200,
+  "/assets/lab/proof48.gz": 304,
+  "/assets/lab/proof48-caps.gz": 304,
+  "/assets/lab/proof48-pose.gz": 304,
+  "/assets/lab/proof48-collision.gz": 304,
+  "/assets/lab/proof48-body.gz": 304,
+  "/favicon.ico": 204
+ }
+}

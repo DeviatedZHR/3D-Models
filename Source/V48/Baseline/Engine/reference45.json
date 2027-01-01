@@ -1,0 +1,28 @@
+{
+ "time": "2026-12-28T10:23:09.354067+08:00",
+ "version": "D",
+ "population": "556 dev / 301 held out",
+ "dev_major_raw_auto": [
+  410,
+  91
+ ],
+ "sha256": {
+  "Engine/pose.py": "1044fb7175fb820acaef63b711552b673b282d41dba6240aa985f0c229118ad8",
+  "Engine/skin.py": "5ca3e3905c16e774379edc788521278bf710dd2547c51cf323894c52664f1cb6",
+  "Engine/tissue.py": "fa6d616e3ca74622a38ecee7882fcb04af1f101e4f4fcb9cd0f25844194b56e6",
+  "Engine/contact.py": "14e24413ac7974fb325d32f9b35ea2d170b718c691373c0302caca6526b7fa7d",
+  "Engine/build.py": "61c4b847ff9f2f3f9eeff04904a9d5ce800b5bd2db39842cbac929d6465e3eb8",
+  "QA/Protocol.md": "1df40563c8f677d8d1d4bc338301af2103ce1eae449738e46de6c99fd100d573",
+  "Motion/split.lock.json": "b53b0343058a3272f2be37695042ad04ba2da7c2647901eb3ea1749b6d06158c",
+  "Motion/clips.json": "cff90d1eb051834cb9b0740e2845a7e837da6bb2f05ca9e97fae89fa26345eef",
+  "Motion/back.bin": "49748e3ec1d2743b34533c9f8964b7fe0ed3879c21eff8a7f64dcd734882a20c",
+  "Motion/both.bin": "3447f9a052ea1d08c330018394070669de96b3995c36ad1f9612d59f1ab7f331",
+  "Motion/happy.bin": "f3d2b772a21cbf803e230bf9a21bebfc94db61e9bc38073d6d94e93bcb5843ab",
+  "Motion/left.bin": "b7f4b2918e1419e2c1e6c0f9d9c3a46be947237348df1ebd0d14dd1170360fa4",
+  "Motion/right.bin": "a5df4a1210de8295d47b3443c66fdeb2c262f335062cea2358e2792f0afa6fbd",
+  "Motion/seat.bin": "e6d62f643c033ed958a63d4a0b9abb994657b37681da69aa881e05f50ff36f09",
+  "Motion/soft.bin": "40dd9d13deeb1927478f3856fc4355d111b7ff2ac0a3424bb996b6a2f34009a2",
+  "Motion/speed.bin": "3f01d31367f060e87d7d37dd946fad91a4efdcea6e8f3b91c6731ba05392d2d7",
+  "Motion/young.bin": "101caba88e4a3b182d1123e82ef760d5e27dc16e6afc3b4073162f700761f030"
+ }
+}

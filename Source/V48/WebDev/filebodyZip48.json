@@ -1,0 +1,964 @@
+{
+ "stats": {
+  "fps": 1.8166404263147888,
+  "p95": 1641.7999999970198,
+  "p99": 1641.7999999970198,
+  "cpu": 11.100000003973642,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 3,
+  "pose": 0.3666666696468989,
+  "collision": 0.6666666666666666,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": true,
+   "wire": true,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "body",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 3.9000000059604645
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 1,
+  "triangles": 36634,
+  "textureCount": 7,
+  "geometries": 4,
+  "programs": 2,
+  "uploads": 3154992,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "tests": [
+  [
+   "17 tracks + V48 trials",
+   true,
+   20
+  ],
+  [
+   "F064 default",
+   true,
+   null
+  ],
+  [
+   "actual editable edges",
+   true,
+   [
+    9808,
+    1216
+   ]
+  ],
+  [
+   "marker 5",
+   true,
+   null
+  ],
+  [
+   "marker 16",
+   true,
+   null
+  ],
+  [
+   "marker 19",
+   true,
+   null
+  ],
+  [
+   "marker 64",
+   true,
+   null
+  ],
+  [
+   "marker 87",
+   true,
+   null
+  ],
+  [
+   "marker 88",
+   true,
+   null
+  ],
+  [
+   "marker 89",
+   true,
+   null
+  ],
+  [
+   "marker 90",
+   true,
+   null
+  ],
+  [
+   "marker 106",
+   true,
+   null
+  ],
+  [
+   "marker 107",
+   true,
+   null
+  ],
+  [
+   "marker 117",
+   true,
+   null
+  ],
+  [
+   "marker 125",
+   true,
+   null
+  ],
+  [
+   "triangle mask",
+   true,
+   null
+  ],
+  [
+   "face side",
+   true,
+   null
+  ],
+  [
+   "weighted joints",
+   true,
+   56
+  ],
+  [
+   "heat 1",
+   true,
+   null
+  ],
+  [
+   "heat 2",
+   true,
+   null
+  ],
+  [
+   "heat 37",
+   true,
+   null
+  ],
+  [
+   "heat 39",
+   true,
+   null
+  ],
+  [
+   "heat 41",
+   true,
+   null
+  ],
+  [
+   "heat 101",
+   true,
+   null
+  ],
+  [
+   "heat 103",
+   true,
+   null
+  ],
+  [
+   "heat 109",
+   true,
+   null
+  ],
+  [
+   "zoom 肩部",
+   true,
+   null
+  ],
+  [
+   "zoom 左肘",
+   true,
+   null
+  ],
+  [
+   "zoom 左腕",
+   true,
+   null
+  ],
+  [
+   "zoom 腰胯",
+   true,
+   null
+  ],
+  [
+   "zoom 膝部",
+   true,
+   null
+  ],
+  [
+   "zoom 足部",
+   true,
+   null
+  ],
+  [
+   "under",
+   true,
+   null
+  ],
+  [
+   "previous liner",
+   true,
+   null
+  ],
+  [
+   "no liner",
+   true,
+   null
+  ],
+  [
+   "full V46",
+   true,
+   null
+  ],
+  [
+   "full V48",
+   true,
+   null
+  ],
+  [
+   "IK not selected by default",
+   true,
+   null
+  ],
+  [
+   "independent wrist IK same time",
+   true,
+   null
+  ],
+  [
+   "return from wrist without residual",
+   true,
+   null
+  ],
+  [
+   "V47 frozen",
+   true,
+   null
+  ],
+  [
+   "V47 to V48",
+   true,
+   null
+  ],
+  [
+   "selection both",
+   true,
+   null
+  ],
+  [
+   "previous ref both",
+   true,
+   null
+  ],
+  [
+   "layer body both",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under both",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full both",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection happy",
+   true,
+   null
+  ],
+  [
+   "previous ref happy",
+   true,
+   null
+  ],
+  [
+   "layer body happy",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under happy",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full happy",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection soft",
+   true,
+   null
+  ],
+  [
+   "previous ref soft",
+   true,
+   null
+  ],
+  [
+   "layer body soft",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under soft",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full soft",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection left",
+   true,
+   null
+  ],
+  [
+   "previous ref left",
+   true,
+   null
+  ],
+  [
+   "layer body left",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under left",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full left",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection back",
+   true,
+   null
+  ],
+  [
+   "previous ref back",
+   true,
+   null
+  ],
+  [
+   "layer body back",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under back",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full back",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection speed",
+   true,
+   null
+  ],
+  [
+   "previous ref speed",
+   true,
+   null
+  ],
+  [
+   "layer body speed",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under speed",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full speed",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection seat",
+   true,
+   null
+  ],
+  [
+   "previous ref seat",
+   true,
+   null
+  ],
+  [
+   "layer body seat",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under seat",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full seat",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection young",
+   true,
+   null
+  ],
+  [
+   "previous ref young",
+   true,
+   null
+  ],
+  [
+   "layer body young",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under young",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full young",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection right",
+   true,
+   null
+  ],
+  [
+   "previous ref right",
+   true,
+   null
+  ],
+  [
+   "layer body right",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under right",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full right",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection rise",
+   true,
+   null
+  ],
+  [
+   "previous ref rise",
+   true,
+   null
+  ],
+  [
+   "layer body rise",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under rise",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full rise",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection bend",
+   true,
+   null
+  ],
+  [
+   "previous ref bend",
+   true,
+   null
+  ],
+  [
+   "layer body bend",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under bend",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full bend",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection chair",
+   true,
+   null
+  ],
+  [
+   "previous ref chair",
+   true,
+   null
+  ],
+  [
+   "layer body chair",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under chair",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full chair",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection lift",
+   true,
+   null
+  ],
+  [
+   "previous ref lift",
+   true,
+   null
+  ],
+  [
+   "layer body lift",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under lift",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full lift",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection reach",
+   true,
+   null
+  ],
+  [
+   "previous ref reach",
+   true,
+   null
+  ],
+  [
+   "layer body reach",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under reach",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full reach",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection squat",
+   true,
+   null
+  ],
+  [
+   "previous ref squat",
+   true,
+   null
+  ],
+  [
+   "layer body squat",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under squat",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full squat",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection twist",
+   true,
+   null
+  ],
+  [
+   "previous ref twist",
+   true,
+   null
+  ],
+  [
+   "layer body twist",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under twist",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full twist",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection pivot",
+   true,
+   null
+  ],
+  [
+   "previous ref pivot",
+   true,
+   null
+  ],
+  [
+   "layer body pivot",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under pivot",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full pivot",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection overhead",
+   true,
+   null
+  ],
+  [
+   "previous ref overhead",
+   true,
+   null
+  ],
+  [
+   "layer body overhead",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under overhead",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full overhead",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection wrist",
+   true,
+   null
+  ],
+  [
+   "previous ref wrist",
+   true,
+   null
+  ],
+  [
+   "layer body wrist",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under wrist",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full wrist",
+   true,
+   [
+    154269,
+    59
+   ]
+  ],
+  [
+   "selection guide",
+   true,
+   null
+  ],
+  [
+   "previous ref guide",
+   true,
+   null
+  ],
+  [
+   "layer body guide",
+   true,
+   [
+    36634,
+    1
+   ]
+  ],
+  [
+   "layer under guide",
+   true,
+   [
+    39066,
+    2
+   ]
+  ],
+  [
+   "layer full guide",
+   true,
+   [
+    154269,
+    59
+   ]
+  ]
+ ],
+ "error": [],
+ "requests": {}
+}

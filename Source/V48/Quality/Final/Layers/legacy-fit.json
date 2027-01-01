@@ -1,0 +1,3142 @@
+{
+ "frames": 673,
+ "source": {
+  "full.json": "458dd471504493e8c6a8a4c70bec7b1573785de408ccc8cdfc1eb4a80472e822",
+  "turn.json": "e3adca5caf519fd6f1e86f69223701cd859de3c1cd9cf2596e2875b122103ce1",
+  "full.gz": "2f027997fcc137acc9ede5b71d15b63685fc2c62d8466d7e841235ea3643ddf6",
+  "turn.gz": "f3676da621786673611b7563e0c1b2429f3a60d8fd8961f6b99f3eaae9306477",
+  "full-contact.gz": "ca4eae1ea99828a61d41ba24e0588e3f51f74e37d8738c090f83efd18c45d987",
+  "turn-contact.gz": "76be2029ed5050af1503ad76279c62fc9ba8e25e4f16361f044515a993e22304",
+  "character.glb.gz": "966f0c9c79b03b13577d1992d186a6df76087e3524d616630d9e644bb9f9c818",
+  "legacy.bin": "253242183226640b93bc3d7deddb9fbc73560471a918d03ca2ae5ab7574f8482",
+  "legacy-overlay.gz": "eaaa772c25a9a38f49ac95be5919fb8743eef3f5936349fdcdf30d06ebe74a97",
+  "body.npz": "cd368a4164226325cff75b316a347858bbffac3f5d547d16aca5045d122ab6a4",
+  "shorts.npz": "5c22b8b8ec427149c69145fc2ba8befe06b35fc7099c79c4d36b423378c7b99a",
+  "legacy.npz": "907a12cb5a77d3bc1bb3e3cad277df7e78d3a654bafeebb1899808459674c2cd"
+ },
+ "objects": {
+  "10": 5,
+  "12": 2,
+  "422": 1,
+  "423": 1,
+  "538": 11,
+  "559": 5,
+  "844": 26,
+  "848": 26,
+  "849": 14,
+  "850": 11,
+  "935": 4,
+  "936": 4,
+  "937": 4,
+  "938": 18,
+  "939": 18,
+  "940": 39,
+  "941": 17,
+  "942": 17,
+  "943": 10,
+  "944": 27,
+  "945": 2,
+  "946": 43,
+  "947": 2,
+  "948": 6,
+  "949": 6,
+  "950": 6,
+  "951": 19,
+  "955": 6,
+  "956": 4,
+  "959": 6,
+  "960": 6
+ },
+ "weights_sha256": "5a8feaf68ce0e85e4e04ebb880c0395e052d12a5be4574d2de258e168f8e6ce3",
+ "pivots_match": true,
+ "fit": [
+  {
+   "index": 0,
+   "name": "Game_0010_Fit_0010_00",
+   "obj": 10,
+   "old_surface": false,
+   "vertices": 13261,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 1,
+   "name": "Game_0010_Fit_0010_01",
+   "obj": 10,
+   "old_surface": false,
+   "vertices": 10698,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 2,
+   "name": "Game_0010_Fit_0010_02",
+   "obj": 10,
+   "old_surface": false,
+   "vertices": 13304,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 3,
+   "name": "Game_0010_Fit_0010_03",
+   "obj": 10,
+   "old_surface": false,
+   "vertices": 10473,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 4,
+   "name": "Game_0010_Fit_0010_04",
+   "obj": 10,
+   "old_surface": false,
+   "vertices": 2503,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 5,
+   "name": "Game_0012_Fit_0012_00",
+   "obj": 12,
+   "old_surface": false,
+   "vertices": 1265,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 6,
+   "name": "Game_0012_Fit_0012_01",
+   "obj": 12,
+   "old_surface": false,
+   "vertices": 1683,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 7,
+   "name": "Game_0422_Fit_0422_00",
+   "obj": 422,
+   "old_surface": false,
+   "vertices": 2672,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 8,
+   "name": "Game_0423_Fit_0423_00",
+   "obj": 423,
+   "old_surface": false,
+   "vertices": 2672,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 9,
+   "name": "Game_0538_Fit_0538_00",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16463,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 10,
+   "name": "Game_0538_Fit_0538_01",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16419,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 11,
+   "name": "Game_0538_Fit_0538_02",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16337,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 12,
+   "name": "Game_0538_Fit_0538_03",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16347,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 13,
+   "name": "Game_0538_Fit_0538_04",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16341,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 14,
+   "name": "Game_0538_Fit_0538_05",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16305,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 15,
+   "name": "Game_0538_Fit_0538_06",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16300,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 16,
+   "name": "Game_0538_Fit_0538_07",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16287,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 17,
+   "name": "Game_0538_Fit_0538_08",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16265,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 18,
+   "name": "Game_0538_Fit_0538_09",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16153,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 19,
+   "name": "Game_0538_Fit_0538_10",
+   "obj": 538,
+   "old_surface": false,
+   "vertices": 16256,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 20,
+   "name": "Game_0559_Fit_0559_00",
+   "obj": 559,
+   "old_surface": true,
+   "vertices": 1438,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 21,
+   "name": "Game_0559_Fit_0559_01",
+   "obj": 559,
+   "old_surface": true,
+   "vertices": 1437,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 22,
+   "name": "Game_0559_Fit_0559_02",
+   "obj": 559,
+   "old_surface": true,
+   "vertices": 1349,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 23,
+   "name": "Game_0559_Fit_0559_03",
+   "obj": 559,
+   "old_surface": true,
+   "vertices": 1321,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 24,
+   "name": "Game_0559_Fit_0559_04",
+   "obj": 559,
+   "old_surface": true,
+   "vertices": 1214,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 25,
+   "name": "Game_0844_Fit_0844_00",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 8457,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 26,
+   "name": "Game_0844_Fit_0844_01",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 8612,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 27,
+   "name": "Game_0844_Fit_0844_02",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 8758,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 28,
+   "name": "Game_0844_Fit_0844_03",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 8250,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 29,
+   "name": "Game_0844_Fit_0844_04",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 8582,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 30,
+   "name": "Game_0844_Fit_0844_05",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 7707,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 31,
+   "name": "Game_0844_Fit_0844_06",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 8449,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 32,
+   "name": "Game_0844_Fit_0844_07",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 8216,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 33,
+   "name": "Game_0844_Fit_0844_08",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 6450,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 34,
+   "name": "Game_0844_Fit_0844_09",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 6746,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 35,
+   "name": "Game_0844_Fit_0844_10",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 7776,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 36,
+   "name": "Game_0844_Fit_0844_11",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 7709,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 37,
+   "name": "Game_0844_Fit_0844_12",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 7767,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 38,
+   "name": "Game_0844_Fit_0844_13",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 8027,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 39,
+   "name": "Game_0844_Fit_0844_14",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 5443,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 40,
+   "name": "Game_0844_Fit_0844_15",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 6884,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 41,
+   "name": "Game_0844_Fit_0844_16",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 6850,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 42,
+   "name": "Game_0844_Fit_0844_17",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 5885,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 43,
+   "name": "Game_0844_Fit_0844_18",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 5049,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 44,
+   "name": "Game_0844_Fit_0844_19",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 3964,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 45,
+   "name": "Game_0844_Fit_0844_20",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 4118,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 46,
+   "name": "Game_0844_Fit_0844_21",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 4047,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 47,
+   "name": "Game_0844_Fit_0844_22",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 3018,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 48,
+   "name": "Game_0844_Fit_0844_23",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 1245,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 49,
+   "name": "Game_0844_Fit_0844_24",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 1571,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 50,
+   "name": "Game_0844_Fit_0844_25",
+   "obj": 844,
+   "old_surface": true,
+   "vertices": 1887,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 51,
+   "name": "Game_0848_Fit_0848_00",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8585,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 52,
+   "name": "Game_0848_Fit_0848_01",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8639,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 53,
+   "name": "Game_0848_Fit_0848_02",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8470,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 54,
+   "name": "Game_0848_Fit_0848_03",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8156,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 55,
+   "name": "Game_0848_Fit_0848_04",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8726,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 56,
+   "name": "Game_0848_Fit_0848_05",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8466,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 57,
+   "name": "Game_0848_Fit_0848_06",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8104,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 58,
+   "name": "Game_0848_Fit_0848_07",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8784,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 59,
+   "name": "Game_0848_Fit_0848_08",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8325,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 60,
+   "name": "Game_0848_Fit_0848_09",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8224,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 61,
+   "name": "Game_0848_Fit_0848_10",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8373,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 62,
+   "name": "Game_0848_Fit_0848_11",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 6681,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 63,
+   "name": "Game_0848_Fit_0848_12",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8477,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 64,
+   "name": "Game_0848_Fit_0848_13",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8326,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 65,
+   "name": "Game_0848_Fit_0848_14",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8148,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 66,
+   "name": "Game_0848_Fit_0848_15",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8322,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 67,
+   "name": "Game_0848_Fit_0848_16",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 7261,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 68,
+   "name": "Game_0848_Fit_0848_17",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 6362,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 69,
+   "name": "Game_0848_Fit_0848_18",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 8111,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 70,
+   "name": "Game_0848_Fit_0848_19",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 6625,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 71,
+   "name": "Game_0848_Fit_0848_20",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 7465,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 72,
+   "name": "Game_0848_Fit_0848_21",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 6022,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 73,
+   "name": "Game_0848_Fit_0848_22",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 5009,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 74,
+   "name": "Game_0848_Fit_0848_23",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 7037,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 75,
+   "name": "Game_0848_Fit_0848_24",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 6936,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 76,
+   "name": "Game_0848_Fit_0848_25",
+   "obj": 848,
+   "old_surface": true,
+   "vertices": 5155,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 77,
+   "name": "Game_0849_Fit_0849_00",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 78,
+   "name": "Game_0849_Fit_0849_01",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 79,
+   "name": "Game_0849_Fit_0849_02",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 80,
+   "name": "Game_0849_Fit_0849_03",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 81,
+   "name": "Game_0849_Fit_0849_04",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 82,
+   "name": "Game_0849_Fit_0849_05",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 83,
+   "name": "Game_0849_Fit_0849_06",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 84,
+   "name": "Game_0849_Fit_0849_07",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 85,
+   "name": "Game_0849_Fit_0849_08",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 86,
+   "name": "Game_0849_Fit_0849_09",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 87,
+   "name": "Game_0849_Fit_0849_10",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 88,
+   "name": "Game_0849_Fit_0849_11",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 89,
+   "name": "Game_0849_Fit_0849_12",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 90,
+   "name": "Game_0849_Fit_0849_13",
+   "obj": 849,
+   "old_surface": true,
+   "vertices": 6035,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 91,
+   "name": "Game_0850_Fit_0850_00",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 92,
+   "name": "Game_0850_Fit_0850_01",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 93,
+   "name": "Game_0850_Fit_0850_02",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 94,
+   "name": "Game_0850_Fit_0850_03",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 95,
+   "name": "Game_0850_Fit_0850_04",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 96,
+   "name": "Game_0850_Fit_0850_05",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 97,
+   "name": "Game_0850_Fit_0850_06",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 98,
+   "name": "Game_0850_Fit_0850_07",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 99,
+   "name": "Game_0850_Fit_0850_08",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 100,
+   "name": "Game_0850_Fit_0850_09",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 101,
+   "name": "Game_0850_Fit_0850_10",
+   "obj": 850,
+   "old_surface": true,
+   "vertices": 1226,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 102,
+   "name": "Game_0935_Fit_0935_00",
+   "obj": 935,
+   "old_surface": false,
+   "vertices": 270,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 103,
+   "name": "Game_0935_Fit_0935_01",
+   "obj": 935,
+   "old_surface": false,
+   "vertices": 270,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 104,
+   "name": "Game_0935_Fit_0935_02",
+   "obj": 935,
+   "old_surface": false,
+   "vertices": 270,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 105,
+   "name": "Game_0935_Fit_0935_03",
+   "obj": 935,
+   "old_surface": false,
+   "vertices": 270,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 106,
+   "name": "Game_0936_Fit_0936_00",
+   "obj": 936,
+   "old_surface": false,
+   "vertices": 270,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 107,
+   "name": "Game_0936_Fit_0936_01",
+   "obj": 936,
+   "old_surface": false,
+   "vertices": 270,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 108,
+   "name": "Game_0936_Fit_0936_02",
+   "obj": 936,
+   "old_surface": false,
+   "vertices": 270,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 109,
+   "name": "Game_0936_Fit_0936_03",
+   "obj": 936,
+   "old_surface": false,
+   "vertices": 270,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 110,
+   "name": "Game_0937_Fit_0937_00",
+   "obj": 937,
+   "old_surface": false,
+   "vertices": 1104,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 111,
+   "name": "Game_0937_Fit_0937_01",
+   "obj": 937,
+   "old_surface": false,
+   "vertices": 1196,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 112,
+   "name": "Game_0937_Fit_0937_02",
+   "obj": 937,
+   "old_surface": false,
+   "vertices": 1142,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 113,
+   "name": "Game_0937_Fit_0937_03",
+   "obj": 937,
+   "old_surface": false,
+   "vertices": 1163,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 114,
+   "name": "Game_0938_Fit_0938_00",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 115,
+   "name": "Game_0938_Fit_0938_01",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 116,
+   "name": "Game_0938_Fit_0938_02",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 117,
+   "name": "Game_0938_Fit_0938_03",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 118,
+   "name": "Game_0938_Fit_0938_04",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 119,
+   "name": "Game_0938_Fit_0938_05",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 120,
+   "name": "Game_0938_Fit_0938_06",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 121,
+   "name": "Game_0938_Fit_0938_07",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 122,
+   "name": "Game_0938_Fit_0938_08",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 123,
+   "name": "Game_0938_Fit_0938_09",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 124,
+   "name": "Game_0938_Fit_0938_10",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 125,
+   "name": "Game_0938_Fit_0938_11",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 126,
+   "name": "Game_0938_Fit_0938_12",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 127,
+   "name": "Game_0938_Fit_0938_13",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 128,
+   "name": "Game_0938_Fit_0938_14",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 129,
+   "name": "Game_0938_Fit_0938_15",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 130,
+   "name": "Game_0938_Fit_0938_16",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 131,
+   "name": "Game_0938_Fit_0938_17",
+   "obj": 938,
+   "old_surface": false,
+   "vertices": 937,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 132,
+   "name": "Game_0939_Fit_0939_00",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 133,
+   "name": "Game_0939_Fit_0939_01",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 134,
+   "name": "Game_0939_Fit_0939_02",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 135,
+   "name": "Game_0939_Fit_0939_03",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 136,
+   "name": "Game_0939_Fit_0939_04",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 137,
+   "name": "Game_0939_Fit_0939_05",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 138,
+   "name": "Game_0939_Fit_0939_06",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 139,
+   "name": "Game_0939_Fit_0939_07",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 140,
+   "name": "Game_0939_Fit_0939_08",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 141,
+   "name": "Game_0939_Fit_0939_09",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 142,
+   "name": "Game_0939_Fit_0939_10",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 143,
+   "name": "Game_0939_Fit_0939_11",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 144,
+   "name": "Game_0939_Fit_0939_12",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 145,
+   "name": "Game_0939_Fit_0939_13",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 146,
+   "name": "Game_0939_Fit_0939_14",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 147,
+   "name": "Game_0939_Fit_0939_15",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 148,
+   "name": "Game_0939_Fit_0939_16",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 149,
+   "name": "Game_0939_Fit_0939_17",
+   "obj": 939,
+   "old_surface": false,
+   "vertices": 924,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 150,
+   "name": "Game_0940_Fit_0940_00",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 151,
+   "name": "Game_0940_Fit_0940_01",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 152,
+   "name": "Game_0940_Fit_0940_02",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 153,
+   "name": "Game_0940_Fit_0940_03",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 154,
+   "name": "Game_0940_Fit_0940_04",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 155,
+   "name": "Game_0940_Fit_0940_05",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 156,
+   "name": "Game_0940_Fit_0940_06",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 157,
+   "name": "Game_0940_Fit_0940_07",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 158,
+   "name": "Game_0940_Fit_0940_08",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 159,
+   "name": "Game_0940_Fit_0940_09",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 160,
+   "name": "Game_0940_Fit_0940_10",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 161,
+   "name": "Game_0940_Fit_0940_11",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 162,
+   "name": "Game_0940_Fit_0940_12",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 163,
+   "name": "Game_0940_Fit_0940_13",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 164,
+   "name": "Game_0940_Fit_0940_14",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 165,
+   "name": "Game_0940_Fit_0940_15",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 166,
+   "name": "Game_0940_Fit_0940_16",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 167,
+   "name": "Game_0940_Fit_0940_17",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 168,
+   "name": "Game_0940_Fit_0940_18",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 169,
+   "name": "Game_0940_Fit_0940_19",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 170,
+   "name": "Game_0940_Fit_0940_20",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 171,
+   "name": "Game_0940_Fit_0940_21",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 172,
+   "name": "Game_0940_Fit_0940_22",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 173,
+   "name": "Game_0940_Fit_0940_23",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 174,
+   "name": "Game_0940_Fit_0940_24",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 175,
+   "name": "Game_0940_Fit_0940_25",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 176,
+   "name": "Game_0940_Fit_0940_26",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 177,
+   "name": "Game_0940_Fit_0940_27",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 178,
+   "name": "Game_0940_Fit_0940_28",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 179,
+   "name": "Game_0940_Fit_0940_29",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 180,
+   "name": "Game_0940_Fit_0940_30",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 181,
+   "name": "Game_0940_Fit_0940_31",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 182,
+   "name": "Game_0940_Fit_0940_32",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2527,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 183,
+   "name": "Game_0940_Fit_0940_33",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 184,
+   "name": "Game_0940_Fit_0940_34",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 185,
+   "name": "Game_0940_Fit_0940_35",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 186,
+   "name": "Game_0940_Fit_0940_36",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2528,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 187,
+   "name": "Game_0940_Fit_0940_37",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 188,
+   "name": "Game_0940_Fit_0940_38",
+   "obj": 940,
+   "old_surface": false,
+   "vertices": 2530,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 189,
+   "name": "Game_0941_Fit_0941_00",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 190,
+   "name": "Game_0941_Fit_0941_01",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 191,
+   "name": "Game_0941_Fit_0941_02",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 192,
+   "name": "Game_0941_Fit_0941_03",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 193,
+   "name": "Game_0941_Fit_0941_04",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 194,
+   "name": "Game_0941_Fit_0941_05",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 195,
+   "name": "Game_0941_Fit_0941_06",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 196,
+   "name": "Game_0941_Fit_0941_07",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 197,
+   "name": "Game_0941_Fit_0941_08",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 198,
+   "name": "Game_0941_Fit_0941_09",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 199,
+   "name": "Game_0941_Fit_0941_10",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 200,
+   "name": "Game_0941_Fit_0941_11",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 201,
+   "name": "Game_0941_Fit_0941_12",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 202,
+   "name": "Game_0941_Fit_0941_13",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 203,
+   "name": "Game_0941_Fit_0941_14",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 204,
+   "name": "Game_0941_Fit_0941_15",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 205,
+   "name": "Game_0941_Fit_0941_16",
+   "obj": 941,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 206,
+   "name": "Game_0942_Fit_0942_00",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 207,
+   "name": "Game_0942_Fit_0942_01",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 208,
+   "name": "Game_0942_Fit_0942_02",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 209,
+   "name": "Game_0942_Fit_0942_03",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 210,
+   "name": "Game_0942_Fit_0942_04",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 211,
+   "name": "Game_0942_Fit_0942_05",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 212,
+   "name": "Game_0942_Fit_0942_06",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 213,
+   "name": "Game_0942_Fit_0942_07",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 214,
+   "name": "Game_0942_Fit_0942_08",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 215,
+   "name": "Game_0942_Fit_0942_09",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 216,
+   "name": "Game_0942_Fit_0942_10",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 217,
+   "name": "Game_0942_Fit_0942_11",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 218,
+   "name": "Game_0942_Fit_0942_12",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 219,
+   "name": "Game_0942_Fit_0942_13",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 220,
+   "name": "Game_0942_Fit_0942_14",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 221,
+   "name": "Game_0942_Fit_0942_15",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 222,
+   "name": "Game_0942_Fit_0942_16",
+   "obj": 942,
+   "old_surface": false,
+   "vertices": 297,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 223,
+   "name": "Game_0943_Fit_0943_00",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 489,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 224,
+   "name": "Game_0943_Fit_0943_01",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 489,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 225,
+   "name": "Game_0943_Fit_0943_02",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 489,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 226,
+   "name": "Game_0943_Fit_0943_03",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 489,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 227,
+   "name": "Game_0943_Fit_0943_04",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 487,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 228,
+   "name": "Game_0943_Fit_0943_05",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 489,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 229,
+   "name": "Game_0943_Fit_0943_06",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 489,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 230,
+   "name": "Game_0943_Fit_0943_07",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 485,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 231,
+   "name": "Game_0943_Fit_0943_08",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 487,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 232,
+   "name": "Game_0943_Fit_0943_09",
+   "obj": 943,
+   "old_surface": false,
+   "vertices": 489,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 233,
+   "name": "Game_0944_Fit_0944_00",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 234,
+   "name": "Game_0944_Fit_0944_01",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 235,
+   "name": "Game_0944_Fit_0944_02",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 236,
+   "name": "Game_0944_Fit_0944_03",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 237,
+   "name": "Game_0944_Fit_0944_04",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 238,
+   "name": "Game_0944_Fit_0944_05",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 239,
+   "name": "Game_0944_Fit_0944_06",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 240,
+   "name": "Game_0944_Fit_0944_07",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 241,
+   "name": "Game_0944_Fit_0944_08",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 242,
+   "name": "Game_0944_Fit_0944_09",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 243,
+   "name": "Game_0944_Fit_0944_10",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 244,
+   "name": "Game_0944_Fit_0944_11",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 245,
+   "name": "Game_0944_Fit_0944_12",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 246,
+   "name": "Game_0944_Fit_0944_13",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 247,
+   "name": "Game_0944_Fit_0944_14",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 248,
+   "name": "Game_0944_Fit_0944_15",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 249,
+   "name": "Game_0944_Fit_0944_16",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 250,
+   "name": "Game_0944_Fit_0944_17",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 251,
+   "name": "Game_0944_Fit_0944_18",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 252,
+   "name": "Game_0944_Fit_0944_19",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 253,
+   "name": "Game_0944_Fit_0944_20",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 254,
+   "name": "Game_0944_Fit_0944_21",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 255,
+   "name": "Game_0944_Fit_0944_22",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 256,
+   "name": "Game_0944_Fit_0944_23",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 257,
+   "name": "Game_0944_Fit_0944_24",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 258,
+   "name": "Game_0944_Fit_0944_25",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 259,
+   "name": "Game_0944_Fit_0944_26",
+   "obj": 944,
+   "old_surface": false,
+   "vertices": 1498,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 260,
+   "name": "Game_0945_Fit_0945_00",
+   "obj": 945,
+   "old_surface": false,
+   "vertices": 645,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 261,
+   "name": "Game_0945_Fit_0945_01",
+   "obj": 945,
+   "old_surface": false,
+   "vertices": 645,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 262,
+   "name": "Game_0946_Fit_0946_00",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 263,
+   "name": "Game_0946_Fit_0946_01",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 264,
+   "name": "Game_0946_Fit_0946_02",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 265,
+   "name": "Game_0946_Fit_0946_03",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 266,
+   "name": "Game_0946_Fit_0946_04",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 267,
+   "name": "Game_0946_Fit_0946_05",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 268,
+   "name": "Game_0946_Fit_0946_06",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 269,
+   "name": "Game_0946_Fit_0946_07",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 270,
+   "name": "Game_0946_Fit_0946_08",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 271,
+   "name": "Game_0946_Fit_0946_09",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 272,
+   "name": "Game_0946_Fit_0946_10",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 273,
+   "name": "Game_0946_Fit_0946_11",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 274,
+   "name": "Game_0946_Fit_0946_12",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 275,
+   "name": "Game_0946_Fit_0946_13",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 276,
+   "name": "Game_0946_Fit_0946_14",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 277,
+   "name": "Game_0946_Fit_0946_15",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 278,
+   "name": "Game_0946_Fit_0946_16",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 279,
+   "name": "Game_0946_Fit_0946_17",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 280,
+   "name": "Game_0946_Fit_0946_18",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 281,
+   "name": "Game_0946_Fit_0946_19",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 282,
+   "name": "Game_0946_Fit_0946_20",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 283,
+   "name": "Game_0946_Fit_0946_21",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 284,
+   "name": "Game_0946_Fit_0946_22",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 285,
+   "name": "Game_0946_Fit_0946_23",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 286,
+   "name": "Game_0946_Fit_0946_24",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 287,
+   "name": "Game_0946_Fit_0946_25",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 288,
+   "name": "Game_0946_Fit_0946_26",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 289,
+   "name": "Game_0946_Fit_0946_27",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 290,
+   "name": "Game_0946_Fit_0946_28",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 291,
+   "name": "Game_0946_Fit_0946_29",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 292,
+   "name": "Game_0946_Fit_0946_30",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 293,
+   "name": "Game_0946_Fit_0946_31",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 294,
+   "name": "Game_0946_Fit_0946_32",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 295,
+   "name": "Game_0946_Fit_0946_33",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 296,
+   "name": "Game_0946_Fit_0946_34",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 297,
+   "name": "Game_0946_Fit_0946_35",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 298,
+   "name": "Game_0946_Fit_0946_36",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 299,
+   "name": "Game_0946_Fit_0946_37",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2491,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 300,
+   "name": "Game_0946_Fit_0946_38",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 301,
+   "name": "Game_0946_Fit_0946_39",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 302,
+   "name": "Game_0946_Fit_0946_40",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 303,
+   "name": "Game_0946_Fit_0946_41",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 304,
+   "name": "Game_0946_Fit_0946_42",
+   "obj": 946,
+   "old_surface": false,
+   "vertices": 2492,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 305,
+   "name": "Game_0947_Fit_0947_00",
+   "obj": 947,
+   "old_surface": false,
+   "vertices": 403,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 306,
+   "name": "Game_0947_Fit_0947_01",
+   "obj": 947,
+   "old_surface": false,
+   "vertices": 399,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 307,
+   "name": "Game_0948_Fit_0948_00",
+   "obj": 948,
+   "old_surface": false,
+   "vertices": 224,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 308,
+   "name": "Game_0948_Fit_0948_01",
+   "obj": 948,
+   "old_surface": false,
+   "vertices": 224,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 309,
+   "name": "Game_0948_Fit_0948_02",
+   "obj": 948,
+   "old_surface": false,
+   "vertices": 224,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 310,
+   "name": "Game_0948_Fit_0948_03",
+   "obj": 948,
+   "old_surface": false,
+   "vertices": 224,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 311,
+   "name": "Game_0948_Fit_0948_04",
+   "obj": 948,
+   "old_surface": false,
+   "vertices": 224,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 312,
+   "name": "Game_0948_Fit_0948_05",
+   "obj": 948,
+   "old_surface": false,
+   "vertices": 224,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 313,
+   "name": "Game_0949_Fit_0949_00",
+   "obj": 949,
+   "old_surface": false,
+   "vertices": 197,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 314,
+   "name": "Game_0949_Fit_0949_01",
+   "obj": 949,
+   "old_surface": false,
+   "vertices": 197,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 315,
+   "name": "Game_0949_Fit_0949_02",
+   "obj": 949,
+   "old_surface": false,
+   "vertices": 197,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 316,
+   "name": "Game_0949_Fit_0949_03",
+   "obj": 949,
+   "old_surface": false,
+   "vertices": 197,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 317,
+   "name": "Game_0949_Fit_0949_04",
+   "obj": 949,
+   "old_surface": false,
+   "vertices": 197,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 318,
+   "name": "Game_0949_Fit_0949_05",
+   "obj": 949,
+   "old_surface": false,
+   "vertices": 197,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 319,
+   "name": "Game_0950_Fit_0950_00",
+   "obj": 950,
+   "old_surface": false,
+   "vertices": 264,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 320,
+   "name": "Game_0950_Fit_0950_01",
+   "obj": 950,
+   "old_surface": false,
+   "vertices": 264,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 321,
+   "name": "Game_0950_Fit_0950_02",
+   "obj": 950,
+   "old_surface": false,
+   "vertices": 264,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 322,
+   "name": "Game_0950_Fit_0950_03",
+   "obj": 950,
+   "old_surface": false,
+   "vertices": 264,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 323,
+   "name": "Game_0950_Fit_0950_04",
+   "obj": 950,
+   "old_surface": false,
+   "vertices": 264,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 324,
+   "name": "Game_0950_Fit_0950_05",
+   "obj": 950,
+   "old_surface": false,
+   "vertices": 264,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 325,
+   "name": "Game_0951_Fit_0951_00",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 326,
+   "name": "Game_0951_Fit_0951_01",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 327,
+   "name": "Game_0951_Fit_0951_02",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 328,
+   "name": "Game_0951_Fit_0951_03",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 329,
+   "name": "Game_0951_Fit_0951_04",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 330,
+   "name": "Game_0951_Fit_0951_05",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 331,
+   "name": "Game_0951_Fit_0951_06",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 332,
+   "name": "Game_0951_Fit_0951_07",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 333,
+   "name": "Game_0951_Fit_0951_08",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 334,
+   "name": "Game_0951_Fit_0951_09",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 335,
+   "name": "Game_0951_Fit_0951_10",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 336,
+   "name": "Game_0951_Fit_0951_11",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 337,
+   "name": "Game_0951_Fit_0951_12",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 338,
+   "name": "Game_0951_Fit_0951_13",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 339,
+   "name": "Game_0951_Fit_0951_14",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 340,
+   "name": "Game_0951_Fit_0951_15",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 341,
+   "name": "Game_0951_Fit_0951_16",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 342,
+   "name": "Game_0951_Fit_0951_17",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 343,
+   "name": "Game_0951_Fit_0951_18",
+   "obj": 951,
+   "old_surface": false,
+   "vertices": 210,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 344,
+   "name": "Game_0955_Fit_0955_00",
+   "obj": 955,
+   "old_surface": false,
+   "vertices": 453,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 345,
+   "name": "Game_0955_Fit_0955_01",
+   "obj": 955,
+   "old_surface": false,
+   "vertices": 453,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 346,
+   "name": "Game_0955_Fit_0955_02",
+   "obj": 955,
+   "old_surface": false,
+   "vertices": 453,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 347,
+   "name": "Game_0955_Fit_0955_03",
+   "obj": 955,
+   "old_surface": false,
+   "vertices": 0,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 348,
+   "name": "Game_0955_Fit_0955_04",
+   "obj": 955,
+   "old_surface": false,
+   "vertices": 0,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 349,
+   "name": "Game_0955_Fit_0955_05",
+   "obj": 955,
+   "old_surface": false,
+   "vertices": 0,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 350,
+   "name": "Game_0956_Fit_0956_00",
+   "obj": 956,
+   "old_surface": false,
+   "vertices": 1066,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 351,
+   "name": "Game_0956_Fit_0956_01",
+   "obj": 956,
+   "old_surface": false,
+   "vertices": 1066,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 352,
+   "name": "Game_0956_Fit_0956_02",
+   "obj": 956,
+   "old_surface": false,
+   "vertices": 1066,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 353,
+   "name": "Game_0956_Fit_0956_03",
+   "obj": 956,
+   "old_surface": false,
+   "vertices": 0,
+   "nonzero_frames": 576
+  },
+  {
+   "index": 354,
+   "name": "Game_0959_Fit_0959_00",
+   "obj": 959,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 355,
+   "name": "Game_0959_Fit_0959_01",
+   "obj": 959,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 356,
+   "name": "Game_0959_Fit_0959_02",
+   "obj": 959,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 357,
+   "name": "Game_0959_Fit_0959_03",
+   "obj": 959,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 358,
+   "name": "Game_0959_Fit_0959_04",
+   "obj": 959,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 359,
+   "name": "Game_0959_Fit_0959_05",
+   "obj": 959,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 360,
+   "name": "Game_0960_Fit_0960_00",
+   "obj": 960,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 361,
+   "name": "Game_0960_Fit_0960_01",
+   "obj": 960,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 362,
+   "name": "Game_0960_Fit_0960_02",
+   "obj": 960,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 363,
+   "name": "Game_0960_Fit_0960_03",
+   "obj": 960,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 364,
+   "name": "Game_0960_Fit_0960_04",
+   "obj": 960,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  },
+  {
+   "index": 365,
+   "name": "Game_0960_Fit_0960_05",
+   "obj": 960,
+   "old_surface": false,
+   "vertices": 277,
+   "nonzero_frames": 575
+  }
+ ],
+ "contacts": [
+  [
+   "neck",
+   "Game_0947",
+   576,
+   30
+  ],
+  [
+   "lapel",
+   "Game_0940",
+   568,
+   1586
+  ],
+  [
+   "skirt",
+   "Game_0944",
+   467,
+   1168
+  ],
+  [
+   "skirt",
+   "Game_0946",
+   499,
+   1641
+  ],
+  [
+   "lapel",
+   "Game_0951",
+   576,
+   210
+  ],
+  [
+   "lapel",
+   "Game_0952",
+   237,
+   1501
+  ],
+  [
+   "lapel",
+   "Game_0953",
+   492,
+   5473
+  ],
+  [
+   "sleeve",
+   "Game_0938",
+   433,
+   386
+  ],
+  [
+   "sleeve",
+   "Game_0941",
+   324,
+   277
+  ],
+  [
+   "sleeve",
+   "Game_0939",
+   416,
+   324
+  ],
+  [
+   "sleeve",
+   "Game_0942",
+   349,
+   230
+  ],
+  [
+   "lapel",
+   "Game_0948",
+   19,
+   198
+  ],
+  [
+   "neck",
+   "Game_0947",
+   97,
+   28
+  ],
+  [
+   "lapel",
+   "Game_0940",
+   97,
+   1072
+  ],
+  [
+   "skirt",
+   "Game_0944",
+   97,
+   747
+  ],
+  [
+   "skirt",
+   "Game_0946",
+   97,
+   592
+  ],
+  [
+   "lapel",
+   "Game_0951",
+   97,
+   210
+  ],
+  [
+   "lapel",
+   "Game_0953",
+   97,
+   4421
+  ],
+  [
+   "sleeve",
+   "Game_0938",
+   97,
+   287
+  ],
+  [
+   "sleeve",
+   "Game_0941",
+   97,
+   216
+  ],
+  [
+   "sleeve",
+   "Game_0939",
+   97,
+   257
+  ],
+  [
+   "sleeve",
+   "Game_0942",
+   97,
+   204
+  ]
+ ],
+ "legacyOverlay": [
+  [
+   "pose",
+   "Game_0938",
+   673,
+   913
+  ],
+  [
+   "pose",
+   "Game_0939",
+   673,
+   882
+  ],
+  [
+   "pose",
+   "Game_0959",
+   673,
+   237
+  ],
+  [
+   "pose",
+   "Game_0960",
+   673,
+   230
+  ]
+ ]
+}

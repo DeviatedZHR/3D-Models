@@ -1,0 +1,316 @@
+[
+ {
+  "id": "both",
+  "frames": 161,
+  "fps": 24,
+  "split": "dev",
+  "label": "双手招呼",
+  "sha256": "3447f9a052ea1d08c330018394070669de96b3995c36ad1f9612d59f1ab7f331",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "lab"
+ },
+ {
+  "id": "happy",
+  "frames": 111,
+  "fps": 24,
+  "split": "dev",
+  "label": "开心鞠躬",
+  "sha256": "f3d2b772a21cbf803e230bf9a21bebfc94db61e9bc38073d6d94e93bcb5843ab",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "lab"
+ },
+ {
+  "id": "soft",
+  "frames": 84,
+  "fps": 24,
+  "split": "dev",
+  "label": "轻柔步行",
+  "sha256": "40dd9d13deeb1927478f3856fc4355d111b7ff2ac0a3424bb996b6a2f34009a2",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "lab"
+ },
+ {
+  "id": "left",
+  "frames": 82,
+  "fps": 24,
+  "split": "dev",
+  "label": "左转行进",
+  "sha256": "b7f4b2918e1419e2c1e6c0f9d9c3a46be947237348df1ebd0d14dd1170360fa4",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "lab"
+ },
+ {
+  "id": "back",
+  "frames": 25,
+  "fps": 24,
+  "split": "dev",
+  "label": "后退一步",
+  "sha256": "49748e3ec1d2743b34533c9f8964b7fe0ed3879c21eff8a7f64dcd734882a20c",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "lab"
+ },
+ {
+  "id": "speed",
+  "frames": 93,
+  "fps": 24,
+  "split": "dev",
+  "label": "变速步行",
+  "sha256": "3f01d31367f060e87d7d37dd946fad91a4efdcea6e8f3b91c6731ba05392d2d7",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "lab"
+ },
+ {
+  "id": "seat",
+  "frames": 125,
+  "fps": 24,
+  "split": "holdout",
+  "label": "矮凳坐下与起身",
+  "sha256": "e6d62f643c033ed958a63d4a0b9abb994657b37681da69aa881e05f50ff36f09",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "lab"
+ },
+ {
+  "id": "young",
+  "frames": 96,
+  "fps": 24,
+  "split": "holdout",
+  "label": "青春步行",
+  "sha256": "101caba88e4a3b182d1123e82ef760d5e27dc16e6afc3b4073162f700761f030",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "lab"
+ },
+ {
+  "id": "right",
+  "frames": 80,
+  "fps": 24,
+  "split": "holdout",
+  "label": "右转行进",
+  "sha256": "a5df4a1210de8295d47b3443c66fdeb2c262f335062cea2358e2792f0afa6fbd",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "lab"
+ },
+ {
+  "id": "rise",
+  "frames": 181,
+  "fps": 24,
+  "split": "cross",
+  "label": "另一段坐起",
+  "kind": "mocap",
+  "sourceDetail": "CMU 14_31。与主片不同录制。",
+  "sha256": "0ace783aab7349ffba77c766b13e832241912f252e19980a76b32d1bb689c739",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "cross"
+ },
+ {
+  "id": "bend",
+  "frames": 111,
+  "fps": 24,
+  "split": "cross",
+  "label": "弯腰",
+  "kind": "mocap",
+  "sourceDetail": "万代南梦宫 bow_normal_001 前屈行礼。",
+  "sha256": "00c4105c61f09e10ca2c3a6afbca5fc5772e1089dc5ce767abc6d7bafccd02e3",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "cross"
+ },
+ {
+  "id": "chair",
+  "frames": 97,
+  "fps": 24,
+  "split": "cross",
+  "label": "常规椅高坐起 · IK",
+  "kind": "ik",
+  "sourceDetail": "常规椅高的 IK 压力姿态。未测实体椅面。",
+  "sha256": "39bc99bd63fd3daf51c3cfddc2e3bc5ef51f4d111992dcc0c34a66b3df473247",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "cross"
+ },
+ {
+  "id": "lift",
+  "frames": 65,
+  "fps": 24,
+  "split": "cross",
+  "label": "单腿抬膝 · IK",
+  "kind": "ik",
+  "sourceDetail": "单腿抬膝的 IK 压力姿态。",
+  "sha256": "5441aa37636ab27e67cf07bab73223e95ed3d8ebab2fc05f1c1f69d26d26f9cb",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ],
+  "group": "cross"
+ },
+ {
+  "id": "reach",
+  "frames": 97,
+  "fps": 24,
+  "split": "stress",
+  "label": "站立 · 前伸 · 屈肘",
+  "kind": "ik",
+  "sourceDetail": "站姿、双手前伸与屈肘测试。",
+  "sha256": "dbca7ed59dad376bc46a774f1e125870f154485ce8e0e00c4b3ec1f509591d0c",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": null,
+  "group": "moves"
+ },
+ {
+  "id": "squat",
+  "frames": 73,
+  "fps": 24,
+  "split": "stress",
+  "label": "双足深蹲",
+  "kind": "ik",
+  "sourceDetail": "深屈髋与膝部测试。",
+  "sha256": "862fb2c641eae7fb3870b639f81e829c6f4e42e90eac5b4af1a6d981f09e394b",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": null,
+  "group": "moves"
+ },
+ {
+  "id": "twist",
+  "frames": 97,
+  "fps": 24,
+  "split": "stress",
+  "label": "左右扭转",
+  "kind": "ik",
+  "sourceDetail": "躯干双向扭转测试。",
+  "sha256": "b94c11c51619d84e4534d04ae112d8ed85119d5a4cbc68ea815427af628699aa",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": null,
+  "group": "moves"
+ },
+ {
+  "id": "pivot",
+  "frames": 121,
+  "fps": 24,
+  "split": "independent",
+  "label": "小步转体 · 留出",
+  "kind": "mocap",
+  "sourceDetail": "本轮独立留出动作。未参与身体调参。",
+  "sha256": "ed01d1288043dbb84f9b91fae6cf8adf36ff5761233dd33d02772958a161ce68",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": null,
+  "group": "moves"
+ }
+]

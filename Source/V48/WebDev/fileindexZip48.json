@@ -1,0 +1,578 @@
+{
+ "stats": {
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 7.5
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 3,
+  "programs": 2,
+  "uploads": 2258826,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   },
+   "FaceOriginal.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 804382
+   },
+   "FaceTemp.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 585626
+   },
+   "Material_lower_body-hd.webp": {
+    "w": 4096,
+    "h": 4096,
+    "bytes": 849180
+   },
+   "Material_upper_body-hd.webp": {
+    "w": 4096,
+    "h": 4096,
+    "bytes": 907744
+   }
+  },
+  "antiAlias": true,
+  "assets": {
+   "files": {
+    "model.json": {
+     "received": 64688,
+     "inflated": 64688,
+     "readMs": 18.200000002980232,
+     "inflateMs": 0.10000000894069672
+    },
+    "motion.gz": {
+     "received": 4252365,
+     "inflated": 12720690,
+     "readMs": 18.099999994039536,
+     "inflateMs": 85.09999999403954
+    },
+    "character.glb.gz": {
+     "received": 3535067,
+     "inflated": 9349720,
+     "readMs": 14.799999997019768,
+     "inflateMs": 83.70000000298023
+    },
+    "surface.gz": {
+     "received": 157762
+    },
+    "wings.bin": {
+     "received": 17780
+    },
+    "anatomy.gz": {
+     "received": 462774
+    },
+    "interactive-body.gz": {
+     "received": 1880621
+    },
+    "interactive-overlay.gz": {
+     "received": 1805815
+    },
+    "contacts.gz": {
+     "received": 734129
+    }
+   },
+   "mode": "V48 GLB",
+   "decodeMs": 31.900000005960464,
+   "elapsedMs": 135.70000000298023,
+   "bytes": 12911001,
+   "retainedBytes": 21679962
+  },
+  "readyMs": 2105.7999999970198,
+  "fps": 0,
+  "cpuMs": 1762,
+  "animMs": 12.400000005960464
+ },
+ "tests": [
+  [
+   "V48 live body",
+   true,
+   {
+    "vertices": 18319,
+    "triangles": 36634,
+    "enabled": true,
+    "colors": false,
+    "wire": false,
+    "quads": 9808,
+    "shortsVertices": 1287,
+    "shortsTriangles": 2432,
+    "removed": 27148,
+    "layer": "full",
+    "reference": false,
+    "joint": -1,
+    "bodyMs": 7.5
+   }
+  ],
+  [
+   "gaze+head",
+   true,
+   [
+    0.21787642949888486,
+    0,
+    0.31601334712542306,
+    0.3381702966663631,
+    -0.04477763987169232,
+    0.003569949446280431,
+    0.06366646993829472
+   ]
+  ],
+  [
+   "transparent corner ignored",
+   true,
+   []
+  ],
+  [
+   "touch surprise",
+   true,
+   [
+    "surprise",
+    0.25221064554197853,
+    0.25221064554197853
+   ]
+  ],
+  [
+   "touch wink",
+   true,
+   [
+    "wink",
+    0.14999956941786863,
+    1
+   ]
+  ],
+  [
+   "touch pat",
+   true,
+   [
+    "pat",
+    1,
+    1
+   ]
+  ],
+  [
+   "rotate",
+   true,
+   0.7972800730128947
+  ],
+  [
+   "zoom",
+   true,
+   0.9640317088872162
+  ],
+  [
+   "face",
+   true,
+   null
+  ],
+  [
+   "eye",
+   true,
+   null
+  ],
+  [
+   "full",
+   true,
+   null
+  ],
+  [
+   "half",
+   true,
+   null
+  ],
+  [
+   "left",
+   true,
+   [
+    1,
+    0,
+    0.21374453072680025,
+    -1.1963696156109593e-12,
+    0.42477040765448126,
+    0.09841079704251048
+   ]
+  ],
+  [
+   "right",
+   true,
+   [
+    0,
+    1,
+    0.21858974848293067,
+    -1.2342407962367363e-16,
+    0.4194447608059076,
+    0.10241721236129231
+   ]
+  ],
+  [
+   "closed",
+   true,
+   [
+    1,
+    1,
+    0.21744160973133508,
+    -1.1873726650514171e-20,
+    0.3997966240138072,
+    0.08633865059561406
+   ]
+  ],
+  [
+   "smile",
+   true,
+   [
+    0,
+    0,
+    0.6265245644149208,
+    -1.0937075715372847e-24,
+    0.39976955055565194,
+    0.08632214573979034
+   ]
+  ],
+  [
+   "happy",
+   true,
+   [
+    1,
+    1,
+    0.9581603612768536,
+    -9.77985785810751e-29,
+    0.3997687582661541,
+    0.08632214716569263
+   ]
+  ],
+  [
+   "thinking",
+   true,
+   [
+    0,
+    0,
+    0.18251297339284478,
+    0.47735204907803486,
+    0.3716893286365753,
+    0.09963372092204605
+   ]
+  ],
+  [
+   "surprised",
+   true,
+   [
+    0,
+    0,
+    0.16473254406276402,
+    0.8578890979282668,
+    0.3716893265202778,
+    0.09963372092205196
+   ]
+  ],
+  [
+   "serious",
+   true,
+   [
+    0,
+    0,
+    0.1469820264332507,
+    -0.9897508351046496,
+    0.37168932641577174,
+    0.09963372092205192
+   ]
+  ],
+  [
+   "neutral",
+   true,
+   [
+    0,
+    0,
+    0.13124660046979184,
+    -0.005460024242356572,
+    0.38711505501083776,
+    0.07079961525376527
+   ]
+  ],
+  [
+   "gaze survives wink -0.77",
+   true,
+   [
+    [
+     2.810510364440688,
+     2.8105103578610624
+    ],
+    [
+     0,
+     2.8105103578610624
+    ],
+    [
+     2.810510364440688,
+     0
+    ]
+   ]
+  ],
+  [
+   "gaze survives wink 0.77",
+   true,
+   [
+    [
+     2.810510370011343,
+     2.810510370011343
+    ],
+    [
+     0,
+     2.810510370011343
+    ],
+    [
+     2.810510370011343,
+     0
+    ]
+   ]
+  ],
+  [
+   "speech",
+   true,
+   {
+    "aa": 0.16579309126457714,
+    "ee": 0.23565858726945507,
+    "oh": 0.12694667134795232
+   }
+  ],
+  [
+   "speech release",
+   true,
+   null
+  ],
+  [
+   "blink",
+   true,
+   [
+    0,
+    0,
+    0,
+    0,
+    0.15459820234237884,
+    0.6994306694801805,
+    0.9744294811034147,
+    1,
+    0.9595853233913942,
+    0.7512816410190121,
+    0.4578031473761882,
+    0.19918257628878008,
+    0.04881952095652917,
+    0.006967079540175353,
+    0.0008148420842099391,
+    8.682881004202107e-05,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  [
+   "interrupt+idle",
+   true,
+   [
+    [
+     "wave",
+     "bow",
+     "idle"
+    ],
+    0.017922692000865936
+   ]
+  ],
+  [
+   "panel",
+   true,
+   null
+  ],
+  [
+   "live support zones",
+   true,
+   null
+  ],
+  [
+   "wire on",
+   true,
+   null
+  ],
+  [
+   "return to body",
+   true,
+   null
+  ],
+  [
+   "original map",
+   true,
+   null
+  ],
+  [
+   "temporary map",
+   true,
+   null
+  ],
+  [
+   "neutral map",
+   true,
+   null
+  ],
+  [
+   "high",
+   true,
+   202724693
+  ],
+  [
+   "normal",
+   true,
+   68506965
+  ],
+  [
+   "light",
+   true,
+   null
+  ],
+  [
+   "ambient",
+   true,
+   null
+  ],
+  [
+   "rim",
+   true,
+   null
+  ],
+  [
+   "line",
+   true,
+   null
+  ],
+  [
+   "F719",
+   true,
+   null
+  ],
+  [
+   "F736",
+   true,
+   null
+  ],
+  [
+   "F750",
+   true,
+   null
+  ],
+  [
+   "F758",
+   true,
+   null
+  ],
+  [
+   "F784",
+   true,
+   null
+  ],
+  [
+   "F813",
+   true,
+   null
+  ],
+  [
+   "F844",
+   true,
+   null
+  ],
+  [
+   "F883",
+   true,
+   null
+  ],
+  [
+   "orbit while fixed F844",
+   true,
+   [
+    844,
+    0.4485883432727469,
+    []
+   ]
+  ],
+  [
+   "touch cannot interrupt seek",
+   true,
+   null
+  ],
+  [
+   "playback24",
+   true,
+   742.9999999999986
+  ],
+  [
+   "step",
+   true,
+   742
+  ],
+  [
+   "resume",
+   true,
+   null
+  ],
+  [
+   "poster",
+   true,
+   null
+  ],
+  [
+   "graphics",
+   true,
+   null
+  ],
+  [
+   "teardown",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "head": [
+  0.5012353710436789,
+  0.22670730344165824,
+  0.1363247873116849
+ ],
+ "requests": {}
+}
