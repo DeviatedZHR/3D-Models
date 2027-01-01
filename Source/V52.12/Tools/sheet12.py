@@ -1,0 +1,14 @@
+from pathlib import Path
+import base64
+d=Path(__file__).resolve().parents[1]
+def cell(key,title):
+ f=next((d/'Review').glob('*/'+key+'.webp'))
+ return '<figure><figcaption>'+title+'</figcaption><img src="data:image/webp;base64,'+base64.b64encode(f.read_bytes()).decode()+'"></figure>'
+s="""<!doctype html><html lang=zh-CN><meta charset=utf-8><style>
+*{box-sizing:border-box}body{margin:0;color:#17314b;background:#ebf1f5;font-family:"Microsoft YaHei";width:1800px;height:1326px;font-variant-numeric:tabular-nums}header{display:flex;background:#152e4a;color:white;align-items:center;justify-content:space-between;height:133px;padding:0 48px}h1{font-size:40px;letter-spacing:1px;margin:4px 0}b{color:#82dbd4;letter-spacing:3px;font:600 18px Arial}aside{font-size:23px;text-align:right;line-height:1.6}
+article{display:grid;grid-template-columns:776px 1fr;gap:22px;margin:24px 36px 18px}section{border-radius:12px;background:#fff;padding:16px 20px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}figure{margin:0;background:#f0f4f8;border-radius:7px;overflow:hidden}figcaption{font-size:21px;background:#e3ecf3;height:42px;line-height:42px;font-weight:bold;padding:0 15px}figure:nth-child(even) figcaption{color:#056e6d;background:#d7efed}img{object-fit:contain;display:block;width:100%;height:377px}section.l img{height:810px}h2{margin:0;grid-column:span 2;font-size:25px;line-height:40px}section.r img{object-fit:cover}section.r figure:nth-child(2n+1) figcaption{color:#056e6d;background:#d7efed}section.r figure:nth-child(2n) figcaption{color:#17314b;background:#e3ecf3}section.l figure:nth-child(2){grid-column:1}section.l figure:nth-child(2) figcaption{color:#17314b;background:#e3ecf3}section.l figure:nth-child(3) figcaption{color:#056e6d;background:#d7efed}
+footer{display:flex;gap:16px;margin:0 36px}footer div{flex:1;font-size:21px;background:white;border-radius:10px;padding:14px 24px;color:#51687e}strong{display:block;color:#006e70;font:600 31px/1.55 "Segoe UI"}p{font-size:20px;color:#4d667d;margin:14px 46px}</style>
+<header><div><b>KEYSTONE　 /　 CHARACTER MODELLING　　 52.12</b><h1>基石少女　全身拓扑重建</h1></div><aside>保留 B3 身材、骨架与服装轮廓<br>同一机位　 /　 同一动作　 /　 170 帧联测</aside></header>
+<article><section class=l><h2>01　全身穿衣　·　垂臂</h2>"""+cell('B3-wear0','B3　原始对照')+cell('T1-wear0','T1　重建版')+"""</section><section class=r><h2>02　局部布线与过顶拉伸　·　红色为至少两倍原长</h2>"""+cell('B3-wiresh','B3　肩袖布线')+cell('T1-wiresh','T1　肩袖布线')+cell('B3Z-37','B3　F037')+cell('T1Z-37','T1　F037')+"""</section></article>
+<footer><div>顶点数<strong>108,189 → 94,143</strong></div><div>过顶肩袖超长边占比<strong>3.741% → 1.261%</strong></div><div>白裙自交帧数<strong>27 → 0</strong></div><div>侧叠裙自交帧数<strong>15 → 0</strong></div></footer><p>按 F001 垂臂时长于 2 mm 的边统计。仍有翻领、袖片及外套局部自交，详见交互对比页。未运行布料动力学。</p></html>"""
+(d/'Temp/sheet.html').write_text(s,'utf8')
