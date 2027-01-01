@@ -1,0 +1,129 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>基石少女 · 髋前与裙幅复核</title><style>
+:root{font-family:"Segoe UI","Microsoft YaHei UI",sans-serif;--fg:#162c40;--key:#116956;--mut:#5a6d7e;--line:#d8e1e5;--bg:#eff3f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-variant-numeric:tabular-nums}
+main{max-width:1200px;margin:auto;padding:24px 25px 44px}
+header,nav,.line,.buttons,.flex,.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top,header{justify-content:space-between}
+small,.top span{color:var(--mut);font-size:14px}
+label,.kicker{font-weight:700;font-size:13px;color:var(--key);letter-spacing:1.4px}
+h1{font-size:30px;margin:4px 0 0;letter-spacing:-1px}h2{font-size:21px;margin:5px 0 12px}
+p{line-height:1.75;font-size:15px;color:var(--mut);margin:9px 0 14px}
+nav{margin:20px 0 17px;border-bottom:1px solid #cdd8df;gap:18px}
+button,a,select{font:inherit;color:inherit;border:none;background:transparent;cursor:pointer}
+nav a{text-decoration:none;font-weight:600;font-size:16px;display:inline-block;padding:9px 4px 12px;border-bottom:3px solid transparent;color:var(--mut)}
+nav .on{color:var(--key);border-color:var(--key)}
+button,select{background:white;border:1px solid #cad6de;padding:7px 13px;font-size:14px;border-radius:7px}
+button:hover,select:hover{border-color:var(--key)}button.on,.primary{color:white;background:var(--key);border-color:var(--key)}
+section{display:none}section.on{display:block}
+.grid,.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+.stats{grid-template-columns:repeat(3,1fr)}
+.card,.stat,.box{border:1px solid var(--line);border-radius:13px;background:white;overflow:hidden}
+.stat,.box{padding:16px 20px}.stat b{font-size:24px;display:block;margin:5px 0;color:var(--key)}
+.card .top{padding:10px 15px;font-size:16px}.card:last-child .top{background:#dceee9;color:#165f55}.card img{width:100%;height:auto;display:block;cursor:zoom-in;background:linear-gradient(135deg,#f7f9fc,#e6ecf2);object-fit:contain}
+.card img.tall{max-height:58vh}.line{padding:10px 0}.line input{flex:1;accent-color:var(--key);min-width:110px}
+dialog{background:#edf2f7;padding:0;max-width:96vw;border:0;border-radius:10px}dialog img{display:block;max-width:95vw;max-height:92vh;cursor:zoom-out}
+dialog::backdrop{background:#122333b8}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:12px 9px;white-space:nowrap}th{color:#5d7081;font-size:14px}td:first-child,th:first-child{text-align:left}td:last-child{color:var(--key);font-weight:600}
+.box{margin:13px 0;overflow:auto}.box svg{display:block;width:100%;max-height:445px}.box p:last-child{margin-bottom:0}
+.info{background:#e0eee9;color:#265e53;border-radius:8px;padding:12px 16px;line-height:1.65}
+@media(max-width:760px){main{padding:15px 10px}h1{font-size:25px}nav{gap:8px}nav a{font-size:14px}.card .top{font-size:14px;gap:3px;padding:9px}.top span{font-size:11px}.grid{gap:5px}.stats{grid-template-columns:1fr;gap:6px}.stat{padding:9px}.stat b{display:inline;font-size:18px;padding-left:10px}.stat small{display:block}.box{padding:12px}.box table{font-size:13px}}
+</style>
+<main>
+<header><div><div class="kicker">基石少女　 /　 V53.11　·　追加试版</div><h1>髋前接触与裙幅复核</h1></div><small>Y3 原始对照　 /　 Y4 髋前修正　 /　 Y5 衣层联动</small></header>
+<nav><a href="#board">站姿后幅</a><a href="#sit">坐姿与髋前</a><a href="#profile">分层剖面</a><a href="#film">坐起回放</a><a href="#fabric">布长与横向展开</a><a href="#views">八向视图</a><a href="#check">检查记录</a></nav>
+<section id="page-board">
+<div class="buttons" id="stance"></div><div id="standing"></div>
+<div class="stats"><div class="stat">身体至蓝外衣<b>82.27 → 35.13 mm</b><small>同高后向间隙，按未舍入值缩小 47.1 mm</small></div>
+<div class="stat">身体至白裙<b>28.60 → 14.47 mm</b><small>内层收拢，保留后幅下垂</small></div><div class="stat">站姿髋部形状<b>保持不变</b><small>F171 · X = 76.3 mm，世界高度 900 mm</small></div></div>
+<div class="box"><h2>同侧纵剖面　·　站立</h2><div id="lineup"></div><p>由左向右为从前到后。浅色线是 Y3，深色线是 Y5。身体在两版中重合。按同一高度沿前后方向测量，间隙包含内层衣物，不等同于法线最短距离。外衣与白裙各取主网格，不计光羽与挂件。</p></div>
+</section>
+<section id="page-sit"><div class="buttons" id="pos"></div><div class="line"><label>左侧版本</label><select id="control"><option>Y3</option><option>Y4</option></select><small>Y4 和 Y5 共用相同的身体修正，切到 Y4 可单看裙片影响。</small></div><div id="poses"></div>
+<div class="box"><h2>髋前过渡　·　F160</h2><table id="hip"></table><p>在相对髋心 X = +76.3 mm 处切取矢状面，以两髋关节中点为原点。大腿测上缘高度，腹前测前向距离，单位为毫米。基石少女取人体和安全裤外包络，小刻取已有贴身层。两者表面定义不同，近似对齐即可观察折线走向。</p></div></section>
+<section id="page-profile">__PROFILE__</section>
+<section id="page-film"><div class="buttons" id="movie"></div>
+<div class="line"><button class="primary" id="play">播放</button><button id="back">前一帧</button><b id="num"></b><input type="range" id="scrub" min="144" max="170" value="160" step="1"><button id="forward">后一帧</button><select id="speed"><option value="6">6 帧/秒</option><option value="12">12 帧/秒</option><option value="2">2 帧/秒</option></select></div>
+<div id="player"></div><div id="record" class="info"></div><p>F144–170 为工程坐起动作逐帧取样。F150 半蹲，F154 过渡，F160 坐稳，F163 起身。回放以髋心跟随，保留同一画幅与视角。颜色用于区分层次，细节以穿衣特写为准。</p></section>
+<section id="page-fabric"><div class="buttons" id="which"></div><div class="box"><h2 id="metric"></h2><div id="graph"></div><table id="chart"></table></div><div class="box"><h2>每条材料测线　·　坐姿相对初始长度</h2><div id="paths"></div><p>在各自 F000 的主网格上，每 15° 布置纵剖测线，横向取 845 至 1070 mm 范围内的十个高度。各线记录三角面内的交点位置，再用相同的重心坐标跟随布料。只统计初始总长超过 150 mm 的线，含折返与内外面。汇总值为总长度之比。单条测线与局部网格边的变化另列，不能用汇总值代替局部拉伸。</p></div></section>
+<section id="page-views"><div class="line"><select id="mode"><option value="wear">穿衣分色</option><option value="gray">人体灰模</option></select><div class="buttons" id="angle"></div></div><div id="angles"></div><p>F171 同尺度正交投影。点击任一图可放大，点击放大图或按 Esc 退出。灰模保留安全裤。</p></section>
+<section id="page-check"><div class="box"><h2>保存后复核</h2><p>Blender 文件内有三组穿衣场景与对应的三组灰模。可切到 F171、F150 和 F160，在同一视角查看站立、半蹲和坐稳。Y3 和 Y4 重新读取后与对应缓存的顶点及骨骼坐标一致。Y5 的人体和安全裤顶点与 Y4 在全部 172 帧一致。</p>
+<table><thead><tr><th>检查项</th><th>Y3</th><th>Y5</th></tr></thead><tbody>
+<tr><td>坐稳时蓝外衣与身体的后向间隙</td><td>61.75 mm</td><td>27.97 mm</td></tr>
+<tr><td>坐稳时白裙与身体的后向间隙</td><td>33.87 mm</td><td>12.90 mm</td></tr>
+<tr><td>白裙最低点高出座面</td><td>0.54 mm</td><td>0.54 mm</td></tr>
+<tr><td>蓝外衣最低点高出座面</td><td>4.21 mm</td><td>3.65 mm</td></tr>
+<tr><td>白裙纵向单线范围</td><td>79.52% – 119.18%</td><td>99.75% – 100.08%</td></tr>
+<tr><td>蓝外衣纵向单线范围</td><td>91.66% – 126.96%</td><td>99.89% – 100.14%</td></tr>
+<tr><td>白裙网格边长比峰值，F160</td><td>2.04 倍</td><td>1.77 倍</td></tr>
+<tr><td>蓝外衣网格边长比峰值，F160</td><td>2.09 倍</td><td>1.77 倍</td></tr>
+<tr><td>安全裤边长比峰值，全部整帧</td><td>1.47 倍</td><td>1.53 倍</td></tr></tbody></table>
+<p>坐稳为 F160，后向间隙测于 X = +76.3 mm、髋心以上 33.5 mm，座面为世界 Z = 515 mm。两层裙片的边长比采用初始长度超过 1 mm、初始中点高度低于 1080 mm 的网格边。网格边包含斜向、折边和厚度连接。</p></div>
+<div class="box"><h2>碰撞与剩余限制</h2><p>Y5 复核共 389 个时刻，含 F000–171 的 172 个整帧与 F140–171 每间隔 1/8 帧的 217 个附加时刻。所查白裙、蓝外衣、安全裤、侧叠片自交和指定层间穿插均未检出。两侧光羽底座保持与外衣、邻接安装部件连接，未穿进白裙、皮肤或安全裤。检查按三角面相交判断，排除共享顶点与重合缝点的自接触。</p>
+<p>布长约束以测试姿态拟合，由髋角驱动。坐起过渡仍有局部拉伸，F144 附近白裙、蓝外衣横向总长比最高分别为 113.1% 和 112.4%。F144 的白裙局部短边从 2.39 mm 伸至 5.45 mm，达到 2.28 倍，高于 Y3 全程最高的 2.04 倍。安全裤局部峰值也比 Y3 略高。附件在过渡时会随外衣滑移，完整坐姿和站姿不额外移动底座。</p>
+<p>小刻的贴身层用来比较髋前走向，女管理员的衣层用来对照轮廓。各角色衣片结构不同。参考模型和本轮使用的是项目测试姿态，尚未使用原生全身动作，也未检验任意座高、未采样动作或所有物件之间的交叉。</p></div></section>
+<dialog id="big"><img alt="放大查看"></dialog></main><script>
+const images=__IMG__,data=__DATA__,stats=__MET__;
+const $=id=>document.getElementById(id),pct=x=>(x*100).toFixed(2)+'%',delta=x=>((x-1)*100).toFixed(1)+'%',dim=x=>x.toFixed(1);
+const names={Y3:'原始对照',Y4:'仅调整髋前',Y5:'髋前与裙幅联动'};
+function cards(id,img,left='Y3',tall=false){
+ $(id).className='grid';$(id).innerHTML=[left,'Y5'].map(k=>'<div class="card"><div class="top"><b>'+k+'</b><span>'+names[k]+'</span></div><img class="'+(tall?'tall':'')+'" alt="'+k+' 对比" src="'+images[k+'-'+img]+'"></div>').join('');
+}
+document.addEventListener('click',e=>{if(e.target.closest('.card')&&e.target.tagName=='IMG'){$('big').firstChild.src=e.target.src;$('big').showModal()}});$('big').onclick=()=>$('big').close();
+function buttons(id,a,change){
+ $(id).innerHTML=a.map(([v,t],i)=>'<button data-v="'+v+'" class="'+(i?'':'on')+'">'+t+'</button>').join('');
+ $(id).onclick=e=>{if(!e.target.dataset.v)return;for(let b of $(id).children)b.classList.toggle('on',e.target===b);change(e.target.dataset.v)};
+ change(a[0][0]);
+}
+function table(head,rows){return '<thead><tr>'+head.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(a=>'<tr>'+a.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody>'}
+buttons('stance',[['outer171','穿衣灰模'],['d30','外衣侧面'],['d31','斜后视角'],['d32','背面'],['inner171','人体灰模'],['d33','全身比例']],v=>cards('standing',v,'Y3',v==='d33'));
+let pv;buttons('pos',[['d0','侧面'],['d25','髋前近景'],['d26','斜前灰模'],['d23','白裙'],['d28','后幅'],['d2','斜后'],['d29','背面'],['d1','斜前'],['d3','正面'],['d4','半蹲'],['d5','起身'],['d19','全身']],v=>{pv=v;cards('poses',pv,$('control').value,pv==='d19')});$('control').onchange=()=>cards('poses',pv,$('control').value,pv==='d19');
+$('hip').innerHTML=table(['位置 / mm','Y3','小刻','Y5'],[['大腿上缘 · 髋前 120','upper',2],['大腿上缘 · 髋前 105','upper',3],['大腿上缘 · 髋前 90','upper',4],['腹部前缘 · 髋上 100','ab',1],['腹部前缘 · 髋上 120','ab',2]].map(([n,k,j])=>[n,...['Y3','X','Y5'].map(a=>Math.abs(stats[a][k][j]).toFixed(2))]));
+function shape(){
+ let html='<svg viewBox="0 0 780 410" xmlns="http://www.w3.org/2000/svg" style="font-size:14px;fill:#41556b"><clipPath id="window1"><rect x="40" y="12" width="700" height="358"/></clipPath>';
+ let pos=p=>[365+p[0],1110-p[1]];
+ for(let z=750;z<1100;z+=50)html+='<path stroke="'+(z===900?'#8a999c':'#e8edf1')+'" d="M50 '+(1110-z)+'h680"/><text x="4" y="'+(1115-z)+'">'+z+'</text>';
+ html+='<g clip-path="url(#window1)">';
+ for(let n of ['Y3','Y5'])for(let [k,c]of [['body','#957446'],['dress','#147b6d'],['coat','#274da5']]){
+ if(n=='Y3'&&k=='body')continue;
+ let pts=data[n].stand.cut[k].map(([a,b])=>'M'+pos(a)+'L'+pos(b)).join('');
+ html+='<path fill="none" stroke-linecap="round" stroke="'+c+'" stroke-width="'+(n=='Y5'?2.4:1.2)+'" opacity="'+(n=='Y5'?1:.42)+'" d="'+pts+'"/>';
+ }
+ html+='</g>';
+ for(let [y,z,c]of [[95.73,900,'#957446'],[130.86,900,'#274da5'],[178,900,'#8ea5c9']])html+='<circle cx="'+pos([y,z])[0]+'" cy="210" r="4.2" fill="'+c+'"/>';
+ $('lineup').innerHTML=html+'<text x="110" y="397">← 前方</text><text x="271" y="397" fill="#957446">人体</text><text x="367" y="397" fill="#147b6d">白裙</text><text x="459" y="397" fill="#274da5">蓝外衣</text><text x="634" y="397">后方 →</text></svg>';
+}shape();
+let movie='k',frame=160,timer;
+function show(){
+ $('num').textContent='F'+frame;$('scrub').value=frame;
+ cards('player',movie+frame);
+ let y=data.Y5.cloth;
+ $('record').textContent='Y5 相对初始长度　　白裙纵向 '+pct(y.Dress.V.mean[frame])+'　 横向 '+pct(y.Dress.H.mean[frame])+'　　 蓝外衣纵向 '+pct(y['0940'].V.mean[frame])+'　 横向 '+pct(y['0940'].H.mean[frame]);
+}
+buttons('movie',[['k','穿衣侧面'],['r','穿衣斜后'],['h','人体灰模']],k=>{movie=k;show()});
+function stop(){clearInterval(timer);timer=null;$('play').textContent='播放'}
+function step(d){frame=144+(frame-144+27+d)%27;show()}
+$('play').onclick=()=>{if(timer)stop();else{$('play').textContent='暂停';timer=setInterval(()=>step(1),1000/+$('speed').value)}};
+$('speed').onchange=()=>{if(timer){stop();$('play').click()}};
+$('scrub').oninput=e=>{stop();frame=+e.target.value;show()};
+$('back').onclick=()=>{stop();step(-1)};$('forward').onclick=()=>{stop();step(1)};
+let view;buttons('angle',Array.from({length:8},(_,i)=>[String(i*45),i*45+'°']),x=>{view=x;cards('angles',$('mode').value+x,'Y3',true)});
+$('mode').onchange=()=>cards('angles',$('mode').value+view,'Y3',true);
+function curve(t){
+ let [n,k]=t.split('/'),a=data.Y3.cloth[n][k],b=data.Y5.cloth[n][k],h=k=='H';
+ for(const m of [a,b])for(let i=0;i<172;i++){let r=m.mm.map(w=>w[i]/w[0]);m.low[i]=Math.min(...r);m.high[i]=Math.max(...r);m.mean[i]=m.mm.reduce((s,x)=>s+x[i],0)/m.mm.reduce((s,x)=>s+x[0],0);}
+ $('metric').textContent=(n=='Dress'?'白裙':'蓝外衣')+'　/　'+(h?'横向展开':'纵向布长')+'　·　各测线长度之和相对 F000 的变化';
+ let plot='<svg viewBox="0 0 926 293" style="font-size:13px;fill:#4b6270">',x=f=>66+31.6*(f-144),y=r=>239-(r-(h?.96:.94))*(h?455:1100);
+ for(let j of (h?[100,110,120,130,140]:[96,100,104,108,112]))plot+='<path stroke="'+(j===100?'#7d949d':'#e4ecee')+'" d="M60 '+y(j/100)+'H906"/><text x="12" y="'+(y(j/100)+4)+'">'+j+'%</text>';
+ for(let f of [144,148,152,156,160,164,168,170])plot+='<text x="'+(x(f)-14)+'" y="276">F'+f+'</text>';
+ for(let [c,p,name,xx] of [['#a76031',a,'Y3',78],['#0d7965',b,'Y5',165]]){
+ plot+='<path d="'+p.mean.slice(144,171).map((r,i)=>(i?'L':'M')+x(i+144)+' '+y(r)).join('')+'" fill="none" stroke-width="3" stroke-linejoin="round" stroke="'+c+'"/><text x="'+xx+'" y="18" fill="'+c+'" font-weight="bold">● '+name+'</text>';
+ plot+='<circle cx="'+x(160)+'" cy="'+y(p.mean[160])+'" r="4.6" fill="'+c+'"/>'}
+ $('graph').innerHTML=plot+'</svg>';
+ $('chart').innerHTML=table(['姿态','Y3 总长比','Y3 各线范围','Y5 各线范围','Y5 总长比'],[144,150,154,160,163,171].map(i=>['F'+i,pct(a.mean[i]),pct(a.low[i])+' – '+pct(a.high[i]),pct(b.low[i])+' – '+pct(b.high[i]),pct(b.mean[i])]));
+ $('paths').innerHTML='<table>'+table(['路径','Y3 初始 / mm','Y3 坐姿 / mm','Y5 初始 / mm','Y5 坐姿 / mm','Y5 比值'],b.paths.map((s,j)=>{let r=a.mm[a.paths.indexOf(s)],q=b.mm[j];return [s,r?dim(r[0]):'—',r?dim(r[160]):'—',dim(q[0]),dim(q[160]),pct(q[160]/q[0])]}))+'</table>';
+}
+buttons('which',[['Dress/V','白裙纵向'],['Dress/H','白裙横向'],['0940/V','蓝外衣纵向'],['0940/H','蓝外衣横向']],curve);
+function go(){
+ stop();let id=location.hash.slice(1)||'board';document.querySelectorAll('main>section').forEach(s=>s.classList.toggle('on',s.id==='page-'+id));document.querySelectorAll('main>nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+id));window.scrollTo(0,0)
+}addEventListener('hashchange',go);go();
+</script></html>

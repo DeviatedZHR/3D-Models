@@ -1,0 +1,68 @@
+"""Joint-responsive waist support, thigh drape and rear seat contact.
+Cloth coordinates use the proxy pelvis, measured in meters.
+"""
+import bpy
+def apply(sc,oo,src):
+ g=bpy.data.node_groups.new('V53.11 · 分段垂坠与坐面承托','GeometryNodeTree')
+ for io in ('INPUT','OUTPUT'):g.interface.new_socket(name='Geometry',in_out=io,socket_type='NodeSocketGeometry')
+ link=g.links.new
+ def node(n,x,y):
+  o=g.nodes.new(n);o.location=(194*x,240*y);return o
+ def bind(a,b):
+  if isinstance(a,(float,int)):b.default_value=a
+  else:link(a,b)
+ def math(op,a,b,x,y):
+  n=node('ShaderNodeMath',x,y);n.operation=op;bind(a,n.inputs[0]);bind(b,n.inputs[1]);return n.outputs[0]
+ def smooth(a,l,h,x,y):
+  n=node('ShaderNodeMapRange',x,y);n.interpolation_type='SMOOTHSTEP';n.clamp=True
+  bind(a,n.inputs[0]);bind(l,n.inputs[1]);bind(h,n.inputs[2]);return n.outputs[0]
+ def value(axis,x,y,label):
+  n=node('ShaderNodeValue',x,y);n.label=label
+  d=n.outputs[0].driver_add('default_value').driver;d.type='SCRIPTED'
+  for name,side in [('l','左'),('r','右')]:
+   v=d.variables.new();v.name=name
+   if axis.startswith('LOC'):
+    v.type='TRANSFORMS';t=v.targets[0];t.id=src;t.bone_target=side+'足D';t.transform_type=axis;t.transform_space='WORLD_SPACE'
+   else:
+    v.type='ROTATION_DIFF'
+    for b,t in zip([side+'足D','下半身'],v.targets):t.id=src;t.bone_target=b
+  d.expression='(l+r)*.5'if axis.startswith('LOC') else 'min(l,r)'
+  return n.outputs[0]
+ # Motion input shared across all panels and the edge ornament.
+ p=node('ShaderNodeSeparateXYZ',-10,0);link(node('GeometryNodeInputPosition',-11,0).outputs[0],p.inputs[0])
+ hy=value('LOC_Y',-10,-2,'髋心 Y');hz=value('LOC_Z',-10,-3,'髋心 Z');angle=value('ROT',-10,3,'双髋屈曲')
+ y=math('SUBTRACT',p.outputs[1],hy,-9,-1)
+ z=math('SUBTRACT',p.outputs[2],hz,-9,-2)
+ x=math('ABSOLUTE',p.outputs[0],0,-9,0)
+ front=smooth(angle,.25,1.375,-8,4)
+ rear=smooth(angle,.52,1.364,-8,-6)
+ contact=smooth(angle,.94,1.367,-8,-7)
+ # Front panels follow the thigh slope then turn down near the leading edge.
+ fall=math('MINIMUM',math('ADD',y,.038,-8,2),0,-7,2)
+ fall=math('MULTIPLY',fall, .269,-6,2)
+ mid=math('MULTIPLY',smooth(y,-.087,-.294,-8,1),smooth(x,.012,.079,-8,0),-7,1)
+ dip=math('MULTIPLY',mid,-.003,-6,1)
+ curve=math('SUBTRACT',fall,dip,-5,2)
+ # Width easing keeps room for folds near the centre and rolls the two sides.
+ side=math('MULTIPLY',smooth(x,.15,.234,-6,0),smooth(y,-.03,-.249,-6,-1),-5,0)
+ curve=math('SUBTRACT',curve,math('MULTIPLY',side,.020,-4,0),-3,2)
+ trunk=smooth(z,.166,.11,-4,3)
+ fall=math('MULTIPLY',math('MULTIPLY',curve,trunk,-2,2),front,-1,2)
+ # Rear is pulled toward the sacrum at upper hip and released at seat edge.
+ yy=math('MAXIMUM',math('SUBTRACT',y,.072,-8,-2),0,-7,-2)
+ fy=math('MULTIPLY',yy,-.0,-6,-2)
+ back=math('MULTIPLY',smooth(z,-.133,.005,-8,-4),smooth(z,.205,.075,-8,-5),-7,-4)
+ dy=math('MULTIPLY',math('MULTIPLY',fy,back,-5,-3),rear,-4,-3)
+ # Pelvis-relative seat restraint. Smooth progressive compression leaves a finite
+ # residual spacing between the two cloth faces at full contact.
+ a=math('SUBTRACT',-.0995,z,-7,-7)
+ a2=math('ADD',math('MULTIPLY',a,a,-6,-7),.00018,-5,-7)
+ lift=math('MULTIPLY',math('ADD',a,math('SQRT',a2,0,-4,-7),-3,-7), .406,-2,-7)
+ lift=math('MULTIPLY',lift,smooth(y,-.28,-.12,-4,-5),-1,-6)
+ dz=math('ADD',fall,math('MULTIPLY',lift,contact,0,-5),1,0)
+ off=node('ShaderNodeCombineXYZ',2,0);link(dy,off.inputs[1]);link(dz,off.inputs[2])
+ out=node('GeometryNodeSetPosition',3,2);link(node('NodeGroupInput',1,3).outputs[0],out.inputs[0]);link(off.outputs[0],out.inputs['Offset']);link(out.outputs[0],node('NodeGroupOutput',4,2).inputs[0])
+ for lab in ['Dress','0940','Cascade','Middle','Turn','0952','0953']:
+  o=oo[lab];m=o.modifiers.new('V53.11 · 裙片与座面','NODES');m.node_group=g;o.update_tag()
+ bpy.context.view_layer.update()
+
