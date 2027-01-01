@@ -1,0 +1,371 @@
+{
+ "result": "REBUILD_MAPPING_OR_PHYSICS",
+ "baseline": "97ec1428fcc4e91b20853650487f8b831af60dc6a0ab6ef374e194c991e18fab",
+ "candidate": "b781f242e7ea3409e131773eb62923ae4ad5f4f023542e30fe8df7dedfe48bb7",
+ "skeleton_changed": false,
+ "missing_action_owners": [],
+ "affected_cached_objects": [
+  "Game_0935",
+  "Game_0936",
+  "Game_0937",
+  "Game_0938",
+  "Game_0939",
+  "Game_0940",
+  "Game_0941",
+  "Game_0942",
+  "Game_0944",
+  "Game_0945",
+  "Game_0946",
+  "Game_0947",
+  "Game_0948",
+  "Game_0949",
+  "Game_0950",
+  "Game_0951",
+  "Game_0952",
+  "Game_0953",
+  "Game_0954",
+  "Game_0955",
+  "Game_0956",
+  "Game_0957",
+  "Game_0958",
+  "Game_0959",
+  "Game_0960",
+  "Game_0965",
+  "Game_0966",
+  "Game_0972",
+  "Game_0973"
+ ],
+ "changed_objects": {
+  "Game_0000": [
+   "shapes"
+  ],
+  "Game_0001": [
+   "shapes"
+  ],
+  "Game_0002": [
+   "shapes"
+  ],
+  "Game_0003": [
+   "shapes"
+  ],
+  "Game_0004": [
+   "shapes"
+  ],
+  "Game_0005": [
+   "shapes"
+  ],
+  "Game_0006": [
+   "shapes"
+  ],
+  "Game_0007": [
+   "shapes"
+  ],
+  "Game_0008": [
+   "shapes"
+  ],
+  "Game_0610": [
+   "shapes"
+  ],
+  "Game_0611": [
+   "shapes"
+  ],
+  "Game_0612": [
+   "shapes"
+  ],
+  "Game_0613": [
+   "shapes"
+  ],
+  "Game_0614": [
+   "shapes"
+  ],
+  "Game_0633": [
+   "shapes"
+  ],
+  "Game_0634": [
+   "shapes"
+  ],
+  "Game_0635": [
+   "shapes"
+  ],
+  "Game_0636": [
+   "shapes"
+  ],
+  "Game_0637": [
+   "shapes"
+  ],
+  "Game_0656": [
+   "shapes"
+  ],
+  "Game_0657": [
+   "shapes"
+  ],
+  "Game_0658": [
+   "shapes"
+  ],
+  "Game_0659": [
+   "shapes"
+  ],
+  "Game_0660": [
+   "shapes"
+  ],
+  "Game_0679": [
+   "shapes"
+  ],
+  "Game_0680": [
+   "shapes"
+  ],
+  "Game_0681": [
+   "shapes"
+  ],
+  "Game_0682": [
+   "shapes"
+  ],
+  "Game_0683": [
+   "shapes"
+  ],
+  "Game_0702": [
+   "shapes"
+  ],
+  "Game_0703": [
+   "shapes"
+  ],
+  "Game_0704": [
+   "shapes"
+  ],
+  "Game_0705": [
+   "shapes"
+  ],
+  "Game_0706": [
+   "shapes"
+  ],
+  "Game_0725": [
+   "shapes"
+  ],
+  "Game_0726": [
+   "shapes"
+  ],
+  "Game_0727": [
+   "shapes"
+  ],
+  "Game_0728": [
+   "shapes"
+  ],
+  "Game_0729": [
+   "shapes"
+  ],
+  "Game_0730": [
+   "shapes"
+  ],
+  "Game_0731": [
+   "shapes"
+  ],
+  "Game_0750": [
+   "shapes"
+  ],
+  "Game_0751": [
+   "shapes"
+  ],
+  "Game_0752": [
+   "shapes"
+  ],
+  "Game_0753": [
+   "shapes"
+  ],
+  "Game_0754": [
+   "shapes"
+  ],
+  "Game_0773": [
+   "shapes"
+  ],
+  "Game_0774": [
+   "shapes"
+  ],
+  "Game_0775": [
+   "shapes"
+  ],
+  "Game_0776": [
+   "shapes"
+  ],
+  "Game_0777": [
+   "shapes"
+  ],
+  "Game_0796": [
+   "shapes"
+  ],
+  "Game_0797": [
+   "shapes"
+  ],
+  "Game_0798": [
+   "shapes"
+  ],
+  "Game_0799": [
+   "shapes"
+  ],
+  "Game_0800": [
+   "shapes"
+  ],
+  "Game_0819": [
+   "shapes"
+  ],
+  "Game_0820": [
+   "shapes"
+  ],
+  "Game_0821": [
+   "shapes"
+  ],
+  "Game_0822": [
+   "shapes"
+  ],
+  "Game_0823": [
+   "shapes"
+  ],
+  "Game_0842": [
+   "shapes"
+  ],
+  "Game_0843": [
+   "shapes"
+  ],
+  "Game_0845": [
+   "shapes"
+  ],
+  "Game_0846": [
+   "shapes"
+  ],
+  "Game_0847": [
+   "shapes"
+  ],
+  "Game_0935": [
+   "shapes"
+  ],
+  "Game_0936": [
+   "shapes"
+  ],
+  "Game_0937": [
+   "shapes"
+  ],
+  "Game_0938": [
+   "shapes"
+  ],
+  "Game_0939": [
+   "shapes"
+  ],
+  "Game_0940": [
+   "shapes"
+  ],
+  "Game_0941": [
+   "shapes"
+  ],
+  "Game_0942": [
+   "shapes"
+  ],
+  "Game_0943": [
+   "shapes"
+  ],
+  "Game_0944": [
+   "shapes"
+  ],
+  "Game_0945": [
+   "shapes"
+  ],
+  "Game_0946": [
+   "shapes"
+  ],
+  "Game_0947": [
+   "shapes"
+  ],
+  "Game_0948": [
+   "shapes"
+  ],
+  "Game_0949": [
+   "shapes"
+  ],
+  "Game_0950": [
+   "shapes"
+  ],
+  "Game_0951": [
+   "shapes"
+  ],
+  "Game_0952": [
+   "shapes"
+  ],
+  "Game_0953": [
+   "shapes"
+  ],
+  "Game_0954": [
+   "shapes"
+  ],
+  "Game_0955": [
+   "shapes"
+  ],
+  "Game_0956": [
+   "shapes"
+  ],
+  "Game_0957": [
+   "shapes"
+  ],
+  "Game_0958": [
+   "shapes"
+  ],
+  "Game_0959": [
+   "shapes"
+  ],
+  "Game_0960": [
+   "shapes"
+  ],
+  "Game_0965": [
+   "shapes"
+  ],
+  "Game_0966": [
+   "shapes"
+  ],
+  "Game_0969": [
+   "shapes"
+  ],
+  "Game_0970": [
+   "shapes"
+  ],
+  "Game_0972": [
+   "shapes"
+  ],
+  "Game_0973": [
+   "shapes"
+  ],
+  "Game_0974": [
+   "shapes"
+  ],
+  "Game_0975": [
+   "shapes"
+  ]
+ },
+ "changed_packed_images": [],
+ "external_images": [],
+ "scope": "Stored main-scene mesh, UV, shape, rest skeleton, modifier names and flags, group weights, slots, packed image bytes. Shader node parameters, defaults, custom normals, constraints and gameplay semantics require separate visual review.",
+ "unexpected_changes": {},
+ "missing_changes": [],
+ "other_differences": {},
+ "checked_objects": 139,
+ "images": 4,
+ "protected_ok": true,
+ "all_128_objects": {
+  "0": {
+   "count": 128,
+   "max_mm": 0.00014975480735301971,
+   "name": "Game_0972"
+  },
+  "1": {
+   "count": 128,
+   "max_mm": 0.0001228781184181571,
+   "name": "Game_0612"
+  },
+  "2": {
+   "count": 128,
+   "max_mm": 0.0001228781184181571,
+   "name": "Game_0612"
+  },
+  "3": {
+   "count": 128,
+   "max_mm": 0.0001228781184181571,
+   "name": "Game_0614"
+  }
+ }
+}

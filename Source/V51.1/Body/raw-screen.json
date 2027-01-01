@@ -1,0 +1,173 @@
+{
+  "method": "V49 156-bone uncorrected LBS / KFB7 faces / intersecting nonadjacent triangle pairs. Diagnostic, not a clothing or contact test.",
+  "B_recomputed_and_verified": true,
+  "screen_complete": true,
+  "results": {
+    "soft-050": {
+      "B": 85,
+      "D": 79
+    },
+    "guide-007": {
+      "B": 116,
+      "D": 112
+    },
+    "guide-038": {
+      "B": 142,
+      "D": 134
+    },
+    "overhead-026": {
+      "B": 458,
+      "D": 458
+    },
+    "left-063": {
+      "B": 92,
+      "D": 84
+    },
+    "seat-064": {
+      "B": 767,
+      "D": 769
+    },
+    "seat-107": {
+      "B": 665,
+      "D": 667
+    },
+    "seat-117": {
+      "B": 858,
+      "D": 897
+    },
+    "rise-013": {
+      "B": 576,
+      "D": 578
+    }
+  },
+  "pair_changes": {
+    "soft-050": {
+      "added": 13,
+      "removed": 19,
+      "added_regions": {
+        "2-4": 13
+      },
+      "removed_regions": {
+        "2-4": 19
+      }
+    },
+    "guide-007": {
+      "added": 26,
+      "removed": 30,
+      "added_regions": {
+        "2-4": 12,
+        "1-2-4": 1,
+        "2-5": 13
+      },
+      "removed_regions": {
+        "2-5": 17,
+        "2-4": 12,
+        "1-2-4": 1
+      }
+    },
+    "guide-038": {
+      "added": 14,
+      "removed": 22,
+      "added_regions": {
+        "2-5": 14
+      },
+      "removed_regions": {
+        "2-5": 22
+      }
+    },
+    "overhead-026": {
+      "added": 0,
+      "removed": 0,
+      "added_regions": {},
+      "removed_regions": {}
+    },
+    "left-063": {
+      "added": 12,
+      "removed": 20,
+      "added_regions": {
+        "2-4": 12
+      },
+      "removed_regions": {
+        "2-4": 20
+      }
+    },
+    "seat-064": {
+      "added": 94,
+      "removed": 92,
+      "added_regions": {
+        "2-4": 36,
+        "3-11": 26,
+        "3-10": 14,
+        "11-13": 2,
+        "10-12": 6,
+        "2-5": 10
+      },
+      "removed_regions": {
+        "3-11": 24,
+        "2-4": 34,
+        "3-10": 14,
+        "11-13": 2,
+        "10-12": 6,
+        "2-5": 12
+      }
+    },
+    "seat-107": {
+      "added": 88,
+      "removed": 86,
+      "added_regions": {
+        "2-4": 18,
+        "11-13": 3,
+        "2-11": 17,
+        "10-12": 7,
+        "3-11": 11,
+        "2-3-11": 4,
+        "3-10": 13,
+        "5-7": 6,
+        "2-3-10": 6,
+        "4-6": 3
+      },
+      "removed_regions": {
+        "2-3-11": 5,
+        "5-7": 6,
+        "3-10": 16,
+        "2-11": 14,
+        "2-4": 20,
+        "3-11": 13,
+        "2-3-10": 1,
+        "11-13": 3,
+        "10-12": 5,
+        "4-6": 3
+      }
+    },
+    "seat-117": {
+      "added": 425,
+      "removed": 386,
+      "added_regions": {
+        "9-11": 377,
+        "2-5": 13,
+        "2-4": 35
+      },
+      "removed_regions": {
+        "9-11": 334,
+        "2-4": 33,
+        "2-5": 19
+      }
+    },
+    "rise-013": {
+      "added": 146,
+      "removed": 144,
+      "added_regions": {
+        "8-10": 45,
+        "9-11": 79,
+        "2-5": 7,
+        "2-4": 15
+      },
+      "removed_regions": {
+        "9-11": 66,
+        "2-4": 17,
+        "8-10": 52,
+        "2-5": 9
+      }
+    }
+  }
+}

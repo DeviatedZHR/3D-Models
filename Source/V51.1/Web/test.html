@@ -1,0 +1,50 @@
+<script>
+(function(){
+ const hit=(g,k)=>document.querySelector("#"+g+" [data-key='"+k+"']").click();
+ const test=(ok,msg)=>{if(!ok)throw Error(msg)};
+ const valid=()=>{test(document.documentElement.scrollWidth<=innerWidth,"width-"+innerWidth+"-"+mode);test(!Array.from(document.querySelectorAll(".card h2")).some(n=>n.scrollWidth>n.offsetWidth),"card-"+innerWidth)};
+ const count=()=>document.querySelectorAll("#grid .shot img").length;
+ if(location.hash==="#all"){
+  let n=0;
+  try{
+   for (const [t]of tabs){
+    hit("tabs",t);
+    for(const [a]of angles){
+     hit("angles",a);
+     test(angle===a,"angle");
+     for(const [z]of zooms){
+      hit("zoom",z);valid();
+      const ks=t==="slide"?[right,left]:groups[t];
+      test(count()===(t==="slide"?0:ks.length),"grid");
+      for(let i=0;i<ks.length;i++){
+       let shot=document.querySelectorAll(".shot")[i];
+       test(shot.dataset.key===ks[i],"source-id");
+       test(shot.firstChild.src===archive[source(ks[i])+"-"+angle],"url");
+      }
+      n++
+     }
+    }
+   }
+   hit("tabs","fit");
+   document.querySelectorAll("#grid button")[3].click();
+   test(mode==="slide"&&left==="A"&&right==="D2","pair");
+   $("lines").click();$("height").value=57;$("height").dispatchEvent(new Event("input"));valid();
+   test(document.body.style.getPropertyValue("--guide")==="57%","guide");
+   for(const id of ["left","right"]){
+    for(const key of Object.keys(options)){
+     $(id).value=key;$(id).dispatchEvent(new Event("change"));
+     test((id==="left"?left:right)===key&&left!==right,"option");valid()
+    }
+   }
+   hit("shortcut","A,D3");$("swap").click();test(left==="D3"&&right==="A","swap");
+   $("slider").value=39;$("slider").dispatchEvent(new Event("input"));
+   test($("split").style.getPropertyValue("--wipe")==="39%","wipe");
+   hit("angles",0);document.body.dispatchEvent(new KeyboardEvent("keydown",{key:"ArrowLeft",bubbles:true}));test(angle===-35,"arrows");
+   document.documentElement.dataset.result="PASS-"+n+"-"+innerWidth;
+  }catch(e){document.documentElement.dataset.result="FAIL-"+e.message}
+ }
+ if(location.hash==="#ref"){hit("tabs","ref");hit("angles",35);hit("zoom","upper");$("lines").click()}
+ if(location.hash==="#pair"){pair("A","D3");hit("angles",90);hit("zoom","hem");wipe(43)}
+ if(location.hash==="#body"){hit("tabs","body");hit("angles",180);hit("zoom","legs")}
+})();
+</script>

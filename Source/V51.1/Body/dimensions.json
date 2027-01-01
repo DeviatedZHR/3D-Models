@@ -1,0 +1,70 @@
+{
+  "section": {
+    "rib": [
+      199.15,
+      197.36
+    ],
+    "waist": [
+      168.38,
+      133.35
+    ],
+    "pelvis": [
+      275.78,
+      180.62
+    ],
+    "thigh": [
+      137.48,
+      160.51
+    ],
+    "calf": [
+      79.36,
+      94.35
+    ]
+  },
+  "level": [
+    1254.05,
+    1160.36,
+    993.02,
+    771.61,
+    418.74
+  ],
+  "shoulder_span": 217.56,
+  "hip_z": 947.02,
+  "knee_z": 558.85,
+  "volume_rel": 15.166,
+  "upper_arm_B_midpoint_B": [
+    64.87,
+    65.8
+  ],
+  "upper_arm_B_midpoint_D": [
+    61.58,
+    62.48
+  ],
+  "relative_to_B_pct": 0.854,
+  "max_delta_B_mm": 3.5685,
+  "face_stats_vs_B": {
+    "nonpositive_dot": 0,
+    "area_ratio_min_max": [
+      0.94717,
+      1.04447
+    ]
+  },
+  "face_stats_vs_O": {
+    "nonpositive_dot": 0,
+    "area_ratio_min_max": [
+      0.7772,
+      1.3479
+    ]
+  },
+  "edited_vertices": 1914,
+  "regions": {
+    "4": 352,
+    "5": 352,
+    "10": 605,
+    "11": 605
+  },
+  "unchanged_elsewhere": true,
+  "storage": "float32 metres, same vertex order as B; sections and levels in mm",
+  "input_sha256": "27c8eb19b67c4333e09ce9c022b2d584df09809ee3faced6fbe92326a1d0bf42",
+  "D_sha256": "5f155aad1fc6c4910e19b3739812217c74424ad3ba5293f2801cc92e3859984a"
+}

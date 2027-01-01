@@ -1,0 +1,91 @@
+{
+ "project": "V51.1",
+ "status": "M_STATIC_REVIEW_ONLY / C_NOT_ACCEPTED / R_PENDING",
+ "baseline": "V48",
+ "references": "V51 A and B, normalized stills of user-supplied PMX models only",
+ "do_not_reuse": [
+  "V48 or V49 contact, displacement, calibration or Fit cache",
+  "V50 / V50.1 garment pose/contact corrections or cache",
+  "V51 raw posed previews or old web streams as V51.1 outputs"
+ ],
+ "editable": {
+  "sha256": "b8055028e679ec44833d591d52616f1bb2676d88f186c2306e206afe3e9e7bb5",
+  "scene": "01    体型与试衣    /    D    D1    D2    D3",
+  "layers": "02    D3 分层    /    量体    内搭    束腰与侧裙    全装",
+  "models": {
+   "D": {
+    "count": 28,
+    "trim": 0,
+    "error_mm": 0.0
+   },
+   "1": {
+    "count": 127,
+    "trim": 0,
+    "error_mm": 0.0
+   },
+   "2": {
+    "count": 127,
+    "trim": 2,
+    "error_mm": 0.0
+   },
+   "3": {
+    "count": 127,
+    "trim": 2,
+    "error_mm": 0.0
+   }
+  },
+  "game": "b781f242e7ea3409e131773eb62923ae4ad5f4f023542e30fe8df7dedfe48bb7",
+  "master": "53ae15c1efcabceacbb5fd0b66b4e7058eea70f03f9fd80c868bad00ce8d0c75"
+ },
+ "files": {
+  "V51.1-三套试衣.blend": "b8055028e679ec44833d591d52616f1bb2676d88f186c2306e206afe3e9e7bb5",
+  "README.md": "17952af4951f06a45a760a3a08a55d5794c6e04d58134381dc8fdb7bfd2c7949",
+  "基石少女-V51.1-D3分层与腰部截面.png": "997d8cd453f0b68b14bf8b500c4521091afecb0dcf455844dc5f45d55ac9c7bf",
+  "基石少女-V51.1-八向试衣对照.html": "0f712ce262f146f26d201afd9928b0a1fa957e1b3eed61eb822066635800d3f6",
+  "基石少女-V51.1-试衣总览.png": "5b9b74bce1fe0c87abcc4d9f6b435a70bf301760460bdccf31f3b39738467af9",
+  "工程记录/Audit/comparison.json": "92f2072e3cf8766108598b927615e504de93ee8fd96f9be2ba4473729741d7f6",
+  "工程记录/Audit/relief.json": "7b9805c818be04bba9266467d388fda41ae8d5424eb1ca4e01da5b25a9a5744d",
+  "工程记录/Audit/reopen.json": "1afe41218fb08a4b374ddaf043618e7cb92d1f3fbad3065e647846b807ca1c7b",
+  "工程记录/Audit/trims.json": "bd7a15d3a1de29c99c8a01fd1fc21cc7af2924e2a73d5c521741487a296d5dd3",
+  "工程记录/Mapping/seam-check.json": "679d6606ad53870b528dd595832c865a20d3536b5ba059bd2b97b0cc404e7119",
+  "工程记录/Body/README.md": "35a7c20ba421e31acec3ca2687ab86a4c5cb189b5f4b39515a33b3c5f12dc03d",
+  "工程记录/Body/static.json": "68d007e004c4d4c5c6481c46d8c25f75146af1dddc645b015e1c36b21c85c4bb",
+  "工程记录/Body/raw-screen.json": "f6e93c95280beffd2941d97ac243513a05a493df1080b566cc0c6040b555ae8f",
+  "工程记录/Body/dimensions.json": "540d4839ace17f6068975e6262c4e8468af469957ad8bb91a771bb81d705ed73",
+  "工程记录/Body/handoff.json": "b29f1af64c6e868fd0a75f8eb0fc1d54d11b85b43392563897b75875e08a8a76",
+  "工程记录/MotionProbe/results.csv": "9f1adcd6d5b4d291961e60699a074547ed5a199706288024937ae2a3a0782328",
+  "工程记录/MotionProbe/results.json": "4bf5c318c471f9485e5203c8a058e88e62788a013d51acdf712ddb60c89023df",
+  "工程记录/MotionProbe/README.md": "75d0ffdbc68e4af79b258b096134c869581bef685c46c3ac5ec8ccf489659460",
+  "工程记录/MotionProbe/hood.npy": "1b81ebbebd4db8a1a4ff4bc6a059c2b36e07b04cb22c486f5e81e614ddaf8599",
+  "工程记录/Editable/README.md": "ba21ce4282671f38586c00b19769cc915a27a84af521a0578c3ebbc4dff52c13",
+  "工程记录/Editable/game-verify.json": "f9574d005205d3e4ea381a6345942560d07a3a4a652cd6ffc48cf90fe4697011",
+  "工程记录/Editable/master-verify.json": "198836dba740b3eb942139fece23c1ed300bbc9e5609edecb7583b348956a204",
+  "工程记录/Editable/game-inspect.json": "7c5fe7de89e7b927c450543f9d64f6ed28790fbe9f3437dbf9253846f10d8529",
+  "工程记录/Editable/master-inspect.json": "9571ee48e65ff8ed18a0906c05ac9c0a75781a1e499cb2e6feedf9e7226301bd",
+  "工程记录/Editable/derive.py": "5d8baab1bcbf78198ccdecc5f60ac32cfb857c4dfbb050372ecab5eaab2eedae",
+  "工程记录/Editable/audit_edit.py": "c4b14a193ebd0c250c9438335c940513315ae7eb4ef7717541ea37bca2979260",
+  "工程记录/Editable/probe.py": "d9fa00d697a9d42a3b1f3509a5dede3bd9f9d6e3ec7f72b263bbf809bce50520",
+  "工程记录/Temp/fit-1.npz": "612929681ede8987b0957e24dd8978e031b3dfabef7fa1b3b7f9bd72f954e33f",
+  "工程记录/Temp/fit-2.npz": "3f9d3697c4f1306a7b746e5245bc47de0d60636878bcf61dc32fff5cbeaf8bea",
+  "工程记录/Temp/fit-3.npz": "07a1a1914176941dd23a590a547d609760d9fa65ebe5f4279e52958f12ae066e",
+  "工程记录/Temp/trims.npz": "95378e92e36d0858f31c8d5bde27bb68fad3f61292ab3ace875399ad9262e462",
+  "工程记录/Body/D.npy": "5f155aad1fc6c4910e19b3739812217c74424ad3ba5293f2801cc92e3859984a",
+  "工程记录/Body/body-D.npz": "8bf4293ffa588604306a1782681f8706f62e592e3fbf5d056e47f44785560902",
+  "工程记录/Body/body-index.npz": "3c3e11a8f27ff9f3eaf46b8a83ac8c23b249c343965b7493fedc8415a7508d23",
+  "工程记录/Tools/boards.py": "bf84a332f4c86945e84cfbd92f6d56c7ff445d176a61d33d4eaa172c3908d4f0",
+  "工程记录/Tools/capture.py": "ea067de242c0970cdeef0a02964144af7e9942fa959fa6c98f7a182aa0299ce5",
+  "工程记录/Tools/cross.py": "7d301db86ba7a2aeb9e713b4cdd19dababc6dfa9d38fdbd180029f6f8dec957c",
+  "工程记录/Tools/measure.py": "0ce21269115772b7b84ff108d75d85f5fd9368ec6c8d68e24e95b9614cfcfd00",
+  "工程记录/Tools/relief.py": "7f28a2e9e2208d79179495b0af42649d1cce97c3f5ef0df9328c74358ea7613a",
+  "工程记录/Tools/reopen.py": "6663899775da2c7781551f1ba2596196b0919d589fb0ac1c2c59e8cb929eb9a0",
+  "工程记录/Tools/showroom.py": "6096f3ee81ad9fdcd41e720a7d8338e5c27733106fc3faa2a7d7f5d14102a446",
+  "工程记录/Tools/tailor.py": "2947734e9905a0148a99fded05e2ce0b7c6e1e01d5eb24b3ec1135f6facc2964",
+  "工程记录/Tools/trims.py": "9d6fb4c7f3ac06057b04027f83a41413cac112ad8c4b1dc0eee07e78a73ec4ff",
+  "工程记录/Web/build.py": "5b570b423a981152a8108d706fa7eb2a1d5caab1143ae8ce7b4366c2b4c67a8b",
+  "工程记录/Web/compare.html": "c47c4c28834683706c9a6a866e54b8e646a9bf8a8d3e7e8c35bc1f12e788cf0e",
+  "工程记录/Body/build_d.py": "3544ae9f11664291b96677b86b22eb5889839eab624f1094f471923800df06e7",
+  "工程记录/Body/notes.py": "ee736c659cd1779017e65b4da0296de7a239a3844d6b8d1b68d59eb3088fa68c",
+  "工程记录/Body/verify.py": "66df30211c49cca21a5186b0487c49f6b2ae5a4be9fb24193a51ac30f2e857a3",
+  "工程记录/MotionProbe/probe.py": "4cc61d4c7261e0c91ef4d9736b747ab775d4df4dd5021a37256546a9b9e8420c"
+ }
+}

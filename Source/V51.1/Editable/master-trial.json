@@ -1,0 +1,516 @@
+{
+ "role": "master",
+ "source_sha256": "e567d5f8fbef429f4c73a0b72db1ee1b57136b112a85c421f509729fe16e26ef",
+ "targets": {
+  "fit-O.npz": "d34bf40a961f436b19785f670e4b72f8216c15cd956103fb9f626e5e5c0ad06d",
+  "fit-1.npz": "612929681ede8987b0957e24dd8978e031b3dfabef7fa1b3b7f9bd72f954e33f",
+  "fit-2.npz": "3f9d3697c4f1306a7b746e5245bc47de0d60636878bcf61dc32fff5cbeaf8bea",
+  "fit-3.npz": "07a1a1914176941dd23a590a547d609760d9fa65ebe5f4279e52958f12ae066e"
+ },
+ "source": "V50.1\\Blender\\master.blend",
+ "controller": "V511_Model",
+ "alignment": {
+  "Game_0935": "47 · 运行索引 · Game_0935",
+  "Game_0936": "47 · 运行索引 · Game_0936",
+  "Game_0937": "47 · 运行索引 · Game_0937",
+  "Game_0938": "47 · 运行索引 · Game_0938",
+  "Game_0939": "47 · 运行索引 · Game_0939",
+  "Game_0940": "47 · 运行索引 · Game_0940",
+  "Game_0941": "47 · 运行索引 · Game_0941",
+  "Game_0942": "47 · 运行索引 · Game_0942",
+  "Game_0943": "50 · 运行索引 · Game_0943",
+  "Game_0944": "47 · 运行索引 · Game_0944",
+  "Game_0945": "47 · 运行索引 · Game_0945",
+  "Game_0946": "47 · 运行索引 · Game_0946",
+  "Game_0947": "47 · 运行索引 · Game_0947",
+  "Game_0948": "47 · 运行索引 · Game_0948",
+  "Game_0949": "47 · 运行索引 · Game_0949",
+  "Game_0950": "47 · 运行索引 · Game_0950",
+  "Game_0951": "47 · 运行索引 · Game_0951",
+  "Game_0952": "47 · 运行索引 · Game_0952",
+  "Game_0953": "47 · 运行索引 · Game_0953",
+  "Game_0954": "47 · 运行索引 · Game_0954",
+  "Game_0955": "47 · 运行索引 · Game_0955",
+  "Game_0956": "47 · 运行索引 · Game_0956",
+  "Game_0957": "47 · 运行索引 · Game_0957",
+  "Game_0958": "47 · 运行索引 · Game_0958",
+  "Game_0959": "47 · 运行索引 · Game_0959",
+  "Game_0960": "47 · 运行索引 · Game_0960",
+  "Game_0965": "47 · 运行索引 · Game_0965",
+  "Game_0966": "47 · 运行索引 · Game_0966"
+ },
+ "omitted": {
+  "Game_0612": "native high-resolution mesh, curve or unequal point order",
+  "Game_0613": "native high-resolution mesh, curve or unequal point order",
+  "Game_0614": "native high-resolution mesh, curve or unequal point order",
+  "Game_0633": "native high-resolution mesh, curve or unequal point order",
+  "Game_0634": "native high-resolution mesh, curve or unequal point order",
+  "Game_0635": "native high-resolution mesh, curve or unequal point order",
+  "Game_0636": "native high-resolution mesh, curve or unequal point order",
+  "Game_0637": "native high-resolution mesh, curve or unequal point order",
+  "Game_0656": "native high-resolution mesh, curve or unequal point order",
+  "Game_0657": "native high-resolution mesh, curve or unequal point order",
+  "Game_0658": "native high-resolution mesh, curve or unequal point order",
+  "Game_0659": "native high-resolution mesh, curve or unequal point order",
+  "Game_0660": "native high-resolution mesh, curve or unequal point order",
+  "Game_0679": "native high-resolution mesh, curve or unequal point order",
+  "Game_0680": "native high-resolution mesh, curve or unequal point order",
+  "Game_0681": "native high-resolution mesh, curve or unequal point order",
+  "Game_0682": "native high-resolution mesh, curve or unequal point order",
+  "Game_0683": "native high-resolution mesh, curve or unequal point order",
+  "Game_0702": "native high-resolution mesh, curve or unequal point order",
+  "Game_0703": "native high-resolution mesh, curve or unequal point order",
+  "Game_0704": "native high-resolution mesh, curve or unequal point order",
+  "Game_0705": "native high-resolution mesh, curve or unequal point order",
+  "Game_0706": "native high-resolution mesh, curve or unequal point order",
+  "Game_0725": "native high-resolution mesh, curve or unequal point order",
+  "Game_0726": "native high-resolution mesh, curve or unequal point order",
+  "Game_0729": "native high-resolution mesh, curve or unequal point order",
+  "Game_0730": "native high-resolution mesh, curve or unequal point order",
+  "Game_0731": "native high-resolution mesh, curve or unequal point order",
+  "Game_0750": "native high-resolution mesh, curve or unequal point order",
+  "Game_0751": "native high-resolution mesh, curve or unequal point order",
+  "Game_0752": "native high-resolution mesh, curve or unequal point order",
+  "Game_0753": "native high-resolution mesh, curve or unequal point order",
+  "Game_0754": "native high-resolution mesh, curve or unequal point order",
+  "Game_0773": "native high-resolution mesh, curve or unequal point order",
+  "Game_0774": "native high-resolution mesh, curve or unequal point order",
+  "Game_0775": "native high-resolution mesh, curve or unequal point order",
+  "Game_0776": "native high-resolution mesh, curve or unequal point order",
+  "Game_0777": "native high-resolution mesh, curve or unequal point order",
+  "Game_0796": "native high-resolution mesh, curve or unequal point order",
+  "Game_0797": "native high-resolution mesh, curve or unequal point order",
+  "Game_0798": "native high-resolution mesh, curve or unequal point order",
+  "Game_0799": "native high-resolution mesh, curve or unequal point order",
+  "Game_0800": "native high-resolution mesh, curve or unequal point order",
+  "Game_0819": "native high-resolution mesh, curve or unequal point order",
+  "Game_0820": "native high-resolution mesh, curve or unequal point order",
+  "Game_0821": "native high-resolution mesh, curve or unequal point order",
+  "Game_0822": "native high-resolution mesh, curve or unequal point order",
+  "Game_0823": "native high-resolution mesh, curve or unequal point order",
+  "Game_0842": "native high-resolution mesh, curve or unequal point order",
+  "Game_0843": "native high-resolution mesh, curve or unequal point order",
+  "Game_0845": "native high-resolution mesh, curve or unequal point order",
+  "Game_0846": "native high-resolution mesh, curve or unequal point order",
+  "Game_0847": "native high-resolution mesh, curve or unequal point order",
+  "Game_0969": "native high-resolution mesh, curve or unequal point order",
+  "Game_0970": "native high-resolution mesh, curve or unequal point order"
+ },
+ "objects": {
+  "Game_0000": {
+   "name": "视频补件 · 白色三角肩章",
+   "count": 546,
+   "default_max_mm": 0.0001490581635152921,
+   "singular_responses": 0
+  },
+  "Game_0001": {
+   "name": "腰袢座 · 腰袢 · 蓝黑皮革",
+   "count": 216,
+   "default_max_mm": 0.00023946401779539883,
+   "singular_responses": 0
+  },
+  "Game_0002": {
+   "name": "腰袢座 · 腰袢 · 银丝",
+   "count": 216,
+   "default_max_mm": 0.00023946401779539883,
+   "singular_responses": 0
+  },
+  "Game_0003": {
+   "name": "腰袢座 · 腰袢 · 星结",
+   "count": 10,
+   "default_max_mm": 0.00023946401779539883,
+   "singular_responses": 0
+  },
+  "Game_0004": {
+   "name": "腰袢座 · 腰袢 · 蓝黑皮革.001",
+   "count": 216,
+   "default_max_mm": 0.00023946401779539883,
+   "singular_responses": 0
+  },
+  "Game_0005": {
+   "name": "腰袢座 · 腰袢 · 银丝.001",
+   "count": 216,
+   "default_max_mm": 0.00023946401779539883,
+   "singular_responses": 0
+  },
+  "Game_0006": {
+   "name": "腰袢座 · 腰袢 · 星结.001",
+   "count": 10,
+   "default_max_mm": 0.00023946401779539883,
+   "singular_responses": 0
+  },
+  "Game_0007": {
+   "name": "腰袢座 · 背部合扣",
+   "count": 10,
+   "default_max_mm": 0.00023946401779539883,
+   "singular_responses": 0
+  },
+  "Game_0008": {
+   "name": "腰袢座 · 背部合扣 · 蓝珐琅",
+   "count": 10,
+   "default_max_mm": 0.00023946401779539883,
+   "singular_responses": 0
+  },
+  "Game_0610": {
+   "name": "腰部悬扣",
+   "count": 312,
+   "default_max_mm": 0.00023888378927949816,
+   "singular_responses": 0
+  },
+  "Game_0611": {
+   "name": "腰扣 · 星芒",
+   "count": 10,
+   "default_max_mm": 0.00023888378927949816,
+   "singular_responses": 0
+  },
+  "Game_0727": {
+   "name": "腰部悬扣.001",
+   "count": 312,
+   "default_max_mm": 0.00023888378927949816,
+   "singular_responses": 0
+  },
+  "Game_0728": {
+   "name": "腰扣 · 星芒.001",
+   "count": 10,
+   "default_max_mm": 0.00023888378927949816,
+   "singular_responses": 0
+  },
+  "Game_0935": {
+   "name": "31 · 白色内袖.L",
+   "count": 270,
+   "default_max_mm": 0.00012300511298235506,
+   "singular_responses": 0
+  },
+  "Game_0936": {
+   "name": "31 · 白色内袖.R",
+   "count": 270,
+   "default_max_mm": 0.00012296633212827146,
+   "singular_responses": 0
+  },
+  "Game_0937": {
+   "name": "31 · 肩部翻领与兜帽",
+   "count": 1195,
+   "default_max_mm": 0.0001490581635152921,
+   "singular_responses": 0
+  },
+  "Game_0938": {
+   "name": "31 · 连肩长袖.L",
+   "count": 937,
+   "default_max_mm": 0.0001490581635152921,
+   "singular_responses": 0
+  },
+  "Game_0939": {
+   "name": "31 · 连肩长袖.R",
+   "count": 924,
+   "default_max_mm": 0.00012737007637042552,
+   "singular_responses": 0
+  },
+  "Game_0940": {
+   "name": "31 · 钴蓝开襟与后腰",
+   "count": 2530,
+   "default_max_mm": 0.00014077457308303565,
+   "singular_responses": 0
+  },
+  "Game_0941": {
+   "name": "31 · 阔口袖筒.L",
+   "count": 297,
+   "default_max_mm": 6.666604895144701e-05,
+   "singular_responses": 0
+  },
+  "Game_0942": {
+   "name": "31 · 阔口袖筒.R",
+   "count": 297,
+   "default_max_mm": 0.00012289224832784384,
+   "singular_responses": 0
+  },
+  "Game_0943": {
+   "name": "35 · 肩缝 · 肩袖与开襟内侧衔接",
+   "count": 208,
+   "default_max_mm": 0.00014077457308303565,
+   "singular_responses": 0
+  },
+  "Game_0944": {
+   "name": "31 · 侧裙与深色拼接",
+   "count": 1498,
+   "default_max_mm": 0.00011944189463974908,
+   "singular_responses": 0
+  },
+  "Game_0945": {
+   "name": "31 · 挂领刺绣与内扣",
+   "count": 634,
+   "default_max_mm": 0.0001201370032504201,
+   "singular_responses": 0
+  },
+  "Game_0946": {
+   "name": "31 · 挂颈内裙与裙摆",
+   "count": 2492,
+   "default_max_mm": 0.00023888378927949816,
+   "singular_responses": 0
+  },
+  "Game_0947": {
+   "name": "31 · 立领与挂颈胸片",
+   "count": 441,
+   "default_max_mm": 0.00024257332552224398,
+   "singular_responses": 0
+  },
+  "Game_0948": {
+   "name": "31 · 右叶 · 双折领巾",
+   "count": 225,
+   "default_max_mm": 0.0001201370032504201,
+   "singular_responses": 0
+  },
+  "Game_0949": {
+   "name": "31 · 左叶 · 双折领巾",
+   "count": 198,
+   "default_max_mm": 0.00012014061212539673,
+   "singular_responses": 0
+  },
+  "Game_0950": {
+   "name": "31 · 蓝缎飘带",
+   "count": 264,
+   "default_max_mm": 0.00012039753346471116,
+   "singular_responses": 0
+  },
+  "Game_0951": {
+   "name": "31 · 下摆铆钉及衬条",
+   "count": 210,
+   "default_max_mm": 6.322027184069157e-05,
+   "singular_responses": 0
+  },
+  "Game_0952": {
+   "name": "31 · 侧腰银星连接件",
+   "count": 468,
+   "default_max_mm": 0.00011920928955078125,
+   "singular_responses": 0
+  },
+  "Game_0953": {
+   "name": "31 · 斜襟链与扣结",
+   "count": 5440,
+   "default_max_mm": 0.00011922384146600962,
+   "singular_responses": 0
+  },
+  "Game_0954": {
+   "name": "31 · 肩袖吊扣.R",
+   "count": 1189,
+   "default_max_mm": 7.487740367650986e-05,
+   "singular_responses": 0
+  },
+  "Game_0955": {
+   "name": "31 · 袖箍与星扣.L",
+   "count": 453,
+   "default_max_mm": 3.0719529604539275e-05,
+   "singular_responses": 0
+  },
+  "Game_0956": {
+   "name": "31 · 袖箍与星扣.R",
+   "count": 1066,
+   "default_max_mm": 0.00012289224832784384,
+   "singular_responses": 0
+  },
+  "Game_0957": {
+   "name": "31 · 银星胸针与穿环",
+   "count": 3011,
+   "default_max_mm": 0.0001201370032504201,
+   "singular_responses": 0
+  },
+  "Game_0958": {
+   "name": "31 · 领缘肩扣",
+   "count": 613,
+   "default_max_mm": 0.00011920928955078125,
+   "singular_responses": 0
+  },
+  "Game_0959": {
+   "name": "31 · 及膝袜.L",
+   "count": 314,
+   "default_max_mm": 8.847458839416504,
+   "singular_responses": 0
+  },
+  "Game_0960": {
+   "name": "31 · 及膝袜.R",
+   "count": 313,
+   "default_max_mm": 8.847448348999023,
+   "singular_responses": 0
+  },
+  "Game_0965": {
+   "name": "31 · 袜侧星饰.L",
+   "count": 42,
+   "default_max_mm": 8.847352981567383,
+   "singular_responses": 0
+  },
+  "Game_0966": {
+   "name": "31 · 袜侧星饰.R",
+   "count": 21,
+   "default_max_mm": 8.847322463989258,
+   "singular_responses": 0
+  },
+  "Game_0972": {
+   "name": "47 · 连续基础身体",
+   "count": 18319,
+   "default_max_mm": 43.966407775878906,
+   "singular_responses": 0
+  },
+  "Game_0973": {
+   "name": "47 · 安全裤与翻边",
+   "count": 1287,
+   "default_max_mm": 0.12695257365703583,
+   "singular_responses": 0
+  },
+  "Game_0974": {
+   "name": "50 · 左右袖山弧形贴边",
+   "count": 43,
+   "default_max_mm": 0.00014062662376090884,
+   "singular_responses": 0
+  },
+  "Game_0975": {
+   "name": "50 · 立领接腰与高腰内搭",
+   "count": 1722,
+   "default_max_mm": 0.0024733347818255424,
+   "singular_responses": 0
+  }
+ },
+ "predicted": {
+  "1": {
+   "Game_0000": 0.00012310378951951861,
+   "Game_0001": 0.0,
+   "Game_0002": 0.0,
+   "Game_0003": 0.0,
+   "Game_0004": 0.0,
+   "Game_0005": 0.0,
+   "Game_0006": 0.0,
+   "Game_0007": 0.0,
+   "Game_0008": 0.0,
+   "Game_0610": 3.725290298461914e-06,
+   "Game_0611": 0.0,
+   "Game_0727": 3.725290298461914e-06,
+   "Game_0728": 0.0,
+   "Game_0935": 0.00024033898080233485,
+   "Game_0936": 0.00024027579638641328,
+   "Game_0937": 0.00011920928955078125,
+   "Game_0938": 0.0001228781184181571,
+   "Game_0939": 0.00012019473797408864,
+   "Game_0940": 0.0001201370032504201,
+   "Game_0941": 0.00013328004570212215,
+   "Game_0942": 0.00012377832899801433,
+   "Game_0943": 0.00011920928955078125,
+   "Game_0944": 0.00011920928955078125,
+   "Game_0945": 0.0001201370032504201,
+   "Game_0946": 0.00011920928955078125,
+   "Game_0947": 1.4901161193847656e-05,
+   "Game_0948": 0.00012019473797408864,
+   "Game_0949": 0.0001201370032504201,
+   "Game_0950": 0.0001228781184181571,
+   "Game_0951": 6.143905920907855e-05,
+   "Game_0952": 4.344397530076094e-05,
+   "Game_0953": 0.00012753339251503348,
+   "Game_0954": 0.00012293457984924316,
+   "Game_0955": 0.00012293457984924316,
+   "Game_0956": 0.00013333209790289402,
+   "Game_0957": 0.0001228781184181571,
+   "Game_0958": 2.1073423340567388e-05,
+   "Game_0959": 2.9802322387695312e-05,
+   "Game_0960": 2.9802322387695312e-05,
+   "Game_0965": 3.332001142553054e-05,
+   "Game_0966": 3.3333024475723505e-05,
+   "Game_0972": 0.00013333209790289402,
+   "Game_0973": 0.00011920928955078125,
+   "Game_0974": 1.5359764802269638e-05,
+   "Game_0975": 0.0001341104507446289
+  },
+  "2": {
+   "Game_0000": 0.00012310378951951861,
+   "Game_0001": 0.0,
+   "Game_0002": 0.0,
+   "Game_0003": 0.0,
+   "Game_0004": 0.0,
+   "Game_0005": 0.0,
+   "Game_0006": 0.0,
+   "Game_0007": 0.0,
+   "Game_0008": 0.0,
+   "Game_0610": 3.725290298461914e-06,
+   "Game_0611": 0.0,
+   "Game_0727": 3.725290298461914e-06,
+   "Game_0728": 0.0,
+   "Game_0935": 0.00014915414794813842,
+   "Game_0936": 0.0002402740065008402,
+   "Game_0937": 0.00011920928955078125,
+   "Game_0938": 0.0001228781184181571,
+   "Game_0939": 0.00011920928955078125,
+   "Game_0940": 0.0001201370032504201,
+   "Game_0941": 0.00013328004570212215,
+   "Game_0942": 0.00013328329077921808,
+   "Game_0943": 0.00011920928955078125,
+   "Game_0944": 0.00011920928955078125,
+   "Game_0945": 0.0001201370032504201,
+   "Game_0946": 0.00011920928955078125,
+   "Game_0947": 1.4901161193847656e-05,
+   "Game_0948": 0.0001201370032504201,
+   "Game_0949": 0.00012019473797408864,
+   "Game_0950": 0.0001228781184181571,
+   "Game_0951": 6.143905920907855e-05,
+   "Game_0952": 4.2146846681134775e-05,
+   "Game_0953": 0.0001235679374076426,
+   "Game_0954": 0.00012293457984924316,
+   "Game_0955": 0.00012293457984924316,
+   "Game_0956": 0.00013333209790289402,
+   "Game_0957": 0.0001228781184181571,
+   "Game_0958": 2.1073423340567388e-05,
+   "Game_0959": 2.9802322387695312e-05,
+   "Game_0960": 2.9802322387695312e-05,
+   "Game_0965": 3.332001142553054e-05,
+   "Game_0966": 3.3333024475723505e-05,
+   "Game_0972": 0.00013333209790289402,
+   "Game_0973": 0.00011920928955078125,
+   "Game_0974": 1.5359764802269638e-05,
+   "Game_0975": 0.0001341104507446289
+  },
+  "3": {
+   "Game_0000": 0.00012310378951951861,
+   "Game_0001": 0.0,
+   "Game_0002": 0.0,
+   "Game_0003": 0.0,
+   "Game_0004": 0.0,
+   "Game_0005": 0.0,
+   "Game_0006": 0.0,
+   "Game_0007": 0.0,
+   "Game_0008": 0.0,
+   "Game_0610": 3.725290298461914e-06,
+   "Game_0611": 0.0,
+   "Game_0727": 3.725290298461914e-06,
+   "Game_0728": 0.0,
+   "Game_0935": 0.00013484572991728783,
+   "Game_0936": 0.00024029026099015027,
+   "Game_0937": 0.00011920928955078125,
+   "Game_0938": 0.0001228781184181571,
+   "Game_0939": 0.00011926748265977949,
+   "Game_0940": 0.0001201370032504201,
+   "Game_0941": 0.00013333209790289402,
+   "Game_0942": 0.00013328004570212215,
+   "Game_0943": 0.00011920928955078125,
+   "Game_0944": 0.00011920928955078125,
+   "Game_0945": 0.0001201370032504201,
+   "Game_0946": 0.00011920928955078125,
+   "Game_0947": 1.4901161193847656e-05,
+   "Game_0948": 0.0001201370032504201,
+   "Game_0949": 0.0001201370032504201,
+   "Game_0950": 0.0001228781184181571,
+   "Game_0951": 6.143905920907855e-05,
+   "Game_0952": 4.842877388000488e-05,
+   "Game_0953": 0.00012753339251503348,
+   "Game_0954": 0.00012293457984924316,
+   "Game_0955": 0.00013328004570212215,
+   "Game_0956": 0.00013333209790289402,
+   "Game_0957": 0.0001228781184181571,
+   "Game_0958": 2.1073423340567388e-05,
+   "Game_0959": 2.9802322387695312e-05,
+   "Game_0960": 2.9802322387695312e-05,
+   "Game_0965": 3.332001142553054e-05,
+   "Game_0966": 3.3333024475723505e-05,
+   "Game_0972": 0.00013333209790289402,
+   "Game_0973": 0.00011920928955078125,
+   "Game_0974": 1.5359764802269638e-05,
+   "Game_0975": 0.0001341104507446289
+  }
+ },
+ "reopened": {},
+ "skeleton": "705144281d3511d8895856cab55e0242ecfb88a40ae1259841c00d67144bc4f7"
+}
