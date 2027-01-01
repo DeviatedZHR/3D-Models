@@ -1,9 +1,0 @@
-{
-  "transferred_vertices": 283,
-  "vertex_count": 2088,
-  "max_influences": 4,
-  "max_distance_mm": 9.029800458660594e-07,
-  "n_test_frames": 172,
-  "max_edge_ratio": 1.4595346302899563,
-  "method": "on >4-influence vertices only, combine the smallest secondary thigh twist with its ipsilateral primary. Pose comparison against shortlow for F000..171. Untested opposing thigh twist animations may differ."
-}
