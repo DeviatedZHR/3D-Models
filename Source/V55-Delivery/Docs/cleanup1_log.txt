@@ -1,0 +1,14 @@
+﻿00:00.438  blend            | Read blend: "D:\model\V55-Delivery\Work\基石少女-V55-GameReady-Work.blend"
+removed: 6
+  - B1 · 白裙下摆驱动源.002 3654 polys
+  - V53.6 / seam targets / 0943.001 116 polys
+  - V53.6 · 定位参考 / 0937.001 1593 polys
+  - V53.6 · 定位参考 / 0938.001 1558 polys
+  - V53.6 · 定位参考 / 0939.001 1549 polys
+  - V53.6 · 定位参考 / 0940.001 3408 polys
+remaining meshes in B1: 129
+信息: 已另存为 "基石少女-V55-GameReady-Work.blend"
+saved work copy
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

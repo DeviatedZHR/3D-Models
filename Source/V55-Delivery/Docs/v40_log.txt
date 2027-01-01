@@ -1,0 +1,30 @@
+﻿00:00.453  blend            | Read blend: "D:\model\基石少女-V40-游戏运行版.blend"
+===V40_BEGIN===
+{
+ "scenes": [
+  {
+   "name": "40 | Keystone · Game · LOD0",
+   "meshes": 142,
+   "verts": 83206,
+   "polys": 138380,
+   "shapekeys": 437
+  }
+ ],
+ "meta": {
+  "mesh_blocks": 142,
+  "materials": 67,
+  "armatures": [
+   "Keystone_Deform"
+  ],
+  "images": [
+   "31 · Material_lower_body",
+   "31 · Material_upper_body",
+   "Render Result",
+   "T_actor_endminf_face_01_D.png"
+  ]
+ }
+}
+===V40_END===
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

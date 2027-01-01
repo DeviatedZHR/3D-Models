@@ -1,0 +1,15 @@
+﻿===ADDONS_BEGIN===
+[
+ "bl_pkg",
+ "cycles",
+ "io_anim_bvh",
+ "io_curve_svg",
+ "io_mesh_uv_layout",
+ "io_scene_fbx",
+ "io_scene_gltf2",
+ "pose_library"
+]
+===ADDONS_END===
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

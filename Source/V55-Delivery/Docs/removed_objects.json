@@ -1,0 +1,71 @@
+{
+ "removed": [
+  {
+   "name": "B1 · 白裙下摆驱动源.002",
+   "data_block": "AR2 / Dress.001",
+   "polys": 3654,
+   "verts": 3339,
+   "shapekeys": 15,
+   "materials": [
+    "V52.1 · 雪白 · 柔缎.001"
+   ],
+   "hide_render": true
+  },
+  {
+   "name": "V53.6 / seam targets / 0943.001",
+   "data_block": "G2_Game_0943 · mesh.002",
+   "polys": 116,
+   "verts": 208,
+   "shapekeys": 25,
+   "materials": [
+    "35 · 肩缝 / 藏蓝衬布.001"
+   ],
+   "hide_render": true
+  },
+  {
+   "name": "V53.6 · 定位参考 / 0937.001",
+   "data_block": "AR2 / 0937.001",
+   "polys": 1593,
+   "verts": 1195,
+   "shapekeys": 22,
+   "materials": [
+    "V52.3 · 钴蓝 / 细缎折边 · G2.001"
+   ],
+   "hide_render": true
+  },
+  {
+   "name": "V53.6 · 定位参考 / 0938.001",
+   "data_block": "G2_Game_0938 · mesh.001",
+   "polys": 1558,
+   "verts": 1207,
+   "shapekeys": 30,
+   "materials": [
+    "V52.1 · 钴蓝长袖.001"
+   ],
+   "hide_render": true
+  },
+  {
+   "name": "V53.6 · 定位参考 / 0939.001",
+   "data_block": "G2_Game_0939 · mesh.001",
+   "polys": 1549,
+   "verts": 1194,
+   "shapekeys": 29,
+   "materials": [
+    "V52.1 · 钴蓝长袖.001"
+   ],
+   "hide_render": true
+  },
+  {
+   "name": "V53.6 · 定位参考 / 0940.001",
+   "data_block": "AR2 / 0940.004",
+   "polys": 3408,
+   "verts": 2561,
+   "shapekeys": 73,
+   "materials": [
+    "V52.1 · 钴蓝外裙.001"
+   ],
+   "hide_render": true
+  }
+ ],
+ "remaining_meshes": 129
+}
