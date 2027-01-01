@@ -1,0 +1,44 @@
+{
+ "source": "077b52fd241f49657aede7b87209242012f9c06b272c157a09b21205cb75546d",
+ "blender": "5.3.1",
+ "scenes": {
+  "AH0": "01  A / H0   原版",
+  "AH1T1": "02  A / H1T1   清简圆环",
+  "AH1T2": "03  A / H1T2   清简圆环",
+  "AH1T3": "04  A / H1T3   清简圆环",
+  "AH2T1": "05  A / H2T1   立体棱面",
+  "AH2T2": "06  A / H2T2   立体棱面",
+  "AH2T3": "07  A / H2T3   立体棱面",
+  "AH3T1": "08  A / H3T1   综合",
+  "AH3T2": "09  A / H3T2   综合",
+  "AH3T3": "10  A / H3T3   综合",
+  "RH0": "11  R / H0   原版",
+  "RH1T1": "12  R / H1T1   清简圆环",
+  "RH1T2": "13  R / H1T2   清简圆环",
+  "RH1T3": "14  R / H1T3   清简圆环",
+  "RH2T1": "15  R / H2T1   立体棱面",
+  "RH2T2": "16  R / H2T2   立体棱面",
+  "RH2T3": "17  R / H2T3   立体棱面",
+  "RH3T1": "18  R / H3T1   综合",
+  "RH3T2": "19  R / H3T2   综合",
+  "RH3T3": "20  R / H3T3   综合"
+ },
+ "inputs": {
+  "Ink/Blue.png": "30c7de972cc4874f001e1e171770bc2db35a08b5cba8d65890d053c930603039",
+  "Ink/T1.png": "65ed626104f61561ed7e467a397a86f5413d2ac6e7ba3d8aa76058271e3e5c55",
+  "Ink/T2.png": "902b1678e9f82cda35be95cd23c1625e2dd63dbdd52760da490c3c1b9c57bf59",
+  "Ink/T3.png": "558f30548dd2ba8d7de8e5ed78ed2c83d1145279a3446292e001786d2dba433c",
+  "Tools/make.py": "498bb028a4efa4ff60fabe355e9669440694c4d875cd22a9f0c8b1d8f648c313",
+  "Tools/brooch.py": "8d73b2059465ba78b1bcf218624dae2a92ad1c117af89861f156993cbc9f323b",
+  "Tools/silk.py": "2bc989545428f3569d3cbb0b0884181a78b745bf2f99becb46feb1c42bc80123",
+  "Tools/materials.py": "df5e4b278232dcee6324df2b81a68d62d7370eace34de07e0916bfe6de6e2e85",
+  "Tools/rig.py": "610baef0608fac0c343c0ba6447ed3673f6ecf223751cce284a19d6b4e4d3d88"
+ },
+ "underlayUV": {
+  "A0940": 165,
+  "A0937": 309,
+  "R0940": 165,
+  "R0937": 309
+ },
+ "sha256": "0d49a0da8cceae3657826435d9d63300537287fb01cfd8ba65aa08b1d969cb98"
+}
