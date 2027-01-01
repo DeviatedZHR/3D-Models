@@ -1,0 +1,1745 @@
+{
+ "31 · 肩部翻领与兜帽": {
+  "n": 1195,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 14,
+  "mods": [
+   [
+    "36 · 同步蒙皮 / A 站姿逆解",
+    "ARMATURE",
+    true,
+    true,
+    "RIG_FEMEND"
+   ],
+   [
+    "47 · 00 · 运行蒙皮对齐",
+    "NODES",
+    false,
+    false,
+    ""
+   ],
+   [
+    "50 · 缝合 | 35 · 肩缝 · 肩袖与开襟内侧衔接",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.R",
+    0.5080695748329163
+   ],
+   [
+    "DEF-UpperArm_1.R",
+    0.49193042516708374
+   ]
+  ]
+ },
+ "47 · 运行索引 · Game_0937": {
+  "n": 1195,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 0,
+  "shape_count": 5,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "47 · 运行姿态参考 156"
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.R",
+    0.5080695748329163
+   ],
+   [
+    "DEF-UpperArm_1.R",
+    0.49193042516708374
+   ]
+  ]
+ },
+ "31 · 连肩长袖.L": {
+  "n": 937,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 245,
+  "mods": [
+   [
+    "36 · 同步蒙皮 / A 站姿逆解",
+    "ARMATURE",
+    true,
+    true,
+    "RIG_FEMEND"
+   ],
+   [
+    "44 · 局部接触 | 0938",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "47 · 00 · 运行蒙皮对齐",
+    "NODES",
+    false,
+    false,
+    ""
+   ],
+   [
+    "50 · 缝合 | 35 · 肩缝 · 肩袖与开襟内侧衔接",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "39.5 · 肘区 · 响应权重",
+   "39.5 · 袖口 · 响应权重",
+   "39.5 · 袖根 · 响应权重",
+   "39.5 · 袖身 · 响应权重",
+   "DEF-Chest",
+   "DEF-Forearm_1.L",
+   "DEF-Shoulder.L",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_2.L",
+   "V36-Rigid-Forearm_2.L",
+   "V36-Rigid-UpperArm_1.L"
+  ],
+  "extra": [
+   "39.5 · 肘区 · 响应权重",
+   "39.5 · 袖口 · 响应权重",
+   "39.5 · 袖根 · 响应权重",
+   "39.5 · 袖身 · 响应权重"
+  ],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Forearm_1.L",
+   "DEF-Shoulder.L",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_2.L",
+   "V36-Rigid-Forearm_2.L",
+   "V36-Rigid-UpperArm_1.L",
+   "39.5 · 袖根 · 响应权重",
+   "39.5 · 肘区 · 响应权重",
+   "39.5 · 袖身 · 响应权重",
+   "39.5 · 袖口 · 响应权重"
+  ],
+  "first": [
+   [
+    "39.5 · 袖根 · 响应权重",
+    1.0
+   ],
+   [
+    "DEF-Shoulder.L",
+    0.1544272005558014
+   ],
+   [
+    "DEF-UpperArm_1.L",
+    0.300398588180542
+   ],
+   [
+    "V36-Rigid-UpperArm_1.L",
+    0.545174241065979
+   ]
+  ]
+ },
+ "47 · 运行索引 · Game_0938": {
+  "n": 937,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 0,
+  "shape_count": 19,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "47 · 运行姿态参考 156"
+   ],
+   [
+    "44 · 局部接触 | 0938",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Forearm_1.L",
+   "DEF-Shoulder.L",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_2.L",
+   "Sleeve_938_1",
+   "Sleeve_938_2",
+   "V36-Rigid-Forearm_2.L",
+   "V36-Rigid-UpperArm_1.L"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Forearm_1.L",
+   "DEF-Shoulder.L",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_2.L",
+   "V36-Rigid-Forearm_2.L",
+   "V36-Rigid-UpperArm_1.L",
+   "Sleeve_938_1",
+   "Sleeve_938_2"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.L",
+    0.1544272005558014
+   ],
+   [
+    "DEF-UpperArm_1.L",
+    0.300398588180542
+   ],
+   [
+    "V36-Rigid-UpperArm_1.L",
+    0.545174241065979
+   ]
+  ]
+ },
+ "31 · 连肩长袖.R": {
+  "n": 924,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 221,
+  "mods": [
+   [
+    "36 · 同步蒙皮 / A 站姿逆解",
+    "ARMATURE",
+    true,
+    true,
+    "RIG_FEMEND"
+   ],
+   [
+    "44 · 局部接触 | 0939",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "47 · 00 · 运行蒙皮对齐",
+    "NODES",
+    false,
+    false,
+    ""
+   ],
+   [
+    "50 · 缝合 | 35 · 肩缝 · 肩袖与开襟内侧衔接",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "39.5 · 肘区 · 响应权重",
+   "39.5 · 袖口 · 响应权重",
+   "39.5 · 袖根 · 响应权重",
+   "39.5 · 袖身 · 响应权重",
+   "DEF-Chest",
+   "DEF-Forearm_1.R",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.R",
+   "DEF-UpperArm_2.R",
+   "V36-Rigid-Forearm_2.R",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [
+   "39.5 · 肘区 · 响应权重",
+   "39.5 · 袖口 · 响应权重",
+   "39.5 · 袖根 · 响应权重",
+   "39.5 · 袖身 · 响应权重"
+  ],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Forearm_1.R",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.R",
+   "DEF-UpperArm_2.R",
+   "V36-Rigid-Forearm_2.R",
+   "V36-Rigid-UpperArm_1.R",
+   "39.5 · 袖根 · 响应权重",
+   "39.5 · 肘区 · 响应权重",
+   "39.5 · 袖身 · 响应权重",
+   "39.5 · 袖口 · 响应权重"
+  ],
+  "first": [
+   [
+    "V36-Rigid-Forearm_2.R",
+    1.0
+   ],
+   [
+    "39.5 · 袖身 · 响应权重",
+    0.6060622930526733
+   ],
+   [
+    "39.5 · 袖口 · 响应权重",
+    0.39393770694732666
+   ]
+  ]
+ },
+ "47 · 运行索引 · Game_0939": {
+  "n": 924,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 0,
+  "shape_count": 19,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "47 · 运行姿态参考 156"
+   ],
+   [
+    "44 · 局部接触 | 0939",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Forearm_1.R",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.R",
+   "DEF-UpperArm_2.R",
+   "Sleeve_939_1",
+   "Sleeve_939_2",
+   "V36-Rigid-Forearm_2.R",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Forearm_1.R",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.R",
+   "DEF-UpperArm_2.R",
+   "V36-Rigid-Forearm_2.R",
+   "V36-Rigid-UpperArm_1.R",
+   "Sleeve_939_1",
+   "Sleeve_939_2"
+  ],
+  "first": [
+   [
+    "V36-Rigid-Forearm_2.R",
+    0.7300000190734863
+   ],
+   [
+    "Sleeve_939_1",
+    0.08071822673082352
+   ],
+   [
+    "Sleeve_939_2",
+    0.18928177654743195
+   ]
+  ]
+ },
+ "31 · 钴蓝开襟与后腰": {
+  "n": 2530,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 538,
+  "mods": [
+   [
+    "36 · 同步蒙皮 / A 站姿逆解",
+    "ARMATURE",
+    true,
+    true,
+    "RIG_FEMEND"
+   ],
+   [
+    "44 · 局部接触 | 0940",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "47 · 00 · 运行蒙皮对齐",
+    "NODES",
+    false,
+    false,
+    ""
+   ],
+   [
+    "50 · 缝合 | 35 · 肩缝 · 肩袖与开襟内侧衔接",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-clothes_yifu_a_1_jnt.L",
+   "DEF-clothes_yifu_a_1_jnt.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-clothes_yifu_a_1_jnt.L",
+   "DEF-clothes_yifu_a_1_jnt.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Chest",
+    0.21884039044380188
+   ],
+   [
+    "DEF-Shoulder.R",
+    0.5121496915817261
+   ],
+   [
+    "DEF-UpperArm_1.R",
+    0.26900994777679443
+   ]
+  ]
+ },
+ "47 · 运行索引 · Game_0940": {
+  "n": 2530,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 0,
+  "shape_count": 40,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "47 · 运行姿态参考 156"
+   ],
+   [
+    "44 · 局部接触 | 0940",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "Drape_940_0_1",
+   "Drape_940_0_2",
+   "Drape_940_1_1",
+   "Drape_940_1_2",
+   "Drape_940_2_1",
+   "Drape_940_2_2",
+   "Drape_940_3_1",
+   "Drape_940_3_2",
+   "Drape_940_4_1",
+   "Drape_940_4_2",
+   "Drape_940_5_1",
+   "Drape_940_5_2",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R",
+   "Drape_940_0_1",
+   "Drape_940_0_2",
+   "Drape_940_1_1",
+   "Drape_940_1_2",
+   "Drape_940_2_1",
+   "Drape_940_2_2",
+   "Drape_940_3_1",
+   "Drape_940_3_2",
+   "Drape_940_4_1",
+   "Drape_940_4_2",
+   "Drape_940_5_1",
+   "Drape_940_5_2"
+  ],
+  "first": [
+   [
+    "DEF-Chest",
+    0.21884039044380188
+   ],
+   [
+    "DEF-Shoulder.R",
+    0.5121496915817261
+   ],
+   [
+    "DEF-UpperArm_1.R",
+    0.26900994777679443
+   ]
+  ]
+ },
+ "35 · 肩缝 · 肩袖与开襟内侧衔接": {
+  "n": 208,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 25,
+  "mods": [
+   [
+    "36 · 同步蒙皮 / A 站姿逆解",
+    "ARMATURE",
+    true,
+    true,
+    "RIG_FEMEND"
+   ],
+   [
+    "50 · 接条运行对齐",
+    "NODES",
+    false,
+    false,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.L",
+    0.4405226409435272
+   ],
+   [
+    "DEF-UpperArm_1.L",
+    0.5594773292541504
+   ]
+  ]
+ },
+ "50 · 运行索引 · Game_0943": {
+  "n": 208,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 0,
+  "shape_count": 11,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "47 · 运行姿态参考 156"
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R",
+   "DEF-Chest.001",
+   "DEF-Shoulder.L.001",
+   "DEF-Shoulder.R.001",
+   "DEF-UpperArm_1.L.001",
+   "DEF-UpperArm_1.R.001",
+   "V36-Rigid-UpperArm_1.L.001",
+   "V36-Rigid-UpperArm_1.R.001"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.L",
+    0.4405226409435272
+   ],
+   [
+    "DEF-UpperArm_1.L",
+    0.5594773292541504
+   ]
+  ]
+ },
+ "31 · 挂颈内裙与裙摆": {
+  "n": 2492,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 527,
+  "mods": [
+   [
+    "36 · 同步蒙皮 / A 站姿逆解",
+    "ARMATURE",
+    true,
+    true,
+    "RIG_FEMEND"
+   ],
+   [
+    "44 · 局部接触 | 0946",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "47 · 00 · 运行蒙皮对齐",
+    "NODES",
+    false,
+    false,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-clothes_yifu_a_1_jnt.L",
+   "DEF-clothes_yifu_a_1_jnt.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-clothes_yifu_a_1_jnt.L",
+   "DEF-clothes_yifu_a_1_jnt.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R"
+  ],
+  "first": [
+   [
+    "DEF-Spine",
+    0.18681292235851288
+   ],
+   [
+    "DEF-Thigh_1.R",
+    0.4646229147911072
+   ],
+   [
+    "DEF-clothes_yifu_c_1_jnt.R",
+    0.34856414794921875
+   ]
+  ]
+ },
+ "47 · 运行索引 · Game_0946": {
+  "n": 2492,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 0,
+  "shape_count": 44,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "47 · 运行姿态参考 156"
+   ],
+   [
+    "44 · 局部接触 | 0946",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "Drape_946_0_1",
+   "Drape_946_0_2",
+   "Drape_946_1_1",
+   "Drape_946_1_2",
+   "Drape_946_2_1",
+   "Drape_946_2_2",
+   "Drape_946_3_1",
+   "Drape_946_3_2",
+   "Drape_946_4_1",
+   "Drape_946_4_2",
+   "Drape_946_5_1",
+   "Drape_946_5_2"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "Drape_946_0_1",
+   "Drape_946_0_2",
+   "Drape_946_1_1",
+   "Drape_946_1_2",
+   "Drape_946_2_1",
+   "Drape_946_2_2",
+   "Drape_946_3_1",
+   "Drape_946_3_2",
+   "Drape_946_4_1",
+   "Drape_946_4_2",
+   "Drape_946_5_1",
+   "Drape_946_5_2"
+  ],
+  "first": [
+   [
+    "DEF-Thigh_1.R",
+    0.18401548266410828
+   ],
+   [
+    "DEF-clothes_yifu_c_1_jnt.R",
+    0.13805000483989716
+   ],
+   [
+    "Drape_946_3_2",
+    0.5820313096046448
+   ],
+   [
+    "Drape_946_4_2",
+    0.0959031730890274
+   ]
+  ]
+ },
+ "31 · 立领与挂颈胸片": {
+  "n": 441,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 2,
+  "mods": [
+   [
+    "36 · 同步蒙皮 / A 站姿逆解",
+    "ARMATURE",
+    true,
+    true,
+    "RIG_FEMEND"
+   ],
+   [
+    "47 · 00 · 运行蒙皮对齐",
+    "NODES",
+    false,
+    false,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Neck",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Neck",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.R",
+    0.9114223718643188
+   ],
+   [
+    "DEF-UpperArm_1.R",
+    0.08857762813568115
+   ]
+  ]
+ },
+ "47 · 运行索引 · Game_0947": {
+  "n": 441,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 0,
+  "shape_count": 4,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "47 · 运行姿态参考 156"
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Neck",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Neck",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.R",
+    0.9114223718643188
+   ],
+   [
+    "DEF-UpperArm_1.R",
+    0.08857762813568115
+   ]
+  ]
+ },
+ "50 · 左右袖山弧形贴边": {
+  "n": 43,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 0,
+  "mods": [
+   [
+    "50 · 服装蒙皮",
+    "ARMATURE",
+    true,
+    true,
+    "RIG_FEMEND"
+   ],
+   [
+    "50 · 156 骨参考",
+    "ARMATURE",
+    false,
+    false,
+    "47 · 运行姿态参考 156"
+   ],
+   [
+    "50 · 缝合 | 31 · 肩部翻领与兜帽",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | 31 · 连肩长袖.L",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | 31 · 连肩长袖.R",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | 31 · 钴蓝开襟与后腰",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "Sleeve_938_1",
+   "Sleeve_939_1",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-UpperArm_1.L",
+   "DEF-Shoulder.L",
+   "V36-Rigid-UpperArm_1.L",
+   "Sleeve_938_1",
+   "V36-Rigid-UpperArm_1.R",
+   "DEF-UpperArm_1.R",
+   "DEF-Shoulder.R",
+   "Sleeve_939_1"
+  ],
+  "first": [
+   [
+    "DEF-UpperArm_1.L",
+    0.5539940595626831
+   ],
+   [
+    "DEF-Shoulder.L",
+    0.27945372462272644
+   ],
+   [
+    "V36-Rigid-UpperArm_1.L",
+    0.16655223071575165
+   ]
+  ]
+ },
+ "50 · 立领接腰与高腰内搭": {
+  "n": 1722,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 0,
+  "mods": [
+   [
+    "50 · 服装蒙皮",
+    "ARMATURE",
+    true,
+    true,
+    "RIG_FEMEND"
+   ],
+   [
+    "50 · 156 骨参考",
+    "ARMATURE",
+    false,
+    false,
+    "47 · 运行姿态参考 156"
+   ],
+   [
+    "50 · 缝合 | 31 · 挂颈内裙与裙摆",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | 31 · 立领与挂颈胸片",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Spine",
+   "DEF-Thigh_1.R",
+   "DEF-Thigh_1.L",
+   "DEF-RibCage",
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-UpperArm_1.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Spine",
+    0.947777509689331
+   ],
+   [
+    "DEF-Thigh_1.R",
+    0.029647283256053925
+   ],
+   [
+    "DEF-Thigh_1.L",
+    0.022218819707632065
+   ],
+   [
+    "DEF-RibCage",
+    0.0003563908685464412
+   ]
+  ]
+ },
+ "armatures": {
+  "47 · 运行姿态参考 156": [
+   156,
+   []
+  ],
+  "RIG_FEMEND": [
+   1017,
+   [
+    "Drape_940_0_1",
+    "Drape_940_0_2",
+    "Drape_940_1_1",
+    "Drape_940_1_2",
+    "Drape_940_2_1",
+    "Drape_940_2_2",
+    "Drape_940_3_1",
+    "Drape_940_3_2",
+    "Drape_940_4_1",
+    "Drape_940_4_2",
+    "Drape_940_5_1",
+    "Drape_940_5_2",
+    "Drape_944_0_1",
+    "Drape_944_0_2",
+    "Drape_944_1_1",
+    "Drape_944_1_2",
+    "Drape_946_0_1",
+    "Drape_946_0_2",
+    "Drape_946_1_1",
+    "Drape_946_1_2",
+    "Drape_946_2_1",
+    "Drape_946_2_2",
+    "Drape_946_3_1",
+    "Drape_946_3_2",
+    "Drape_946_4_1",
+    "Drape_946_4_2",
+    "Drape_946_5_1",
+    "Drape_946_5_2",
+    "Hair_BackL_0_1",
+    "Hair_BackL_0_2",
+    "Hair_BackL_0_3",
+    "Hair_BackL_1_1",
+    "Hair_BackL_1_2",
+    "Hair_BackL_1_3",
+    "Hair_BackR_0_1",
+    "Hair_BackR_0_2",
+    "Hair_BackR_0_3",
+    "Hair_BackR_1_1",
+    "Hair_BackR_1_2",
+    "Hair_BackR_1_3",
+    "Hair_Fringe_0_1",
+    "Hair_Fringe_0_2",
+    "Hair_Fringe_0_3",
+    "Hair_Fringe_1_1",
+    "Hair_Fringe_1_2",
+    "Hair_Fringe_1_3",
+    "Hair_TempleL_0_1",
+    "Hair_TempleL_0_2",
+    "Hair_TempleL_0_3",
+    "Hair_TempleL_1_1",
+    "Hair_TempleL_1_2",
+    "Hair_TempleL_1_3",
+    "Hair_TempleR_0_1",
+    "Hair_TempleR_0_2",
+    "Hair_TempleR_0_3",
+    "Hair_TempleR_1_1",
+    "Hair_TempleR_1_2",
+    "Hair_TempleR_1_3",
+    "Root",
+    "Silk_948_1",
+    "Silk_948_2",
+    "Silk_949_1",
+    "Silk_949_2",
+    "Silk_950_1",
+    "Silk_950_2",
+    "Sleeve_938_1",
+    "Sleeve_938_2",
+    "Sleeve_939_1",
+    "Sleeve_939_2",
+    "Sleeve_941_1",
+    "Sleeve_941_2",
+    "Sleeve_942_1",
+    "Sleeve_942_2"
+   ]
+  ],
+  "RIG_FEMEND_HEAD": [
+   326,
+   [
+    "DEF-Chest",
+    "DEF-Finger_Index1.L",
+    "DEF-Finger_Index1.R",
+    "DEF-Finger_Index2.L",
+    "DEF-Finger_Index2.R",
+    "DEF-Finger_Index3.L",
+    "DEF-Finger_Index3.R",
+    "DEF-Finger_Middle1.L",
+    "DEF-Finger_Middle1.R",
+    "DEF-Finger_Middle2.L",
+    "DEF-Finger_Middle2.R",
+    "DEF-Finger_Middle3.L",
+    "DEF-Finger_Middle3.R",
+    "DEF-Finger_Pinky1.L",
+    "DEF-Finger_Pinky1.R",
+    "DEF-Finger_Pinky2.L",
+    "DEF-Finger_Pinky2.R",
+    "DEF-Finger_Pinky3.L",
+    "DEF-Finger_Pinky3.R",
+    "DEF-Finger_Ring1.L",
+    "DEF-Finger_Ring1.R",
+    "DEF-Finger_Ring2.L",
+    "DEF-Finger_Ring2.R",
+    "DEF-Finger_Ring3.L",
+    "DEF-Finger_Ring3.R",
+    "DEF-Finger_Thumb1.L",
+    "DEF-Finger_Thumb1.R",
+    "DEF-Finger_Thumb2.L",
+    "DEF-Finger_Thumb2.R",
+    "DEF-Finger_Thumb3.L",
+    "DEF-Finger_Thumb3.R",
+    "DEF-Foot.L",
+    "DEF-Foot.R",
+    "DEF-Forearm_1.L",
+    "DEF-Forearm_1.R",
+    "DEF-Forearm_2.L",
+    "DEF-Forearm_2.R",
+    "DEF-Head",
+    "DEF-Knee_1.L",
+    "DEF-Knee_1.R",
+    "DEF-Knee_2.L",
+    "DEF-Knee_2.R",
+    "DEF-Neck",
+    "DEF-RibCage",
+    "DEF-Shoulder.L",
+    "DEF-Shoulder.R",
+    "DEF-Spine",
+    "DEF-Thigh_1.L",
+    "DEF-Thigh_1.R",
+    "DEF-Thigh_2.L",
+    "DEF-Thigh_2.R",
+    "DEF-Toes.L",
+    "DEF-Toes.R",
+    "DEF-UpperArm_1.L",
+    "DEF-UpperArm_1.R",
+    "DEF-UpperArm_2.L",
+    "DEF-UpperArm_2.R",
+    "DEF-Wrist.L",
+    "DEF-Wrist.R",
+    "DEF-clothes_yifu_a_1_jnt.L",
+    "DEF-clothes_yifu_a_1_jnt.R",
+    "DEF-clothes_yifu_b_1_jnt.L",
+    "DEF-clothes_yifu_b_1_jnt.R",
+    "DEF-clothes_yifu_c_1_jnt.L",
+    "DEF-clothes_yifu_c_1_jnt.R",
+    "Drape_940_0_1",
+    "Drape_940_0_2",
+    "Drape_940_1_1",
+    "Drape_940_1_2",
+    "Drape_940_2_1",
+    "Drape_940_2_2",
+    "Drape_940_3_1",
+    "Drape_940_3_2",
+    "Drape_940_4_1",
+    "Drape_940_4_2",
+    "Drape_940_5_1",
+    "Drape_940_5_2",
+    "Drape_944_0_1",
+    "Drape_944_0_2",
+    "Drape_944_1_1",
+    "Drape_944_1_2",
+    "Drape_946_0_1",
+    "Drape_946_0_2",
+    "Drape_946_1_1",
+    "Drape_946_1_2",
+    "Drape_946_2_1",
+    "Drape_946_2_2",
+    "Drape_946_3_1",
+    "Drape_946_3_2",
+    "Drape_946_4_1",
+    "Drape_946_4_2",
+    "Drape_946_5_1",
+    "Drape_946_5_2",
+    "Hair_BackL_0_1",
+    "Hair_BackL_0_2",
+    "Hair_BackL_0_3",
+    "Hair_BackL_1_1",
+    "Hair_BackL_1_2",
+    "Hair_BackL_1_3",
+    "Hair_BackR_0_1",
+    "Hair_BackR_0_2",
+    "Hair_BackR_0_3",
+    "Hair_BackR_1_1",
+    "Hair_BackR_1_2",
+    "Hair_BackR_1_3",
+    "Hair_Fringe_0_1",
+    "Hair_Fringe_0_2",
+    "Hair_Fringe_0_3",
+    "Hair_Fringe_1_1",
+    "Hair_Fringe_1_2",
+    "Hair_Fringe_1_3",
+    "Hair_TempleL_0_1",
+    "Hair_TempleL_0_2",
+    "Hair_TempleL_0_3",
+    "Hair_TempleL_1_1",
+    "Hair_TempleL_1_2",
+    "Hair_TempleL_1_3",
+    "Hair_TempleR_0_1",
+    "Hair_TempleR_0_2",
+    "Hair_TempleR_0_3",
+    "Hair_TempleR_1_1",
+    "Hair_TempleR_1_2",
+    "Hair_TempleR_1_3",
+    "Root",
+    "Silk_948_1",
+    "Silk_948_2",
+    "Silk_949_1",
+    "Silk_949_2",
+    "Silk_950_1",
+    "Silk_950_2",
+    "Sleeve_938_1",
+    "Sleeve_938_2",
+    "Sleeve_939_1",
+    "Sleeve_939_2",
+    "Sleeve_941_1",
+    "Sleeve_941_2",
+    "Sleeve_942_1",
+    "Sleeve_942_2",
+    "V36-Ribbon",
+    "V36-Rigid-Chest",
+    "V36-Rigid-Foot.L",
+    "V36-Rigid-Foot.R",
+    "V36-Rigid-Forearm_2.L",
+    "V36-Rigid-Forearm_2.R",
+    "V36-Rigid-Knee_1.L",
+    "V36-Rigid-Knee_1.R",
+    "V36-Rigid-Shoulder.R",
+    "V36-Rigid-Spine",
+    "V36-Rigid-UpperArm_1.L",
+    "V36-Rigid-UpperArm_1.R",
+    "V36-Scarf.L",
+    "V36-Scarf.R",
+    "V36-Wing-D.L",
+    "V36-Wing-D.R",
+    "V36-Wing-U.L",
+    "V36-Wing-U.R"
+   ]
+  ]
+ },
+ "ctrl": {
+  "01 · 姿态": "0.0",
+  "02 · 接触": "0.0",
+  "00 · 运行蒙皮对齐": "0.0",
+  "03 · 关节平滑与接触": "0.0"
+ }
+}

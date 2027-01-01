@@ -1,0 +1,145 @@
+{
+  "id": "seat",
+  "frame": 64,
+  "W": 2600,
+  "H": 1440,
+  "preview": false,
+  "tags": [
+    {
+      "level": 0,
+      "view": {
+        "yaw": -0.33161255787892263,
+        "pitch": 0.05235987755982988,
+        "span": 1.52,
+        "z": 0.612,
+        "x": -0.02,
+        "y": 0,
+        "trackRoot": true
+      }
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": -0.24434609527920614,
+        "pitch": 0.20943951023931953,
+        "span": 0.685,
+        "z": 0.59,
+        "x": -0.1,
+        "y": 0,
+        "trackRoot": true
+      }
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": -1.1344640137963142,
+        "pitch": 0.19198621771937624,
+        "span": 0.414,
+        "z": 0.58,
+        "x": -0.52,
+        "y": 0,
+        "trackRoot": true
+      }
+    },
+    {
+      "level": 1,
+      "view": {
+        "yaw": -0.33161255787892263,
+        "pitch": 0.05235987755982988,
+        "span": 1.52,
+        "z": 0.612,
+        "x": -0.02,
+        "y": 0,
+        "trackRoot": true
+      }
+    },
+    {
+      "level": 1,
+      "view": {
+        "yaw": -0.24434609527920614,
+        "pitch": 0.20943951023931953,
+        "span": 0.685,
+        "z": 0.59,
+        "x": -0.1,
+        "y": 0,
+        "trackRoot": true
+      }
+    },
+    {
+      "level": 1,
+      "view": {
+        "yaw": -1.1344640137963142,
+        "pitch": 0.19198621771937624,
+        "span": 0.414,
+        "z": 0.58,
+        "x": -0.52,
+        "y": 0,
+        "trackRoot": true
+      }
+    }
+  ],
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "revision": "187",
+  "near640x480": {
+    "A_B": 86564,
+    "A_return": 0
+  },
+  "vertex_sample_step": 23,
+  "max_position_error_mm": {
+    "A_cloth": 6.056077389685902e-05,
+    "A_body": 6.544069605687002e-05,
+    "A_shorts": 5.7412161147426964e-05,
+    "B_cloth": 6.30331699677012e-05,
+    "B_body": 6.544069605687002e-05,
+    "B_shorts": 5.7412161147426964e-05
+  },
+  "references": {
+    "frozen": {
+      "Model/Web/anatomy.gz": "00dba2c68534b14ea1f7a383444a20190df89d46e887d40992d04b8ae9296b09",
+      "Model/Web/character-static.glb.gz": "257c26cf6b6e10b7ef06a27d464e258f03e3f9f492b5a539bfa0e67d5d37d458",
+      "Model/Web/FaceNeutral.png": "999c97d4b2492b21679c707d61f10da14600550aff732b2b1569851b1c151257",
+      "Model/Web/FaceSDF.png": "67c8e26421f623823c2599e9033de9d50b62189f8c1184df64f72ee5fa271491",
+      "Model/Web/Iris.png": "99836843474179e50c64ad62d551a36d85809a14ac06c66e78b73ed66ae5860c",
+      "Model/Web/Material_lower_body-hd.webp": "a69b012aabf79bb9a72ac62a9bebe3b059dc24cdfa9a8192f399176fe76d21ba",
+      "Model/Web/Material_lower_body.webp": "852ae514cbc7e315e0bb897bb2172c0a56879aaeb150718d0153727aed6828f1",
+      "Model/Web/Material_upper_body-hd.webp": "4163aa0f8e27a7c0f315b037faf9639dc25754e78ba3d13fa32b43c054b63fe7",
+      "Model/Web/Material_upper_body.webp": "5a913842ee5d8279de71b59daf55ce4a6be059230eecc73499cbba86ef2da41c",
+      "Model/Web/static-model.json": "d48763b44be36f88e9c5f9c75edf87e01c1287dfa704af23d3832ccdb5686ae5",
+      "Model/Web/surface.gz": "e93d8115ddc3301d29aaf5abae5fd05a94f40501be4ca6298aa2b6d3d3fd9c56",
+      "Model/Web/wings.bin": "e216f05a45d8283fb366983c662a02e867b6e3eae7c3bc45c731e027ded2a17e",
+      "Motion/Groups/cross.json": "2e0f2b926ce49735c1cd1d84108eff53b5373307a42871c3ef541d02b08420fe",
+      "Motion/Groups/lab.json": "30d5a2c7cb7958414c8050d7886296926badcae38eaed5c4046100126f70083a",
+      "Motion/Groups/moves.json": "b94bb5a671e1f79fd7870dc39642f6fd5ef059186aed39c0a0028f4cc2a2d5ff",
+      "Motion/Groups/trial.json": "0ca5d04922eabafdd604c27748737cf7bd656c18cc25f91ca830a7067c463672",
+      "Runtime/routes.json": "d1255a8c96af45239561fdc6e93054cf07f73e85b6244d662451d72ff7318409",
+      "Runtime/serve.py": "3df73ddf1cff51a9969aed61893937058cc961dc97674c4c382ff264cd241bf4",
+      "Runtime/src/Anatomy.js": "9768060f74c379bab78a64e5d40fe599a53a161f582f0915371b2911a08e23a4",
+      "Runtime/src/AnimationController.js": "0c132742d1dce8600a91e5d878c66b6879e5fff2c2988c547c9fc7dac8bb8f35",
+      "Runtime/src/character.frag.glsl": "3c6eba752396537718fafec1eea38ff92007eef93df53a07ff3b8b498d14f687",
+      "Runtime/src/character.vert.glsl": "340bb89bd709d1e4f94a0066173bc7111232f3671983a02c8ddb3a332c8f24f8",
+      "Runtime/src/CharacterLoader.js": "492cfe19a90631ffd9ad9d7ef0408e6622a77d3055af2f1cd04609c0aefa9114",
+      "Runtime/src/CharacterMaterial.js": "064b49506c9853558a55671c5e51c1bb8bffe0d837ac54219f8d13caba379a0c",
+      "Runtime/src/CharacterRenderer.js": "f118c44e4f9f08ae0d7d9a9f905869fc27b968581650be229c3dd6da00a4550d",
+      "Runtime/src/Contact.js": "f87080c429886567b7d4fdef5663f8d3e528d96b8bc96a56d7b25177fb878122",
+      "Runtime/src/LabOverlay.js": "646639c7883d06ac28c9d5fe45843da9b544fccbdfe76d9a13a3bba4483d55d3",
+      "Runtime/src/LabTracks.js": "976b0ecd8382409971152c320c03418e89f3e82a007990d9ba0a4c16cfb89613",
+      "Runtime/src/Light.js": "23b8c1b6a93611f9abcc9a20bc0672e9b960bcd0b5d2d3bfb2cfa9b2e4bf0c01",
+      "Runtime/src/math.js": "e46d40716c0556fb6e8a079e80677a248d1e50e1f211fadd7fc6c2c4afa9dfdd",
+      "Runtime/src/MotionLab.js": "ca55bba9c54379a0f46b12048e6e52a53390b32806c02a056bf35d9018304b18",
+      "Runtime/src/SupportBody.js": "a8b4daffb47a279aa2aa76cc80cad03f61fa6ed467cf95022c1e3a0e11bac5c2",
+      "Runtime/src/Turn.js": "cb2b18f26e14cfaf6972544081e05677968a4e1cb3a9ab24c9b4bfd69dceb806",
+      "Runtime/src/WingFlow.js": "8154d00a8e28377ec4eee854a91a79083aa5db6876b36071e1c2fb4d9ee7bf75",
+      "Runtime/vendor/three.js": "7593412a076700d19df1a025e2e6fe2e98aae538211c22b84b6dde8053a2b2cb",
+      "Validation/Runtime/edge.ps1": "49ecff64ddc023e80c7e467fc75f5d4d91d770013216356d1fc3fde0d8c22eb1"
+    },
+    "manifest": "26339c336f7fe1866539605d89b572cc54433964298ae7a7478a7a6c6dcfd508",
+    "visual": {
+      "render.html": "9714fe524aa041c9a6a95ba511c3fa90a59b07b745c8a696b0316ac2ae71d7c8",
+      "render.js": "4e4484f6576cfb2572903a56d5b577fd9386008329e5c11359545c4444c21789",
+      "render.py": "7026e5202e5117283c83e483495b385318f35e94ec40598b02452e583a0d3b32"
+    }
+  },
+  "sha256": "68fe80cb59bbca3afd47e167809c1defdd8debe51ed4f6ba9f0c966e3b305e35",
+  "source": "601fe510b6564c4871a50c29943456e4fa009714936950378eb7357f7cc66665",
+  "size": 730471
+}

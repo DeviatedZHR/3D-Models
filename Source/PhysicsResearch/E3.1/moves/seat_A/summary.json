@@ -1,0 +1,37 @@
+{
+ "seconds": 6.01039719999244,
+ "source": "a660319b7c936391ea299af90ebe73b19d8152f5381824b1bb9daf4d35c8a6b2",
+ "midpoint_sides": 248,
+ "hand": {
+  "inside_sides": 150,
+  "inside_frames": 120,
+  "gt2_sides": 149,
+  "min_mm": -60.238138870430106,
+  "from_frame": 18,
+  "side": "R"
+ },
+ "band": {
+  "inside_sides": 34,
+  "inside_frames": 25,
+  "gt2_sides": 30,
+  "min_mm": -50.01538495909304,
+  "from_frame": 1,
+  "side": "L"
+ },
+ "forearm": {
+  "inside_sides": 3,
+  "inside_frames": 3,
+  "gt2_sides": 1,
+  "min_mm": -3.179130904397616,
+  "from_frame": 123,
+  "side": "L"
+ },
+ "all": {
+  "inside_sides": 155,
+  "inside_frames": 121,
+  "gt2_sides": 153,
+  "min_mm": -60.238138870430106,
+  "from_frame": 18,
+  "side": "R"
+ }
+}

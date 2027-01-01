@@ -1,0 +1,34 @@
+{
+ "sha256": {
+  "PhysicsResearch/E3.1/check/quant.py": "4a5657e871eb8042fd0f3644bb335697fe291e3fcae0b9e7b11e6fbf5490f393",
+  "V49/Cache/Anatomy/Delta/seat.npz": "d82f0a4931d16795e183029e08088b25df269ef50d957962f3161b1e13c6577e",
+  "PhysicsResearch/E3.1/pack/seat_C.npz": "a660319b7c936391ea299af90ebe73b19d8152f5381824b1bb9daf4d35c8a6b2"
+ },
+ "clip": "seat",
+ "body": {
+  "shape": [
+   125,
+   6009,
+   3
+  ],
+  "index_equal": true,
+  "int16_equal": true,
+  "max_euclidean_mm": 3.118962771816157e-06,
+  "max_axis_mm": 3.0624866482753532e-06,
+  "peak_frame": 122,
+  "peak_vertex": 654
+ },
+ "shorts": {
+  "shape": [
+   125,
+   1287,
+   3
+  ],
+  "index_equal": true,
+  "int16_equal": true,
+  "max_euclidean_mm": 2.966882608053454e-06,
+  "max_axis_mm": 2.785921097370192e-06,
+  "peak_frame": 106,
+  "peak_vertex": 1252
+ }
+}

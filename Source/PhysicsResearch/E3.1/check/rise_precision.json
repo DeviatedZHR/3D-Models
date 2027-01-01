@@ -1,0 +1,34 @@
+{
+ "sha256": {
+  "PhysicsResearch/E3.1/check/quant.py": "4a5657e871eb8042fd0f3644bb335697fe291e3fcae0b9e7b11e6fbf5490f393",
+  "V49/Cache/Anatomy/Delta/rise.npz": "36de147bce1159c75c4d6918b015432e9e84ca58d68f8428f977bd45ea69c228",
+  "PhysicsResearch/E3.1/pack/rise_C.npz": "cf20d5ee57d91d847b396c61cc582f973bba17445aa6a2d6188cfa2407078fae"
+ },
+ "clip": "rise",
+ "body": {
+  "shape": [
+   181,
+   6049,
+   3
+  ],
+  "index_equal": true,
+  "int16_equal": true,
+  "max_euclidean_mm": 4.5104741303751986e-06,
+  "max_axis_mm": 4.436969760490683e-06,
+  "peak_frame": 47,
+  "peak_vertex": 648
+ },
+ "shorts": {
+  "shape": [
+   181,
+   1287,
+   3
+  ],
+  "index_equal": true,
+  "int16_equal": true,
+  "max_euclidean_mm": 2.964398299471574e-06,
+  "max_axis_mm": 2.812147144481969e-06,
+  "peak_frame": 139,
+  "peak_vertex": 1111
+ }
+}

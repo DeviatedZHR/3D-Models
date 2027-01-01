@@ -1,0 +1,60 @@
+{
+ "seconds": 27.91295949999767,
+ "geometry": {
+  "V49/Model/Web/static-model.json": "d48763b44be36f88e9c5f9c75edf87e01c1287dfa704af23d3832ccdb5686ae5",
+  "V49/Model/Web/character-static.glb.gz": "257c26cf6b6e10b7ef06a27d464e258f03e3f9f492b5a539bfa0e67d5d37d458",
+  "V49/Physics/Anatomy/body.npz": "cd368a4164226325cff75b316a347858bbffac3f5d547d16aca5045d122ab6a4",
+  "V49/Physics/Anatomy/shorts.npz": "5c22b8b8ec427149c69145fc2ba8befe06b35fc7099c79c4d36b423378c7b99a",
+  "V49/Model/Web/static-full.json": "e4cc05ec6b531912465975fe5292a5ac115d6e9ba51175494601afcd5dfcd710",
+  "PhysicsResearch/E3/check/audit/hands.csv": "393fc74df5b321acd3675dba98f1e1146d3a8b7c3b843395d7fa3e48d6aacf59",
+  "PhysicsResearch/E3/data/seat.npz": "23e2fded2f7ee896d205fffa808c6e59e81180e600ce570e02dda9a8b2102d0e",
+  "V49/Motion/Clips/seat.bin": "e6d62f643c033ed958a63d4a0b9abb994657b37681da69aa881e05f50ff36f09",
+  "V49/Cache/SolverOutput/seat-pose.gz": "13c734e9bbb78d20fa233428dd81f71845764b458bd36712be78bf3bf63ff1e7",
+  "V49/Cache/SolverOutput/seat-collision.gz": "ff2cc1ba5f39ea74b676eb4991233253be8b9342a49163dc2c38b8599e5f7a1a",
+  "V49/Cache/Anatomy/Delta/seat.npz": "d82f0a4931d16795e183029e08088b25df269ef50d957962f3161b1e13c6577e",
+  "PhysicsResearch/E3/data/wrist.npz": "616e70dc79fc09cd5cdb8c4fe61c82d6c1b3240a0a64b10c9e1e5a2d95aae1f9",
+  "V49/Motion/Clips/wrist.bin": "035bd2b2196bd4c7e6d110c733d4ace5482b732cd9325fe7e318370d6971843e",
+  "V49/Cache/SolverOutput/wrist-pose.gz": "2fc22af1782d584e474d384e750ab951f2301a6d22b828d6dbf158b9540113bc",
+  "V49/Cache/SolverOutput/wrist-collision.gz": "dfcd87808e84cef742de30c7f3adad6ae3cae90f29d0fd8cf460cc36cc3c94dc",
+  "V49/Cache/Anatomy/Delta/wrist.npz": "2cf18c3a5dae4267df111afa79d6cd1e413960d7facd18f56fa832e335080361",
+  "PhysicsResearch/E3/data/rise.npz": "fe667e6dc8ab7dc3cb01b240d7fde63b050fdeba1de0108341e5d60ce6478408",
+  "V49/Motion/Clips/rise.bin": "0ace783aab7349ffba77c766b13e832241912f252e19980a76b32d1bb689c739",
+  "V49/Cache/SolverOutput/rise-pose.gz": "c3f99c0b8bed74c1a261b082660a4fc3d856dd2e90ce174ec1df14f5237de31e",
+  "V49/Cache/SolverOutput/rise-collision.gz": "29ee7035b868f3723d82c67306b45d43aad4c7a1cf28d976cd4bf73a9cc404d5",
+  "V49/Cache/Anatomy/Delta/rise.npz": "36de147bce1159c75c4d6918b015432e9e84ca58d68f8428f977bd45ea69c228",
+  "PhysicsResearch/E3/check/detail.py": "b10195e6e8d4e20e16d372709ce867fe94654cd67bde85db1c67193aec7fc765",
+  "V48/QA/geometry.py": "32ce08129f08ef60723f0a696f68b8f9c4ec90ead8a0de427a28b7e7652f0341",
+  "V48/Validation/scan.py": "8d8bd019bda707dc0fa507f163e4b60ece935aa17d4d6cb2d5c9a4df29cf8afd",
+  "V48/QA/model.py": "ed4cce8ea39813eadc21e89f71b72aa3122baaf12f30304613dc151a9176d9ab",
+  "V48/Validation/motion.py": "5a52cba7448a30fa3a9c5955098ff9273e7b59111e385a5755ada39bfd7cf9c8",
+  "V48/QA/run.py": "49a163d27d99433c843400366fd7350a4bed03344e162be7e6f6c929431a9dea",
+  "V48/QA/supplement.py": "69f54e4f932a361508ac8b63d757a4ba0b585c622d4b60bb1f07e7c70fdddd8b",
+  "V48/QA/groups.py": "8067b12644363e2709e2e35814f09e9c38c309e66deaeb55f89b9488bd09000f",
+  "V48/QA/projection.py": "c668e592221f02cae8392c323952ccced5bfa6cfd64cc5d208d8152e94175eb2",
+  "V48/Validation/sight.py": "9e4720d6bde8c195a795e89276a58caf6ac7eef47580184bd164b6b6ea985739",
+  "V48/QA/selfcheck.py": "75642c851f28542df7d38839ba15b2acab471a84824746060af82ea95dd053db",
+  "V48/QA/details.py": "3a6288acec4fd44df223e8e421f443e57697d1347e09056bf6d1c2c1770719c8",
+  "V48/Validation/rig.py": "b00da2e01b728172019ab57fb41a0a6d36217fab1a0e81896bf37b1576f19636",
+  "V48/Validation/layers.py": "8d3449555d1505a0515139816f1d55e6e22b35323206228805774e88592362cc",
+  "V48/Quality/base.py": "d71c34cde4edcc212fabf289272ece6051e68ee82f43c293164b42d56e6f8880",
+  "V48/Quality/sections.py": "a2bf77fdd678faff47f8b5642eeefbbbbc8e486e3690f6b33cc64fc3ae278a6b",
+  "V48/Validation/palms.py": "1adbf1e1dfcd59b6075c702b718c018d8b5bc6920ebb85cdbd2713a6b370b473",
+  "V48/Site/assets/full.json": "458dd471504493e8c6a8a4c70bec7b1573785de408ccc8cdfc1eb4a80472e822",
+  "V48/Blind/hands.py": "5c3a7d6c05530d0880154aecd5c0bf6470acafc97a979d775da3bd49af622e4c",
+  "V48/Motion/clips.json": "cff90d1eb051834cb9b0740e2845a7e837da6bb2f05ca9e97fae89fa26345eef",
+  "V48/Check/clips.json": "dc6ca25f4ef22623d784039ff14358f9d8296c7dd42083f28f57d6457cce42e8",
+  "V49/Rig/rig156.json": "9790aa283f8801adbf3b36c44af8ab06d6c1b6f95f8088d892a96366ac7dc1dc",
+  "PhysicsResearch/E3/check/readback.py": "ed537a919e63477fe744fd69b7a0d0d19c99399f69de3e1e2f0b6ca08d9a0c27",
+  "V49/Baseline.sha256": "26339c336f7fe1866539605d89b572cc54433964298ae7a7478a7a6c6dcfd508"
+ },
+ "counts": {
+  "L": [
+   7655,
+   11497
+  ],
+  "R": [
+   7642,
+   11477
+  ]
+ }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "legacy",
+  "frame": 749,
+  "W": 2480,
+  "H": 1430,
+  "preview": false,
+  "tags": [
+    {
+      "level": 0,
+      "view": {
+        "yaw": 0.2792526803190927,
+        "pitch": 0,
+        "span": 2.04,
+        "z": 0.923,
+        "x": 0,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": 0.6632251157578453,
+        "pitch": 0,
+        "span": 0.842,
+        "z": 1.386,
+        "x": -0.025,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0,
+        "span": 0.387,
+        "z": 1.337,
+        "x": -0.141,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 1,
+      "view": {
+        "yaw": 0.6632251157578453,
+        "pitch": 0,
+        "span": 0.842,
+        "z": 1.386,
+        "x": -0.025,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 117.97526096601779,
+      "vertices": 852
+    },
+    {
+      "level": 1,
+      "view": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0,
+        "span": 0.387,
+        "z": 1.337,
+        "x": -0.141,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 117.97526096601779,
+      "vertices": 852
+    },
+    {
+      "level": 2,
+      "view": {
+        "yaw": 0.6632251157578453,
+        "pitch": 0,
+        "span": 0.842,
+        "z": 1.386,
+        "x": -0.025,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 117.97526096601779,
+      "vertices": 1089
+    },
+    {
+      "level": 2,
+      "view": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0,
+        "span": 0.387,
+        "z": 1.337,
+        "x": -0.141,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 117.97526096601779,
+      "vertices": 1089
+    }
+  ],
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "revision": "187",
+  "near640x480": {
+    "E0_E1": 40236,
+    "E0_E2": 40353,
+    "E1_E2": 38856,
+    "E0_return": 0
+  },
+  "vertex_check": [
+    {
+      "level": 0,
+      "max_position_error_mm": 0.00010083642799409266,
+      "938_gap_mm": 117.97543942177903,
+      "939_gap_mm": 29.08368408704996
+    },
+    {
+      "level": 1,
+      "max_position_error_mm": 0.00010083642799409266,
+      "938_gap_mm": 0.007171700817161193,
+      "939_gap_mm": 0.007829566103915433
+    },
+    {
+      "level": 2,
+      "max_position_error_mm": 0.00010083642799409266,
+      "938_gap_mm": 0.007171700817161193,
+      "939_gap_mm": 0.007829566103915433
+    }
+  ],
+  "sha256": "afeb91ec0650c1d691e828c7f744d7870112ea86dd173da142e16643b20f63ff",
+  "source": "e1207a0ccdfc9d038b8cdce15a5af93e1fe1be3869873e6785654e2bc40e821c",
+  "size": 544871
+}

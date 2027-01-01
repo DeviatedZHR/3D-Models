@@ -1,0 +1,57 @@
+{
+ "result": "REBUILD_MAPPING_OR_PHYSICS",
+ "baseline": "6383a1fcf09023379f5924f65ca348c94186fa173b2c5858b86b7148e0c510b1",
+ "candidate": "e567d5f8fbef429f4c73a0b72db1ee1b57136b112a85c421f509729fe16e26ef",
+ "skeleton_changed": false,
+ "missing_action_owners": [],
+ "affected_cached_objects": [
+  "31 · 挂颈内裙与裙摆",
+  "31 · 肩部翻领与兜帽",
+  "31 · 连肩长袖.L",
+  "31 · 连肩长袖.R",
+  "31 · 钴蓝开襟与后腰"
+ ],
+ "changed_objects": {
+  "31 · 挂颈内裙与裙摆": [
+   "position",
+   "weights",
+   "shapes"
+  ],
+  "31 · 肩部翻领与兜帽": [
+   "position",
+   "weights",
+   "shapes"
+  ],
+  "31 · 连肩长袖.L": [
+   "position",
+   "weights",
+   "shapes"
+  ],
+  "31 · 连肩长袖.R": [
+   "position",
+   "weights",
+   "shapes"
+  ],
+  "31 · 钴蓝开襟与后腰": [
+   "position",
+   "weights",
+   "shapes"
+  ],
+  "35 · 肩缝 · 肩袖与开襟内侧衔接": [
+   "position",
+   "weights",
+   "shapes"
+  ],
+  "50 · 左右袖山弧形贴边": [
+   "position",
+   "weights"
+  ]
+ },
+ "changed_packed_images": [],
+ "external_images": [],
+ "scope": "Stored main-scene mesh, UV, shape, rest skeleton, modifier names and flags, group weights, slots, packed image bytes. Shader node parameters, defaults, custom normals, constraints and gameplay semantics require separate visual review.",
+ "inspected_objects": 414,
+ "packed_images": 4,
+ "unexpected_changes": {},
+ "protected_ok": true
+}

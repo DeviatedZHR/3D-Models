@@ -1,0 +1,848 @@
+{
+ "Game_0937": {
+  "n": 1195,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 5,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "Keystone"
+   ],
+   [
+    "50 · 缝合 | Game_0943",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.R",
+    0.5080695748329163
+   ],
+   [
+    "DEF-UpperArm_1.R",
+    0.49193042516708374
+   ]
+  ]
+ },
+ "Game_0938": {
+  "n": 937,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 19,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "Keystone"
+   ],
+   [
+    "44 · 局部接触 | 0938",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | Game_0943",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Forearm_1.L",
+   "DEF-Shoulder.L",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_2.L",
+   "Sleeve_938_1",
+   "Sleeve_938_2",
+   "V36-Rigid-Forearm_2.L",
+   "V36-Rigid-UpperArm_1.L"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Forearm_1.L",
+   "DEF-Shoulder.L",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_2.L",
+   "V36-Rigid-Forearm_2.L",
+   "V36-Rigid-UpperArm_1.L",
+   "Sleeve_938_1",
+   "Sleeve_938_2"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.L",
+    0.1544272005558014
+   ],
+   [
+    "DEF-UpperArm_1.L",
+    0.300398588180542
+   ],
+   [
+    "V36-Rigid-UpperArm_1.L",
+    0.545174241065979
+   ]
+  ]
+ },
+ "Game_0939": {
+  "n": 924,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 19,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "Keystone"
+   ],
+   [
+    "44 · 局部接触 | 0939",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | Game_0943",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Forearm_1.R",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.R",
+   "DEF-UpperArm_2.R",
+   "Sleeve_939_1",
+   "Sleeve_939_2",
+   "V36-Rigid-Forearm_2.R",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Forearm_1.R",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.R",
+   "DEF-UpperArm_2.R",
+   "V36-Rigid-Forearm_2.R",
+   "V36-Rigid-UpperArm_1.R",
+   "Sleeve_939_1",
+   "Sleeve_939_2"
+  ],
+  "first": [
+   [
+    "V36-Rigid-Forearm_2.R",
+    0.7300000190734863
+   ],
+   [
+    "Sleeve_939_1",
+    0.08071822673082352
+   ],
+   [
+    "Sleeve_939_2",
+    0.18928177654743195
+   ]
+  ]
+ },
+ "Game_0940": {
+  "n": 2530,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 40,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "Keystone"
+   ],
+   [
+    "44 · 局部接触 | 0940",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | Game_0943",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "Drape_940_0_1",
+   "Drape_940_0_2",
+   "Drape_940_1_1",
+   "Drape_940_1_2",
+   "Drape_940_2_1",
+   "Drape_940_2_2",
+   "Drape_940_3_1",
+   "Drape_940_3_2",
+   "Drape_940_4_1",
+   "Drape_940_4_2",
+   "Drape_940_5_1",
+   "Drape_940_5_2",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R",
+   "Drape_940_0_1",
+   "Drape_940_0_2",
+   "Drape_940_1_1",
+   "Drape_940_1_2",
+   "Drape_940_2_1",
+   "Drape_940_2_2",
+   "Drape_940_3_1",
+   "Drape_940_3_2",
+   "Drape_940_4_1",
+   "Drape_940_4_2",
+   "Drape_940_5_1",
+   "Drape_940_5_2"
+  ],
+  "first": [
+   [
+    "DEF-Chest",
+    0.21884039044380188
+   ],
+   [
+    "DEF-Shoulder.R",
+    0.5121496915817261
+   ],
+   [
+    "DEF-UpperArm_1.R",
+    0.26900994777679443
+   ]
+  ]
+ },
+ "Game_0943": {
+  "n": 208,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 11,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "Keystone"
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.L",
+    0.4405226409435272
+   ],
+   [
+    "DEF-UpperArm_1.L",
+    0.5594773292541504
+   ]
+  ]
+ },
+ "Game_0946": {
+  "n": 2492,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 44,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "Keystone"
+   ],
+   [
+    "44 · 局部接触 | 0946",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "Drape_946_0_1",
+   "Drape_946_0_2",
+   "Drape_946_1_1",
+   "Drape_946_1_2",
+   "Drape_946_2_1",
+   "Drape_946_2_2",
+   "Drape_946_3_1",
+   "Drape_946_3_2",
+   "Drape_946_4_1",
+   "Drape_946_4_2",
+   "Drape_946_5_1",
+   "Drape_946_5_2"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-clothes_yifu_b_1_jnt.L",
+   "DEF-clothes_yifu_b_1_jnt.R",
+   "DEF-clothes_yifu_c_1_jnt.L",
+   "DEF-clothes_yifu_c_1_jnt.R",
+   "Drape_946_0_1",
+   "Drape_946_0_2",
+   "Drape_946_1_1",
+   "Drape_946_1_2",
+   "Drape_946_2_1",
+   "Drape_946_2_2",
+   "Drape_946_3_1",
+   "Drape_946_3_2",
+   "Drape_946_4_1",
+   "Drape_946_4_2",
+   "Drape_946_5_1",
+   "Drape_946_5_2"
+  ],
+  "first": [
+   [
+    "DEF-Thigh_1.R",
+    0.18401548266410828
+   ],
+   [
+    "DEF-clothes_yifu_c_1_jnt.R",
+    0.13805000483989716
+   ],
+   [
+    "Drape_946_3_2",
+    0.5820313096046448
+   ],
+   [
+    "Drape_946_4_2",
+    0.0959031730890274
+   ]
+  ]
+ },
+ "Game_0947": {
+  "n": 441,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 4,
+  "mods": [
+   [
+    "Skin",
+    "ARMATURE",
+    true,
+    true,
+    "Keystone"
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-Neck",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Chest",
+   "DEF-Neck",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Shoulder.R",
+    0.9114223718643188
+   ],
+   [
+    "DEF-UpperArm_1.R",
+    0.08857762813568115
+   ]
+  ]
+ },
+ "Game_0974": {
+  "n": 43,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 0,
+  "mods": [
+   [
+    "50 · 服装蒙皮",
+    "ARMATURE",
+    true,
+    true,
+    "Keystone"
+   ],
+   [
+    "50 · 缝合 | Game_0937",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | Game_0938",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | Game_0939",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | Game_0940",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R",
+   "Sleeve_938_1",
+   "Sleeve_939_1",
+   "V36-Rigid-UpperArm_1.L",
+   "V36-Rigid-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-UpperArm_1.L",
+   "DEF-Shoulder.L",
+   "V36-Rigid-UpperArm_1.L",
+   "Sleeve_938_1",
+   "V36-Rigid-UpperArm_1.R",
+   "DEF-UpperArm_1.R",
+   "DEF-Shoulder.R",
+   "Sleeve_939_1"
+  ],
+  "first": [
+   [
+    "DEF-UpperArm_1.L",
+    0.5539940595626831
+   ],
+   [
+    "DEF-Shoulder.L",
+    0.27945372462272644
+   ],
+   [
+    "V36-Rigid-UpperArm_1.L",
+    0.16655223071575165
+   ]
+  ]
+ },
+ "Game_0975": {
+  "n": 1722,
+  "matrix_world": [
+   [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "nmat": 1,
+  "shape_count": 0,
+  "mods": [
+   [
+    "50 · 服装蒙皮",
+    "ARMATURE",
+    true,
+    true,
+    "Keystone"
+   ],
+   [
+    "50 · 缝合 | Game_0946",
+    "NODES",
+    true,
+    true,
+    ""
+   ],
+   [
+    "50 · 缝合 | Game_0947",
+    "NODES",
+    true,
+    true,
+    ""
+   ]
+  ],
+  "active": [
+   "DEF-Chest",
+   "DEF-RibCage",
+   "DEF-Shoulder.L",
+   "DEF-Shoulder.R",
+   "DEF-Spine",
+   "DEF-Thigh_1.L",
+   "DEF-Thigh_1.R",
+   "DEF-UpperArm_1.L",
+   "DEF-UpperArm_1.R"
+  ],
+  "extra": [],
+  "groupNames": [
+   "DEF-Spine",
+   "DEF-Thigh_1.R",
+   "DEF-Thigh_1.L",
+   "DEF-RibCage",
+   "DEF-Chest",
+   "DEF-Shoulder.L",
+   "DEF-UpperArm_1.L",
+   "DEF-Shoulder.R",
+   "DEF-UpperArm_1.R"
+  ],
+  "first": [
+   [
+    "DEF-Spine",
+    0.947777509689331
+   ],
+   [
+    "DEF-Thigh_1.R",
+    0.029647283256053925
+   ],
+   [
+    "DEF-Thigh_1.L",
+    0.022218819707632065
+   ],
+   [
+    "DEF-RibCage",
+    0.0003563908685464412
+   ]
+  ]
+ },
+ "armatures": {
+  "Keystone": [
+   156,
+   []
+  ]
+ },
+ "ctrl": {
+  "01 · 姿态": "0.0",
+  "02 · 接触": "0.0",
+  "03 · 关节平滑与接触": "0.0"
+ }
+}

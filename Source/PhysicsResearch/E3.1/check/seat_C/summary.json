@@ -1,0 +1,840 @@
+{
+ "contact": {
+  "L": {
+   "depth_mm": {
+    "max": 0.0,
+    "peak_frame": 1,
+    "sum": 0.0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_depth_mm": {
+    "max": 8.730962271986431,
+    "peak_frame": 1,
+    "sum": 19.2960718703097,
+    "gt0": 4,
+    "gt1": 4,
+    "gt2": 4,
+    "longest_gt0": 2,
+    "longest_gt1": 2,
+    "longest_gt2": 2
+   },
+   "wrist_band_depth_mm": {
+    "max": 49.53889563021201,
+    "peak_frame": 1,
+    "sum": 322.446875551289,
+    "gt0": 14,
+    "gt1": 14,
+    "gt2": 14,
+    "longest_gt0": 9,
+    "longest_gt1": 9,
+    "longest_gt2": 9
+   },
+   "pairs_strict": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_pairs_strict": {
+    "max": 41,
+    "peak_frame": 1,
+    "sum": 111,
+    "gt0": 4,
+    "gt1": 4,
+    "gt2": 4,
+    "longest_gt0": 2,
+    "longest_gt1": 2,
+    "longest_gt2": 2
+   },
+   "forearm_trunk_pairs": {
+    "max": 41,
+    "peak_frame": 1,
+    "sum": 103,
+    "gt0": 4,
+    "gt1": 4,
+    "gt2": 4,
+    "longest_gt0": 2,
+    "longest_gt1": 2,
+    "longest_gt2": 2
+   },
+   "distal_pairs": {
+    "max": 201,
+    "peak_frame": 3,
+    "sum": 1677,
+    "gt0": 14,
+    "gt1": 14,
+    "gt2": 14,
+    "longest_gt0": 9,
+    "longest_gt1": 9,
+    "longest_gt2": 9
+   },
+   "lower_self_pairs": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "closure_crossings": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_cap_crossings": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "distal_cap_crossings": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "clearance_mm": {
+    "min": 1.5976056634844629,
+    "at": 19,
+    "near_nonembedded_2": 13
+   },
+   "forearm_clearance_mm": {
+    "min": -8.730962271986431,
+    "at": 1,
+    "near_nonembedded_2": 3
+   },
+   "unsigned_wrist_weight_min_mm": {
+    "min": 1.5998889867129105,
+    "at": 30,
+    "near_nonembedded_2": 4
+   },
+   "pairMask": {
+    "count": 30,
+    "sum_mm": 182.28484563560883
+   }
+  },
+  "R": {
+   "depth_mm": {
+    "max": 0.0,
+    "peak_frame": 1,
+    "sum": 0.0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_depth_mm": {
+    "max": 0.0,
+    "peak_frame": 1,
+    "sum": 0.0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "wrist_band_depth_mm": {
+    "max": 0.0,
+    "peak_frame": 1,
+    "sum": 0.0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "pairs_strict": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_pairs_strict": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_trunk_pairs": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "distal_pairs": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "lower_self_pairs": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "closure_crossings": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_cap_crossings": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "distal_cap_crossings": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "clearance_mm": {
+    "min": 0.809086309399269,
+    "at": 86,
+    "near_nonembedded_2": 64
+   },
+   "forearm_clearance_mm": {
+    "min": 10.181697862560089,
+    "at": 3,
+    "near_nonembedded_2": 0
+   },
+   "unsigned_wrist_weight_min_mm": {
+    "min": 1.4220032102318585,
+    "at": 97,
+    "near_nonembedded_2": 51
+   },
+   "pairMask": {
+    "count": 119,
+    "sum_mm": 465.18209501449786
+   }
+  },
+  "any": {
+   "depth_mm": {
+    "max": 0.0,
+    "peak_frame": 1,
+    "sum": 0.0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_depth_mm": {
+    "max": 8.730962271986431,
+    "peak_frame": 1,
+    "sum": 19.2960718703097,
+    "gt0": 4,
+    "gt1": 4,
+    "gt2": 4,
+    "longest_gt0": 2,
+    "longest_gt1": 2,
+    "longest_gt2": 2
+   },
+   "wrist_band_depth_mm": {
+    "max": 49.53889563021201,
+    "peak_frame": 1,
+    "sum": 322.446875551289,
+    "gt0": 14,
+    "gt1": 14,
+    "gt2": 14,
+    "longest_gt0": 9,
+    "longest_gt1": 9,
+    "longest_gt2": 9
+   },
+   "pairs_strict": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_pairs_strict": {
+    "max": 41,
+    "peak_frame": 1,
+    "sum": 111,
+    "gt0": 4,
+    "gt1": 4,
+    "gt2": 4,
+    "longest_gt0": 2,
+    "longest_gt1": 2,
+    "longest_gt2": 2
+   },
+   "forearm_trunk_pairs": {
+    "max": 41,
+    "peak_frame": 1,
+    "sum": 103,
+    "gt0": 4,
+    "gt1": 4,
+    "gt2": 4,
+    "longest_gt0": 2,
+    "longest_gt1": 2,
+    "longest_gt2": 2
+   },
+   "distal_pairs": {
+    "max": 201,
+    "peak_frame": 3,
+    "sum": 1677,
+    "gt0": 14,
+    "gt1": 14,
+    "gt2": 14,
+    "longest_gt0": 9,
+    "longest_gt1": 9,
+    "longest_gt2": 9
+   },
+   "lower_self_pairs": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "closure_crossings": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "forearm_cap_crossings": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   },
+   "distal_cap_crossings": {
+    "max": 0,
+    "peak_frame": 1,
+    "sum": 0,
+    "gt0": 0,
+    "gt1": 0,
+    "gt2": 0,
+    "longest_gt0": 0,
+    "longest_gt1": 0,
+    "longest_gt2": 0
+   }
+  }
+ },
+ "risk": {
+  "risk8": {
+   "peak": 461.555078441712,
+   "at": 116,
+   "ge12": 125,
+   "ge40": 124,
+   "p95": 440.6511881463263
+  },
+  "risk7": {
+   "peak": 461.555078441712,
+   "at": 116,
+   "ge12": 121,
+   "ge40": 121,
+   "p95": 393.69954828283045
+  },
+  "risk_hand_main": {
+   "peak": 276.32591792476245,
+   "at": 12,
+   "ge12": 70,
+   "ge40": 45,
+   "p95": 212.96144735686337,
+   "intersect": 95,
+   "pairs": 49981
+  },
+  "risk_hand_scarf": {
+   "peak": 25.485763314769894,
+   "at": 106,
+   "ge12": 3,
+   "ge40": 0,
+   "p95": 0.0,
+   "intersect": 5,
+   "pairs": 441
+  },
+  "risk_hand_metal": {
+   "peak": 29.198504213024382,
+   "at": 15,
+   "ge12": 11,
+   "ge40": 0,
+   "p95": 16.781855635504936,
+   "intersect": 24,
+   "pairs": 1427
+  },
+  "risk_hand_body": {
+   "peak": 0.0,
+   "at": 1,
+   "ge12": 0,
+   "ge40": 0,
+   "p95": 0.0,
+   "intersect": 8,
+   "pairs": 450
+  },
+  "risk_cuff_main": {
+   "peak": 214.48354145384175,
+   "at": 53,
+   "ge12": 119,
+   "ge40": 116,
+   "p95": 201.63741939465373,
+   "intersect": 120,
+   "pairs": 80638
+  },
+  "risk_sleeve_main": {
+   "peak": 447.35347585415013,
+   "at": 49,
+   "ge12": 121,
+   "ge40": 108,
+   "p95": 439.8142865411203,
+   "intersect": 125,
+   "pairs": 105949
+  },
+  "risk_sleeve_scarf": {
+   "peak": 30.779977737526824,
+   "at": 82,
+   "ge12": 12,
+   "ge40": 0,
+   "p95": 16.42080997244106,
+   "intersect": 30,
+   "pairs": 1145
+  },
+  "risk_body_main": {
+   "peak": 461.555078441712,
+   "at": 116,
+   "ge12": 111,
+   "ge40": 111,
+   "p95": 393.69954828283045,
+   "intersect": 123,
+   "pairs": 53846
+  },
+  "risk_overlap": {
+   "peak": 227.00160458833437,
+   "at": 2,
+   "ge12": 27,
+   "ge40": 14,
+   "p95": 89.53264501619402,
+   "intersect": 123,
+   "pairs": 12568
+  },
+  "risk_sleeve_metal": {
+   "peak": 61.38258668247032,
+   "at": 8,
+   "ge12": 90,
+   "ge40": 11,
+   "p95": 51.23388326297148,
+   "intersect": 106,
+   "pairs": 25123
+  },
+  "risk_hair_shoulder": {
+   "peak": 4.923239713788406,
+   "at": 23,
+   "ge12": 0,
+   "ge40": 0,
+   "p95": 3.3261426328768597,
+   "intersect": 19,
+   "pairs": 336
+  },
+  "risk_upper_main": {
+   "peak": 29.061752823587153,
+   "at": 6,
+   "ge12": 4,
+   "ge40": 0,
+   "p95": 7.062527726585826,
+   "intersect": 89,
+   "pairs": 676
+  },
+  "risk_arm_main": {
+   "peak": 137.78566573005622,
+   "at": 2,
+   "ge12": 63,
+   "ge40": 16,
+   "p95": 63.84802924710992,
+   "intersect": 125,
+   "pairs": 135043
+  },
+  "risk_body_sleeves": {
+   "peak": 91.85676767317267,
+   "at": 85,
+   "ge12": 89,
+   "ge40": 71,
+   "p95": 84.95129807454173,
+   "intersect": 125,
+   "pairs": 64384
+  },
+  "risk_body_shoes": {
+   "peak": 23.470789288738597,
+   "at": 34,
+   "ge12": 13,
+   "ge40": 0,
+   "p95": 16.659956809352334,
+   "intersect": 125,
+   "pairs": 24537
+  },
+  "risk_body_shorts": {
+   "peak": 0.0,
+   "at": 1,
+   "ge12": 0,
+   "ge40": 0,
+   "p95": 0.0,
+   "intersect": 17,
+   "pairs": 1321
+  },
+  "risk_hand_leg": {
+   "peak": 0.0,
+   "at": 1,
+   "ge12": 0,
+   "ge40": 0,
+   "p95": 0.0,
+   "intersect": 0,
+   "pairs": 0
+  },
+  "risk_hand_shorts": {
+   "peak": 0.0,
+   "at": 1,
+   "ge12": 0,
+   "ge40": 0,
+   "p95": 0.0,
+   "intersect": 8,
+   "pairs": 450
+  },
+  "risk_lower_white": {
+   "peak": 461.555078441712,
+   "at": 116,
+   "ge12": 111,
+   "ge40": 111,
+   "p95": 393.69954828283045,
+   "intersect": 111,
+   "pairs": 49889
+  },
+  "risk_shorts_white": {
+   "peak": 0.0,
+   "at": 1,
+   "ge12": 0,
+   "ge40": 0,
+   "p95": 0.0,
+   "intersect": 43,
+   "pairs": 3957
+  },
+  "risk_distal_main": {
+   "peak": 0.0,
+   "at": 1,
+   "ge12": 0,
+   "ge40": 0,
+   "p95": 0.0,
+   "intersect": 1,
+   "pairs": 2
+  },
+  "risk_sleeve_near": {
+   "peak": 19.190156111571422,
+   "at": 80,
+   "ge12": 62,
+   "ge40": 0,
+   "p95": 18.672104264216024,
+   "intersect": 117,
+   "pairs": 2328
+  },
+  "risk_sleeve_mid": {
+   "peak": 297.3294098738439,
+   "at": 89,
+   "ge12": 119,
+   "ge40": 91,
+   "p95": 292.85270455971266,
+   "intersect": 125,
+   "pairs": 38176
+  },
+  "risk_sleeve_free": {
+   "peak": 327.15266088520167,
+   "at": 49,
+   "ge12": 109,
+   "ge40": 107,
+   "p95": 320.65737968186096,
+   "intersect": 110,
+   "pairs": 65445
+  },
+  "risk_skin_near": {
+   "peak": 0.0,
+   "at": 1,
+   "ge12": 0,
+   "ge40": 0,
+   "p95": 0.0,
+   "intersect": 0,
+   "pairs": 0
+  },
+  "risk_skin_mid": {
+   "peak": 77.91219633847031,
+   "at": 122,
+   "ge12": 7,
+   "ge40": 6,
+   "p95": 16.251715799868798,
+   "intersect": 80,
+   "pairs": 7634
+  },
+  "risk_skin_free": {
+   "peak": 42.610796493435224,
+   "at": 2,
+   "ge12": 16,
+   "ge40": 2,
+   "p95": 23.736951943715415,
+   "intersect": 125,
+   "pairs": 27719
+  },
+  "risk_skin_sleeve": {
+   "peak": 77.91219633847031,
+   "at": 122,
+   "ge12": 18,
+   "ge40": 8,
+   "p95": 42.34344611253592,
+   "intersect": 125,
+   "pairs": 35353
+  },
+  "risk_body_socks": {
+   "peak": 23.470789288738597,
+   "at": 34,
+   "ge12": 13,
+   "ge40": 0,
+   "p95": 16.659956809352334,
+   "intersect": 125,
+   "pairs": 1282
+  },
+  "risk_body_boot": {
+   "peak": 0.0,
+   "at": 1,
+   "ge12": 0,
+   "ge40": 0,
+   "p95": 0.0,
+   "intersect": 125,
+   "pairs": 23255
+  },
+  "risk_coat_side": {
+   "peak": 37.490618598424525,
+   "at": 107,
+   "ge12": 9,
+   "ge40": 0,
+   "p95": 22.96360431656262,
+   "intersect": 48,
+   "pairs": 927
+  },
+  "risk_coat_white": {
+   "peak": 110.0728303746978,
+   "at": 108,
+   "ge12": 19,
+   "ge40": 10,
+   "p95": 66.7902009577376,
+   "intersect": 55,
+   "pairs": 2027
+  },
+  "risk_side_white": {
+   "peak": 163.03120612063242,
+   "at": 2,
+   "ge12": 10,
+   "ge40": 5,
+   "p95": 19.81886564518999,
+   "intersect": 122,
+   "pairs": 9614
+  }
+ },
+ "seams": {
+  "max_938_943": {
+   "max": 47.57728288429199,
+   "peak_frame": 118,
+   "sum": 4919.186569483499,
+   "gt0": 125,
+   "gt1": 125,
+   "gt2": 125,
+   "longest_gt0": 125,
+   "longest_gt1": 125,
+   "longest_gt2": 125
+  },
+  "max_939_943": {
+   "max": 35.08910104471952,
+   "peak_frame": 3,
+   "sum": 4090.144125769688,
+   "gt0": 125,
+   "gt1": 125,
+   "gt2": 125,
+   "longest_gt0": 125,
+   "longest_gt1": 125,
+   "longest_gt2": 125
+  },
+  "max_943_940": {
+   "max": 16.814758398502196,
+   "peak_frame": 125,
+   "sum": 832.2155994726735,
+   "gt0": 125,
+   "gt1": 125,
+   "gt2": 125,
+   "longest_gt0": 125,
+   "longest_gt1": 125,
+   "longest_gt2": 125
+  },
+  "max_943_937": {
+   "max": 0.0,
+   "peak_frame": 1,
+   "sum": 0.0,
+   "gt0": 0,
+   "gt1": 0,
+   "gt2": 0,
+   "longest_gt0": 0,
+   "longest_gt1": 0,
+   "longest_gt2": 0
+  }
+ },
+ "clip": "seat",
+ "stage": "C",
+ "frames": 125,
+ "seconds": 39.9973411999963,
+ "vertices": {
+  "L": {
+   "hand": 3843,
+   "forearm": 352,
+   "wrist_band": 393,
+   "distal": 4588
+  },
+  "R": {
+   "hand": 3836,
+   "forearm": 352,
+   "wrist_band": 399,
+   "distal": 4587
+  }
+ },
+ "reference_hands": {
+  "fields": 0,
+  "max_error": null,
+  "by_field": {},
+  "failures": 0,
+  "examples": [],
+  "scope": "Reference cross-check applies only to A"
+ },
+ "reference_risk": {
+  "fields": 0,
+  "max_error": null,
+  "by_field": {},
+  "failures": 0,
+  "examples": [],
+  "scope": "Reference cross-check applies only to A"
+ },
+ "sha256": {
+  "PhysicsResearch/E3.1/check/audit.py": "2739f1951156b607fdcc8cefb2c707db3d1fd413c09167db65a02bdd16da8d98",
+  "PhysicsResearch/E3.1/pack/seat_C.json": "0c73ef72c0f581352f006b08305107c3cd8176483edc1dfad93d276162fe3f39",
+  "PhysicsResearch/E3.1/check/run.py": "c369835f21bb43b7c50484113855c47d5d92f395bafd2e1b4ffb37319b922ba4",
+  "V49/Model/Web/static-model.json": "d48763b44be36f88e9c5f9c75edf87e01c1287dfa704af23d3832ccdb5686ae5",
+  "V49/Model/Web/character-static.glb.gz": "257c26cf6b6e10b7ef06a27d464e258f03e3f9f492b5a539bfa0e67d5d37d458",
+  "V49/Physics/Anatomy/body.npz": "cd368a4164226325cff75b316a347858bbffac3f5d547d16aca5045d122ab6a4",
+  "V49/Physics/Anatomy/shorts.npz": "5c22b8b8ec427149c69145fc2ba8befe06b35fc7099c79c4d36b423378c7b99a",
+  "V49/Model/Web/static-full.json": "e4cc05ec6b531912465975fe5292a5ac115d6e9ba51175494601afcd5dfcd710",
+  "V49/Rig/rig156.json": "9790aa283f8801adbf3b36c44af8ab06d6c1b6f95f8088d892a96366ac7dc1dc",
+  "V48/Blind/hands.csv": "b0508b8fdb3b241c3bb478973f160f5818795ab40da494f724a52e501dc966d0",
+  "V48/Quality/layerFrames.csv": "7959e7126df9b56b80f01c33443a0d9b974625e9db5d88ac165d03452dc4e47e",
+  "PhysicsResearch/E3.1/pack/seat_C.npz": "a660319b7c936391ea299af90ebe73b19d8152f5381824b1bb9daf4d35c8a6b2",
+  "V49/Motion/Clips/seat.bin": "e6d62f643c033ed958a63d4a0b9abb994657b37681da69aa881e05f50ff36f09",
+  "V48/QA/geometry.py": "32ce08129f08ef60723f0a696f68b8f9c4ec90ead8a0de427a28b7e7652f0341",
+  "V48/Validation/scan.py": "8d8bd019bda707dc0fa507f163e4b60ece935aa17d4d6cb2d5c9a4df29cf8afd",
+  "V48/QA/model.py": "ed4cce8ea39813eadc21e89f71b72aa3122baaf12f30304613dc151a9176d9ab",
+  "V48/Validation/motion.py": "5a52cba7448a30fa3a9c5955098ff9273e7b59111e385a5755ada39bfd7cf9c8",
+  "V48/QA/supplement.py": "69f54e4f932a361508ac8b63d757a4ba0b585c622d4b60bb1f07e7c70fdddd8b",
+  "V48/QA/groups.py": "8067b12644363e2709e2e35814f09e9c38c309e66deaeb55f89b9488bd09000f",
+  "V48/QA/projection.py": "c668e592221f02cae8392c323952ccced5bfa6cfd64cc5d208d8152e94175eb2",
+  "V48/Validation/sight.py": "9e4720d6bde8c195a795e89276a58caf6ac7eef47580184bd164b6b6ea985739",
+  "V48/QA/selfcheck.py": "75642c851f28542df7d38839ba15b2acab471a84824746060af82ea95dd053db",
+  "V48/QA/details.py": "3a6288acec4fd44df223e8e421f443e57697d1347e09056bf6d1c2c1770719c8",
+  "V48/Validation/rig.py": "b00da2e01b728172019ab57fb41a0a6d36217fab1a0e81896bf37b1576f19636",
+  "V48/Validation/layers.py": "8d3449555d1505a0515139816f1d55e6e22b35323206228805774e88592362cc",
+  "V48/Quality/base.py": "d71c34cde4edcc212fabf289272ece6051e68ee82f43c293164b42d56e6f8880",
+  "V48/Quality/sections.py": "a2bf77fdd678faff47f8b5642eeefbbbbc8e486e3690f6b33cc64fc3ae278a6b",
+  "V48/Validation/palms.py": "1adbf1e1dfcd59b6075c702b718c018d8b5bc6920ebb85cdbd2713a6b370b473",
+  "V48/Site/assets/full.json": "458dd471504493e8c6a8a4c70bec7b1573785de408ccc8cdfc1eb4a80472e822",
+  "V48/Blind/hands.py": "5c3a7d6c05530d0880154aecd5c0bf6470acafc97a979d775da3bd49af622e4c",
+  "V48/Motion/clips.json": "cff90d1eb051834cb9b0740e2845a7e837da6bb2f05ca9e97fae89fa26345eef",
+  "V48/Check/clips.json": "dc6ca25f4ef22623d784039ff14358f9d8296c7dd42083f28f57d6457cce42e8",
+  "PhysicsResearch/E3.1/check/decoder.py": "f3b0ddcfd820cc331ce4f4d9bf26a77e8f490c705c32e4f7fc3b0f90b32eab49",
+  "V49/Baseline.sha256": "26339c336f7fe1866539605d89b572cc54433964298ae7a7478a7a6c6dcfd508"
+ }
+}

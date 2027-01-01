@@ -1,0 +1,64 @@
+{
+ "version": "V50.1",
+ "source_mapping_sha256": "3b464cb8c541c84b04db4095c1ce08a0dd9c8e9220bd17e44331b868762d9dc6",
+ "source_seam_sha256": "d8a03ef034e7278186c8410081beaf47c837901be49d6b3f36983f6a5ed07dca",
+ "patch_sha256": "933d6f289e514d9494231a815ce12747f0952e2bef3cd7411ea20b08af63c9e2",
+ "camera_sha256": "a52cd9fc556b47d268612b1e12ccf3d1138959363acac3e821fc7e7157e15083",
+ "panels": {
+  "937": {
+   "web_vertices": 1199,
+   "blend_vertices": 1195,
+   "edited_web": 789,
+   "edited_blend": 785
+  },
+  "938": {
+   "web_vertices": 937,
+   "blend_vertices": 937,
+   "edited_web": 442,
+   "edited_blend": 442
+  },
+  "939": {
+   "web_vertices": 924,
+   "blend_vertices": 924,
+   "edited_web": 426,
+   "edited_blend": 426
+  },
+  "940": {
+   "web_vertices": 2530,
+   "blend_vertices": 2530,
+   "edited_web": 413,
+   "edited_blend": 413
+  },
+  "943": {
+   "web_vertices": 489,
+   "blend_vertices": 208,
+   "edited_web": 431,
+   "edited_blend": 182
+  },
+  "946": {
+   "web_vertices": 2492,
+   "blend_vertices": 2492,
+   "edited_web": 1085,
+   "edited_blend": 1085
+  },
+  "947": {
+   "web_vertices": 442,
+   "blend_vertices": 441,
+   "edited_web": 0,
+   "edited_blend": 0
+  },
+  "974": {
+   "web_vertices": 43,
+   "blend_vertices": 43,
+   "edited_web": 43,
+   "edited_blend": 43
+  },
+  "975": {
+   "web_vertices": 1722,
+   "blend_vertices": 1722,
+   "edited_web": 0,
+   "edited_blend": 0
+  }
+ },
+ "bridge_sha256": "aad328e6fc52de7b40e836d031ee28c467aeab50649cc1fc542027cf0e9efe9b"
+}

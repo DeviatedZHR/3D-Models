@@ -1,0 +1,175 @@
+{
+  "frames": {
+    "bend-077.npz": "6fa96a056259d84a2b0493cdec8af8f520d1acd692cd84f910902bada969e42d",
+    "guide-007.npz": "64b52c0eafec006f4b931ff86edd9195e96c1724c49c8cc30aa14f02bc18d980",
+    "guide-037.npz": "0d6a12afa92d6d6dfc7c12092c2c4ae73c508dcd45516ad37c573b8bbb1e81f4",
+    "guide-038.npz": "915bc24fc6d0d9ed57261f8827e322591897a421807a425d4f1ef3bad35f266a",
+    "guide-039.npz": "3684a445ea6d8884e841f0ef8925807cf06cc8fa1a45403815a5dd7a13283e10",
+    "happy-047.npz": "3690655644e11b3d7e71c21483e9e49acff51a04a075194507a28632ae5736d0",
+    "happy-052.npz": "5813f0e2515a33cd156e6394466719302943936c232763a897e4fac1927347a7",
+    "left-062.npz": "da22f00bd424cbc1015a19192c4d6fc361473400de41a74835f28b1aa4952f7d",
+    "left-063.npz": "328fe92227b83ae569870907d27e9cd581665c16a954477e0354313128658565",
+    "left-064.npz": "417680e511caa0aee163243748aef46e0ed288b06b3d3fa600a526288a7aff0f",
+    "left-065.npz": "2c1397c305f1f923eacb68e8f4c542d51b8a90223fe79547b5fd972847b076b6",
+    "left-066.npz": "3fb6d4a65253df84625373e60594bb515fb8af4d96eb1fe03871f5031c9844bf",
+    "legacy-748.npz": "be458ae392f8c6c8747c2d22a5fc007d9599b5d5b268af58e966055ba2fc8b91",
+    "legacy-749.npz": "114c7ec92f6590d95a4ce6f6d13812a5ed5034fdc2f7825518c965e45f6ed3bd",
+    "legacy-750.npz": "5b0fbdf90228f0a8c4e34581a8b9ad5b104af23fedaceea2b22a57201e8d6e81",
+    "legacy-781.npz": "2ce9663a32cecf39862f0493062ff7dfce380e4394857f235c68fbd41b8fb0e5",
+    "overhead-025.npz": "4633768a2f31517618b5a40c4e56056742b2c022d935b2190ab2ba0faa2654be",
+    "overhead-026.npz": "139afc65853ebb518ba40e6adec024fdda423e6a8b3c9f2c7cac48defac246e7",
+    "overhead-027.npz": "feb716f60b61a2bc095a1ec6215b1a9833d03bb44f01932fd5417d40a36365aa",
+    "seat-064.npz": "3e73d833189da3d6356fcf3804acc9733795ce4487d4212644ce14ba551bcc5d",
+    "seat-106.npz": "af7c43bb5cf101e8fab81dac4aba3f2bcde34c8090218ede8b7ad951b8ee41c2",
+    "seat-107.npz": "039f16010baec3be3e487f1a5383326dbde57ededa0f47d21b6a01f1fafe2e99",
+    "seat-108.npz": "8598669a1bd0df135841d87f0accda9174b2f42707c14367aa965ba5527e7408",
+    "seat-117.npz": "d56280437300d9ed97b320ec9ce403cc7d20cd138a0b431ceaaa96a783f59634",
+    "soft-050.npz": "1ff0fb76cfa78e66bca9853b69406cc81784b1efa5e39f3fb22bbb2b0ff1c05b",
+    "young-007.npz": "858f3053dcbf6d3688bfb8d8432802332499a3d082500642bafe65d0bcf6f331",
+    "young-008.npz": "117f440f3aa4ac6ebfb59c77023b03138bed54d96560f89a0599c9e59d1f105a",
+    "young-009.npz": "85d0328b03b56141f7ad08979cedca3bd55c6d9520cd383d026af05b57adbf85",
+    "young-010.npz": "d179feaf2a287103558f164d53b1b60a182fb0bf8ed793376dab22336e3e344f",
+    "young-011.npz": "d849c39d7f4546c46aade55309b55514c636760de376b97e2302cf9c49f265c0",
+    "young-012.npz": "3f653a5b1486d6f452542ac5dedf25b6b4cd45868e98b4bb8dadc5e8015c57ec",
+    "young-013.npz": "5558e1c814437172e2534c1006f4ce4fcda3933627279db414a5a3b7c236b08b"
+  },
+  "source_maps": {
+    "3208": {
+      "vertices": [
+        1603,
+        1604,
+        1667
+      ],
+      "body_triangles": [
+        28692,
+        28564,
+        18820
+      ],
+      "body_indices": [
+        [
+          1866,
+          1930,
+          1931
+        ],
+        [
+          1738,
+          1802,
+          1803
+        ],
+        [
+          1802,
+          1803,
+          1867
+        ]
+      ],
+      "body_weights": [
+        [
+          0.9125000238418579,
+          0.07773437350988388,
+          0.009765625
+        ],
+        [
+          0.05000000074505806,
+          0.05507812649011612,
+          0.8949218988418579
+        ],
+        [
+          0.019999999552965164,
+          0.18000000715255737,
+          0.800000011920929
+        ]
+      ],
+      "one_ring_triangles": [
+        3086,
+        3087,
+        3088,
+        3089,
+        3091,
+        3206,
+        3208,
+        3209,
+        3210,
+        3211
+      ],
+      "anchors": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "1402": {
+      "vertices": [
+        695,
+        696,
+        760
+      ],
+      "body_triangles": [
+        27777,
+        27778,
+        27842
+      ],
+      "body_indices": [
+        [
+          951,
+          1015,
+          1016
+        ],
+        [
+          952,
+          1016,
+          1017
+        ],
+        [
+          1016,
+          1080,
+          1081
+        ]
+      ],
+      "body_weights": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "one_ring_triangles": [
+        1272,
+        1273,
+        1274,
+        1275,
+        1277,
+        1400,
+        1402,
+        1403,
+        1404,
+        1405,
+        1530,
+        1532,
+        1533
+      ],
+      "anchors": [
+        -1,
+        -1,
+        -1
+      ]
+    }
+  },
+  "local_model_hashes": {
+    "support.npz": "5da32a7df1a8c0a9191d6cac26ed504d680ec9eb1dc99cf8dd1493ceac08f84b",
+    "fix.py": "9fb748b299167fa9e44b507543cdc4462a1cf005645f2b9733e511f5633103e9",
+    "patch.npz": "19d018fd15ea469dd0c8b280ef4cc71387ae4b8074ca238e762808c00e40cd23"
+  },
+  "script": "c9b53669c4ab60a10b05d35248c8009b52f932e5757a3d83dc39b5edcfd4e1ee",
+  "triangle_kernel": "8a7c8190a04ea6aa8748d3f8e5ba768a17d240f18de26f01c4f6b944bf2b79b9",
+  "audit_kernel": "02214155ea1a87bed19d69a737e290b4138781e60b3cfacb4b82e1f093223fb6"
+}

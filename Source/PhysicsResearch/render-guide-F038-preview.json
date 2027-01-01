@@ -1,0 +1,126 @@
+{
+  "id": "guide",
+  "frame": 38,
+  "W": 1200,
+  "H": 825,
+  "preview": true,
+  "tags": [
+    {
+      "level": 0,
+      "view": {
+        "yaw": 0,
+        "pitch": 0,
+        "span": 1.955,
+        "z": 0.824,
+        "x": 0,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": 0,
+        "pitch": 0,
+        "span": 0.5,
+        "z": 1.32,
+        "x": -0.18,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": 0.6632251157578453,
+        "pitch": 0,
+        "span": 1.955,
+        "z": 0.824,
+        "x": 0,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": 0.6632251157578453,
+        "pitch": 0,
+        "span": 0.5,
+        "z": 1.32,
+        "x": -0.18,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": 1.2217304763960306,
+        "pitch": 0,
+        "span": 1.955,
+        "z": 0.824,
+        "x": 0,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": 1.2217304763960306,
+        "pitch": 0,
+        "span": 0.5,
+        "z": 1.32,
+        "x": -0.18,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0,
+        "span": 1.955,
+        "z": 0.824,
+        "x": 0,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    },
+    {
+      "level": 0,
+      "view": {
+        "yaw": 1.5707963267948966,
+        "pitch": 0,
+        "span": 0.5,
+        "z": 1.32,
+        "x": -0.18,
+        "y": 0,
+        "trackRoot": true
+      },
+      "peak_add_mm": 0,
+      "vertices": 0
+    }
+  ],
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "revision": "187",
+  "sha256": "aa0fe8d55f68f8a2a1867e939ac32d7a1a4d8869abc85189ce8c4db83033b378",
+  "source": null,
+  "size": 238967
+}
