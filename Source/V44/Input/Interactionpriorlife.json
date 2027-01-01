@@ -1,0 +1,23 @@
+{
+  "agent": "Edg/159.0.4402.78",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "lifecycle": 0.3134433333333336,
+  "afterLifecycle": [
+    [
+      [
+        "hidden",
+        0.3134433333333336
+      ],
+      [
+        "visible",
+        0.3134433333333336
+      ],
+      [
+        "first draw",
+        0.33011000000000024
+      ]
+    ],
+    1.1515100000000003
+  ],
+  "gl": 0
+}

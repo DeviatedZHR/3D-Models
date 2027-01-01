@@ -1,0 +1,214 @@
+{
+  "游戏运行版": {
+    "source": "基石少女-V43-游戏运行版.blend",
+    "source_sha256": "26a5705a6c83caded9f129e177deae07670d56f37ac56370b04b67a21e23190d",
+    "scene": "40 | Keystone · Game · LOD0",
+    "maps": {
+      "Game_0940": {
+        "active_columns": 1538,
+        "distinct_vectors": 1498,
+        "rows": 665,
+        "num_vectors": 999735,
+        "n_vertices": 2530,
+        "n_polygons": 4366,
+        "source": "44 / Game_0940 / Δ"
+      },
+      "Game_0944": {
+        "active_columns": 1248,
+        "distinct_vectors": 1234,
+        "rows": 574,
+        "num_vectors": 711526,
+        "n_vertices": 1498,
+        "n_polygons": 2646,
+        "source": "44 / Game_0944 / Δ"
+      },
+      "Game_0946": {
+        "active_columns": 1647,
+        "distinct_vectors": 1644,
+        "rows": 603,
+        "num_vectors": 994981,
+        "n_vertices": 2492,
+        "n_polygons": 4446,
+        "source": "44 / Game_0946 / Δ"
+      },
+      "Game_0951": {
+        "active_columns": 210,
+        "distinct_vectors": 126,
+        "rows": 673,
+        "num_vectors": 86999,
+        "n_vertices": 210,
+        "n_polygons": 263,
+        "source": "44 / Game_0951 / Δ"
+      },
+      "Game_0952": {
+        "active_columns": 468,
+        "distinct_vectors": 10,
+        "rows": 247,
+        "num_vectors": 4129,
+        "n_vertices": 468,
+        "n_polygons": 664,
+        "source": "44 / Game_0952 / Δ"
+      },
+      "Game_0953": {
+        "active_columns": 5440,
+        "distinct_vectors": 189,
+        "rows": 607,
+        "num_vectors": 116921,
+        "n_vertices": 5440,
+        "n_polygons": 7073,
+        "source": "44 / Game_0953 / Δ"
+      },
+      "Game_0938": {
+        "active_columns": 557,
+        "distinct_vectors": 522,
+        "rows": 540,
+        "num_vectors": 284344,
+        "n_vertices": 937,
+        "n_polygons": 1587,
+        "source": "44 / Game_0938 / Δ"
+      },
+      "Game_0941": {
+        "active_columns": 297,
+        "distinct_vectors": 288,
+        "rows": 432,
+        "num_vectors": 126538,
+        "n_vertices": 297,
+        "n_polygons": 468,
+        "source": "44 / Game_0941 / Δ"
+      },
+      "Game_0939": {
+        "active_columns": 445,
+        "distinct_vectors": 423,
+        "rows": 527,
+        "num_vectors": 225273,
+        "n_vertices": 924,
+        "n_polygons": 1573,
+        "source": "44 / Game_0939 / Δ"
+      },
+      "Game_0942": {
+        "active_columns": 256,
+        "distinct_vectors": 248,
+        "rows": 460,
+        "num_vectors": 116190,
+        "n_vertices": 297,
+        "n_polygons": 468,
+        "source": "44 / Game_0942 / Δ"
+      },
+      "Game_0948": {
+        "active_columns": 196,
+        "distinct_vectors": 82,
+        "rows": 21,
+        "num_vectors": 3227,
+        "n_vertices": 225,
+        "n_polygons": 352,
+        "source": "44 / Game_0948 / Δ"
+      }
+    }
+  },
+  "制作母版": {
+    "source": "基石少女-V43-制作母版.blend",
+    "source_sha256": "4343f1b3cf722b36f110b99906dace417347eb5f31eab66616a0d854bec438c6",
+    "scene": "01 · 基石少女 V40 · 制作母版",
+    "maps": {
+      "Game_0940": {
+        "active_columns": 1538,
+        "distinct_vectors": 1498,
+        "rows": 665,
+        "num_vectors": 999735,
+        "n_vertices": 2530,
+        "n_polygons": 4366,
+        "source": "44 / Game_0940 / Δ"
+      },
+      "Game_0944": {
+        "active_columns": 1248,
+        "distinct_vectors": 1234,
+        "rows": 574,
+        "num_vectors": 711526,
+        "n_vertices": 1498,
+        "n_polygons": 2646,
+        "source": "44 / Game_0944 / Δ"
+      },
+      "Game_0946": {
+        "active_columns": 1647,
+        "distinct_vectors": 1644,
+        "rows": 603,
+        "num_vectors": 994981,
+        "n_vertices": 2492,
+        "n_polygons": 4446,
+        "source": "44 / Game_0946 / Δ"
+      },
+      "Game_0951": {
+        "active_columns": 210,
+        "distinct_vectors": 126,
+        "rows": 673,
+        "num_vectors": 86999,
+        "n_vertices": 210,
+        "n_polygons": 263,
+        "source": "44 / Game_0951 / Δ"
+      },
+      "Game_0952": {
+        "active_columns": 468,
+        "distinct_vectors": 10,
+        "rows": 247,
+        "num_vectors": 4129,
+        "n_vertices": 468,
+        "n_polygons": 664,
+        "source": "44 / Game_0952 / Δ"
+      },
+      "Game_0953": {
+        "active_columns": 5440,
+        "distinct_vectors": 189,
+        "rows": 607,
+        "num_vectors": 116921,
+        "n_vertices": 5440,
+        "n_polygons": 7073,
+        "source": "44 / Game_0953 / Δ"
+      },
+      "Game_0938": {
+        "active_columns": 557,
+        "distinct_vectors": 522,
+        "rows": 540,
+        "num_vectors": 284344,
+        "n_vertices": 937,
+        "n_polygons": 1587,
+        "source": "44 / Game_0938 / Δ"
+      },
+      "Game_0941": {
+        "active_columns": 297,
+        "distinct_vectors": 288,
+        "rows": 432,
+        "num_vectors": 126538,
+        "n_vertices": 297,
+        "n_polygons": 468,
+        "source": "44 / Game_0941 / Δ"
+      },
+      "Game_0939": {
+        "active_columns": 445,
+        "distinct_vectors": 423,
+        "rows": 527,
+        "num_vectors": 225273,
+        "n_vertices": 924,
+        "n_polygons": 1573,
+        "source": "44 / Game_0939 / Δ"
+      },
+      "Game_0942": {
+        "active_columns": 256,
+        "distinct_vectors": 248,
+        "rows": 460,
+        "num_vectors": 116190,
+        "n_vertices": 297,
+        "n_polygons": 468,
+        "source": "44 / Game_0942 / Δ"
+      },
+      "Game_0948": {
+        "active_columns": 196,
+        "distinct_vectors": 82,
+        "rows": 21,
+        "num_vectors": 3227,
+        "n_vertices": 225,
+        "n_polygons": 352,
+        "source": "44 / Game_0948 / Δ"
+      }
+    }
+  }
+}
