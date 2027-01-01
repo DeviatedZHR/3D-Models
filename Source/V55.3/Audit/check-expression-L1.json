@@ -1,0 +1,39 @@
+{
+  "source": "8a1fc75bec0686391b36b19c415fd8a6dc62d4c72d62d02b809ef788c17ed49d",
+  "shape_slots": 4,
+  "n_frames": 125,
+  "driver_trees": [
+    "55 · 面部光影",
+    "Shader Nodetree",
+    "Shader Nodetree"
+  ],
+  "no_hair_change_frames": [
+    0,
+    9,
+    19,
+    36,
+    46,
+    49,
+    51,
+    53,
+    57,
+    62,
+    66,
+    74,
+    82,
+    89,
+    96,
+    101,
+    109,
+    123,
+    124
+  ],
+  "body": "0-124",
+  "seam_max_mm": [
+    0.0,
+    0.00011944189463974908,
+    0.0
+  ],
+  "toggled_off_at_57": true,
+  "manual_edit_guard": true
+}
