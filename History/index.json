@@ -1,7 +1,7 @@
 {
   "source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3",
-  "file": "基石少女-V66-互动.html",
-  "sha": "74e9b93ceb14db752ca47fa3dc3c6a529def707cdb2fe5dd94e3421d7f7c8464",
+  "file": "基石少女-V67-互动.html",
+  "sha": "e18e3cad32cfa4a98a586c806979bb48cfb6f510a3e3d3fa56d48800e220a59f",
   "browser": {
     "pause": true,
     "bypass": true,
@@ -25,122 +25,218 @@
       "samples": 404,
       "pairs": 1013,
       "extra": 0,
-      "p50": 19.090799999999945,
-      "p95": 26.02629999999772,
-      "sha": "c2b558a42b90d935f0fa22ecc02bc3543aad6604ba1c9fd526ff58a3761e0828"
+      "p50": 24.068299999999,
+      "p95": 33.10779999999977,
+      "sha": "96e303efdfd2aa418c7ecab7b1e1afc9dc019ecb0d968a02a63fc0f2d6557d0a"
     },
     "show": {
       "samples": 2000,
       "pairs": 1013,
       "extra": 0,
-      "p50": 9.431499999998778,
-      "p95": 22.217499999998836,
-      "sha": "76c8e8bbad1cd482bf876a58c011ca60ec7123a2afe9277d927b26282bedc22e"
+      "p50": 9.813800000003539,
+      "p95": 28.815700000001016,
+      "sha": "3a81f7ac49373808bed21122ea9608d30007cad049bde7157ce06a7df3b58d13"
     },
     "testMix": {
       "samples": 2000,
       "pairs": 1013,
       "extra": 0,
-      "p50": 9.729499999994005,
-      "p95": 22.172200000000885,
-      "sha": "957c3a5c54ff7efbabde8b1dca39305586f0cafacb1ef4369727f6a1c121be79"
+      "p50": 9.06880000000092,
+      "p95": 26.282600000000457,
+      "sha": "b458471f81fb792e83b41b9faaf12b71b55d1ed9638671090d42d0d7db3e4f54"
     },
     "partner": {
       "samples": 2000,
       "pairs": 1013,
       "extra": 0,
-      "p50": 9.544999999998254,
-      "p95": 24.210299999998824,
-      "sha": "f2df4536bde575b0e3102f28be6e2895d2ea04f1dd3041b8af8c88fa9ccbe7f3"
+      "p50": 8.673699999999371,
+      "p95": 21.175900000002002,
+      "sha": "a1f7afc844c456f3b1712e3645f782fbc7eaa148998881bde31f36cc0d1d54af"
     }
   },
   "film": {
-    "file": "基石少女-V66-风栖-双机位.mp4",
-    "sha": "69ef5c87966853e35bca47c5f0a36cb379f46645096141d23c77f19db7def4cb",
+    "file": "基石少女-V67-澄光-双机位.mp4",
+    "sha": "b5ae8a0606779725cb03cf43d8276d2cf893d0951aa3699183160ed5489eb459",
     "frames": 900,
     "seconds": 30.0,
-    "meanError": 2.096875457247371,
-    "peakError": 2.282917438271605
+    "meanError": 2.133744637345679,
+    "peakError": 2.3133194444444443
   },
-  "pair": {
-    "file": "基石少女-V65与V66-落座对比.mp4",
-    "sha": "21a6496f85ace0699e73b1fc9eec8799baff7cbb4003a9bf6d7b3563140db9ea",
-    "frames": 186,
-    "seconds": 6.2,
-    "meanError": 2.1054264085247136,
-    "peakError": 2.205889660493827
+  "shell": {
+    "old": {
+      "geometry_sha": "c2b558a42b90d935f0fa22ecc02bc3543aad6604ba1c9fd526ff58a3761e0828",
+      "web_sha": "53647eddbee73757e7af978d483c9540b7541cfb5966927f87013daf92870ee3",
+      "tested_steps": 404,
+      "non_trim_contact_steps": 0,
+      "additional": {
+        "Trim/Cascade": 0,
+        "Trim/Middle": 0,
+        "Trim/Turn": 0,
+        "Cascade/Middle": 0,
+        "Cascade/Turn": 0,
+        "Middle/Turn": 0,
+        "Liner/0973": 0
+      },
+      "peak_weld_mm": 0.0,
+      "self_contact_steps": 284,
+      "self_pair_step_total": 4356,
+      "by_shell": {
+        "Dress": {
+          "steps": 57,
+          "pairs": 427
+        },
+        "Trim": {
+          "steps": 0,
+          "pairs": 0
+        },
+        "0940": {
+          "steps": 280,
+          "pairs": 2919
+        },
+        "Cascade": {
+          "steps": 66,
+          "pairs": 1010
+        },
+        "Middle": {
+          "steps": 0,
+          "pairs": 0
+        },
+        "Turn": {
+          "steps": 0,
+          "pairs": 0
+        }
+      },
+      "example_step_238": {
+        "Dress": 0,
+        "Trim": 0,
+        "0940": 11,
+        "Cascade": 0,
+        "Middle": 0,
+        "Turn": 0
+      },
+      "peak_panel_shift_mm": 3.174733534422037,
+      "peak_single_axis_resolution_mm": 0.8835512984580208
+    },
+    "current": {
+      "geometry_sha": "96e303efdfd2aa418c7ecab7b1e1afc9dc019ecb0d968a02a63fc0f2d6557d0a",
+      "web_sha": "0c5a6c1f9f230da1cd5202f2b751c3b59fbc88226ed113d0db175f18c6ef34ab",
+      "tested_steps": 404,
+      "non_trim_contact_steps": 0,
+      "additional": {
+        "Trim/Cascade": 0,
+        "Trim/Middle": 0,
+        "Trim/Turn": 0,
+        "Cascade/Middle": 0,
+        "Cascade/Turn": 0,
+        "Middle/Turn": 0,
+        "Liner/0973": 0
+      },
+      "peak_weld_mm": 0.0,
+      "self_contact_steps": 30,
+      "self_pair_step_total": 67,
+      "by_shell": {
+        "Dress": {
+          "steps": 4,
+          "pairs": 15
+        },
+        "Trim": {
+          "steps": 0,
+          "pairs": 0
+        },
+        "0940": {
+          "steps": 25,
+          "pairs": 51
+        },
+        "Cascade": {
+          "steps": 1,
+          "pairs": 1
+        },
+        "Middle": {
+          "steps": 0,
+          "pairs": 0
+        },
+        "Turn": {
+          "steps": 0,
+          "pairs": 0
+        }
+      },
+      "example_step_238": {
+        "Dress": 0,
+        "Trim": 0,
+        "0940": 0,
+        "Cascade": 0,
+        "Middle": 0,
+        "Turn": 0
+      },
+      "peak_panel_shift_mm": 3.3727741977738876,
+      "peak_single_axis_resolution_mm": 2.974407282106324
+    },
+    "decrease": 0.9846189164370982,
+    "note": "Same-shell statistic = sum of unique pairs of disjoint, noncoplanar triangles crossing per simulation step. Same triangle pair in successive steps is counted once per step. Six shells, including hidden thickness and seams. Not a penetration depth, unique episode count, visual score or physical fabric stretch. Trim/Dress is excluded only from the separate inter-object figure."
   },
   "material": {
     "B1": {
-      "V65": {
-        "minimum_pct_over_bind": -6.81195208988078,
-        "minimum_pct_over_initial": -7.52825471213635,
-        "maximum_pct_over_bind": 72.36395732955654,
-        "maximum_pct_over_initial": 70.90025950010579,
-        "median_pct_over_initial_step202": 48.43249612310825,
-        "worst_sliding_35mm_ratio_to_bind": 2.9638461857056653
-      },
       "V66": {
         "minimum_pct_over_bind": -10.654098706169279,
         "minimum_pct_over_initial": -11.340868145167349,
         "maximum_pct_over_bind": 4.525011152453029,
         "maximum_pct_over_initial": 2.7001600077874777,
         "median_pct_over_initial_step202": -1.5230054833783035,
+        "peak_step_for_35mm": 333,
         "worst_sliding_35mm_ratio_to_bind": 1.2597512752747588
+      },
+      "V67": {
+        "minimum_pct_over_bind": -9.956108484983861,
+        "minimum_pct_over_initial": -10.648243120881718,
+        "maximum_pct_over_bind": 4.4803851785993,
+        "maximum_pct_over_initial": 3.0717403944569233,
+        "median_pct_over_initial_step202": -1.265214301024875,
+        "peak_step_for_35mm": 120,
+        "worst_sliding_35mm_ratio_to_bind": 1.2024233219266935
       }
     },
     "0940": {
-      "V65": {
-        "minimum_pct_over_bind": -4.63502928556826,
-        "minimum_pct_over_initial": -6.2863712226542745,
-        "maximum_pct_over_bind": 80.47292960940915,
-        "maximum_pct_over_initial": 75.52417090549342,
-        "median_pct_over_initial_step202": 31.50571094520417,
-        "worst_sliding_35mm_ratio_to_bind": 3.1949912572486023
-      },
       "V66": {
         "minimum_pct_over_bind": -5.600808561513427,
         "minimum_pct_over_initial": -7.405054854775006,
         "maximum_pct_over_bind": 6.66203495079809,
         "maximum_pct_over_initial": 3.2478662402784853,
         "median_pct_over_initial_step202": -1.664431589624893,
+        "peak_step_for_35mm": 130,
         "worst_sliding_35mm_ratio_to_bind": 1.3564154640869677
+      },
+      "V67": {
+        "minimum_pct_over_bind": -4.67305019036004,
+        "minimum_pct_over_initial": -7.478084275646479,
+        "maximum_pct_over_bind": 6.6637156755190885,
+        "maximum_pct_over_initial": 3.2494931663094917,
+        "median_pct_over_initial_step202": -3.5079707723689566,
+        "peak_step_for_35mm": 78,
+        "worst_sliding_35mm_ratio_to_bind": 1.2096365222103225
       }
     },
     "Cascade": {
-      "V65": {
-        "minimum_pct_over_bind": 0.3963252930179406,
-        "minimum_pct_over_initial": -1.876488003831156,
-        "maximum_pct_over_bind": 82.75704873699807,
-        "maximum_pct_over_initial": 79.78915204565541,
-        "median_pct_over_initial_step202": 56.645488233929356,
-        "worst_sliding_35mm_ratio_to_bind": 3.348330902958937
-      },
       "V66": {
         "minimum_pct_over_bind": -3.8750218283759463,
         "minimum_pct_over_initial": -4.859045507313686,
         "maximum_pct_over_bind": 11.234741331822429,
         "maximum_pct_over_initial": 8.084953754018143,
         "median_pct_over_initial_step202": 1.589782787088101,
+        "peak_step_for_35mm": 158,
         "worst_sliding_35mm_ratio_to_bind": 1.337450361858576
+      },
+      "V67": {
+        "minimum_pct_over_bind": -4.388297612745062,
+        "minimum_pct_over_initial": -5.367066928714392,
+        "maximum_pct_over_bind": 9.788369358342774,
+        "maximum_pct_over_initial": 6.679538089874981,
+        "median_pct_over_initial_step202": -0.8639953156721336,
+        "peak_step_for_35mm": 364,
+        "worst_sliding_35mm_ratio_to_bind": 1.1987211822030208
       }
     }
   },
   "front": {
-    "V65": {
-      "bind_mm": 314.1357,
-      "initial_mm": 315.9124,
-      "middle_mm": 476.729,
-      "min_mm": 314.1981,
-      "max_mm": 513.1532,
-      "max_step": 117,
-      "end_mm": 314.7411,
-      "middle_pct_initial": 50.9055,
-      "max_pct_initial": 62.4353,
-      "max_pct_bind": 63.354,
-      "local_peak_ratio_to_bind": 2.8742,
-      "local_peak_step": 108
-    },
     "V66": {
       "bind_mm": 314.1357,
       "initial_mm": 315.9124,
@@ -154,6 +250,20 @@
       "max_pct_bind": 1.2261,
       "local_peak_ratio_to_bind": 1.2422,
       "local_peak_step": 332
+    },
+    "V67": {
+      "bind_mm": 314.1357,
+      "initial_mm": 315.9124,
+      "middle_mm": 314.0989,
+      "min_mm": 306.4719,
+      "max_mm": 317.9873,
+      "max_step": 55,
+      "end_mm": 314.7411,
+      "middle_pct_initial": -0.5741,
+      "max_pct_initial": 0.6568,
+      "max_pct_bind": 1.2261,
+      "local_peak_ratio_to_bind": 1.1796,
+      "local_peak_step": 122
     }
   },
   "stool": {

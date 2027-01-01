@@ -1,4 +1,5 @@
-基石少女 V66 · 风栖
+基石少女 V67 · 澄光
+V67 引入动态投影、银发与织物分区着色，改进手指放松、局部应变和衣片厚度求解，保留 V66 全部主姿态输入。
 仅供个人本机非商业学习和预览。动作截取及统一重定向，按姿势驱动衣料，二次运动由浏览器实时计算。
 Bandai Namco Research Motiondataset · CC BY-NC 4.0
 © 2022 Bandai Namco Research Inc. All Rights Reserved.

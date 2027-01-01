@@ -49,6 +49,7 @@ function makeState63(meta,mesh,poses){
   }
  }
  const panels=makePanels66(parts,rest,tri);
+ const hand=makeHand67();
  const palm=makePalm65(parts,rest,tri);
  const inner=makeInner65(parts,rest);
  const drape=makeFabric66(parts,rest,tri);
@@ -62,7 +63,7 @@ function makeState63(meta,mesh,poses){
   report=secondary.step(pos,h,wind,reset);report.dress=sk;report.mount=mount.step(pos,h,wind,reset);
   const tH=performance.now();if(g)report.arm=g;
   if(silk)report.silk=silk.step(pos,h,wind,reset);
-  report.drapeMM=1000*drape(pos,h,reset);inner(pos);report.thicknessMM=thickness(pos,h,reset);report.panelMM=panels(pos,h,reset);report.settleDeg=palm(pos,h,reset);report.tipMM=tipContact(pos,h,reset);
+  report.drapeMM=1000*drape(pos,h,reset);inner(pos);report.thicknessMM=thickness(pos,h,reset);report.panelMM=panels(pos,h,reset);report.settleDeg=palm(pos,h,reset);report.tipMM=tipContact(pos,h,reset);report.flexRad=hand(pos,h,reset);
   const tS=performance.now();report.ms=tS-t;report.armMS=tA-t;report.dressMS=tD-tA;report.secondaryMS=tH-tD;report.silkMS=tS-tH;
   return report
  }

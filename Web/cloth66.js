@@ -68,7 +68,7 @@ function makeFabric66(parts,rest,tri){
   const cy=(end.y-o.y)/len,cz=(end.z-o.z)/len;
   const roll=smooth((f-.185)/.123)*smooth((len-.236)/.085);
   const flank=x=>smooth((Math.abs(x)-.107)/.106);
-  const lift=(u,x,z)=>roll*(smooth((u-.095)/.30)*(.058+.25*(z-o.z+.022))+flank(x)*smooth((u+.059)/.29)*(.046+.27*(z-o.z+.035)));
+  const lift=(u,x,z)=>roll*(smooth((u-.095)/.30)*(.050+.225*(z-o.z+.022))+flank(x)*smooth((u+.059)/.29)*(.046+.27*(z-o.z+.035)));
   const shrink=(u,x)=>.091*roll*x*smooth((u+.076)/.25);
 
   for(const l of lines)for(const p of l.p){
@@ -94,7 +94,7 @@ function makeFabric66(parts,rest,tri){
      total+=h;arc+=h;
      if(i===10||i===15||i===21||i===26||i===31){
       const target=(i-first)*l.L/31;
-      add(g,arc-target,arc>target?1.15:.51);arc=0;first=i;g.fill(0)
+      add(g,arc-target,arc>target?(i===31?2.5:1.15):.51);arc=0;first=i;g.fill(0)
      }
     }
     add(G,total-l.L*(.977-.037*smooth((len-.228)/.092)+.089*smooth((Math.abs(l.degree)-16)/25)*smooth((len-.24)/.09)*(l.name==="Cascade"?.68:1)),Math.abs(l.degree)<1?4:1.4);
@@ -112,10 +112,19 @@ function makeFabric66(parts,rest,tri){
    const w=active*smooth((1.143-rest[j+2])/.068)*smooth((y+.014)/.12)*(1-smooth((rest[j+2]-.997)/.067)*smooth((.102-Math.abs(rest[j]))/.06));
    basis(u,x,tmp);
    let d=0;for(let j=0;j<count;j++)d+=C[j]*tmp[j];
+   d+=roll*(1-smooth((Math.abs(x)-.070)/.093))*(.010*smooth((u-.286)/.098)-.008*smooth((u-.089)/.174));
    v[j]-=shrink(u,x)*w;v[j+1]+=cy*d*w;v[j+2]-=(cz*d+lift(u,x,z))*w;
    peak=Math.max(peak,d*w)
   }
   stress(v,active);
+  for(let j of cloth){
+   const x=v[j],y=v[j+1],z=v[j+2],rz=rest[j+2];
+   if(rz<.927||rz>1.143)continue;
+   const height=smooth((1.13-rz)/.087)*smooth((rz-.927)/.117),side=smooth((Math.abs(x)-.066)/.103);
+   const k=active*height;
+   v[j]-=.067*k*x*side;
+   v[j+2]+=.009*k*(.28+.72*side);
+  }
   support(v,roll);
   return peak
  }
@@ -198,13 +207,13 @@ function makeStress66(parts,rest,tri){
    if(len>.0035)edge.push(a,b,len*1.036);
   }
  }
- const E=Float64Array.from(edge),I=Int32Array.from(indices),pos=new Float32Array(n),U=32,V=36,W=40,D=U*V,T=U*V*W;
+ const E=Float64Array.from(edge),I=Int32Array.from(indices),pos=new Float32Array(n),U=52,V=59,W=65,D=U*V,T=U*V*W;
  const a=new Float32Array(T*4),w=new Float32Array(I.length*8),ids=new Int32Array(I.length*8),corners=[0,1,U,U+1,D,D+1,D+U,D+U+1];
  const smooth=t=>(t=Math.min(1,Math.max(0,t)),t*t*(3-2*t));
  return (v,amount)=>{
   if(amount<.001)return;
   pos.set(v);
-  for(let i=0;i<6;i++){
+  for(let i=0;i<8;i++){
    for(let p=0;p<E.length;p+=3){
     const j=E[p],k=E[p+1],l=E[p+2],x=pos[k]-pos[j],y=pos[k+1]-pos[j+1],z=pos[k+2]-pos[j+2],d=x*x+y*y+z*z;
     if((d<=l*l&&d>.855*l*l)||d<1e-9)continue;
@@ -214,7 +223,7 @@ function makeStress66(parts,rest,tri){
   }
   a.fill(0);
   for(let i=0;i<I.length;i++){
-   const j=I[i],x=v[j]*46+16,y=v[j+1]*46+24,z=(v[j+2]-.38)*46,xx=Math.floor(x),yy=Math.floor(y),zz=Math.floor(z);
+   const j=I[i],x=v[j]*78+26,y=v[j+1]*78+39,z=(v[j+2]-.38)*78,xx=Math.floor(x),yy=Math.floor(y),zz=Math.floor(z);
    if(xx<0||xx>=U-1||yy<0||yy>=V-1||zz<0||zz>=W-1){ids[i*8]=-1;continue}
    const ox=x-xx,oy=y-yy,oz=z-zz,r=xx+U*yy+D*zz;
    const dx=pos[j]-v[j],dy=pos[j+1]-v[j+1],dz=pos[j+2]-v[j+2];
@@ -231,7 +240,7 @@ function makeStress66(parts,rest,tri){
     const m=ids[8*i+b],s=w[8*i+b]/(.02+a[m+3]);
     dx+=a[m]*s;dy+=a[m+1]*s;dz+=a[m+2]*s;
    }
-   const f=amount*smooth((1.137-rest[j+2])/.055)*smooth((z-.516)/.046)*(1-smooth((rest[j+2]-1.019)/.073)*smooth((.09-Math.abs(rest[j]))/.061)*smooth((-rest[j+1]-.035)/.055));
+   const f=amount*smooth((1.137-rest[j+2])/.055)*smooth((z-.537)/.077)*(1-smooth((rest[j+2]-1.019)/.073)*smooth((.09-Math.abs(rest[j]))/.061)*smooth((-rest[j+1]-.035)/.055));
    v[j]+=f*dx;v[j+1]+=f*dy;v[j+2]+=f*dz;
   }
  }

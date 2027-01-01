@@ -41,6 +41,23 @@ const vertexShader=`
   tx=coord;tone=vec4(ink.x,ink.yzw/255.);occ=occlusion/255.;
   gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);
  }`;
+// Single opaque pass in character coordinates. A narrow, soft penumbra anchors the
+// hair, scarf, bodice and skirt to the actual posed mesh, including during turns.
+const atlas67=gl.capabilities.maxTextureSize>=2048?2048:1024;
+const map67=new T.WebGLRenderTarget(atlas67,atlas67,{minFilter:T.NearestFilter,magFilter:T.NearestFilter,generateMipmaps:false});
+map67.depthTexture=new T.DepthTexture(atlas67,atlas67,T.UnsignedIntType);
+const sun67=new T.OrthographicCamera(-.968,.968,.968,-.968,.1,4.25);
+sun67.position.set(-.76,-1.63,2.16);sun67.up.set(0,0,1);sun67.lookAt(0,0,.84);sun67.updateMatrixWorld();
+const lightM67=new T.Matrix4().multiplyMatrices(sun67.projectionMatrix,sun67.matrixWorldInverse);
+u.shadeMap67={value:map67.depthTexture};u.lightM67={value:lightM67};u.step67={value:1/atlas67};
+const pass67=new T.Scene();
+const depth67=new T.MeshBasicMaterial({colorWrite:false,side:T.DoubleSide});
+const caster67=new T.Mesh(g,[depth67]);caster67.frustumCulled=false;pass67.add(caster67);
+function relight67(){
+ const previous=gl.getRenderTarget();
+ gl.setRenderTarget(map67);gl.render(pass67,sun67);gl.setRenderTarget(previous);
+}
+
 const mat=opts=>new T.ShaderMaterial({uniforms:u,vertexShader,fragmentShader,side:T.DoubleSide,...opts});
 const mesh=new T.Mesh(g,[mat({}),mat({transparent:true,depthWrite:false,forceSinglePass:true})]);
 mesh.frustumCulled=false;scene.add(mesh);
@@ -59,7 +76,7 @@ function upload(){
   const i=3*src[r];vert[k]=pos[i];vert[k+1]=pos[i+1];vert[k+2]=pos[i+2];
   norm[k]=normal[i];norm[k+1]=normal[i+1];norm[k+2]=normal[i+2];
  }
- g.attributes.position.needsUpdate=g.attributes.normal.needsUpdate=true;
+ g.attributes.position.needsUpdate=g.attributes.normal.needsUpdate=true;relight67();
 }
 function resize(){
  let w=innerWidth,h=innerHeight;if(location.hash==='#film'){w=800;h=1000}cam.aspect=w/h;cam.updateProjectionMatrix();gl.setPixelRatio(location.hash==='#film'?1:Math.min(devicePixelRatio,1.6));gl.setSize(w,h,false);
@@ -186,7 +203,7 @@ if(location.hash==='#film'&&typeof record63==='function'){
  play.seek(+key,+ff);opt.paused=true;lookAt=-1e5;focus=+v;view(focus);theta=elev;orbit=phi=Number(a||0);
  for(let i=0;i<16;i++)sim(1/60,performance.now());paint(0);
  test('webgl',gl.getContext().getError()===0&&gl.info.render.triangles>=188476&&pos.every(Number.isFinite));
- console.log('PAGE66',JSON.stringify({report,stats,frame:play.state()}))
+ console.log('PAGE67',JSON.stringify({report,stats,frame:play.state()}))
 }else requestAnimationFrame(loop)
 }
 encounter().catch(fail);
