@@ -1,0 +1,763 @@
+{
+ "sequence": "seqA0.npz",
+ "sequence_sha": "2ea003a4e84f5d9967450af2c3cc4091cae1afce89cba138c1dd4712c0916704",
+ "frames": [
+  0,
+  1,
+  13,
+  25,
+  37,
+  85,
+  120,
+  130,
+  140,
+  150,
+  160
+ ],
+ "units": "mm, +X left, -Y front, +Z up",
+ "method": "BDEF1/2/4 at original joint lengths, neck rest Z=1386.6 mm. A0 shoulder trajectory relative to chest, matched arm directions, relative finger rotations, pelvis translation from mean hip delta. F140/150/160 two-link IK targets using A0 ankle displacement relative to each rest reference; foot orientation from A0. Other frames use leg rotations. Original cloth bones follow parent transforms, no jiggle, cloth simulation or game animation. PMX diffuse, bilinear vertex color samples, eye and hair shadow cards excluded, cutout alpha by triangle centre.",
+ "models": {
+  "D": {
+   "sha": "af86f48e101324bb9ef75344c116fd32a91faa9a784c1b24f5b0187f5f24f7fa",
+   "title": "EndminfUnmasked",
+   "BDEF": [
+    17704,
+    15310,
+    21618,
+    0,
+    0
+   ],
+   "bones": 771,
+   "vertices": 54632,
+   "triangles": 64992,
+   "materials": [
+    [
+     "面",
+     0,
+     1411,
+     "textures/T_npc_major_endminfunmasked_face_01_D.png",
+     [
+      199.0,
+      166.0,
+      154.0
+     ],
+     0
+    ],
+    [
+     "目",
+     1,
+     190,
+     "textures/T_npc_major_endminfunmasked_iris_01_D.png",
+     [
+      64.0,
+      58.0,
+      78.0
+     ],
+     0
+    ],
+    [
+     "目HL",
+     2,
+     40,
+     "textures/T_npc_major_endminfunmasked_iris_01_D.png",
+     [
+      178.0,
+      97.0,
+      168.0
+     ],
+     0
+    ],
+    [
+     "目白",
+     3,
+     126,
+     "textures/T_npc_major_endminfunmasked_face_01_D.png",
+     [
+      193.0,
+      180.0,
+      178.0
+     ],
+     0
+    ],
+    [
+     "睫眉",
+     5,
+     2398,
+     "textures/T_npc_major_endminfunmasked_face_01_D.png",
+     [
+      66.0,
+      54.0,
+      50.0
+     ],
+     0
+    ],
+    [
+     "口内",
+     6,
+     750,
+     "textures/T_npc_major_endminfunmasked_face_01_D.png",
+     [
+      205.0,
+      153.0,
+      145.0
+     ],
+     0
+    ],
+    [
+     "发",
+     7,
+     10418,
+     "textures/T_npc_major_endminfunmasked_hair_01_D.png",
+     [
+      67.0,
+      70.0,
+      71.0
+     ],
+     0
+    ],
+    [
+     "肌",
+     9,
+     3424,
+     "textures/T_actor_endminf_body_01_D.png",
+     [
+      212.0,
+      181.0,
+      172.0
+     ],
+     0
+    ],
+    [
+     "Cloth1",
+     10,
+     26908,
+     "textures/T_actor_endminf_cloth_01_D.png",
+     [
+      90.0,
+      90.0,
+      88.0
+     ],
+     0
+    ],
+    [
+     "Cloth1Alpha",
+     11,
+     876,
+     "textures/T_actor_endminf_cloth_01_D.png",
+     [
+      78.0,
+      74.5,
+      59.0
+     ],
+     0
+    ],
+    [
+     "Cloth4",
+     12,
+     7811,
+     "textures/T_actor_endminf_cloth_04_D.png",
+     [
+      112.0,
+      112.0,
+      110.0
+     ],
+     0
+    ]
+   ],
+   "bounds": {
+    "0": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -462.445,
+      -151.237,
+      -0.143
+     ],
+     "max": [
+      462.446,
+      325.611,
+      1689.485
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -413.56,
+      1.19,
+      1010.88
+     ]
+    },
+    "1": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -394.991,
+      -151.237,
+      -0.143
+     ],
+     "max": [
+      394.991,
+      325.611,
+      1689.485
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -282.78,
+      -38.34,
+      932.22
+     ]
+    },
+    "13": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -704.302,
+      -154.713,
+      -0.143
+     ],
+     "max": [
+      704.357,
+      321.795,
+      1689.322
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -568.81,
+      3.15,
+      1373.63
+     ]
+    },
+    "25": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -507.307,
+      -168.595,
+      -0.143
+     ],
+     "max": [
+      506.24,
+      306.465,
+      1809.277
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -409.37,
+      10.18,
+      1705.13
+     ]
+    },
+    "37": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -394.991,
+      -185.888,
+      -0.143
+     ],
+     "max": [
+      394.991,
+      287.165,
+      1833.593
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -74.2,
+      31.97,
+      1725.58
+     ]
+    },
+    "85": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -506.879,
+      -150.21,
+      -0.143
+     ],
+     "max": [
+      396.367,
+      322.242,
+      1737.914
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -411.68,
+      -61.1,
+      1631.13
+     ]
+    },
+    "120": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -394.991,
+      -382.275,
+      -0.143
+     ],
+     "max": [
+      394.991,
+      325.611,
+      1689.485
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -179.71,
+      -247.88,
+      1242.66
+     ]
+    },
+    "130": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -394.991,
+      -494.738,
+      -0.143
+     ],
+     "max": [
+      394.991,
+      371.162,
+      1691.39
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -30.0,
+      -389.06,
+      1372.95
+     ]
+    },
+    "140": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -398.135,
+      -323.211,
+      -0.143
+     ],
+     "max": [
+      387.519,
+      311.903,
+      1654.84
+     ],
+     "hipZ": 919.527,
+     "wrist": [
+      -290.39,
+      -217.98,
+      963.14
+     ]
+    },
+    "150": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -394.991,
+      -451.399,
+      -0.142
+     ],
+     "max": [
+      394.991,
+      670.043,
+      1531.44
+     ],
+     "hipZ": 791.527,
+     "wrist": [
+      -173.67,
+      -312.88,
+      1127.59
+     ]
+    },
+    "160": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -394.991,
+      -344.212,
+      -29.415
+     ],
+     "max": [
+      394.991,
+      566.163,
+      1366.824
+     ],
+     "hipZ": 626.496,
+     "wrist": [
+      -264.1,
+      -149.95,
+      773.87
+     ]
+    }
+   }
+  },
+  "X": {
+   "sha": "51ac881a7b0a6d3d941699500726b6d56625da493a7fbee105718a7d7747fd53",
+   "title": "SweetPie",
+   "BDEF": [
+    25171,
+    16725,
+    31591,
+    0,
+    0
+   ],
+   "bones": 777,
+   "vertices": 73487,
+   "triangles": 77249,
+   "materials": [
+    [
+     "面",
+     0,
+     1178,
+     "textures/T_actor_sweetpie_face_01_D.png",
+     [
+      206.0,
+      172.0,
+      156.0
+     ],
+     0
+    ],
+    [
+     "目",
+     1,
+     260,
+     "textures/T_actor_sweetpie_iris_01_D.png",
+     [
+      158.5,
+      70.5,
+      93.0
+     ],
+     0
+    ],
+    [
+     "目白",
+     2,
+     64,
+     "textures/T_actor_sweetpie_face_01_D.png",
+     [
+      203.0,
+      188.0,
+      184.0
+     ],
+     0
+    ],
+    [
+     "目HL",
+     3,
+     40,
+     "textures/T_actor_sweetpie_iris_01_D.png",
+     [
+      103.0,
+      89.5,
+      148.5
+     ],
+     0
+    ],
+    [
+     "睫眉",
+     5,
+     1028,
+     "textures/T_actor_sweetpie_face_01_D.png",
+     [
+      93.0,
+      64.0,
+      62.0
+     ],
+     0
+    ],
+    [
+     "口内",
+     6,
+     888,
+     "textures/T_actor_sweetpie_face_01_D.png",
+     [
+      205.0,
+      132.0,
+      118.0
+     ],
+     0
+    ],
+    [
+     "发",
+     7,
+     11781,
+     "textures/T_actor_sweetpie_hair_01_D.png",
+     [
+      160.0,
+      134.0,
+      102.0
+     ],
+     0
+    ],
+    [
+     "肌",
+     9,
+     4777,
+     "textures/T_actor_sweetpie_body_01_D.png",
+     [
+      189.0,
+      161.0,
+      149.0
+     ],
+     0
+    ],
+    [
+     "Cloth1",
+     10,
+     32373,
+     "textures/T_actor_sweetpie_cloth_01_D.png",
+     [
+      66.0,
+      66.0,
+      62.0
+     ],
+     0
+    ],
+    [
+     "Cloth2",
+     11,
+     18234,
+     "textures/T_actor_sweetpie_cloth_02_D.png",
+     [
+      102.0,
+      101.0,
+      95.0
+     ],
+     0
+    ],
+    [
+     "Cloth2Alpha",
+     12,
+     70,
+     "textures/T_actor_sweetpie_cloth_02_D.png",
+     [
+      122.0,
+      122.0,
+      122.0
+     ],
+     27
+    ],
+    [
+     "Cloth1Alpha",
+     13,
+     284,
+     "textures/T_actor_sweetpie_cloth_01_D.png",
+     [
+      117.0,
+      122.0,
+      103.0
+     ],
+     0
+    ],
+    [
+     "尾",
+     14,
+     2405,
+     "textures/T_actor_sweetpie_hair_02_D.png",
+     [
+      178.0,
+      160.0,
+      125.0
+     ],
+     0
+    ]
+   ],
+   "bounds": {
+    "0": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -461.126,
+      -175.327,
+      -0.091
+     ],
+     "max": [
+      461.126,
+      592.398,
+      1777.913
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -411.89,
+      1.19,
+      1006.32
+     ]
+    },
+    "1": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -340.038,
+      -175.327,
+      -0.091
+     ],
+     "max": [
+      338.051,
+      592.398,
+      1777.913
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -281.11,
+      -38.34,
+      927.66
+     ]
+    },
+    "13": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -704.635,
+      -176.276,
+      -0.091
+     ],
+     "max": [
+      704.691,
+      592.398,
+      1777.75
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -567.96,
+      3.13,
+      1368.85
+     ]
+    },
+    "25": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -507.044,
+      -180.047,
+      -0.091
+     ],
+     "max": [
+      505.977,
+      592.398,
+      1805.201
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -409.1,
+      10.08,
+      1700.28
+     ]
+    },
+    "37": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -294.561,
+      -184.697,
+      -0.091
+     ],
+     "max": [
+      294.561,
+      592.398,
+      1829.396
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -74.36,
+      31.77,
+      1720.73
+     ]
+    },
+    "85": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -506.19,
+      -178.119,
+      -0.091
+     ],
+     "max": [
+      338.606,
+      592.398,
+      1782.321
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -410.99,
+      -61.11,
+      1626.32
+     ]
+    },
+    "120": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -294.561,
+      -383.413,
+      -0.091
+     ],
+     "max": [
+      294.561,
+      592.398,
+      1777.913
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -178.04,
+      -247.88,
+      1238.09
+     ]
+    },
+    "130": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -294.561,
+      -495.118,
+      -0.091
+     ],
+     "max": [
+      294.561,
+      592.398,
+      1778.551
+     ],
+     "hipZ": 952.527,
+     "wrist": [
+      -28.35,
+      -388.56,
+      1368.41
+     ]
+    },
+    "140": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -355.006,
+      -319.257,
+      -0.091
+     ],
+     "max": [
+      354.006,
+      594.398,
+      1744.105
+     ],
+     "hipZ": 919.527,
+     "wrist": [
+      -288.73,
+      -217.96,
+      958.58
+     ]
+    },
+    "150": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -294.561,
+      -451.383,
+      -0.091
+     ],
+     "max": [
+      294.561,
+      732.398,
+      1613.837
+     ],
+     "hipZ": 791.527,
+     "wrist": [
+      -172.0,
+      -311.69,
+      1123.19
+     ]
+    },
+    "160": {
+     "ankle_target_error_mm": 0.0,
+     "min": [
+      -345.272,
+      -340.258,
+      -0.09
+     ],
+     "max": [
+      343.756,
+      728.398,
+      1452.273
+     ],
+     "hipZ": 626.496,
+     "wrist": [
+      -262.43,
+      -149.39,
+      769.34
+     ]
+    }
+   }
+  }
+ }
+}

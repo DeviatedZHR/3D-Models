@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>基石少女 · V52.10 / 全身比例审阅</title>
+<style>
+:root{--ink:#162d46;--navy:#112d47;--sea:#0b7475;--mut:#516a80;--line:#d7e2e9;--soft:#ebf1f5;--paper:#fff;--cap:#f7fafc}*{box-sizing:border-box}
+body{margin:0;background:#edf3f6;color:var(--ink);font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header{background:linear-gradient(105deg,#10263e,#163959 65%,#104d56);color:white}
+.wrap{width:min(1460px,94vw);margin:auto}header .wrap{display:flex;align-items:center;justify-content:space-between;padding:23px 0 19px}
+small,.muted{color:var(--mut);font-size:12px}.eyebrow{font-size:11px;letter-spacing:2.5px;font-weight:700;color:#85dfd8}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(21px,2.1vw,30px);letter-spacing:.8px;margin:5px 0}header p{color:#d2e5f2;font-size:13px}
+.stamp{border-left:1px solid #6a98a9;padding-left:25px;font-size:12px;color:#cee2ea;line-height:1.95}.stamp strong{font-size:19px;color:#fff}
+nav{display:flex;align-items:center;gap:3px;overflow-x:auto;padding:12px 0}
+button,select,input{font:inherit;accent-color:var(--sea);color:var(--ink);cursor:pointer}
+button,select{border:1px solid var(--line);background:white;border-radius:6px;padding:6px 11px;line-height:1.6;font-size:13px;white-space:nowrap}
+button:hover,select:hover{border-color:var(--sea);color:#01605e}button.on,button.on:hover{background:#096f70;color:white;border-color:#096f70}
+nav button{border-color:transparent;background:none;color:#39576f;font-size:14px;font-weight:600;padding:9px 17px}
+nav button.on,nav button.on:hover{background:#163750;border-color:#163750}
+section{padding:21px 24px 24px;background:var(--paper);border:1px solid var(--line);border-radius:12px;margin-bottom:15px}
+h2{font-size:21px;font-weight:650;line-height:1.5}h3{font-size:16px;margin:18px 0 7px}
+p{color:#465f75;margin:6px 0 10px}.bar,.line{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.bar{margin:9px 0}.bar label{cursor:pointer;white-space:nowrap}.split{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.cards{display:grid;gap:10px;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));margin:12px 0 10px}
+figure{margin:0;min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fbfdff;position:relative}
+figcaption{display:flex;align-items:center;justify-content:space-between;gap:3px;padding:8px 10px;background:var(--cap);border-bottom:1px solid var(--line);font-size:13px}
+figcaption b{font-size:14px}.k-A2 figcaption{background:#def3f0;color:#0d6265}.k-D figcaption,.k-X figcaption{background:#eeecf7;color:#424268}
+.stage{position:relative;background:linear-gradient(174deg,#e1eaf0,#f6f8fa 64%,#e1eaf0);overflow:hidden;cursor:zoom-in}
+.stage img{position:relative;width:100%;display:block}
+.stage svg,.stage img.top{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stage img.ori{position:absolute;width:133.333333%;height:224.605263%;left:-3.958333%;top:-124.605263%}
+.dark .stage{background:#263d52}.note{border-left:3px solid #188580;padding:10px 14px;background:#eaf6f5;color:#225366;margin-top:13px;font-size:13px}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}
+th,td{text-align:right;padding:8px 12px;border-bottom:1px solid #dfe8ed}
+th:first-child,td:first-child{text-align:left}thead th{background:#1e3b56;color:white;font-weight:500}
+tbody tr:nth-child(even){background:#f5f8fa}tbody tr:hover{background:#e1f3f1}
+td.em{color:#006969;font-weight:700;background:#e2f4f1}
+.ruler{text-align:center;background:#f6f9fb;padding:7px;color:#4c6174;font-size:12px}.chip{font-weight:600;color:#0b6d6c;margin-right:5px}
+.bar strong, .bar span.key{font-size:13px;color:#5c7086;margin-right:4px}
+.notes{font-size:13px;color:#536a7d;line-height:1.9}
+#zoom{border:none;padding:10px;max-height:98vh;max-width:98vw;border-radius:10px;background:#fff;color:var(--ink)}#zoom::backdrop{background:#071929bd}
+#zoom .stage{height:min(84vh,1080px);width:auto;max-width:94vw;cursor:zoom-out}
+#zoom .bar{justify-content:space-between;margin:0 0 6px}.legend{display:flex;flex-wrap:wrap;gap:15px;font-size:12px;color:#334d61;margin:8px 0}.legend i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:5px}
+footer{padding:4px 0 32px;color:#5c7083;font-size:12px}
+@media(max-width:900px){.cards{grid-template-columns:repeat(min(2,var(--n)),minmax(0,1fr))}section{padding:16px 13px}nav button{font-size:13px;padding:7px 11px}.stamp{display:none}figcaption small{font-size:10px}figcaption{padding:6px 8px}.wrap{width:96vw}}
+@media(max-width:500px){.cards{gap:5px}figcaption{display:block}figcaption small{display:block}header .wrap{padding:15px 8px}h2{font-size:18px}button,select{font-size:12px;padding:5px 8px}}
+</style>
+<header><div class="wrap"><div><div class="eyebrow">KEYSTONE　 /　 CHARACTER STUDY　　 52.10</div><h1>基石少女　全身比例与动作对照</h1><p>从静置骨段到穿衣剪影，检查肘位、髋高和布料拉伸。点击图像可放大。</p></div>
+<div class="stamp"><strong>04 候选与对照　/　02 参考</strong><br>八向正交视图　·　11 组姿态　·　保留现有拓扑</div></div></header>
+<main class="wrap"><nav id="tabs"></nav><section id="page"></section><footer>V52.10　/　选型阶段　　全部图像与测量已内嵌，支持离线查看。　← → 切换方向、动作或局部　·　Esc 关闭放大</footer></main>
+<dialog id="zoom"><div class="bar"><strong id="title"></strong><button onclick="Z.close()">关闭　×</button></div><div id="big"></div></dialog>
+<script>/*PACK*/
+/*APP*/
+</script></html>

@@ -1,0 +1,84 @@
+{
+ "sequence_sha": "2ea003a4e84f5d9967450af2c3cc4091cae1afce89cba138c1dd4712c0916704",
+ "mode": "Retargeted test frames only, no PMX engine, no physics, no collision response. Sole sample uses PMX rest Z below 130 mm on each side.",
+ "models": {
+  "D": {
+   "file_sha": "e4f9bd60a7becd4f596a38dcc0dab0c28aa1d0794f6e0f32db7d35eb2322d3ca",
+   "sole_min_by_side_mm": {
+    "R": [
+     -0.14251,
+     -0.14251,
+     -0.14251,
+     -0.14251,
+     -0.14251,
+     -0.14251,
+     -0.14251,
+     -0.14251,
+     -0.142511,
+     -0.142445,
+     -0.142271
+    ],
+    "L": [
+     -0.142461,
+     -0.142461,
+     -0.142461,
+     -0.142461,
+     -0.142461,
+     -0.142461,
+     -0.142461,
+     -0.142461,
+     -0.142374,
+     -0.142481,
+     -0.142359
+    ]
+   },
+   "max_axis_error_deg": 5.6841039096008454e-05,
+   "max_arm_segment_length_change_mm": 0.00018310546875,
+   "max_pelvis_xyz_offset_error_mm": 9.441375732421875e-05,
+   "below_minus_1_mm": {
+    "160": {
+     "count": 18,
+     "zmin": -29.41492462158203,
+     "bones": [
+      "piaodai_back_L_0_skin_jnt_25"
+     ]
+    }
+   }
+  },
+  "X": {
+   "file_sha": "4279b983579aa465a40a7762dc3b89a36d21307cd296b9aafc69108bb8bcbdbc",
+   "sole_min_by_side_mm": {
+    "R": [
+     -0.090546,
+     -0.090546,
+     -0.090546,
+     -0.090546,
+     -0.090546,
+     -0.090546,
+     -0.090546,
+     -0.090546,
+     -0.090545,
+     -0.090483,
+     -0.090311
+    ],
+    "L": [
+     -0.090507,
+     -0.090507,
+     -0.090507,
+     -0.090507,
+     -0.090507,
+     -0.090507,
+     -0.090507,
+     -0.090507,
+     -0.090421,
+     -0.090528,
+     -0.090408
+    ]
+   },
+   "max_axis_error_deg": 6.31815539612542e-05,
+   "max_arm_segment_length_change_mm": 0.0001983642578125,
+   "max_pelvis_xyz_offset_error_mm": 6.258487701416016e-05,
+   "below_minus_1_mm": {}
+  }
+ }
+}
