@@ -1,0 +1,632 @@
+{
+ "stats": {
+  "fps": 1.893939393939394,
+  "p95": 1049.4000000059605,
+  "p99": 1049.4000000059605,
+  "cpu": 5.550000004470348,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 2,
+  "pose": 0,
+  "collision": 0,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 2.5999999940395355
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 3,
+  "programs": 2,
+  "uploads": 480528,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "tests": [
+  [
+   "separate cross-check list",
+   true,
+   null
+  ],
+  [
+   "recorded and synthetic source labels",
+   true,
+   null
+  ],
+  [
+   "v46 cross check",
+   true,
+   null
+  ],
+  [
+   "continuous skinned body in raw",
+   true,
+   {
+    "vertices": 18319,
+    "triangles": 36634,
+    "enabled": true,
+    "colors": false,
+    "wire": false,
+    "quads": 9808,
+    "shortsVertices": 1287,
+    "shortsTriangles": 2432,
+    "removed": 27148,
+    "layer": "full",
+    "reference": false,
+    "joint": -1,
+    "bodyMs": 2.5999999940395355
+   }
+  ],
+  [
+   "shared pose palette",
+   true,
+   null
+  ],
+  [
+   "bind track untouched",
+   true,
+   null
+  ],
+  [
+   "no historical Fit",
+   true,
+   null
+  ],
+  [
+   "step +1",
+   true,
+   null
+  ],
+  [
+   "step −1",
+   true,
+   null
+  ],
+  [
+   "background",
+   true,
+   null
+  ],
+  [
+   "camera side",
+   true,
+   null
+  ],
+  [
+   "same frame v46",
+   true,
+   null
+  ],
+  [
+   "same frame raw",
+   true,
+   null
+  ],
+  [
+   "same frame auto",
+   true,
+   null
+  ],
+  [
+   "same frame plus",
+   true,
+   null
+  ],
+  [
+   "debug checkboxes",
+   true,
+   null
+  ],
+  [
+   "no stale patch rise",
+   true,
+   null
+  ],
+  [
+   "palette rise",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton rise",
+   true,
+   null
+  ],
+  [
+   "body packet 0 rise",
+   true,
+   5982
+  ],
+  [
+   "body packet 1 rise",
+   true,
+   1287
+  ],
+  [
+   "colored body wire rise",
+   true,
+   null
+  ],
+  [
+   "v46 same frame rise",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers rise",
+   true,
+   null
+  ],
+  [
+   "v46 to raw rise",
+   true,
+   null
+  ],
+  [
+   "clear v46 rise",
+   true,
+   null
+  ],
+  [
+   "no invented special rise",
+   true,
+   null
+  ],
+  [
+   "debug rise",
+   true,
+   null
+  ],
+  [
+   "WebGL rise",
+   true,
+   null
+  ],
+  [
+   "no stale patch bend",
+   true,
+   null
+  ],
+  [
+   "palette bend",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton bend",
+   true,
+   null
+  ],
+  [
+   "body packet 0 bend",
+   true,
+   4602
+  ],
+  [
+   "body packet 1 bend",
+   true,
+   1287
+  ],
+  [
+   "colored body wire bend",
+   true,
+   null
+  ],
+  [
+   "v46 same frame bend",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers bend",
+   true,
+   null
+  ],
+  [
+   "v46 to raw bend",
+   true,
+   null
+  ],
+  [
+   "clear v46 bend",
+   true,
+   null
+  ],
+  [
+   "no invented special bend",
+   true,
+   null
+  ],
+  [
+   "debug bend",
+   true,
+   null
+  ],
+  [
+   "WebGL bend",
+   true,
+   null
+  ],
+  [
+   "no stale patch chair",
+   true,
+   null
+  ],
+  [
+   "palette chair",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton chair",
+   true,
+   null
+  ],
+  [
+   "body packet 0 chair",
+   true,
+   5716
+  ],
+  [
+   "body packet 1 chair",
+   true,
+   1287
+  ],
+  [
+   "colored body wire chair",
+   true,
+   null
+  ],
+  [
+   "v46 same frame chair",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers chair",
+   true,
+   null
+  ],
+  [
+   "v46 to raw chair",
+   true,
+   null
+  ],
+  [
+   "clear v46 chair",
+   true,
+   null
+  ],
+  [
+   "no invented special chair",
+   true,
+   null
+  ],
+  [
+   "debug chair",
+   true,
+   null
+  ],
+  [
+   "WebGL chair",
+   true,
+   null
+  ],
+  [
+   "no stale patch lift",
+   true,
+   null
+  ],
+  [
+   "palette lift",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton lift",
+   true,
+   null
+  ],
+  [
+   "body packet 0 lift",
+   true,
+   4778
+  ],
+  [
+   "body packet 1 lift",
+   true,
+   1287
+  ],
+  [
+   "colored body wire lift",
+   true,
+   null
+  ],
+  [
+   "v46 same frame lift",
+   true,
+   [
+    63,
+    59,
+    156599,
+    154269
+   ]
+  ],
+  [
+   "v46 archived layers lift",
+   true,
+   null
+  ],
+  [
+   "v46 to raw lift",
+   true,
+   null
+  ],
+  [
+   "clear v46 lift",
+   true,
+   null
+  ],
+  [
+   "no invented special lift",
+   true,
+   null
+  ],
+  [
+   "debug lift",
+   true,
+   null
+  ],
+  [
+   "WebGL lift",
+   true,
+   null
+  ],
+  [
+   "switch start",
+   true,
+   0
+  ],
+  [
+   "switch finish",
+   true,
+   null
+  ],
+  [
+   "clean raw",
+   true,
+   null
+  ],
+  [
+   "last gl",
+   true,
+   null
+  ],
+  [
+   "memory unit all",
+   true,
+   null
+  ],
+  [
+   "memory unit without plus",
+   true,
+   null
+  ],
+  [
+   "memory unit collision",
+   true,
+   null
+  ],
+  [
+   "memory unit pose",
+   true,
+   null
+  ],
+  [
+   "memory unit none",
+   true,
+   null
+  ],
+  [
+   "layer addition rise",
+   true,
+   [
+    7.450580596923828e-09,
+    0.1710972934961319
+   ]
+  ],
+  [
+   "layer addition bend",
+   true,
+   [
+    3.6452547647058964e-09,
+    0.09080920368432999
+   ]
+  ],
+  [
+   "layer addition chair",
+   true,
+   [
+    7.450580596923828e-09,
+    0.15493999421596527
+   ]
+  ],
+  [
+   "layer addition lift",
+   true,
+   [
+    7.450580596923828e-09,
+    0.1539199948310852
+   ]
+  ],
+  [
+   "same first rise",
+   true,
+   null
+  ],
+  [
+   "same fresh rise",
+   true,
+   null
+  ],
+  [
+   "same first bend",
+   true,
+   null
+  ],
+  [
+   "same fresh bend",
+   true,
+   null
+  ],
+  [
+   "same first chair",
+   true,
+   null
+  ],
+  [
+   "same fresh chair",
+   true,
+   null
+  ],
+  [
+   "same first lift",
+   true,
+   null
+  ],
+  [
+   "same fresh lift",
+   true,
+   null
+  ],
+  [
+   "no error after tests",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "last": {
+  "fps": 403.0226701462067,
+  "p95": 6.799999997019768,
+  "p99": 6.799999997019768,
+  "cpu": 2.1437499998137355,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 16,
+  "pose": 0.20000000298023224,
+  "collision": 0.38124999962747097,
+  "support": {
+   "vertices": 18319,
+   "triangles": 36634,
+   "enabled": true,
+   "colors": false,
+   "wire": false,
+   "quads": 9808,
+   "shortsVertices": 1287,
+   "shortsTriangles": 2432,
+   "removed": 27148,
+   "layer": "full",
+   "reference": false,
+   "joint": -1,
+   "bodyMs": 0.7000000029802322
+  },
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 59,
+  "triangles": 154269,
+  "textureCount": 7,
+  "geometries": 7,
+  "programs": 4,
+  "uploads": 983193,
+  "geometryBytes": 11359120,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "requests": {}
+}

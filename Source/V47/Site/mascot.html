@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>皓然 · 手记　/　V47 角色嵌入测试</title><link rel="stylesheet" href="studio.css"><script src="start.js" defer></script></head>
+<body class="page">
+<header><div class="brand">HAORAN <small>手记</small></div><nav><a href="#work">项目</a><a href="#notes">笔记</a><a href="index.html">展厅 ↗</a></nav></header>
+<main class="journal">
+<div class="code">ROBOTICS　/　DIGITAL ART</div><h1>运动与造型<span>之间</span></h1>
+<p>我是皓然。这里记录我在机器人控制、三维角色和网页交互中的小实验。</p>
+<button id="hello">向基石少女打招呼 ↗</button>
+<section id="work"><span>01　/　MECHANICS</span><h2>从步态到重心转移</h2><p>身体先前倾，脚底开始发力，手掌最后离开膝盖。把连续的起身拆成这几个瞬间，就能分清哪些变化来自人的动作，哪些来自衣料的惯性。</p>
+<details><summary>展开实验记录</summary><p>先固定镜头看足底，再从侧面追踪重心。最后逐帧查看手掌、袖口和衣摆接触时的先后关系。</p></details><a href="lab.html">打开动作与碰撞验证 →</a></section>
+<section id="notes"><span>02　/　SHADING</span><h2>银发上的一道光</h2><p>试着在展厅里把主光从正面移到身后，观察眼眶阴影、发梢和光羽。贴图里原先写死的阴影很容易在这时暴露出来。</p>
+<a href="index.html">打开角色展厅 →</a></section>
+<section><span>03　/　WEB</span><h2>留给阅读的空间</h2><p>拖动右下角的角色能改变她停留的位置。按住 Shift 滚动可缩放角色，也可以用下方的小按钮。隐藏角色后，页面会暂停绘制。</p><a href="#">回到顶部 ↑</a></section>
+</main>
+<aside id="buddy"><canvas aria-label="可拖动的基石少女"></canvas><div id="hit"></div><img class="poster" data-src="poster.png" alt="基石少女"><div class="loading">载入中</div>
+<div class="dock"><button id="smaller" aria-label="缩小">−</button><button id="bigger" aria-label="放大">+</button><button id="dismiss">隐藏</button></div></aside>
+<button id="restore" hidden>✧ 召回</button>
+</body></html>

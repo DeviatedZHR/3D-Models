@@ -1,0 +1,155 @@
+[
+ {
+  "id": "both",
+  "frames": 161,
+  "fps": 24,
+  "split": "dev",
+  "label": "双手招呼",
+  "sha256": "3447f9a052ea1d08c330018394070669de96b3995c36ad1f9612d59f1ab7f331",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ]
+ },
+ {
+  "id": "happy",
+  "frames": 111,
+  "fps": 24,
+  "split": "dev",
+  "label": "开心鞠躬",
+  "sha256": "f3d2b772a21cbf803e230bf9a21bebfc94db61e9bc38073d6d94e93bcb5843ab",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ]
+ },
+ {
+  "id": "soft",
+  "frames": 84,
+  "fps": 24,
+  "split": "dev",
+  "label": "轻柔步行",
+  "sha256": "40dd9d13deeb1927478f3856fc4355d111b7ff2ac0a3424bb996b6a2f34009a2",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ]
+ },
+ {
+  "id": "left",
+  "frames": 82,
+  "fps": 24,
+  "split": "dev",
+  "label": "左转行进",
+  "sha256": "b7f4b2918e1419e2c1e6c0f9d9c3a46be947237348df1ebd0d14dd1170360fa4",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ]
+ },
+ {
+  "id": "back",
+  "frames": 25,
+  "fps": 24,
+  "split": "dev",
+  "label": "后退一步",
+  "sha256": "49748e3ec1d2743b34533c9f8964b7fe0ed3879c21eff8a7f64dcd734882a20c",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ]
+ },
+ {
+  "id": "speed",
+  "frames": 93,
+  "fps": 24,
+  "split": "dev",
+  "label": "变速步行",
+  "sha256": "3f01d31367f060e87d7d37dd946fad91a4efdcea6e8f3b91c6731ba05392d2d7",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ]
+ },
+ {
+  "id": "seat",
+  "frames": 125,
+  "fps": 24,
+  "split": "holdout",
+  "label": "矮凳坐下与起身",
+  "sha256": "e6d62f643c033ed958a63d4a0b9abb994657b37681da69aa881e05f50ff36f09",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ]
+ },
+ {
+  "id": "young",
+  "frames": 96,
+  "fps": 24,
+  "split": "holdout",
+  "label": "青春步行",
+  "sha256": "101caba88e4a3b182d1123e82ef760d5e27dc16e6afc3b4073162f700761f030",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ]
+ },
+ {
+  "id": "right",
+  "frames": 80,
+  "fps": 24,
+  "split": "holdout",
+  "label": "右转行进",
+  "sha256": "a5df4a1210de8295d47b3443c66fdeb2c262f335062cea2358e2792f0afa6fbd",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": [
+   "collision"
+  ]
+ }
+]

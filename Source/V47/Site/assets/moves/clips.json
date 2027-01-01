@@ -1,0 +1,70 @@
+[
+ {
+  "id": "reach",
+  "frames": 97,
+  "fps": 24,
+  "split": "stress",
+  "label": "站立 · 前伸 · 屈肘",
+  "kind": "ik",
+  "sourceDetail": "站姿、双手前伸与屈肘测试。",
+  "sha256": "dbca7ed59dad376bc46a774f1e125870f154485ce8e0e00c4b3ec1f509591d0c",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": null
+ },
+ {
+  "id": "squat",
+  "frames": 73,
+  "fps": 24,
+  "split": "stress",
+  "label": "双足深蹲",
+  "kind": "ik",
+  "sourceDetail": "深屈髋与膝部测试。",
+  "sha256": "862fb2c641eae7fb3870b639f81e829c6f4e42e90eac5b4af1a6d981f09e394b",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": null
+ },
+ {
+  "id": "twist",
+  "frames": 97,
+  "fps": 24,
+  "split": "stress",
+  "label": "左右扭转",
+  "kind": "ik",
+  "sourceDetail": "躯干双向扭转测试。",
+  "sha256": "b94c11c51619d84e4534d04ae112d8ed85119d5a4cbc68ea815427af628699aa",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": null
+ },
+ {
+  "id": "pivot",
+  "frames": 121,
+  "fps": 24,
+  "split": "independent",
+  "label": "小步转体 · 留出",
+  "kind": "mocap",
+  "sourceDetail": "本轮独立留出动作。未参与身体调参。",
+  "sha256": "ed01d1288043dbb84f9b91fae6cf8adf36ff5761233dd33d02772958a161ce68",
+  "parts": [
+   "caps",
+   "pose",
+   "collision",
+   "body"
+  ],
+  "reference": null
+ }
+]

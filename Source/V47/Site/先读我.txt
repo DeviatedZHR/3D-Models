@@ -1,0 +1,5 @@
+基石少女 V47   /   本地角色检查
+完整解压后直接双击 body.html 即可。index.html 为展示页，mascot.html 为网页伙伴。
+网页单独压缩包对重复的 HTTP 动作数据做了去重。若需用 localhost，先在本目录执行 python restore_http.py，
+然后执行 python -m http.server 8645 --bind 127.0.0.1，访问 http://127.0.0.1:8645/body.html 。
+完整工程已带两份数据，可以直接运行。交互和授权详见使用说明.md。

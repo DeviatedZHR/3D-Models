@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>基石少女　/　KEYSTONE 47</title>
+<link rel="stylesheet" href="studio.css"><script src="start.js" defer></script></head>
+<body class="studio">
+<header><div class="brand"><svg viewBox="0 0 48 48" width="35" height="35" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M24 1Q24 23 47 24Q25 25 24 47Q23 25 1 24Q23 23 24 1Z"/><path d="M10 10L38 38M10 38L38 10" opacity=".42"/><circle cx="24" cy="24" r="11"/></svg>KEYSTONE <small>47</small></div><nav><a class="lab-link" href="lab.html">动作验证</a><a href="mascot.html">桌面伙伴 ↗</a><button id="theme" aria-label="切换背景">深色</button><button id="panel">调整</button></nav></header>
+<main id="studio">
+ <div class="halo"></div><div class="track"></div>
+ <section id="stage"><canvas aria-label="基石少女。拖动旋转，滚轮缩放"></canvas><img class="poster" alt="基石少女静态预览" data-src="poster.png"><div class="loading">正在载入模型</div></section>
+ <div class="intro"><div class="code">CHARACTER &nbsp; / &nbsp; 01</div><h1>基石少女</h1><p>银发 · 金瞳 · 钴蓝外衣</p></div>
+ <aside class="tools">
+  <label>动作</label><div class="row" id="moves"><button data-move="idle">待机</button><button data-move="wave">挥手</button><button data-move="bow">行礼</button></div>
+  <label>神态</label><div class="row" id="faces"><button data-face="neutral" class="chosen">自然</button><button data-face="smile">微笑</button><button data-face="happy">开心</button><button data-face="thinking">疑惑</button><button data-face="surprised">惊讶</button><button data-face="serious">认真</button><button data-face="left">左眨眼</button><button data-face="closed">闭眼</button><button data-face="right">右眨眼</button></div>
+  <button id="mouth">试播口型</button>
+ </aside>
+ <aside class="metrics"><b id="fps">—</b> FPS<br><span id="runtime">THREE.JS　/　WEBGL 2</span></aside>
+ <div class="lens"><button data-cam="full">全身</button><button data-cam="half" class="chosen">半身</button><button data-cam="face">面部</button><button data-cam="eye">眼睛</button><button id="reset" title="复位镜头">⟲</button></div>
+ <div id="help">拖动旋转　·　滚轮缩放　·　轻触发顶或脸颊</div>
+ <section class="drawer" hidden>
+ <div class="spread"><h2>观察设置</h2><button id="close">收起 ×</button></div>
+ <label>光线与材质</label>
+ <div class="spread">主光方位 <input id="light" type="range" min="-180" max="180" value="-32"></div>
+ <div class="spread">环境亮度 <input id="ambient" type="range" min="0.65" max="1.20" value="1" step=".01"></div>
+ <div class="spread">边缘光 <input id="rim" type="range" min="0" max="2" value="1" step=".02"></div>
+ <div class="spread">描边 <input id="line" type="range" min="0" max="1.8" value="1" step=".02"></div>
+ <div class="spread">面部底色 <select id="skin"><option value="neutral">V42 正式重烘</option><option value="original">修复前</option><option value="temporary">V41 网页临时版</option></select></div>
+ <div class="spread">着色 <select id="look"><option value="toon">V44 分层</option><option value="retro">V41 着色参考</option><option value="basic">基色受光</option></select></div>
+ <div class="spread">精度 <select id="quality"><option value="normal">自适应 · 2K</option><option value="high">高清 · 4K</option><option value="low">省电 · 2K</option><option value="still">静态预览</option></select></div>
+ <div class="spread">抗锯齿 <button id="aa">切换并重载</button></div>
+ <label>逐帧检查　<span id="num">实时</span></label>
+ <input id="seek" type="range" min="719" max="883" value="719"><div class="row"><button id="back">−1</button><button id="run">原速</button><button id="next">+1</button><button id="live">互动</button></div>
+ <label>性能</label><div id="details"></div>
+ <p><a href="?compare=1">用 V41 资产对照</a>　<a href="./Classic/index.html" target="_blank">原版 ↗</a></p>
+ <div class="spread">修正 <label><input type="checkbox" checked data-cloth="sleeve">袖筒</label><label><input type="checkbox" checked data-cloth="lapel">前襟</label><label><input type="checkbox" checked data-cloth="skirt">裙片</label><label><input type="checkbox" checked data-cloth="neck">立领</label></div>
+ <div class="spread">身体检查 <label><input id="show-support" type="checkbox">分区</label><label><input id="show-wire" type="checkbox">身体线框</label></div>
+ <div class="spread">惯性 <select id="swing"><option value="idle">待机过渡</option><option value="tip-test">发梢实验</option><option value="off">关闭</option></select></div>
+ <a href="body.html">V47 · 拓扑与权重 ↗</a><br>
+ <a href="lab.html">V47 · 动作与接触对照 ↗</a><br>
+ <a href="?turn=1">独立转身 · 1301–1397</a><br>
+ <a href="?full=1">完整动捕 · 701–1276</a><br>
+ <a href="./index.html">回到 V47 默认设置</a>
+ </section>
+</main>
+<noscript>请在支持 WebGL 2 的浏览器中启用 JavaScript。</noscript>
+</body></html>
