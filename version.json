@@ -1,10 +1,10 @@
 {
-  "tag": "V70",
+  "tag": "V71",
   "motion": "V70",
-  "output": "基石少女-V70-互动.html",
+  "output": "基石少女-V71-互动.html",
   "source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3",
-  "sha256": "1f7ea1917a9fa3a1d4492843223026d1dc4e4b722793fb7f0f218110fb72c972",
-  "size": 308582602,
+  "sha256": "33c2771884cce9a06cda7a4252c31d553e455531d95950b5b2efe0f98f646931",
+  "size": 310891587,
   "baseline": "be37dcd5673c6bdc0bbd2a1a2195b368d92d036457f1513fcec6c71698d436a7",
   "samples": 1703,
   "clips": 9

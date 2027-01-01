@@ -1,4 +1,6 @@
 async function encounter(){
+let src71=document.currentScript.textContent;
+const source71=src71.slice(src71.indexOf('/*worker71:start*/'),src71.indexOf('/*worker71:end*/'));src71=null;
 const T=THREE,V=T.Vector3,cv=$('#stage'),p=meta,clip=(x,a,b)=>Math.max(a,Math.min(x,b)),smooth=x=>(x=clip(x,0,1),x*x*(3-2*x)),lerp=(x,y,k)=>x+(y-x)*k;
 const gl=new T.WebGLRenderer({canvas:cv,preserveDrawingBuffer:location.hash.startsWith('#qa')||location.hash==='#film',alpha:true,antialias:true,powerPreference:'high-performance'});
 gl.setClearColor(0,0);gl.debug.onShaderError=(gc,pr,vs,fs)=>{throw Error(gc.getShaderInfoLog(vs)||gc.getShaderInfoLog(fs)||gc.getProgramInfoLog(pr))};
@@ -159,10 +161,12 @@ function paint(dt){
   b.querySelector('span').style.transform='scaleX('+(state.key===k?state.progress:0)+')'
  }
 }
-function sim(dt,now){
+function aim71(now){
  const weight=smooth((4300-(now-lookAt))/1100)*smooth((Math.cos(phi)-.6)/.35);
  opt.look=[px+.74*Math.sin(phi),py,drag?0:weight];
- stats=play.simulate(dt);steps++
+}
+function sim(dt,now){
+ aim71(now);stats=play.simulate(dt);steps++
 }
 sim(1/60,0);paint(0);$('#loading').hidden=true;$('#dock').hidden=$('#motion').hidden=$('#msg').hidden=false;
 let time=performance.now(),accum=0;
@@ -203,7 +207,9 @@ if(location.hash==='#film'&&typeof record63==='function'){
  play.seek(+key,+ff);opt.paused=true;lookAt=-1e5;focus=+v;view(focus);theta=elev;orbit=phi=Number(a||0);
  for(let i=0;i<16;i++)sim(1/60,performance.now());paint(0);
  test('webgl',gl.getContext().getError()===0&&gl.info.render.triangles>=188476&&pos.every(Number.isFinite));
- console.log('PAGE70',JSON.stringify({report,stats,frame:play.state()}))
+ console.log('PAGE71',JSON.stringify({report,stats,frame:play.state()}))
+}else if(typeof Worker==='function'){
+ await live71(source71,buf,poses,p,play,engine,aim71,(dt,ms)=>{stats={ms};steps++;paint(dt)},fail)
 }else requestAnimationFrame(loop)
 }
 encounter().catch(fail);

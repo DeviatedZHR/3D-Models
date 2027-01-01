@@ -54,7 +54,7 @@ function makeState63(meta,mesh,poses){
  const palm=makePalm65(parts,rest,tri);
  const inner=makeInner65(parts,rest);
  const drape=makeFabric66(parts,rest,tri);
- const thickness=makeThickness66(parts,rest,tri);
+ // One final self-contact pass, after all compression and handling forces.
  const tipContact=makeTip65(parts,rest);
  const support68=makeSupport68(parts,rest);
  const fall68=makeFall68(parts,rest,tri);
@@ -62,6 +62,7 @@ function makeState63(meta,mesh,poses){
  const sleeve68=makeSleeve68(parts,rest,tri);
  const fold69=makeFold69(parts,rest,tri),finalContact=makeRestore69(parts,rest,tri);
  const body70=makeBody70(parts,rest,tri);const wrist70=makeWrist70(parts,rest,tri);const layers70=makeLayers70(parts,rest,tri);
+ const contact71=makeContact71(parts,rest,tri),strain71=makeStrain71(parts,rest,tri),separate71=makeSeparate71(parts,rest,tri);
  let report;
  function step(h,wind,reset=false,enabled=true){
   pos.set(raw);if(!enabled)return {};
@@ -70,7 +71,7 @@ function makeState63(meta,mesh,poses){
   report=secondary.step(pos,h,wind,reset);report.dress=sk;report.mount=mount.step(pos,h,wind,reset);
   const tH=performance.now();if(g)report.arm=g;
   if(silk)report.silk=silk.step(pos,h,wind,reset);
-  report.drapeMM=1000*drape(pos,h,reset,gravity);report.thighMM=support68(pos,gravity);inner(pos);report.thicknessMM=thickness(pos,h,reset);report.panelMM=panels(pos,h,reset);report.settleDeg=0;report.tipMM=tipContact(pos,h,reset);report.flexRad=hand(pos,h,reset);report.contactMM=contact68(pos,h,reset);report.sleeveMM=sleeve68(pos,h,reset);report.foldMM=fold69(pos,h,reset);report.layerMM=layers70(pos,h,reset);report.finishMM=finalContact(pos,h,reset);
+  report.drapeMM=1000*drape(pos,h,reset,gravity);report.thighMM=support68(pos,gravity);inner(pos);report.thicknessMM=0;report.panelMM=panels(pos,h,reset);report.settleDeg=0;report.tipMM=tipContact(pos,h,reset);report.flexRad=hand(pos,h,reset);report.contactMM=contact68(pos,h,reset);report.sleeveMM=sleeve68(pos,h,reset);report.foldMM=fold69(pos,h,reset);report.layerMM=layers70(pos,h,reset);report.hand71=contact71(pos,h,reset);report.stretch71=strain71(pos,h,reset);report.layer71=separate71(pos,h,reset);report.finishMM=finalContact(pos,h,reset);
   const tS=performance.now();report.ms=tS-t;report.armMS=tA-t;report.dressMS=tD-tA;report.secondaryMS=tH-tD;report.silkMS=tS-tH;
   return report
  }

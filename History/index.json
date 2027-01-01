@@ -1,9 +1,10 @@
 {
+  "version": "V71",
   "web": {
     "source": "5449c747567b60cb1260b7f2ae2a211f12498e710b795994d71c8712c3200bd3",
-    "output": "基石少女-V70-互动.html",
-    "bytes": 308582602,
-    "sha256": "1f7ea1917a9fa3a1d4492843223026d1dc4e4b722793fb7f0f218110fb72c972",
+    "output": "基石少女-V71-互动.html",
+    "bytes": 310891587,
+    "sha256": "33c2771884cce9a06cda7a4252c31d553e455531d95950b5b2efe0f98f646931",
     "samples": 1703,
     "vertices": 108102,
     "triangles": 188474,
@@ -13,11 +14,14 @@
       "inner65": "d91cc01bba0e24daffea39c0db3fb91fccca17f798a1a539e98bfc052f6e4f42",
       "cloth66": "a0017b294359512041b0d70c600241e78c02b18bee35568fac51efbdcdb13ecf",
       "panels66": "c00008b1a865a739e195d53bd8f9fb630251220488da1051d87249eaf866b923",
-      "thickness66": "2bb20afee68cfc7c5c215ddf8a5b8964099d792ac95bb4f733b46b90a43071f4",
+      "thickness66": "262a0e5339a60b131940ea30a312d6310850da0590e585bcff0eb785f32a159b",
       "layers70": "05ce66138a6a4283289c880da80c65aeb22558c848e344cf0cbb9ec51919b128",
       "wrist70": "b76a6f9a8d5b92ccf97bdd46b4adf16e5ab369fb956ebd5d42258defd295e937",
       "body70": "bf66b41ee7ba8724009dad3417f5ea421fe6f6cbb136b2ea28b73329888d6c17",
-      "state": "ee68ad0179a392a584b7c891826ff36e9dc85893ff9a8f3d2a6711fcad26eb87",
+      "contact71": "ac33a143d9405e9c637d84b30ae9feb0333bdee9f0bc7328824e1a7865841ccb",
+      "strain71": "9fd0cd6c378b35d649f48fcd8a079bb0e2448e2001333a04dfd6197f6ad3b07e",
+      "separate71": "d419b6f477a9d6dc5fb1480a4426cfe28ae0dfbf5903cceea4ed3ea154c0c202",
+      "state": "767ca0e96680af2e0c8cbf729560ac3f004499449241c760a4e29232de4a7772",
       "secondary": "4ad127b53cc006fe48f9136d2e843e4ad4e240520cba3c766bc77eeaa31ab5a2",
       "mount": "44c88ac038e7b7ea2be7e75d691011b49065616e6fc4b03c86a389396083875c",
       "dress63": "9a10012c43ae816f45445a4770766d248f5c72c03eaa7343cca86c3286419c3a",
@@ -25,10 +29,12 @@
       "arm63": "103b95866b18526699880c9cd99d056811e9fb776510643005825e5bdba272dc",
       "playback": "58104764d8b25cace67cd211e9c83cbd5e1d73f5c402e66e0320df0019c78700",
       "stage65": "6c048cb1d0ec692c5341bbdcf75fc6aeb85bf5239312c9423fc60f1740a8d0ac",
-      "encounter": "a5546c70e85756582df77b16f75792f8fe20c506cefc2ba92e6af181de6a14bf"
-    }
+      "encounter": "f68d946384462bcaf253bc8ce9bd7bdfedeea0a5cb2366b93978763d3f360ab8"
+    },
+    "live": "66868996301a0e7b499fc32ea8562346cf0868b5be775fc9efc5b76e0f5ac7d4"
   },
-  "ui": {
+  "source_mesh_matches_V70": true,
+  "controls": {
     "pause": true,
     "bypass": true,
     "stillAir": true,
@@ -46,8 +52,34 @@
     "locomotion": true,
     "webgl": true
   },
-  "source_mesh_matches_V69": true,
-  "controls": {
+  "worker": {
+    "eventChecks": {
+      "worker": true,
+      "pause": true,
+      "wind": true,
+      "stillAir": true,
+      "bypass": true,
+      "pointer": true,
+      "close": true,
+      "return": true,
+      "speed": true,
+      "queue": true,
+      "turn": true,
+      "auto": true,
+      "webgl": true
+    },
+    "stats": {
+      "packets": 103,
+      "under": 0,
+      "paint": 333,
+      "rate": 18,
+      "elapsed": 5.54312826666668,
+      "steps": 4,
+      "simMS": 38.60000002384186
+    },
+    "sha": "33c2771884cce9a06cda7a4252c31d553e455531d95950b5b2efe0f98f646931"
+  },
+  "motion_steps": {
     "V45": {
       "both": 401,
       "happy": 276,
@@ -65,47 +97,208 @@
       "speed2": 286
     },
     "Trials": {
-      "reach": 431,
-      "cross": 444,
-      "talk": 504
-    },
-    "Motion": {
-      "deep": 354
+      "reach": 669,
+      "cross": 211,
+      "talk": 1114
     }
   },
+  "identical_body": true,
   "movies": [
     {
-      "file": "基石少女-V70-V45全动作复测.mp4",
-      "sha": "8e81450889041bd825790a8ce443059cf050d3dd95d1715d13ef118e4325b0e5",
+      "file": "基石少女-V71-V45全动作复测.mp4",
+      "sha": "7114975084147bc8ee7909629b1832daa25cb4bf716da4ca8091866de9d6a1ed",
       "frames": 1910,
       "seconds": 63.666666666666664,
-      "meanError": 1.932385824149484,
-      "peakError": 2.039787037037037
+      "meanError": 1.9326419835229356,
+      "peakError": 2.0379616769547324
     },
     {
-      "file": "基石少女-V69与V70-摆臂与俯身对照.mp4",
-      "sha": "13383aeee0f7c014cc4d7ad17660055c9409b0eb1ed81a1add92e49b7ea3da82",
-      "frames": 455,
-      "seconds": 15.166666666666666,
-      "meanError": 1.9201579709899155,
-      "peakError": 2.0440015432098764
-    },
-    {
-      "file": "基石少女-V70-澄星-双机位.mp4",
-      "sha": "97083c03bb0aa334cd71fd3a990b54933a0bd9c0df3f29a97fe97aa207cc4c6b",
+      "file": "基石少女-V71-流萤-双机位.mp4",
+      "sha": "a0447f949ae43c7fc01b69dc27c38bc5b85076e5fbe84605f01986a5083413db",
       "frames": 930,
       "seconds": 31.0,
-      "meanError": 2.098615981072171,
-      "peakError": 2.33472762345679
+      "meanError": 2.099773286428603,
+      "peakError": 2.3315277777777776
     },
     {
-      "file": "基石少女-V70-三段日常动捕.mp4",
-      "sha": "46fc35a83590acc4dd81bc61abead884a3cc4cdb9c29143e0bc80d3417e495ec",
-      "frames": 690,
-      "seconds": 23.0,
-      "meanError": 2.0125843431293613,
-      "peakError": 2.0867430555555555
+      "file": "基石少女-V71-衣裙与袖口近景.mp4",
+      "sha": "eae983cf65c4de3e79084050b93bb47eafc8599cf77fbb6f22495cc75d761b78",
+      "frames": 598,
+      "seconds": 19.933333333333334,
+      "meanError": 2.0414265186079796,
+      "peakError": 2.1818554526748972
+    },
+    {
+      "file": "基石少女-V71-三段日常动捕.mp4",
+      "sha": "ab28ff4c5f4e9f71a42575f871c288e8777242c87974e87979ae7b481914578d",
+      "frames": 998,
+      "seconds": 33.266666666666666,
+      "meanError": 1.9596327570263985,
+      "peakError": 2.054440329218107
     }
   ],
+  "benchmarks": {
+    "70solo": {
+      "seconds": 31.12589999997616,
+      "movingRate": 9.252744498961334,
+      "rate": 9.252744498961334,
+      "hz": [
+        95.69999998807907,
+        214,
+        271.39999997615814,
+        285.30000001192093
+      ],
+      "over25": 286,
+      "over50": 272,
+      "frames": 288,
+      "simRate": 0.7330443992522006,
+      "keys": [
+        7,
+        2,
+        1,
+        3,
+        5
+      ],
+      "solve": [
+        17.200000047683716,
+        39.5,
+        47.59999996423721,
+        64.89999997615814
+      ],
+      "size": [
+        1410,
+        805
+      ],
+      "count": 1430,
+      "errors": 0,
+      "extras": null,
+      "sha": "1f7ea1917a9fa3a1d4492843223026d1dc4e4b722793fb7f0f218110fb72c972"
+    },
+    "71solo": {
+      "seconds": 31.017799999952317,
+      "movingRate": 59.90108905218475,
+      "rate": 59.99780771050367,
+      "hz": [
+        16.600000023841858,
+        20.5,
+        28.599999964237213,
+        49.30000001192093
+      ],
+      "over25": 34,
+      "over50": 0,
+      "frames": 1861,
+      "simRate": 0.9915354044037163,
+      "keys": [
+        7,
+        2,
+        1,
+        3,
+        5,
+        6
+      ],
+      "solve": [
+        26.80000001192093,
+        49.59999996423721,
+        58.59999996423721,
+        62.200000047683716
+      ],
+      "size": [
+        1410,
+        805
+      ],
+      "count": 1894,
+      "errors": 0,
+      "extras": {
+        "packets": 758,
+        "under": 16,
+        "paint": 1892,
+        "rate": 30,
+        "elapsed": 31.27152213333298,
+        "steps": 4,
+        "simMS": 20.400000035762787
+      },
+      "sha": "33c2771884cce9a06cda7a4252c31d553e455531d95950b5b2efe0f98f646931"
+    },
+    "70final": {
+      "seconds": 31.056199999988078,
+      "movingRate": 7.373728917256068,
+      "rate": 7.373728917256068,
+      "hz": [
+        118.5,
+        304.69999998807907,
+        370.5,
+        415.69999998807907
+      ],
+      "over25": 229,
+      "over50": 226,
+      "frames": 229,
+      "simRate": 0.6069641488658435,
+      "keys": [
+        7,
+        2,
+        1,
+        3
+      ],
+      "solve": [
+        20.899999976158142,
+        56.10000002384186,
+        69.70000004768372,
+        79.69999998807907
+      ],
+      "size": [
+        1410,
+        805
+      ],
+      "count": 1172,
+      "errors": 0,
+      "extras": null,
+      "sha": "1f7ea1917a9fa3a1d4492843223026d1dc4e4b722793fb7f0f218110fb72c972"
+    },
+    "71final": {
+      "seconds": 31.001899999976157,
+      "movingRate": 59.67376193076627,
+      "rate": 59.80278628088684,
+      "hz": [
+        16.600000023841858,
+        23.80000001192093,
+        29.399999976158142,
+        62.799999952316284
+      ],
+      "over25": 65,
+      "over50": 2,
+      "frames": 1854,
+      "simRate": 0.985919083813181,
+      "keys": [
+        7,
+        2,
+        1,
+        3,
+        5,
+        6
+      ],
+      "solve": [
+        32,
+        63,
+        79.69999998807907,
+        88.59999996423721
+      ],
+      "size": [
+        1410,
+        805
+      ],
+      "count": 1862,
+      "errors": 0,
+      "extras": {
+        "packets": 636,
+        "under": 21,
+        "paint": 1860,
+        "rate": 24,
+        "elapsed": 30.673729911111018,
+        "steps": 4,
+        "simMS": 22.900000035762787
+      },
+      "sha": "33c2771884cce9a06cda7a4252c31d553e455531d95950b5b2efe0f98f646931"
+    }
+  },
   "zero_intersections": false
 }

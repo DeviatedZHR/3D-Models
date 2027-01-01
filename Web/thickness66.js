@@ -247,7 +247,7 @@ function makeFold69(parts,rest,tri){
 function makeRestore69(parts,rest,tri){
  const ids=new Int8Array(rest.length/3),hip=[],leg=[],list=[];
  for(const [label,s,t]of parts){
-  let key=label.startsWith('B1 / ')?1:label.startsWith('K2 / 0940')?2:label.startsWith('K2 / Cascade')?3:0;
+  let key=label.startsWith('B1 / ')?1:label.startsWith('K2 / 0940')?2:label.startsWith('K2 / Cascade')?3:label.startsWith('K2 / Middle')?4:label.startsWith('S1 /')?5:0;
   if(key)ids.fill(key,s,t);
   if(label.startsWith('K2 / 0972'))for(let j=3*s;j<3*t;j+=3){
    let z=rest[j+2];
@@ -265,7 +265,7 @@ function makeRestore69(parts,rest,tri){
   // Exclude the lateral armhole. Preserve the fitted outer-body seams.
   
   if(id===2&&z>1.15&&Math.abs(rest[a]+rest[b]+rest[c])>.51)continue;
-  if(z<(id===3?1.116:id===2?1.360:1.139))list.push(a,b,c);
+  if(z<(id===5?1.43:id>=3?1.118:id===2?1.360:1.139))list.push(a,b,c);
  }
  const T=new Int32Array(list),n=T.length/3,bb=new Float32Array(6*n),F=new Float64Array(4*n);
  function bounds(v,i){
@@ -284,20 +284,20 @@ function makeRestore69(parts,rest,tri){
   const p=x*v[a]+y*v[a+1]+z*v[a+2]-w,q=x*v[b]+y*v[b+1]+z*v[b+2]-w,r=x*v[c]+y*v[c+1]+z*v[c+2]-w;
   return p>d&&q>d&&r>d||p< -d&&q< -d&&r< -d;
  }
- const chunks=[[],[],[],[]],link=new Int32Array(n+1),seen=[];
+ const chunks=[[],[],[],[],[],[]],link=new Int32Array(n+1),seen=[];
  for(let i=0;i<n;i++){bounds(rest,i);chunks[ids[T[i*3]/3]].push(i)}
  const pairs=Array.from({length:n},()=>[]);
- for(let key=1;key<=3;key++){
-  const band=chunks[key].sort((i,j)=>bb[6*i]-bb[6*j]),gap=key===3?.00045:key===2?.016:.0034;
+ for(let key=1;key<=5;key++){
+  const band=chunks[key].sort((i,j)=>bb[6*i]-bb[6*j]),gap=key>=3?.00165:key===2?.016:.0052;
   for(let q=0;q<band.length;q++){
    const i=band[q],x=6*i,a=T[i*3],b=T[i*3+1],c=T[i*3+2];
    for(let r=q+1;r<band.length;r++){
     const j=band[r],y=j*6;
     if(bb[y]>bb[x+3]+gap)break;
     if(bb[x+1]>bb[y+4]+gap||bb[x+4]+gap<bb[y+1]||bb[x+2]>bb[y+5]+gap||bb[x+5]+gap<bb[y+2])continue;
-    if(key===2&&rest[a+2]<1.13&&(bb[y]>bb[x+3]+.0038||bb[x+1]>bb[y+4]+.0038||bb[x+4]+.0038<bb[y+1]||bb[x+2]>bb[y+5]+.0038||bb[x+5]+.0038<bb[y+2]))continue;const d=T[j*3],e=T[j*3+1],f=T[j*3+2];
+    if(key===2&&rest[a+2]<1.13&&(bb[y]>bb[x+3]+.0065||bb[x+1]>bb[y+4]+.0065||bb[x+4]+.0065<bb[y+1]||bb[x+2]>bb[y+5]+.0065||bb[x+5]+.0065<bb[y+2]))continue;const d=T[j*3],e=T[j*3+1],f=T[j*3+2];
     if(a===d||a===e||a===f||b===d||b===e||b===f||c===d||c===e||c===f)continue;
-    const lim=key===3?.0018:key===2?(rest[a+2]>1.13?.023:.0045):.0042;if(apart(rest,i,j,lim)||apart(rest,j,i,lim))continue;
+    const lim=key>=3?.004:key===2?(rest[a+2]>1.13?.023:.009):.007;if(apart(rest,i,j,lim)||apart(rest,j,i,lim))continue;
     if(i<j)pairs[i].push(j);else pairs[j].push(i);
    }
   }
@@ -349,7 +349,7 @@ function makeRestore69(parts,rest,tri){
   }
   if(best>.012||best<.000000001)return 0;
   for(let m=0;m<6;m++){let t=Q[m];D[m]=v[t]*nx+v[t+1]*ny+v[t+2]*nz}
-  const gap=.000082;
+  const gap=.000055;
   let lo=Math.min(D[3],D[4],D[5])-gap,hi=Math.max(D[0],D[1],D[2]);
   for(let k=0;k<5;k++){
    const m=.5*(lo+hi),r=m+gap;
@@ -362,7 +362,7 @@ function makeRestore69(parts,rest,tri){
   for(let m=0;m<6;m++){
    const t=Q[m],d=m<3?Math.min(0,p-D[m]):Math.max(0,p+gap-D[m]);
    
-   if(fixed.has(t))continue;v[t]+=nx*d*.79;v[t+1]+=ny*d*.79;v[t+2]+=nz*d*.79;
+   if(fixed.has(t))continue;v[t]+=nx*d*.97;v[t+1]+=ny*d*.97;v[t+2]+=nz*d*.97;
   }
   return best;
  }
@@ -400,7 +400,7 @@ function makeRestore69(parts,rest,tri){
     work[count++]=i;work[count++]=j;
    }
   }
-  for(round=0;round<21&&count;round++){
+  for(let round=0;round<25&&count;round++){
    let tail=0;
    ++tick;
    for(let k=0;k<count;k+=2){
