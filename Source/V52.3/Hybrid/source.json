@@ -1,0 +1,41 @@
+{
+  "inputs": {
+    "Body/F2.npz": "24ab46697a656889c23975a930edba648fe5ace2307e1d43ce3d7457e84d2a3e",
+    "Body/F3.npz": "338b6dbba19ac3d50233f57de7e7db300a6bc5592fd7316844b415d27340547e",
+    "White/F2.npz": "d34e74ebbafd0e551e3702fdc12683f5ebd169e0ba0035a951a1c52d839cabb4",
+    "White/F3.npz": "a633873915197ab4c15d318737fdff9c9e1dcadccdb630843853280c4a661cc1",
+    "Mapping/F2.npz": "4de1754911f79c1f593012c51591fc89d46ca3ebc7d0519148932d1b84fd3244",
+    "Mapping/F3.npz": "2af6184f036caa797cc1b864e5aff84d947206b9a80f82962e66c02f50b942df"
+  },
+  "sha256": "eb2f431b579a0369d4d7b6e22cc6f40e7912ebfaae465f5fec5f9da51c128846",
+  "stats": {
+    "Body": {
+      "vertices": 18319,
+      "triangles": 36634,
+      "moved": 375,
+      "z_range_mm": [
+        1183.0804347991943,
+        1303.841233253479
+      ],
+      "max_delta_mm": 4.578147301391819,
+      "min_area_mm2": 0.11059804629904943,
+      "min_area_ratio": 0.9993028639585486,
+      "max_area_ratio": 1.107186141335495,
+      "max_normal_delta_deg": 5.769615598306329
+    },
+    "Dress": {
+      "vertices": 3339,
+      "triangles": 6471,
+      "moved": 382,
+      "z_range_mm": [
+        1176.2006282806396,
+        1309.653639793396
+      ],
+      "max_delta_mm": 4.46733919049458,
+      "min_area_mm2": 0.285044315471382,
+      "min_area_ratio": 0.9497760680345239,
+      "max_area_ratio": 1.0958891820777017,
+      "max_normal_delta_deg": 6.634776904102999
+    }
+  }
+}
