@@ -19,9 +19,9 @@
     "sha",
     "blocks",
     "input",
+    "bytes",
     "max_axis_mm",
-    "top",
-    "bytes"
+    "top"
   ],
   "cross": [
     "name",
@@ -31,11 +31,11 @@
     "sha",
     "blocks",
     "input",
+    "bytes",
     "max_axis_mm",
-    "top",
-    "bytes"
+    "top"
   ],
-  "reach": [
+  "bend": [
     "name",
     "title",
     "start",
@@ -43,9 +43,9 @@
     "sha",
     "blocks",
     "input",
+    "bytes",
     "max_axis_mm",
-    "top",
-    "bytes"
+    "top"
   ],
   "turn": [
     "name",
@@ -82,5 +82,17 @@
     "max_axis_mm",
     "top",
     "bytes"
+  ],
+  "reach": [
+    "name",
+    "title",
+    "start",
+    "count",
+    "sha",
+    "blocks",
+    "input",
+    "bytes",
+    "max_axis_mm",
+    "top"
   ]
 }

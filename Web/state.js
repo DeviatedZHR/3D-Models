@@ -21,7 +21,8 @@ function makeState63(meta,mesh,poses){
   if(right[3*i]||right[3*i+1]||up[3*i+2])irises.push(3*i)
  }
  function sample(f0,f1=f0,mix=0){
-  let i=Math.floor(f0),j=i+1===p.pose.length?p.clips[p.clips.length-1].start:i+1,t=f0-i,l=Math.floor(f1),m=Math.min(p.pose.length-1,l+1),z=f1-l;
+  let i=Math.floor(f0),j=i+1===p.pose.length?i:i+1,t=f0-i,l=Math.floor(f1),m=Math.min(p.pose.length-1,l+1),z=f1-l;
+  const idle=p.clips[6];if(idle&&idle.count>2){const end=idle.start+idle.count;if(i===end-1)j=idle.start;if(l===end-1)m=idle.start}
   const A=i*n,B=j*n,C=l*n,D=m*n,a=(1-t)*(1-mix),b=t*(1-mix),c=(1-z)*mix,d=z*mix;
   for(let k=0;k<9;k++)info[k]=p.pose[i][k]*a+p.pose[j][k]*b+p.pose[l][k]*c+p.pose[m][k]*d;
   let ia=a/p.scale,ib=b/p.scale,ic=c/p.scale,id=d/p.scale;
@@ -55,15 +56,19 @@ function makeState63(meta,mesh,poses){
  const drape=makeFabric66(parts,rest,tri);
  const thickness=makeThickness66(parts,rest,tri);
  const tipContact=makeTip65(parts,rest);
+ const support68=makeSupport68(parts,rest);
+ const fall68=makeFall68(parts,rest,tri);
+ const contact68=makeContact68(parts,rest,tri);
+ const sleeve68=makeSleeve68(parts,rest,tri);
  let report;
  function step(h,wind,reset=false,enabled=true){
   pos.set(raw);if(!enabled)return {};
-  const t=performance.now(),g=arm?arm.step(pos,h,wind,reset):null;
+  const t=performance.now(),gravity=fall68(pos,h,reset),g=arm?arm.step(pos,h,wind,reset):null;
   const tA=performance.now(),sk=dress.step(pos,h,wind,reset),tD=performance.now();
   report=secondary.step(pos,h,wind,reset);report.dress=sk;report.mount=mount.step(pos,h,wind,reset);
   const tH=performance.now();if(g)report.arm=g;
   if(silk)report.silk=silk.step(pos,h,wind,reset);
-  report.drapeMM=1000*drape(pos,h,reset);inner(pos);report.thicknessMM=thickness(pos,h,reset);report.panelMM=panels(pos,h,reset);report.settleDeg=palm(pos,h,reset);report.tipMM=tipContact(pos,h,reset);report.flexRad=hand(pos,h,reset);
+  report.drapeMM=1000*drape(pos,h,reset,gravity);report.thighMM=support68(pos,gravity);inner(pos);report.thicknessMM=thickness(pos,h,reset);report.panelMM=panels(pos,h,reset);report.settleDeg=palm(pos,h,reset);report.tipMM=tipContact(pos,h,reset);report.flexRad=hand(pos,h,reset);report.contactMM=contact68(pos,h,reset);report.sleeveMM=sleeve68(pos,h,reset);
   const tS=performance.now();report.ms=tS-t;report.armMS=tA-t;report.dressMS=tD-tA;report.secondaryMS=tH-tD;report.silkMS=tS-tH;
   return report
  }

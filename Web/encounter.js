@@ -108,7 +108,7 @@ function mode(auto){
 }
 $('#partner').onclick=()=>mode(false);$('#auto').onclick=()=>mode(true);
 const buttons=[];
-[5,1,2,3,4].forEach((k,i)=>{
+[5,1,2,3,4,7].forEach((k,i)=>{
  const b=document.createElement('button');b.innerHTML='<i>0'+(i+1)+'</i>'+p.clips[k].title+'<span></span>';b.onclick=()=>{pause(false);play.play(k);lookAt=-1e5};buttons[k]=b;$('#actions').appendChild(b)
 });
 $('#wind').onclick=()=>{opt.wind=!opt.wind;pressed('#wind',opt.wind)};
@@ -150,7 +150,7 @@ function paint(dt){
  heading=dt?lerp(heading,yaw,1-Math.exp(-2.35*dt)):yaw;
  const turn=clip((heading-yaw)*.85,-1.18,1.18);
  const easeIn=k=>state.key===k?smooth(state.progress*5)*smooth((1-state.progress)*5):0;
- const sitting=easeIn(5)*smooth((1.48-sh)/.34),carry=easeIn(3),arms=easeIn(2)+easeIn(1)*.58;
+ const sitting=easeIn(5)*smooth((1.48-sh)/.34),carry=easeIn(3)+easeIn(7),arms=easeIn(2)+easeIn(1)*.58;
  const depth=.29*sitting+.45*carry+.27*arms;
  upload();camera(phi+turn*(1.-.62*focus),theta,span+focus*depth,
   focus*(info[0]-.099*wave*Math.cos(phi)),focus*info[1]-.138*sitting*(1-focus),center-depth*.221*focus-.084*sitting*(1-focus));
@@ -203,7 +203,7 @@ if(location.hash==='#film'&&typeof record63==='function'){
  play.seek(+key,+ff);opt.paused=true;lookAt=-1e5;focus=+v;view(focus);theta=elev;orbit=phi=Number(a||0);
  for(let i=0;i<16;i++)sim(1/60,performance.now());paint(0);
  test('webgl',gl.getContext().getError()===0&&gl.info.render.triangles>=188476&&pos.every(Number.isFinite));
- console.log('PAGE67',JSON.stringify({report,stats,frame:play.state()}))
+ console.log('PAGE68',JSON.stringify({report,stats,frame:play.state()}))
 }else requestAnimationFrame(loop)
 }
 encounter().catch(fail);
