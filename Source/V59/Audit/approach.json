@@ -1,0 +1,122 @@
+{
+  "L": {
+    "ik_error_mm": 6.735358081800291e-06,
+    "peak_knee_deg": 71.30457974396134,
+    "knee_delta_deg": 8.43597480344377,
+    "peak_foot_delta_deg": 12.496422792807703,
+    "slip_mm": 0.08772937086711739,
+    "lift_mm": 67.25615848614464,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        9
+      ],
+      [
+        17,
+        33
+      ],
+      [
+        46,
+        59
+      ],
+      [
+        72,
+        86
+      ],
+      [
+        99,
+        115
+      ],
+      [
+        127,
+        149
+      ]
+    ]
+  },
+  "R": {
+    "ik_error_mm": 3.4790590752251085e-06,
+    "peak_knee_deg": 69.33081536721255,
+    "knee_delta_deg": 8.239605110347178,
+    "peak_foot_delta_deg": 11.952940950061967,
+    "slip_mm": 0.06877258733746086,
+    "lift_mm": 63.64563458250927,
+    "min_z_mm": 0.0,
+    "support_runs": [
+      [
+        0,
+        19
+      ],
+      [
+        33,
+        46
+      ],
+      [
+        59,
+        72
+      ],
+      [
+        85,
+        100
+      ],
+      [
+        113,
+        132
+      ],
+      [
+        137,
+        149
+      ]
+    ]
+  },
+  "airborne": [],
+  "min_shoe_distance_mm": 45.56,
+  "min_knee_distance_mm": 153.98,
+  "peak_yaw_change_deg": 2.35,
+  "source": "D:\\model\\V49\\Motion\\sources\\hold\\S0_normal_walk_0.bvh",
+  "sha256": "eeb5177978352827450be7f8612c039cfad2b36a1d3bb054136a91b8fbbb762b",
+  "script_sha256": "e72a7297a320bf5e57e1509379b2b82320e7f52c3e8a8a72694a476c11affa35",
+  "source_range": [
+    6150,
+    6895
+  ],
+  "fps": 24,
+  "output_frames": 150,
+  "end_yaw_deg": 62.652288682846525,
+  "end_m": [
+    1.257938292265117,
+    -3.9543366801494266,
+    -0.004826385782735677
+  ],
+  "leg_length_ratio": 0.9344034020175741,
+  "solver": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+  "iterations": 278,
+  "width_factor": 0.7579062607872866,
+  "original_path_m": 5.0157944310112414,
+  "path_m": 4.686775380157707,
+  "separation": {
+    "counter_guard_mm": 93.17538753151894,
+    "pivot_turn": false,
+    "transverse_weight": 0.0,
+    "transverse_scale": 1.0,
+    "peak_abduction_difference": 0.10667271843458728,
+    "original_sole_mm": 36.46958021851419,
+    "original_ankle_mm": 86.22236334826758,
+    "peak_translation_mm": 22.14778199558721
+  },
+  "origin": "RAI Institute and Boston Dynamics, HOLD",
+  "license": "CC BY 4.0",
+  "url": "https://github.com/rai-opensource/hold/tree/main/data/bvh/100_percent_scale",
+  "source_fps": 120.00480019200768,
+  "source_step": 5,
+  "source_indices_zero_based": true,
+  "rig_sha256": "ae83f579187b661c547240ddda37e187d3954ccf29cbacd71384b077fa5a4513",
+  "derived_from": "V56.1/Tools/stride56.py",
+  "initial_xyz_relative_to_end_m": [
+    2.9344967612846817,
+    2.933925030591576,
+    -0.000575321018226457
+  ],
+  "start_deg_relative_to_end": -62.652288682846525,
+  "motion_sha256": "d7c70eed9d00a92c0feb37abda9449f21e9e104a2788ec3e7f394cb0149b3ec3"
+}
