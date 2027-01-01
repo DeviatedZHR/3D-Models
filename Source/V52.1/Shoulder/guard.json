@@ -1,0 +1,163 @@
+{
+  "source": "6fd77525b92e0b41ee943d142da7440acc1c5f9bcdfa1ec3609ff45544e93ee3",
+  "scope": "Per-variant legacy V52 shoulder indices only. Geodesic guards require recalibration. No clearance or simulation guarantee. 0943 unchanged.",
+  "variants": {
+    "V52": {
+      "sha256": "58958e711ee40ac50161d58f7547e4dcf3257431efa4e069a43b2c9a30999894",
+      "guards": {
+        "937": {
+          "width_mm": 24,
+          "changed_indices": 0,
+          "n_guard": 269,
+          "moved_in_old_guard": 0,
+          "moved_in_new_guard": 0,
+          "moved_at_seam": 0
+        },
+        "938": {
+          "width_mm": 112,
+          "changed_indices": 0,
+          "n_guard": 310,
+          "moved_in_old_guard": 0,
+          "moved_in_new_guard": 0,
+          "moved_at_seam": 0
+        },
+        "939": {
+          "width_mm": 112,
+          "changed_indices": 0,
+          "n_guard": 295,
+          "moved_in_old_guard": 0,
+          "moved_in_new_guard": 0,
+          "moved_at_seam": 0
+        },
+        "940": {
+          "width_mm": 32,
+          "changed_indices": 0,
+          "n_guard": 399,
+          "moved_in_old_guard": 0,
+          "moved_in_new_guard": 0,
+          "moved_at_seam": 0
+        }
+      },
+      "duplications": 901,
+      "max_split_mm": 0.0
+    },
+    "S1": {
+      "sha256": "7bc4d816876e7e679b2eca4c4999a6ec93eb1ea5e836276d1675003f366d3da4",
+      "guards": {
+        "937": {
+          "width_mm": 24,
+          "changed_indices": 9,
+          "n_guard": 278,
+          "moved_in_old_guard": 26,
+          "moved_in_new_guard": 35,
+          "moved_at_seam": 0
+        },
+        "938": {
+          "width_mm": 112,
+          "changed_indices": 0,
+          "n_guard": 310,
+          "moved_in_old_guard": 43,
+          "moved_in_new_guard": 43,
+          "moved_at_seam": 0
+        },
+        "939": {
+          "width_mm": 112,
+          "changed_indices": 0,
+          "n_guard": 295,
+          "moved_in_old_guard": 40,
+          "moved_in_new_guard": 40,
+          "moved_at_seam": 0
+        },
+        "940": {
+          "width_mm": 32,
+          "changed_indices": 0,
+          "n_guard": 399,
+          "moved_in_old_guard": 0,
+          "moved_in_new_guard": 0,
+          "moved_at_seam": 0
+        }
+      },
+      "duplications": 901,
+      "max_split_mm": 0.0
+    },
+    "S2": {
+      "sha256": "4bd1bbf1d80baa6b67d20aae36bf1806085365881fb68430787021e2c5e27f98",
+      "guards": {
+        "937": {
+          "width_mm": 24,
+          "changed_indices": 17,
+          "n_guard": 286,
+          "moved_in_old_guard": 26,
+          "moved_in_new_guard": 43,
+          "moved_at_seam": 0
+        },
+        "938": {
+          "width_mm": 112,
+          "changed_indices": 0,
+          "n_guard": 310,
+          "moved_in_old_guard": 43,
+          "moved_in_new_guard": 43,
+          "moved_at_seam": 0
+        },
+        "939": {
+          "width_mm": 112,
+          "changed_indices": 1,
+          "n_guard": 296,
+          "moved_in_old_guard": 40,
+          "moved_in_new_guard": 41,
+          "moved_at_seam": 0
+        },
+        "940": {
+          "width_mm": 32,
+          "changed_indices": 0,
+          "n_guard": 399,
+          "moved_in_old_guard": 0,
+          "moved_in_new_guard": 0,
+          "moved_at_seam": 0
+        }
+      },
+      "duplications": 901,
+      "max_split_mm": 0.0
+    },
+    "S3": {
+      "sha256": "c7a542cb767d8699a6fb9b07396405dc261a4d13acdc8a5006aa2e21b1eb5bfc",
+      "guards": {
+        "937": {
+          "width_mm": 24,
+          "changed_indices": 25,
+          "n_guard": 294,
+          "moved_in_old_guard": 26,
+          "moved_in_new_guard": 51,
+          "moved_at_seam": 0
+        },
+        "938": {
+          "width_mm": 112,
+          "changed_indices": 1,
+          "n_guard": 311,
+          "moved_in_old_guard": 43,
+          "moved_in_new_guard": 44,
+          "moved_at_seam": 0
+        },
+        "939": {
+          "width_mm": 112,
+          "changed_indices": 1,
+          "n_guard": 296,
+          "moved_in_old_guard": 40,
+          "moved_in_new_guard": 41,
+          "moved_at_seam": 0
+        },
+        "940": {
+          "width_mm": 32,
+          "changed_indices": 0,
+          "n_guard": 399,
+          "moved_in_old_guard": 0,
+          "moved_in_new_guard": 0,
+          "moved_at_seam": 0
+        }
+      },
+      "duplications": 901,
+      "max_split_mm": 0.0
+    }
+  },
+  "map_sha256": "3b0c3b526e62e7e24f9dbb1fe01904170105a352b1e4d24191d4c1d9dd2e986e"
+}

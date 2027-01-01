@@ -1,0 +1,18 @@
+{
+  "input": "58958e711ee40ac50161d58f7547e4dcf3257431efa4e069a43b2c9a30999894",
+  "triangles_input": "eab678b1ef84464a363d218b7cbb354e47917a38ce40db72fbc04ac357cdae67",
+  "output": "166f73d106714f418a2ac7f089f2cad7e51274672a2d77ee4361eaa9ce4e230d",
+  "vertices": 3339,
+  "triangles": 6471,
+  "edges": 9812,
+  "chi": -2,
+  "waist": 31,
+  "rim_lengths": [
+    93,
+    46,
+    46,
+    26
+  ],
+  "min_z_mm": 772.3966240882874,
+  "max_z_mm": 1416.7742729187012
+}
