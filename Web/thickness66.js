@@ -182,7 +182,7 @@ const clothCharts69="AOV8SAAAcEEAWpxGNd4SPWIWCL04fTU7+8mwu3UsjsC42bQ/AFScRmqKFT1
 // Project the high-frequency error onto overlapping corotating charts.
 // A chart includes both faces of the same fabric, never a neighbouring garment.
 function makeFold69(parts,rest,tri){
- const separate=makeRestore69(parts,rest,tri);
+ // Defer separation until after the sleeves and layered pressure field.
  const c=new Float32Array(Uint8Array.from(atob(clothCharts69),s=>s.charCodeAt(0)).buffer),end=1+c[0];
  const hip=[],leg=[],chest=[];
  for(const [name,a,b]of parts)if(name.startsWith('K2 / 0972'))for(let j=a*3;j<b*3;j+=3){
@@ -233,10 +233,10 @@ function makeFold69(parts,rest,tri){
  }
  return function(v,h,reset){
   const mid=avg(v,hip),factor=smooth((mid-avg(v,chest)-.117)/.084)*(1-smooth((mid-avg(v,leg)-.210)/.065));
-  if(factor<.001)return separate(v,h,reset);
+  if(factor<.001)return 0;
   const a=relax(v,.83*factor);
   const b=relax(v,.64*factor);
-  return Math.max(1000*(a+b),separate(v,h,reset))
+  return 1000*(a+b)
  }
 }
 

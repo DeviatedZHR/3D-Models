@@ -29,18 +29,19 @@ def data(b):return base64.b64encode(gzip.compress(b,compresslevel=4,mtime=0))
 (p/'mesh.dat').write_bytes(data(body));(p/'mesh.bin').write_bytes(body)
 import sys
 import shutil
-prior=read(base.parent/'V68/Temp/web.json')
+prior=read(base.parent/'V69/Temp/web.json')
 assert all(prior[k]==meta[k] for k in ('scale','offset','source'))
 titles=[('greet','招手'),('talk','交谈'),('bow','致意'),('bend','取物'),('turn','转步'),('seat','落座'),('idle','倾听'),('soft','轻步'),('drink','饮水')]
-meta.update(version='69',preview='--preview' in sys.argv,travel=[],debug=[])
+meta.update(version='70',preview='--preview' in sys.argv,travel=[],debug=[])
 for key,title in titles:
- file=base.parent/'V64/Temp/greet.npy' if key=='greet' else base.parent/'V64/Temp/takes-poise.npy' if key=='idle' else base/'Temp/takes-soft.npy' if key=='soft' else (base.parent/'V65/Temp' if key in ('turn','seat') else base/'Motion/Temp')/('takes-'+key+'.npy')
+ file=base/'Motion/Temp'/('takes-'+key+'.npy')
+ if key in ('greet','idle') and not file.exists():file=base.parent/('V64/Temp/greet.npy' if key=='greet' else 'V64/Temp/takes-poise.npy')
  if meta['preview'] and (not file.with_suffix('.json').exists() and key!='greet' or '--skip-'+key in sys.argv):
   file=base.parent/'V65/Temp'/('takes-'+key+'.npy')
   meta['debug'].append(key)
  q={}
  raw=np.load(file,mmap_mode='r')
- if key=='greet':
+ if key=='greet' and file.name=='greet.npy':
   head=e['head'];eyes=[d['eyes'] for d in a['performance']['notes']];blink=e['blink']
  else:
   q=read(file.with_suffix('.json'));head=q['head'];eyes=q['eyes'];blink=q['blink']
@@ -63,7 +64,7 @@ for key,title in titles:
  archive=cache/'chunks.json'
  prev=next((c for c in prior['clips'] if c['sha']==clip['sha']),None)
  if prev is not None or archive.exists():
-  origin=base.parent/'V68/Temp' if prev else cache
+  origin=base.parent/'V69/Temp' if prev else cache
   prev=prev or read(archive)
   for k in ['max_axis_mm','top','bytes']:clip[k]=prev[k]
   for lo,size,length in prev['blocks']:

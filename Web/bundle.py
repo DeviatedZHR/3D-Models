@@ -27,7 +27,7 @@ shader=shader.replace('c*=mix(.948,1.,side);','c*=mix(.912,1.,side); c*=mix(vec3
 shader=shader.replace('c+=rim*vec3(.024,.014,.026);','c+=rim*vec3(.024,.014,.026); c*=1.-vec3(.007,.023,.03)*bell(original.z-1.50,1700.);')
 shader=shader.replace("void main(){",load(tools/'light67.glsl')+"\nvoid main(){").replace(' gl_FragColor=',load(tools/'finish67.glsl')+'\n gl_FragColor=')
 license+='\n'+load(tools/'credits.txt')
-modules=['palm65','inner65','cloth66','panels66','thickness66','state','secondary','mount','dress63','silk63','arm63','playback','stage65','encounter']
+modules=['palm65','inner65','cloth66','panels66','thickness66','layers70','wrist70','body70','state','secondary','mount','dress63','silk63','arm63','playback','stage65','encounter']
 code='\n'.join(load(tools/(f+'.js'))for f in modules)
 pre,post=load(tools/'encounter.html').split('<!--bundle-->')
 with out.open('xb') as fp:

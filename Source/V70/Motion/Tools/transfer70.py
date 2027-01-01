@@ -6,7 +6,7 @@ sys.path.insert(0,str(root/'V58/Tools'))
 from arms58 import *
 from scipy.interpolate import PchipInterpolator
 from scipy.spatial.transform import Slerp
-takes={'drink':('饮水手势','79_38',1,542),'bend':('前倾取物','15_06',1,961),'talk':('交谈','19_08',40,535),'pick':('俯身拾起','111_18',1,542)}
+takes={'drink':('饮水手势','79_38',1,542),'bend':('前倾取物','15_06',1,961),'talk':('交谈','19_08',40,535),'deep':('俯身拾物','111_17',1,565),'pick':('俯身拾起','111_18',1,542)}
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 def clip(x,a):return np.tanh(x/a)*a
 def transfer(file,lo,hi):
@@ -28,16 +28,16 @@ def transfer(file,lo,hi):
  anatomical=unit(pos('Neck')-.5*(pos('LeftUpLeg')+pos('RightUpLeg')))
  local=deform(axis(0,0,-euler(both('Arm'))),anatomical)
  pitch=np.arctan2(-local[:,1],local[:,2])
- tilt=np.arctan2(local[:,0],local[:,2])
+ tilt=np.arcsin(np.clip(local[:,0],-1.,1.))
  # Keep the measured trunk pitch and twist through the full working range.
- # Only extreme attitudes are eased while the two target feet remain planted.
+ # Only yaw and roll have extreme-angle easing. Forward hinging stays free.
  def sustain(x,free,end):
   over=np.maximum(np.abs(x)-rad(free),0.)
   return x+np.sign(x)*(rad(end-free)*np.tanh(over/rad(end-free))-over)
  # X2's planted stance has -1.65 degrees of static pitch. Calibrated
  # FK response from planted hip to neck is 0.84 rad/rad in pitch.
- bent=sustain((pitch+rad(1.65))/.84,50,66)
- yaw=sustain(.88*facing,19,35)
+ bent=(pitch+rad(1.65))/.84
+ yaw=sustain(.91*facing,30,52)
  roll=sustain(1.38*tilt,10,19)
  # The neck-hip axis is the average over three nonzero torso segments.
  # Add thoracic rotation relative to the average to recover the intended vector.
@@ -77,29 +77,23 @@ def transfer(file,lo,hi):
   high=smooth((up[:,2]+.83)/1.31)
   low=smooth((-hand[:,2]-.242)/.155)
   extension=smooth((-hand[:,1]-.115)/.22)
-  # Shape sleeve clearance as a soft envelope. Upper-arm swing stays close
-  # to its recorded plane, bringing elbow forward if the wrist crosses.
+  # Transfer two segment directions in chest space. Only avoid the
+  # anatomical rib and hip volume, without any garment-space targets.
   gather=smooth((.265-hand[:,0])/.186)*smooth((.36+hand[:,2])/.156)
-  up[:,0]=maximum(up[:,0],.397+.058*low+.063*high+.172*tuck,.055)
-  up[:,1]=minimum(up[:,1],.056-.296*gather-.464*tuck-.065*low,.045)
-  up[:,2]=minimum(up[:,2],.842,.052)
-  up[:,2]+=.079*gather+.034*tuck
-  up[:,0]+=.047*extension*(1-gather)
-  upper=unit(blur(up,.95))
-  # Target in the torso frame, preserving the relative depth and height of
-  # crossed hands. Maintain a separate forward lane for the leading cuff.
-  elbow=np.array([.108,.002,0.])+upper*.206
-  goal=hand.copy()
-  goal[:,0]=maximum(goal[:,0],.066+.194*low-.147*tuck,.036)
-  goal[:,1]=minimum(goal[:,1],-.317+.215*low-.025*high-.045*tuck,.050)
-  goal[:,2]=maximum(goal[:,2],-.421,.017)
-  goal[:,1]-=tuck*(.008+.004*leading*sign)
-  goal[:,2]+=tuck*(.035*highside*sign+.041)
-  target=unit(goal-elbow)
-  lo1=prop(target,lo0,.121+.40*extension-.115*tuck)
-  lo1[:,1]=minimum(lo1[:,1],-.185-.216*tuck-.32*(1-low)*(1-tuck),.042)
-  lo1[:,0]=maximum(lo1[:,0],-.68-.31*tuck+.85*low,.062)
-  lower=limit(upper,unit(blur(lo1,.89)),104.,130.)
+  hum=length(bone('ひじ')-bone('腕'));radial=length(bone('手首')-bone('ひじ'))
+  shoulder=np.array([abs(bone('腕')[0]),.002,0.])
+  # A flexed upper arm can pass in front of the sternum. Keep the
+  # original arm plane then, including when both wrists cross.
+  flank=smooth((.205-np.abs(up[:,1]*hum))/.118)*smooth((-up[:,2]+.02)/.54)
+  up[:,0]+=flank*(maximum(up[:,0],.174,.042)-up[:,0])
+  upper=unit(blur(up,.86))
+  elbow=shoulder+upper*hum
+  wrist=elbow+lo0*radial
+  flank=smooth((.206-np.abs(wrist[:,1]))/.088)*smooth((-wrist[:,2]-.118)/.16)
+  hip=smooth((-wrist[:,2]-.20)/.217)
+  radius=.146+.042*hip
+  wrist[:,0]+=flank*(maximum(wrist[:,0],radius,.025)-wrist[:,0])
+  lower=limit(upper,unit(blur(unit(wrist-elbow),.82)),131.,145.)
   # Near the face retain body-relative wrist targets instead of the low
   # sleeve clearance envelope. Use the two anatomical wrist segments and
   # keep the elbow pole close to the recorded lateral bend.
@@ -145,7 +139,7 @@ def transfer(file,lo,hi):
   handdir[:,1]+=.44*tuck
   handdir[:,0]=minimum(handdir[:,0],.76,.045)
   handdir[:,1]=minimum(handdir[:,1],-.097+.24*tuck,.066)
-  handdir[:,0]=maximum(handdir[:,0],-.92+.77*low,.05)
+  handdir[:,0]=maximum(handdir[:,0],-.92+.66*low,.04)
   upper*=mirror;lower*=mirror;handdir=unit(blur(handdir*mirror,.82))
   a=bone('ひじ')-bone('腕');b0=bone('手首')-bone('ひじ');f=bone('中指１')-bone('手首')
   palm=unit(np.cross(bone('人指１')-bone('小指１'),f))*(-sign)
@@ -182,7 +176,11 @@ def transfer(file,lo,hi):
  t=np.arange(N);fade=smooth(t/edge)*smooth((N-1-t)/edge)
  for name,q in channels.items():
   x=R.from_quat(np.pad(q,((edge,edge),(0,0)),mode='edge')[:,[1,2,3,0]]).as_matrix()
-  x=axisblend(idle(name),x,fade)
+  rest=idle(name)
+  if name in ('左腕','右腕'):
+   sg=1 if name[0]=='左' else -1
+   rest=basis(name).T@axis(0,sg*.161,0)@basis(name)@rest
+  x=axisblend(rest,x,fade)
   vals=R.from_matrix(x).as_quat()[:,[3,0,1,2]]
   vals[1:]*=np.cumprod(np.where(dots(vals[1:],vals[:-1])<0,-1.,1.))[:,None]
   vals=blur(vals,1.31);channels[name]=unit(vals)
@@ -215,6 +213,6 @@ if __name__=='__main__':
   out=here/'Temp'/('takes-'+key+'.npz')
   np.savez(out,**ch)
   url='https://github.com/una-dinosauria/cmu-mocap/blob/master/data/'+code.split('_')[0].zfill(3)+'/'+code+'.bvh'
-  ledger[key]=dict(title=title,frames=info['frames'],fps=24,source=code+'.bvh',path=source.relative_to(root).as_posix(),range=[lo,hi],source_fps=120,sha256=sha(source),retarget_sha256=sha(out),method='V69 femur-centre CMU FK, supported hip hinge and spinal arc, torso-relative bilateral arm swing and shoulder lead, proximity-weighted anatomical two-bone wrist IK',adapter=sha(Path(__file__)),credit='The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Bruce Hahne MotionBuilder BVH 2010.',license='CMU Graphics Lab motion capture, not for separate resale',url=url,source_label=labels.get(code),info=info)
+  ledger[key]=dict(title=title,frames=info['frames'],fps=24,source=code+'.bvh',path=source.relative_to(root).as_posix(),range=[lo,hi],source_fps=120,sha256=sha(source),retarget_sha256=sha(out),method='V70 femur-centre CMU FK, supported hip hinge and spinal arc, torso-relative bilateral arm swing and shoulder lead, proximity-weighted anatomical two-bone wrist IK',adapter=sha(Path(__file__)),credit='The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Bruce Hahne MotionBuilder BVH 2010.',license='CMU Graphics Lab motion capture, not for separate resale',url=url,source_label=labels.get(code),info=info)
   print(key,info['frames'],info['chest_approach'],info['Right']['elbow_out_deg'])
  (here/'Audit/upper65-sources.json').write_text(json.dumps(ledger,indent=1,ensure_ascii=False),'utf8')

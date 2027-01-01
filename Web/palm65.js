@@ -93,9 +93,9 @@ function makeHand67(){
   let peak=0;
   for(let side=0;side<2;side++){
    const g=digits[side],a=mean(v,g[0][0]),b=mean(v,g[3][0]),far=mean(v,g[1][2]),base=mean(v,g[4][0]);
-   const aim=S((base[2]-far[2]-.031)/.073)*S((Math.abs(far[0])-.192)/.067)*S((1.12-base[2])/.21);
+   const aim=S((base[2]-far[2]-.031)/.073)*S((Math.abs(far[0])-.127)/.064)*S((1.12-base[2])/.21);
    let load=down[side]=reset?aim:down[side]+(aim-down[side])*(1-Math.exp(-h*(aim>down[side]?10:18)));
-   load*=S((Math.abs(far[0])-.164)/.061);
+   load*=S((Math.abs(far[0])-.112)/.050);
    if(load<.0004)continue;
    let x=b[0]-a[0],y=b[1]-a[1],z=b[2]-a[2];
    const inv=(side?1:-1)/Math.max(.0001,Math.hypot(x,y,z));

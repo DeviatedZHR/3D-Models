@@ -203,7 +203,7 @@ if(location.hash==='#film'&&typeof record63==='function'){
  play.seek(+key,+ff);opt.paused=true;lookAt=-1e5;focus=+v;view(focus);theta=elev;orbit=phi=Number(a||0);
  for(let i=0;i<16;i++)sim(1/60,performance.now());paint(0);
  test('webgl',gl.getContext().getError()===0&&gl.info.render.triangles>=188476&&pos.every(Number.isFinite));
- console.log('PAGE69',JSON.stringify({report,stats,frame:play.state()}))
+ console.log('PAGE70',JSON.stringify({report,stats,frame:play.state()}))
 }else requestAnimationFrame(loop)
 }
 encounter().catch(fail);

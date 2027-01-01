@@ -19,9 +19,9 @@
   "sha",
   "blocks",
   "input",
-  "bytes",
   "max_axis_mm",
-  "top"
+  "top",
+  "bytes"
  ],
  "bow": [
   "name",
@@ -31,9 +31,9 @@
   "sha",
   "blocks",
   "input",
-  "bytes",
   "max_axis_mm",
-  "top"
+  "top",
+  "bytes"
  ],
  "bend": [
   "name",
@@ -43,9 +43,9 @@
   "sha",
   "blocks",
   "input",
-  "bytes",
   "max_axis_mm",
-  "top"
+  "top",
+  "bytes"
  ],
  "turn": [
   "name",
@@ -67,9 +67,9 @@
   "sha",
   "blocks",
   "input",
+  "bytes",
   "max_axis_mm",
-  "top",
-  "bytes"
+  "top"
  ],
  "idle": [
   "name",
@@ -103,8 +103,8 @@
   "sha",
   "blocks",
   "input",
-  "bytes",
   "max_axis_mm",
-  "top"
+  "top",
+  "bytes"
  ]
 }
