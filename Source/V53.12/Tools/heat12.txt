@@ -1,0 +1,50 @@
+<article id="maps">
+<div class="row"><div><div class="badge">Y5　/　Z1　 同角度 · 同色标</div><h1>局部拉伸分布</h1></div><div id="types"><button value="i" class="hit">白裙</button> <button value="o">外衣</button> <button value="s">安全裤</button></div></div>
+<div class="row" style="margin-top:15px"><div id="poses"><button data-f="144">屈髋</button> <button data-f="150">半蹲</button> <button data-f="157">落座</button> <button data-f="160">坐稳</button> <button data-f="165">起身</button></div><b id="current"></b><input id="poseslider" type="range" min="0" max="16" value="9" aria-label="关键帧" style="width:32%;accent-color:#106e63"></div>
+<div class="pair"><div class="panel"><strong>Y5 · 对照<span id="maxY5"></span></strong><canvas id="mapY5" width="960" height="704"></canvas></div><div class="panel"><strong>Z1 · 调整后<span id="maxZ1"></span></strong><canvas id="mapZ1" width="960" height="704"></canvas></div></div>
+<style>#maps canvas{display:block;width:100%;cursor:grab;touch-action:none}#maps canvas:active{cursor:grabbing}#scale{width:min(420px,100%);background:linear-gradient(90deg,#537da3,#269e9d 16.67%,#f1d570 33.33%,#e88840 66.67%,#b2393d);height:10px;border-radius:3px}#tick{width:min(420px,100%);display:flex;justify-content:space-between;font-size:13px}</style>
+<div class="row"><div style="flex:1;min-width:225px"><div id="scale"></div><div id="tick"><span>≤1.0×</span><span>1.2×</span><span>1.4×</span><span>≥1.6×</span></div></div><div id="angles"><button value="0">正面</button> <button value="60">斜前</button> <button value="90">侧面</button> <button value="180">背面</button></div></div>
+<p class="note">拖动画面同步旋转。每个三角面取三边中最大的伸长比，按初始边长计算。两层裙片截取初始面心低于 1080 mm 的部分，忽略不超过 1 mm 的短边，安全裤保留所有边。右上角为整个测区峰值，可能位于背面。此处按完整面片取边，与子帧校核按边中点截取的范围略有不同。阴影帮助识别褶皱，颜色只表示伸长，不表示穿模或受力大小。</p></article>
+<script>
+(()=>{
+const src=__MESH__,frames=__KEYS__,get=n=>document.getElementById(n),decode=(a,T)=>new T(Uint8Array.from(atob(a),b=>b.charCodeAt(0)).buffer);
+const mesh={};for(const [name,[v,t,r]] of Object.entries(src))mesh[name]=[decode(v,Int16Array),decode(t,Uint16Array),decode(r,Uint8Array)];
+let yaw=1.02,pitch=.18,typ='i',idx=9,drag=null,paint=false;
+const scale=[[83,125,163],[38,158,157],[241,213,112],[232,136,64],[178,57,61]],cuts=[0,30,60,120,180];
+function draw(){
+paint=false;const sy=Math.sin(yaw),cy=Math.cos(yaw),sp=Math.sin(pitch),cp=Math.cos(pitch);
+let lo=1e6,hi=-1e6,bt=1e6,top=-1e6;
+const data=['Y5','Z1'].map(tag=>{
+ const [v,t,r]=mesh[tag+typ],n=v.length/frames.length,p=new Float32Array(n);
+ for(let i=0;i<n;i+=3){const j=i+idx*n,x=v[j]/20,y=v[j+1]/20,z=v[j+2]/20,a=x*cy+y*sy,d=x*sy-y*cy,b=z*cp-d*sp;p[i]=a;p[i+1]=b;p[i+2]=d*cp+z*sp;lo=Math.min(lo,a);hi=Math.max(hi,a);bt=Math.min(bt,b);top=Math.max(top,b)}
+ return [tag,p,t,r]});
+for(const [tag,p,t,r] of data){
+ const cv=get('map'+tag),ct=cv.getContext('2d'),W=cv.width,H=cv.height,img=ct.createImageData(W,H),buf=img.data,depth=new Float32Array(W*H).fill(-1e7);
+ const fac=.89*Math.min(W/(hi-lo),H/(top-bt));let max=0;
+ for(let i=0;i<p.length;i+=3){p[i]=W*.5+(p[i]-(hi+lo)*.5)*fac;p[i+1]=H*.5-(p[i+1]-(top+bt)*.5)*fac;p[i+2]*=fac}
+ for(let i=0;i<t.length;i+=3){
+ const a=t[i]*3,b=t[i+1]*3,c=t[i+2]*3,ax=p[a],ay=p[a+1],az=p[a+2],bx=p[b]-ax,by=p[b+1]-ay,bz=p[b+2]-az,cx=p[c]-ax,cy=p[c+1]-ay,cz=p[c+2]-az,D=bx*cy-by*cx;
+ let e=r[(idx*t.length+i)/3];max=Math.max(max,e);if(Math.abs(D)<1e-5)continue;
+ const nx=by*cz-bz*cy,ny=bz*cx-bx*cz,light=.74+.26*Math.abs((D*.93-nx*.2-ny*.31)/Math.hypot(nx,ny,D));
+ let k=0;while(k<3&&e>cuts[k+1])k++;let u=Math.min(1,(e-cuts[k])/(cuts[k+1]-cuts[k])),col=scale[k].map((d,l)=>light*(d+(scale[k+1][l]-d)*u));
+ const L=Math.floor(ax+Math.min(0,bx,cx)),R=Math.ceil(ax+Math.max(0,bx,cx)),T=Math.floor(ay+Math.min(0,by,cy)),B=Math.ceil(ay+Math.max(0,by,cy));
+ for(let y=T;y<=B;y++)for(let x=L;x<=R;x++){const s=((x-ax)*cy-(y-ay)*cx)/D,f=((y-ay)*bx-(x-ax)*by)/D;if(s<0||f<0||s+f>1)continue;const z=az+bz*s+cz*f,j=y*W+x;if(depth[j]>=z)continue;depth[j]=z;buf[4*j]=col[0];buf[4*j+1]=col[1];buf[4*j+2]=col[2];buf[4*j+3]=255}
+ }
+ ct.putImageData(img,0,0);get('max'+tag).textContent=(max===255?'≥':'')+(1+max/300).toFixed(2)+'×';
+}
+get('current').textContent='F'+String(frames[idx]).padStart(3,'0');get('poseslider').value=idx;
+document.querySelectorAll('#poses button').forEach(b=>b.classList.toggle('hit',+b.dataset.f===frames[idx]));
+document.querySelectorAll('#types button').forEach(b=>b.classList.toggle('hit',b.value===typ));
+}
+function update(){if(!paint){paint=true;requestAnimationFrame(draw)}}
+for(const c of document.querySelectorAll('#maps canvas')){
+ c.onpointerdown=e=>{drag=[e.clientX,e.clientY,yaw,pitch];c.setPointerCapture(e.pointerId)};
+ c.onpointermove=e=>{if(drag){yaw=drag[2]+(e.clientX-drag[0])*.01;pitch=Math.max(-1.5,Math.min(1.5,drag[3]+(e.clientY-drag[1])*.01));update()}};
+ c.onpointerup=c.onpointercancel=c.onlostpointercapture=()=>drag=null;
+}
+get('poseslider').oninput=e=>{idx=+e.target.value;update()};
+for(const b of document.querySelectorAll('#poses button'))b.onclick=()=>{idx=frames.indexOf(+b.dataset.f);update()};
+for(const b of document.querySelectorAll('#types button'))b.onclick=()=>{typ=b.value;update()};
+for(const b of document.querySelectorAll('#angles button'))b.onclick=()=>{yaw=Number(b.value)*Math.PI/180;pitch=0;update()};
+draw()})();
+</script>

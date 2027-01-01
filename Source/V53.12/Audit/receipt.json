@@ -1,0 +1,126 @@
+{
+  "version": "V53.12-Z1",
+  "control": "V53.11-Y5",
+  "state": "waiting for user review",
+  "motion": "project test, no native game action",
+  "engine": "Blender 5.3.1",
+  "baseline_and_z1": {
+    "基石少女-V53.11-髋前贴合试版.blend": "12f6f532d0c41570ffadbd5b32d15922cc337ceb0ffb8c5eafaad7653cce1f9a",
+    "基石少女-V53.12-裙幅与坐起.blend": "c0ee7fb7c773b106a6c6684ded50a071db69e757a552796c17e8db83db8b6141"
+  },
+  "comparison": {
+    "control": 0.0,
+    "body": 0.0,
+    "control_bones": {
+      "frames": 0.0,
+      "heads": 0.0,
+      "tails": 0.0,
+      "names": "True",
+      "parent": 0.0,
+      "src_heads": 0.0,
+      "src_tails": 0.0,
+      "src_names": "True",
+      "src_parent": 0.0
+    },
+    "main_bones": {
+      "frames": 0.0,
+      "heads": 0.0,
+      "tails": 0.0,
+      "names": "True",
+      "parent": 0.0,
+      "src_heads": 0.0,
+      "src_tails": 0.0,
+      "src_names": "True",
+      "src_parent": 0.0
+    },
+    "control_coat": {
+      "p": 0.0,
+      "f": 0.0
+    },
+    "control_extra": {
+      "p": 0.0,
+      "f": 0.0
+    }
+  },
+  "subframe_samples_per_variant": 459,
+  "Y5_flags": [
+    [
+      134.125,
+      {
+        "0940": 1
+      }
+    ],
+    [
+      134.25,
+      {
+        "0940": 1
+      }
+    ],
+    [
+      134.375,
+      {
+        "0940": 1
+      }
+    ],
+    [
+      134.5,
+      {
+        "0940": 2
+      }
+    ],
+    [
+      134.625,
+      {
+        "0940": 1
+      }
+    ]
+  ],
+  "Z1_flags": [],
+  "waist_low": {
+    "Y5": [
+      43,
+      157,
+      7
+    ],
+    "Z1": [
+      37,
+      74,
+      4
+    ]
+  },
+  "MCP": {
+    "back12.glb": [
+      "V5312_back12_Y5_F144",
+      "V5312_back12_Z1_F144"
+    ],
+    "contact12.glb": [
+      "V5312_contact12_Y5_F157",
+      "V5312_contact12_Z1_F157"
+    ],
+    "front12.glb": [
+      "V5312_front12_Y5_F171",
+      "V5312_front12_Z1_F171"
+    ],
+    "gray12.glb": [
+      "V5312_gray12_Y5_F160",
+      "V5312_gray12_Z1_F160"
+    ],
+    "rise12.glb": [
+      "V5312_rise12_Y5_F165",
+      "V5312_rise12_Z1_F165"
+    ],
+    "sitting12.glb": [
+      "V5312_sitting12_Y5_F160",
+      "V5312_sitting12_Z1_F160"
+    ],
+    "squat12.glb": [
+      "V5312_squat12_Y5_F150",
+      "V5312_squat12_Z1_F150"
+    ],
+    "stand12.glb": [
+      "V5312_stand12_Y5_F171",
+      "V5312_stand12_Z1_F171"
+    ]
+  },
+  "review_sha256": "52620667eebdd793c01805e7fd6f53ebeb857d9756aa898489d721897263c95f"
+}
