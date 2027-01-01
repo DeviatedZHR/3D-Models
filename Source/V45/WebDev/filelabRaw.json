@@ -1,0 +1,424 @@
+{
+ "stats": {
+  "fps": 0,
+  "cpu": null,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 0,
+  "pose": null,
+  "collision": null,
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 62,
+  "triangles": 142351,
+  "textureCount": 7,
+  "geometries": 1,
+  "programs": 1,
+  "uploads": 88560,
+  "geometryBytes": 9694362,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "tests": [
+  [
+   "bind track untouched",
+   true,
+   null
+  ],
+  [
+   "no historical Fit",
+   true,
+   null
+  ],
+  [
+   "step +1",
+   true,
+   null
+  ],
+  [
+   "step −1",
+   true,
+   null
+  ],
+  [
+   "background",
+   true,
+   null
+  ],
+  [
+   "camera side",
+   true,
+   null
+  ],
+  [
+   "no stale patch both",
+   true,
+   null
+  ],
+  [
+   "palette both",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton both",
+   true,
+   null
+  ],
+  [
+   "no invented special both",
+   true,
+   null
+  ],
+  [
+   "debug both",
+   true,
+   null
+  ],
+  [
+   "WebGL both",
+   true,
+   null
+  ],
+  [
+   "no stale patch happy",
+   true,
+   null
+  ],
+  [
+   "palette happy",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton happy",
+   true,
+   null
+  ],
+  [
+   "no invented special happy",
+   true,
+   null
+  ],
+  [
+   "debug happy",
+   true,
+   null
+  ],
+  [
+   "WebGL happy",
+   true,
+   null
+  ],
+  [
+   "no stale patch soft",
+   true,
+   null
+  ],
+  [
+   "palette soft",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton soft",
+   true,
+   null
+  ],
+  [
+   "no invented special soft",
+   true,
+   null
+  ],
+  [
+   "debug soft",
+   true,
+   null
+  ],
+  [
+   "WebGL soft",
+   true,
+   null
+  ],
+  [
+   "no stale patch left",
+   true,
+   null
+  ],
+  [
+   "palette left",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton left",
+   true,
+   null
+  ],
+  [
+   "no invented special left",
+   true,
+   null
+  ],
+  [
+   "debug left",
+   true,
+   null
+  ],
+  [
+   "WebGL left",
+   true,
+   null
+  ],
+  [
+   "no stale patch back",
+   true,
+   null
+  ],
+  [
+   "palette back",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton back",
+   true,
+   null
+  ],
+  [
+   "no invented special back",
+   true,
+   null
+  ],
+  [
+   "debug back",
+   true,
+   null
+  ],
+  [
+   "WebGL back",
+   true,
+   null
+  ],
+  [
+   "no stale patch speed",
+   true,
+   null
+  ],
+  [
+   "palette speed",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton speed",
+   true,
+   null
+  ],
+  [
+   "no invented special speed",
+   true,
+   null
+  ],
+  [
+   "debug speed",
+   true,
+   null
+  ],
+  [
+   "WebGL speed",
+   true,
+   null
+  ],
+  [
+   "no stale patch seat",
+   true,
+   null
+  ],
+  [
+   "palette seat",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton seat",
+   true,
+   null
+  ],
+  [
+   "no invented special seat",
+   true,
+   null
+  ],
+  [
+   "debug seat",
+   true,
+   null
+  ],
+  [
+   "WebGL seat",
+   true,
+   null
+  ],
+  [
+   "no stale patch young",
+   true,
+   null
+  ],
+  [
+   "palette young",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton young",
+   true,
+   null
+  ],
+  [
+   "no invented special young",
+   true,
+   null
+  ],
+  [
+   "debug young",
+   true,
+   null
+  ],
+  [
+   "WebGL young",
+   true,
+   null
+  ],
+  [
+   "no stale patch right",
+   true,
+   null
+  ],
+  [
+   "palette right",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton right",
+   true,
+   null
+  ],
+  [
+   "no invented special right",
+   true,
+   null
+  ],
+  [
+   "debug right",
+   true,
+   null
+  ],
+  [
+   "WebGL right",
+   true,
+   null
+  ],
+  [
+   "switch start",
+   true,
+   1.1920928955078125e-07
+  ],
+  [
+   "switch finish",
+   true,
+   null
+  ],
+  [
+   "clean raw",
+   true,
+   null
+  ],
+  [
+   "last gl",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "last": {
+  "fps": 569.1056910224377,
+  "p95": 7.9000000059604645,
+  "p99": 7.9000000059604645,
+  "cpu": 0.9000000001064369,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 14,
+  "pose": 0,
+  "collision": 0,
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 62,
+  "triangles": 142351,
+  "textureCount": 7,
+  "geometries": 2,
+  "programs": 2,
+  "uploads": 9984,
+  "geometryBytes": 9694362,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "requests": {}
+}

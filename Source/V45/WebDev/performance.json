@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "V44": {
+      "all": {
+        "samples": 673,
+        "GPU_count": 673,
+        "fps": 106.6223067174896,
+        "p95": 17.200000002980232,
+        "p99": 20.80000000447035,
+        "maximum": 26.399999998509884,
+        "CPU": 7.515453194582179,
+        "GPU": 2.1970089613670134,
+        "pose": null,
+        "collision": null,
+        "uploaded_bytes": null
+      }
+    },
+    "raw": {
+      "all": {
+        "samples": 857,
+        "GPU_count": 857,
+        "fps": 165.456792030939,
+        "p95": 16.700000002980232,
+        "p99": 20.899999998509884,
+        "maximum": 30.100000001490116,
+        "CPU": 0.8949824971263161,
+        "GPU": 3.3427226476079346,
+        "pose": 0,
+        "collision": 0,
+        "uploaded_bytes": 0
+      },
+      "dev": {
+        "samples": 556,
+        "GPU_count": 556,
+        "fps": 151.39138485083,
+        "p95": 16.799999997019768,
+        "p99": 21.099999994039536,
+        "maximum": 30.100000001490116,
+        "CPU": 0.9827338130407625,
+        "GPU": 3.8348692877697843,
+        "pose": 0,
+        "collision": 0,
+        "uploaded_bytes": 0
+      },
+      "holdout": {
+        "samples": 301,
+        "GPU_count": 301,
+        "fps": 199.7345719973457,
+        "p95": 12.5,
+        "p99": 18.5,
+        "maximum": 23.899999998509884,
+        "CPU": 0.73289036540395,
+        "GPU": 2.433641146179402,
+        "pose": 0,
+        "collision": 0,
+        "uploaded_bytes": 0
+      }
+    },
+    "auto": {
+      "all": {
+        "samples": 857,
+        "GPU_count": 857,
+        "fps": 159.81650007463787,
+        "p95": 16.700000002980232,
+        "p99": 20,
+        "maximum": 40,
+        "CPU": 1.764410735219891,
+        "GPU": 3.453380843640607,
+        "pose": 0.27981330226572143,
+        "collision": 0.5477246208292461,
+        "uploaded_bytes": 320000.67094515753
+      },
+      "dev": {
+        "samples": 556,
+        "GPU_count": 556,
+        "fps": 148.19948290067282,
+        "p95": 16.80000000447035,
+        "p99": 21.400000005960464,
+        "maximum": 40,
+        "CPU": 1.839028777179422,
+        "GPU": 3.9899528507194244,
+        "pose": 0.28561151092001,
+        "collision": 0.5410071942392441,
+        "uploaded_bytes": 322112.34712230216
+      },
+      "holdout": {
+        "samples": 301,
+        "GPU_count": 301,
+        "fps": 186.87527162241742,
+        "p95": 16.600000001490116,
+        "p99": 16.899999998509884,
+        "maximum": 20,
+        "CPU": 1.6265780729956405,
+        "GPU": 2.4622378671096348,
+        "pose": 0.26910298993421156,
+        "collision": 0.5601328905436683,
+        "uploaded_bytes": 316100.0332225914
+      }
+    },
+    "live": {
+      "all": {
+        "samples": 5829,
+        "GPU_count": 5829,
+        "fps": 164.73733594097214,
+        "p95": 16.799999997019768,
+        "p99": 23.5,
+        "maximum": 46.29999999701977,
+        "CPU": 1.7479670612695266,
+        "GPU": 3.2760679116486533,
+        "pose": 0.25783153202945197,
+        "collision": 0.5561331274717417,
+        "uploaded_bytes": 320530.0591868245
+      },
+      "dev": {
+        "samples": 3760,
+        "GPU_count": 3760,
+        "fps": 163.85941211083264,
+        "p95": 16.799999997019768,
+        "p99": 23.19999999552965,
+        "maximum": 41.399999998509884,
+        "CPU": 1.7903191489662895,
+        "GPU": 3.3535235561170214,
+        "pose": 0.2591489362470964,
+        "collision": 0.5436436170236545,
+        "uploaded_bytes": 322963.58377659577
+      },
+      "holdout": {
+        "samples": 2069,
+        "GPU_count": 2069,
+        "fps": 166.35710897232892,
+        "p95": 16.700000002980232,
+        "p99": 24.799999997019768,
+        "maximum": 46.29999999701977,
+        "CPU": 1.6710004833382417,
+        "GPU": 3.1353075331077815,
+        "pose": 0.2554374093332977,
+        "collision": 0.5788303528389762,
+        "uploaded_bytes": 316107.6075398743
+      }
+    }
+  },
+  "browser": {
+    "legacyperf": {
+      "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+      "AA": true
+    },
+    "perf": {
+      "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+      "AA": true
+    },
+    "liveperf": {
+      "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+      "AA": true
+    }
+  },
+  "tests": {
+    "httplab": 97,
+    "filelab": 97,
+    "httpindex": 52,
+    "fileindex": 52,
+    "httpmascot": 13,
+    "filemascot": 13,
+    "httplabExtra": 25
+  }
+}

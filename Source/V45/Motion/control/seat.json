@@ -1,0 +1,752 @@
+{
+ "id": "seat",
+ "label": "矮凳坐下与起身",
+ "split": "holdout",
+ "source": "cmu/14_32.bvh",
+ "inclusive": [
+  190,
+  810
+ ],
+ "sha256": "74ef74041dcde17d3ad622dc6be3a8701057e63e21ffc0367488501d168ad064",
+ "native_frames": 2638,
+ "dt": 0.0083333,
+ "native_fps": 120.00048000192001,
+ "output_fps": 24,
+ "output_frames": 125,
+ "source_joints": [
+  "Hips",
+  "LHipJoint",
+  "LeftUpLeg",
+  "LeftLeg",
+  "LeftFoot",
+  "LeftToeBase",
+  "LeftToeBase:End",
+  "RHipJoint",
+  "RightUpLeg",
+  "RightLeg",
+  "RightFoot",
+  "RightToeBase",
+  "RightToeBase:End",
+  "LowerBack",
+  "Spine",
+  "Spine1",
+  "Neck",
+  "Neck1",
+  "Head",
+  "Head:End",
+  "LeftShoulder",
+  "LeftArm",
+  "LeftForeArm",
+  "LeftHand",
+  "LeftFingerBase",
+  "LeftHandIndex1",
+  "LeftHandIndex1:End",
+  "LThumb",
+  "LThumb:End",
+  "RightShoulder",
+  "RightArm",
+  "RightForeArm",
+  "RightHand",
+  "RightFingerBase",
+  "RightHandIndex1",
+  "RightHandIndex1:End",
+  "RThumb",
+  "RThumb:End"
+ ],
+ "parents": [
+  -1,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  0,
+  7,
+  8,
+  9,
+  10,
+  11,
+  0,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  15,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  23,
+  27,
+  15,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  32,
+  36
+ ],
+ "channels": [
+  [
+   [
+    "X",
+    "position",
+    0
+   ],
+   [
+    "Y",
+    "position",
+    1
+   ],
+   [
+    "Z",
+    "position",
+    2
+   ],
+   [
+    "Z",
+    "rotation",
+    3
+   ],
+   [
+    "Y",
+    "rotation",
+    4
+   ],
+   [
+    "X",
+    "rotation",
+    5
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    6
+   ],
+   [
+    "Y",
+    "rotation",
+    7
+   ],
+   [
+    "X",
+    "rotation",
+    8
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    9
+   ],
+   [
+    "Y",
+    "rotation",
+    10
+   ],
+   [
+    "X",
+    "rotation",
+    11
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    12
+   ],
+   [
+    "Y",
+    "rotation",
+    13
+   ],
+   [
+    "X",
+    "rotation",
+    14
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    15
+   ],
+   [
+    "Y",
+    "rotation",
+    16
+   ],
+   [
+    "X",
+    "rotation",
+    17
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    18
+   ],
+   [
+    "Y",
+    "rotation",
+    19
+   ],
+   [
+    "X",
+    "rotation",
+    20
+   ]
+  ],
+  [],
+  [
+   [
+    "Z",
+    "rotation",
+    21
+   ],
+   [
+    "Y",
+    "rotation",
+    22
+   ],
+   [
+    "X",
+    "rotation",
+    23
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    24
+   ],
+   [
+    "Y",
+    "rotation",
+    25
+   ],
+   [
+    "X",
+    "rotation",
+    26
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    27
+   ],
+   [
+    "Y",
+    "rotation",
+    28
+   ],
+   [
+    "X",
+    "rotation",
+    29
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    30
+   ],
+   [
+    "Y",
+    "rotation",
+    31
+   ],
+   [
+    "X",
+    "rotation",
+    32
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    33
+   ],
+   [
+    "Y",
+    "rotation",
+    34
+   ],
+   [
+    "X",
+    "rotation",
+    35
+   ]
+  ],
+  [],
+  [
+   [
+    "Z",
+    "rotation",
+    36
+   ],
+   [
+    "Y",
+    "rotation",
+    37
+   ],
+   [
+    "X",
+    "rotation",
+    38
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    39
+   ],
+   [
+    "Y",
+    "rotation",
+    40
+   ],
+   [
+    "X",
+    "rotation",
+    41
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    42
+   ],
+   [
+    "Y",
+    "rotation",
+    43
+   ],
+   [
+    "X",
+    "rotation",
+    44
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    45
+   ],
+   [
+    "Y",
+    "rotation",
+    46
+   ],
+   [
+    "X",
+    "rotation",
+    47
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    48
+   ],
+   [
+    "Y",
+    "rotation",
+    49
+   ],
+   [
+    "X",
+    "rotation",
+    50
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    51
+   ],
+   [
+    "Y",
+    "rotation",
+    52
+   ],
+   [
+    "X",
+    "rotation",
+    53
+   ]
+  ],
+  [],
+  [
+   [
+    "Z",
+    "rotation",
+    54
+   ],
+   [
+    "Y",
+    "rotation",
+    55
+   ],
+   [
+    "X",
+    "rotation",
+    56
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    57
+   ],
+   [
+    "Y",
+    "rotation",
+    58
+   ],
+   [
+    "X",
+    "rotation",
+    59
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    60
+   ],
+   [
+    "Y",
+    "rotation",
+    61
+   ],
+   [
+    "X",
+    "rotation",
+    62
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    63
+   ],
+   [
+    "Y",
+    "rotation",
+    64
+   ],
+   [
+    "X",
+    "rotation",
+    65
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    66
+   ],
+   [
+    "Y",
+    "rotation",
+    67
+   ],
+   [
+    "X",
+    "rotation",
+    68
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    69
+   ],
+   [
+    "Y",
+    "rotation",
+    70
+   ],
+   [
+    "X",
+    "rotation",
+    71
+   ]
+  ],
+  [],
+  [
+   [
+    "Z",
+    "rotation",
+    72
+   ],
+   [
+    "Y",
+    "rotation",
+    73
+   ],
+   [
+    "X",
+    "rotation",
+    74
+   ]
+  ],
+  [],
+  [
+   [
+    "Z",
+    "rotation",
+    75
+   ],
+   [
+    "Y",
+    "rotation",
+    76
+   ],
+   [
+    "X",
+    "rotation",
+    77
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    78
+   ],
+   [
+    "Y",
+    "rotation",
+    79
+   ],
+   [
+    "X",
+    "rotation",
+    80
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    81
+   ],
+   [
+    "Y",
+    "rotation",
+    82
+   ],
+   [
+    "X",
+    "rotation",
+    83
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    84
+   ],
+   [
+    "Y",
+    "rotation",
+    85
+   ],
+   [
+    "X",
+    "rotation",
+    86
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    87
+   ],
+   [
+    "Y",
+    "rotation",
+    88
+   ],
+   [
+    "X",
+    "rotation",
+    89
+   ]
+  ],
+  [
+   [
+    "Z",
+    "rotation",
+    90
+   ],
+   [
+    "Y",
+    "rotation",
+    91
+   ],
+   [
+    "X",
+    "rotation",
+    92
+   ]
+  ],
+  [],
+  [
+   [
+    "Z",
+    "rotation",
+    93
+   ],
+   [
+    "Y",
+    "rotation",
+    94
+   ],
+   [
+    "X",
+    "rotation",
+    95
+   ]
+  ],
+  []
+ ],
+ "calibration": {
+  "axis_to_world": [
+   [
+    0.7809285609373303,
+    0.0,
+    0.6246203508631065
+   ],
+   [
+    0.6246203508631065,
+    0.0,
+    -0.7809285609373303
+   ],
+   [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "scene_origin": [
+   -0.9788406849902223,
+   2.0534501628657154,
+   -2.0530875687874044
+  ],
+  "m_per_source_unit": 0.04980231703422708,
+  "avg_leg_units": 15.016573145977281,
+  "target_leg_m": 0.7478601365836213,
+  "additional_scale_for_shoulder_width": 0.5797744084950238,
+  "additional_scale_for_arm": 1.0769654291879642,
+  "hip_width_scale": 0.9492547289834589,
+  "source_joints": {
+   "hipL": "LeftUpLeg",
+   "kneeL": "LeftLeg",
+   "ankleL": "LeftFoot",
+   "toeL": "LeftToeBase",
+   "clavL": "LeftShoulder",
+   "armL": "LeftArm",
+   "elbowL": "LeftForeArm",
+   "handL": "LeftHand",
+   "indexL": "LeftHandIndex1",
+   "midL": "LeftFingerBase",
+   "thumbL": "LThumb",
+   "hipR": "RightUpLeg",
+   "kneeR": "RightLeg",
+   "ankleR": "RightFoot",
+   "toeR": "RightToeBase",
+   "clavR": "RightShoulder",
+   "armR": "RightArm",
+   "elbowR": "RightForeArm",
+   "handR": "RightHand",
+   "indexR": "RightHandIndex1",
+   "midR": "RightFingerBase",
+   "thumbR": "RThumb",
+   "hips": "Hips",
+   "neck": "Neck",
+   "head": "Head",
+   "top": "Head:End"
+  },
+  "root_motion": [
+   "Hips/X,Y,Z"
+  ],
+  "cmu_frame_zero_for_calibration_only": true,
+  "T_width_units": 24.558314704663484
+ },
+ "metrics": {
+  "L": {
+   "minimum_mm": 0.0,
+   "peak_mm": 17.173421659191064,
+   "contact_samples": 120
+  },
+  "R": {
+   "minimum_mm": 0.0,
+   "peak_mm": 40.856060421777514,
+   "contact_samples": 117
+  },
+  "body_delta_min_max_m": [
+   [
+    0.0336,
+    -0.0141,
+    -0.4542
+   ],
+   [
+    0.1468,
+    0.3042,
+    -0.0396
+   ]
+  ],
+  "largest_local_angle_step_deg": {
+   "FK-Chest": 0.49,
+   "FK-Head": 6.8,
+   "FK-Neck": 1.85,
+   "FK-RibCage": 1.41,
+   "FK-Spine": 1.9,
+   "IK-Foot.L": 11.8,
+   "IK-Foot.R": 15.92,
+   "IK-Wrist.L": 12.19,
+   "IK-Wrist.R": 6.77,
+   "POLE-Thigh.L": 0.0,
+   "POLE-Thigh.R": 0.0,
+   "POLE-UpperArm.L": 0.0,
+   "POLE-UpperArm.R": 0.0,
+   "TORSO-Spine": 4.84,
+   "FK-Shoulder.L": 0.18,
+   "FK-Shoulder.R": 0.18
+  }
+ }
+}

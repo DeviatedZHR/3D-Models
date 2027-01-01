@@ -1,0 +1,653 @@
+{
+ "stats": {
+  "fps": 4.203446826423975,
+  "p95": 474.20000000298023,
+  "p99": 474.20000000298023,
+  "cpu": 1.199999999254942,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 2,
+  "pose": 0,
+  "collision": 0,
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 62,
+  "triangles": 142351,
+  "textureCount": 7,
+  "geometries": 1,
+  "programs": 1,
+  "uploads": 9984,
+  "geometryBytes": 9694362,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "tests": [
+  [
+   "bind track untouched",
+   true,
+   null
+  ],
+  [
+   "no historical Fit",
+   true,
+   null
+  ],
+  [
+   "step +1",
+   true,
+   null
+  ],
+  [
+   "step −1",
+   true,
+   null
+  ],
+  [
+   "background",
+   true,
+   null
+  ],
+  [
+   "camera side",
+   true,
+   null
+  ],
+  [
+   "no stale patch both",
+   true,
+   null
+  ],
+  [
+   "palette both",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton both",
+   true,
+   null
+  ],
+  [
+   "no invented special both",
+   true,
+   null
+  ],
+  [
+   "debug both",
+   true,
+   null
+  ],
+  [
+   "WebGL both",
+   true,
+   null
+  ],
+  [
+   "no stale patch happy",
+   true,
+   null
+  ],
+  [
+   "palette happy",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton happy",
+   true,
+   null
+  ],
+  [
+   "no invented special happy",
+   true,
+   null
+  ],
+  [
+   "debug happy",
+   true,
+   null
+  ],
+  [
+   "WebGL happy",
+   true,
+   null
+  ],
+  [
+   "no stale patch soft",
+   true,
+   null
+  ],
+  [
+   "palette soft",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton soft",
+   true,
+   null
+  ],
+  [
+   "no invented special soft",
+   true,
+   null
+  ],
+  [
+   "debug soft",
+   true,
+   null
+  ],
+  [
+   "WebGL soft",
+   true,
+   null
+  ],
+  [
+   "no stale patch left",
+   true,
+   null
+  ],
+  [
+   "palette left",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton left",
+   true,
+   null
+  ],
+  [
+   "no invented special left",
+   true,
+   null
+  ],
+  [
+   "debug left",
+   true,
+   null
+  ],
+  [
+   "WebGL left",
+   true,
+   null
+  ],
+  [
+   "no stale patch back",
+   true,
+   null
+  ],
+  [
+   "palette back",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton back",
+   true,
+   null
+  ],
+  [
+   "no invented special back",
+   true,
+   null
+  ],
+  [
+   "debug back",
+   true,
+   null
+  ],
+  [
+   "WebGL back",
+   true,
+   null
+  ],
+  [
+   "no stale patch speed",
+   true,
+   null
+  ],
+  [
+   "palette speed",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton speed",
+   true,
+   null
+  ],
+  [
+   "no invented special speed",
+   true,
+   null
+  ],
+  [
+   "debug speed",
+   true,
+   null
+  ],
+  [
+   "WebGL speed",
+   true,
+   null
+  ],
+  [
+   "no stale patch seat",
+   true,
+   null
+  ],
+  [
+   "palette seat",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton seat",
+   true,
+   null
+  ],
+  [
+   "no invented special seat",
+   true,
+   null
+  ],
+  [
+   "debug seat",
+   true,
+   null
+  ],
+  [
+   "WebGL seat",
+   true,
+   null
+  ],
+  [
+   "no stale patch young",
+   true,
+   null
+  ],
+  [
+   "palette young",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton young",
+   true,
+   null
+  ],
+  [
+   "no invented special young",
+   true,
+   null
+  ],
+  [
+   "debug young",
+   true,
+   null
+  ],
+  [
+   "WebGL young",
+   true,
+   null
+  ],
+  [
+   "no stale patch right",
+   true,
+   null
+  ],
+  [
+   "palette right",
+   true,
+   null
+  ],
+  [
+   "auto preserves skeleton right",
+   true,
+   null
+  ],
+  [
+   "no invented special right",
+   true,
+   null
+  ],
+  [
+   "debug right",
+   true,
+   null
+  ],
+  [
+   "WebGL right",
+   true,
+   null
+  ],
+  [
+   "switch start",
+   true,
+   0
+  ],
+  [
+   "switch finish",
+   true,
+   null
+  ],
+  [
+   "clean raw",
+   true,
+   null
+  ],
+  [
+   "last gl",
+   true,
+   null
+  ],
+  [
+   "memory unit all",
+   true,
+   null
+  ],
+  [
+   "memory unit without plus",
+   true,
+   null
+  ],
+  [
+   "memory unit collision",
+   true,
+   null
+  ],
+  [
+   "memory unit pose",
+   true,
+   null
+  ],
+  [
+   "memory unit none",
+   true,
+   null
+  ],
+  [
+   "layer addition both",
+   true,
+   [
+    3.892637323588133e-10,
+    0.014179999940097332
+   ]
+  ],
+  [
+   "layer addition happy",
+   true,
+   [
+    3.725290298461914e-09,
+    0.11376924812793732
+   ]
+  ],
+  [
+   "layer addition soft",
+   true,
+   [
+    5.609763320535421e-09,
+    0.07572620362043381
+   ]
+  ],
+  [
+   "layer addition left",
+   true,
+   [
+    2.7939677238464355e-09,
+    0.07932790368795395
+   ]
+  ],
+  [
+   "layer addition back",
+   true,
+   [
+    3.259629011154175e-09,
+    0.052332501858472824
+   ]
+  ],
+  [
+   "layer addition speed",
+   true,
+   [
+    6.984919309616089e-09,
+    0.09897425025701523
+   ]
+  ],
+  [
+   "same first both",
+   true,
+   null
+  ],
+  [
+   "same fresh both",
+   true,
+   null
+  ],
+  [
+   "same first happy",
+   true,
+   null
+  ],
+  [
+   "same fresh happy",
+   true,
+   null
+  ],
+  [
+   "same first soft",
+   true,
+   null
+  ],
+  [
+   "same fresh soft",
+   true,
+   null
+  ],
+  [
+   "same first left",
+   true,
+   null
+  ],
+  [
+   "same fresh left",
+   true,
+   null
+  ],
+  [
+   "same first back",
+   true,
+   null
+  ],
+  [
+   "same fresh back",
+   true,
+   null
+  ],
+  [
+   "same first speed",
+   true,
+   null
+  ],
+  [
+   "same fresh speed",
+   true,
+   null
+  ],
+  [
+   "same first seat",
+   true,
+   null
+  ],
+  [
+   "same fresh seat",
+   true,
+   null
+  ],
+  [
+   "same first young",
+   true,
+   null
+  ],
+  [
+   "same fresh young",
+   true,
+   null
+  ],
+  [
+   "same first right",
+   true,
+   null
+  ],
+  [
+   "same fresh right",
+   true,
+   null
+  ],
+  [
+   "no error after tests",
+   true,
+   null
+  ]
+ ],
+ "error": [],
+ "last": {
+  "fps": 522.8758169680018,
+  "p95": 5.899999998509884,
+  "p99": 5.899999998509884,
+  "cpu": 1.8312499998137355,
+  "gpu": null,
+  "gpuSamples": 0,
+  "frames": 16,
+  "pose": 0,
+  "collision": 0,
+  "revision": "187",
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "calls": 62,
+  "triangles": 142351,
+  "textureCount": 7,
+  "geometries": 2,
+  "programs": 2,
+  "uploads": 88560,
+  "geometryBytes": 9694362,
+  "textureBytes": 57322155,
+  "textureTransfers": 1293461,
+  "textureFiles": {
+   "FaceSDF.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 276461
+   },
+   "FaceNeutral.png": {
+    "w": 1024,
+    "h": 1024,
+    "bytes": 302506
+   },
+   "Iris.png": {
+    "w": 512,
+    "h": 512,
+    "bytes": 169180
+   },
+   "Material_lower_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 245022
+   },
+   "Material_upper_body.webp": {
+    "w": 2048,
+    "h": 2048,
+    "bytes": 300292
+   }
+  },
+  "antiAlias": true
+ },
+ "requests": {
+  "/lab.html": 200,
+  "/lab.css": 200,
+  "/lab-start.js": 200,
+  "/src/lab.js": 200,
+  "/src/MotionLab.js": 200,
+  "/src/math.js": 200,
+  "/src/CharacterRenderer.js": 200,
+  "/src/CharacterLoader.js": 200,
+  "/src/LabTracks.js": 200,
+  "/src/LabOverlay.js": 200,
+  "/src/Contact.js": 200,
+  "/src/WingFlow.js": 200,
+  "/vendor/three.js": 200,
+  "/src/CharacterMaterial.js": 200,
+  "/src/AnimationController.js": 200,
+  "/src/Turn.js": 200,
+  "/src/Light.js": 200,
+  "/assets/lab/clips.json": 200,
+  "/assets/model.json": 200,
+  "/assets/character.glb.gz": 200,
+  "/gate.js": 200,
+  "/src/character.vert.glsl": 200,
+  "/src/character.frag.glsl": 200,
+  "/assets/FaceSDF.png": 200,
+  "/assets/FaceNeutral.png": 200,
+  "/assets/Iris.png": 200,
+  "/assets/Material_lower_body.webp": 200,
+  "/assets/Material_upper_body.webp": 200,
+  "/assets/surface.gz": 200,
+  "/assets/wings.bin": 200,
+  "/assets/lab/both.gz": 200,
+  "/assets/lab/both-caps.gz": 200,
+  "/assets/lab/both-pose.gz": 200,
+  "/assets/lab/both-collision.gz": 200,
+  "/assets/lab/happy.gz": 200,
+  "/assets/lab/happy-pose.gz": 200,
+  "/assets/lab/happy-collision.gz": 200,
+  "/assets/lab/happy-caps.gz": 200,
+  "/assets/lab/soft.gz": 200,
+  "/assets/lab/soft-pose.gz": 200,
+  "/assets/lab/soft-collision.gz": 200,
+  "/assets/lab/soft-caps.gz": 200,
+  "/assets/lab/left.gz": 200,
+  "/assets/lab/left-pose.gz": 200,
+  "/assets/lab/left-caps.gz": 200,
+  "/assets/lab/left-collision.gz": 200,
+  "/assets/lab/back.gz": 200,
+  "/assets/lab/back-caps.gz": 200,
+  "/assets/lab/back-pose.gz": 200,
+  "/assets/lab/back-collision.gz": 200,
+  "/assets/lab/speed.gz": 200,
+  "/assets/lab/speed-pose.gz": 200,
+  "/assets/lab/speed-collision.gz": 200,
+  "/assets/lab/speed-caps.gz": 200,
+  "/assets/lab/seat.gz": 200,
+  "/assets/lab/young.gz": 200,
+  "/assets/lab/right.gz": 200,
+  "/favicon.ico": 204
+ }
+}
