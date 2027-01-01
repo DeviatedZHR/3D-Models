@@ -1,0 +1,316 @@
+{
+ "sha256": "811262447799791327072dc5dfd13ad929529557f99f09aacc1fe55556812544",
+ "U1": "e750febf11e67a7f4779bb601daac7bf82812e72b98a0a889ddf87d187d2e3cd",
+ "frames": 528,
+ "range": [
+  4350,
+  4877
+ ],
+ "views": [
+  "full",
+  "face"
+ ],
+ "fps": 24,
+ "protected": {
+  "unchanged": true,
+  "self_contained": true,
+  "new_tracks_on_U1": true,
+  "new_objects_scoped": true,
+  "expected_modifiers": true,
+  "expected_motion": true,
+  "original_groups_preserved": true,
+  "verified_parent": true,
+  "original_eyes": true,
+  "original_timing": true,
+  "original_cameras": true,
+  "original_gaze": true,
+  "read_only": true
+ },
+ "camera_and_expression_match": true,
+ "framing": {
+  "face": {
+   "pixels": [
+    39.183,
+    8.998,
+    42.624,
+    322.638
+   ],
+   "frame": [
+    4824,
+    4489,
+    4877,
+    4810
+   ]
+  },
+  "full": {
+   "pixels": [
+    139.626,
+    76.081,
+    39.689,
+    40.221
+   ],
+   "frame": [
+    4554,
+    4549,
+    4676,
+    4561
+   ]
+  }
+ },
+ "standard_pairs": 307,
+ "anchors": 165,
+ "ribbon_pairs": 39,
+ "U1_ribbon_0949_0953_hits": 404,
+ "V2_ribbon_hits": 0,
+ "V2_rear_arc_hits": 0,
+ "wing_pair_changes": 0,
+ "wing_comparisons": 95,
+ "displacement_mm": {
+  "0612": {
+   "vertices": 218,
+   "maximum_mm": 13.36059700223271,
+   "peak": 4474,
+   "mean_tip_mm": 2.677151579494301,
+   "largest_step_mm": 7.401418431261137,
+   "largest_second_diff_mm": 3.919140812035431
+  },
+  "0635": {
+   "vertices": 219,
+   "maximum_mm": 22.5339736507012,
+   "peak": 4556,
+   "mean_tip_mm": 4.405652383519228,
+   "largest_step_mm": 10.672684614805906,
+   "largest_second_diff_mm": 4.7526067364677544
+  },
+  "0658": {
+   "vertices": 219,
+   "maximum_mm": 8.347562381101985,
+   "peak": 4521,
+   "mean_tip_mm": 1.4530346611018894,
+   "largest_step_mm": 3.835831543909876,
+   "largest_second_diff_mm": 2.037038811205572
+  },
+  "0681": {
+   "vertices": 221,
+   "maximum_mm": 13.58534740620849,
+   "peak": 4521,
+   "mean_tip_mm": 2.576261828284343,
+   "largest_step_mm": 7.015483377571726,
+   "largest_second_diff_mm": 3.7127667540070934
+  },
+  "0704": {
+   "vertices": 218,
+   "maximum_mm": 21.860861807320173,
+   "peak": 4556,
+   "mean_tip_mm": 4.304779844308551,
+   "largest_step_mm": 10.425738907115246,
+   "largest_second_diff_mm": 4.647743754509927
+  },
+  "0729": {
+   "vertices": 221,
+   "maximum_mm": 16.097076181251115,
+   "peak": 4513,
+   "mean_tip_mm": 2.506295834318019,
+   "largest_step_mm": 6.661972554065971,
+   "largest_second_diff_mm": 3.8414175946390814
+  },
+  "0752": {
+   "vertices": 222,
+   "maximum_mm": 23.05061208106669,
+   "peak": 4514,
+   "mean_tip_mm": 4.2483107055552445,
+   "largest_step_mm": 9.119163703366857,
+   "largest_second_diff_mm": 4.466421679255012
+  },
+  "0775": {
+   "vertices": 220,
+   "maximum_mm": 9.602679007234123,
+   "peak": 4513,
+   "mean_tip_mm": 1.4409409901272707,
+   "largest_step_mm": 3.72824530512923,
+   "largest_second_diff_mm": 2.1413951255933714
+  },
+  "0798": {
+   "vertices": 223,
+   "maximum_mm": 16.553143127624306,
+   "peak": 4513,
+   "mean_tip_mm": 2.5561621274811555,
+   "largest_step_mm": 6.752285665482828,
+   "largest_second_diff_mm": 3.8860988743440883
+  },
+  "0821": {
+   "vertices": 218,
+   "maximum_mm": 24.073304195635036,
+   "peak": 4514,
+   "mean_tip_mm": 4.354480432080767,
+   "largest_step_mm": 9.359660053522925,
+   "largest_second_diff_mm": 4.59318676468483
+  },
+  "0940": {
+   "vertices": 720,
+   "maximum_mm": 5.790104370955789,
+   "peak": 4528,
+   "mean_tip_mm": 0.878841461248563,
+   "largest_step_mm": 4.596578082512797,
+   "largest_second_diff_mm": 3.9852772638169562
+  },
+  "Dress": {
+   "vertices": 720,
+   "maximum_mm": 6.082637797273921,
+   "peak": 4528,
+   "mean_tip_mm": 0.9468716951303369,
+   "largest_step_mm": 4.87075681833768,
+   "largest_second_diff_mm": 4.375047252013252
+  },
+  "Cascade": {
+   "vertices": 720,
+   "maximum_mm": 5.017571409425384,
+   "peak": 4488,
+   "mean_tip_mm": 0.6488611201191762,
+   "largest_step_mm": 4.129840652015899,
+   "largest_second_diff_mm": 4.375315390390213
+  },
+  "Turn": {
+   "vertices": 720,
+   "maximum_mm": 0.5979926789540415,
+   "peak": 4488,
+   "mean_tip_mm": 0.077339480124257,
+   "largest_step_mm": 0.4923205685471828,
+   "largest_second_diff_mm": 0.5216613697918189
+  },
+  "Middle": {
+   "vertices": 720,
+   "maximum_mm": 3.0858081738014533,
+   "peak": 4488,
+   "mean_tip_mm": 0.39904605764369716,
+   "largest_step_mm": 2.539844124277848,
+   "largest_second_diff_mm": 2.690699615336551
+  },
+  "0948": {
+   "vertices": 225,
+   "maximum_mm": 9.683605288920981,
+   "peak": 4738,
+   "mean_tip_mm": 5.420517402593076,
+   "largest_step_mm": 1.9272270710336417,
+   "largest_second_diff_mm": 1.0545282929307016,
+   "ribbon_mount_max_mm": 0.0
+  },
+  "0949": {
+   "vertices": 198,
+   "maximum_mm": 20.10449101898739,
+   "peak": 4739,
+   "mean_tip_mm": 15.765681612055591,
+   "largest_step_mm": 2.1021341951671535,
+   "largest_second_diff_mm": 0.9889130540267523,
+   "ribbon_mount_max_mm": 0.0
+  },
+  "0950": {
+   "vertices": 264,
+   "maximum_mm": 8.179069152862946,
+   "peak": 4525,
+   "mean_tip_mm": 4.7336650073586775,
+   "largest_step_mm": 2.1528278883837517,
+   "largest_second_diff_mm": 0.9516204084962576,
+   "ribbon_mount_max_mm": 0.0
+  },
+  "0538": {
+   "vertices": 720,
+   "maximum_mm": 3.239880105472827,
+   "peak": 4502,
+   "mean_tip_mm": 1.1881982232900885,
+   "largest_step_mm": 1.1220840594057975,
+   "largest_second_diff_mm": 0.6144126579601371
+  },
+  "0539": {
+   "vertices": 720,
+   "maximum_mm": 0.0,
+   "peak": 4350,
+   "mean_tip_mm": 0.0,
+   "largest_step_mm": 0.0,
+   "largest_second_diff_mm": 0.0
+  },
+  "Locks": {
+   "vertices": 720,
+   "maximum_mm": 3.5973460718400165,
+   "peak": 4740,
+   "mean_tip_mm": 1.1107584841358047,
+   "largest_step_mm": 1.3561778705896632,
+   "largest_second_diff_mm": 0.7694596648426767
+  }
+ },
+ "films": {
+  "full": {
+   "file": "基石少女-V60-相逢-全身.mp4",
+   "sha256": "3bfbbf3027263ae6b554c5d5ac39660a6446be1b500460fb0d668c6dcfe64b70",
+   "decoded_frames": 528,
+   "mae_mean": 2.0842710826800994,
+   "mae_max": 2.175966435185185,
+   "min_motion": 0.07515287422839506,
+   "peak_motion": 4.916122685185186,
+   "peak_between": 199
+  },
+  "face": {
+   "file": "基石少女-V60-相逢-面部近景.mp4",
+   "sha256": "7313bad9eee2014064ea9c2eeb51f6b6bf850a56db0fd407a3e257b83b7ed0d2",
+   "decoded_frames": 528,
+   "mae_mean": 2.528857016343996,
+   "mae_max": 2.7816917438271607,
+   "min_motion": 0.44785734953703704,
+   "peak_motion": 12.955192901234568,
+   "peak_between": 331
+  },
+  "pair": {
+   "file": "基石少女-V60-相逢-双机位.mp4",
+   "sha256": "19d1c72056d2a293dccd23d5780acfdf7688e128879836f0cde2da038f0b2623",
+   "decoded_frames": 528,
+   "mae_mean": 2.5300611155317645,
+   "mae_max": 2.7774054783950617,
+   "min_motion": 0.293509837962963,
+   "peak_motion": 8.08230251736111,
+   "peak_between": 197
+  },
+  "compare": {
+   "file": "基石少女-V59-V60-同步对照.mp4",
+   "sha256": "0801ed88b4e5a93180bb33d9f679781f1add636a8a44dfb536606a44989dfd2c",
+   "decoded_frames": 528,
+   "mae_mean": 2.4670373661490093,
+   "mae_max": 2.932883171189623,
+   "min_motion": 0.15925467785493827,
+   "peak_motion": 55.21791835455247,
+   "peak_between": 305
+  }
+ },
+ "scripts": {
+  "actions.py": "abd5b5efed762e7521e35ec99d25c6bbfcf114df7a539fd9020c99e8f4534eea",
+  "base.py": "7255de2a18785802064350c3448512759f4a99f5801a07d09acc811486afda26",
+  "belt60.py": "ddfccdf95932fc15148ad9eccadb607d1b63e159c3650afb84fa4a0ef300a148",
+  "belt_probe.py": "5ccd74497f586635207ef78c9cd825dc0dbc61c50977b5ac337e7b2e45e7dfe6",
+  "bodyprobe.py": "dde5a5d6cfbe10227d440b45a7a632954282f7986556bdf5a8c6685f3ed596b5",
+  "build.py": "a3f8e7eb1eae04beef7130a93c7a3bdc903172fdb47fe0ba6d9719450cedd5a9",
+  "camera.py": "1abc291f714febd08632bcfc49df1b44b842dd9325d7aa3318f13a86c6d68e37",
+  "check56.py": "5aecbc9e5d8b69560a77196e328c11e2e39d3670c1f2be1302543b71c9a57a48",
+  "cloth60.py": "5b9d428a5380856bc4ac232ee41f9b14673ee7d7493d6da8e210f51b6ee7f86e",
+  "compare.py": "960cb37942b5c8cb14cc487dfe663d281d1e45e0299f77322a694b46a13c7c8f",
+  "dynamics.py": "d798fa3f0585890bf4f181c7ac2427652fdb55791edc3edd43faf7295d74aec1",
+  "edging60.py": "220dede0ce5f61d5e1784b45521f236a7651c2003fa51a90ed194b56007b33b6",
+  "examples.py": "56686244a38690defb58a81d1936103474d9682ef2e65e8c6475a38f245816cc",
+  "film.py": "531c7e103f94a9f7e7e8f242402348df2d982af398f1de3582f17df8b035cef8",
+  "fitting.py": "718bf3e45f0f2a3a541ca9606f8226a2619f2978eb9b239ab2fdc523c0b1b786",
+  "hair60.py": "71ea311bf8043da5531534db9a2a8007335f9237855daddea96d67e1497ca607",
+  "identity60.py": "f2d7eef70bd71bc4ea6eda6e705fb7cb57e4b94168dfa60db56a4e8b0934de2e",
+  "insert.py": "2d60b3c2a4150446cda59a5ac1dad53b26cd1bf8ad0d48264a63d3b9ccccd071",
+  "look.py": "05463a5ca0b59d733d17dc84da6e42f70d45dec4c6fa80de73d0e18670a2974e",
+  "materials60.py": "2880981d1a530ffde3731d92fe226397d2800090b3a44d6d5161278094d17c20",
+  "mesh.py": "c7b521d050490cfe52ee772f14aefb054405a56b82238ad3bb4245c895889b2f",
+  "projection.py": "77522548f97a1def46009a9d368d5e35bb577bd1ac8829e30fd3823fa7a97a34",
+  "reel.py": "a6329a90c2dd86b376ca75886c7a915e9c86bb280ba4ede140f9b2a92b085c21",
+  "render.py": "180e52faca377a81a4c6332945bb177454d960211df73d5afa0c1a682aa9c8f8",
+  "ribbon60.py": "cfaca6a20102b9cd4072f1ed1f58ee697d4b25720abee068beb92280b62a7366",
+  "ribcheck.py": "00635117cfe7894c8b3ca56d5ae5093f8aae05910c5801f807fcbf6202d25347",
+  "safe_area.py": "1e8b03bf088e5d7d852acedacbd815a045bd08e5332e96c3876d5453771c98b2",
+  "scan.py": "acfda7981788e457c1f0a023e62d9a7f37e02822337ed4739bce83c73f33c3fa",
+  "shoot.py": "ce2dc6e86216e2360eb9f73151f5eca56d6654fda4610266903a571d0fc28634",
+  "studio.py": "ca7ccaf4bc06bbc62ea41f9aeecea1814dac18db5bda803b9d5770024736df36",
+  "verify60.py": "4442382c4f516d1b7d97f26ae23063d9ad066d9d15dd7b445c5c6a18452e33cc"
+ }
+}

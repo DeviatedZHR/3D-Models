@@ -1,0 +1,241 @@
+{
+ "sha256": "811262447799791327072dc5dfd13ad929529557f99f09aacc1fe55556812544",
+ "U1": "e750febf11e67a7f4779bb601daac7bf82812e72b98a0a889ddf87d187d2e3cd",
+ "frames": 528,
+ "range": [
+  4350,
+  4877
+ ],
+ "views": [
+  "full",
+  "face"
+ ],
+ "fps": 24,
+ "protected": {
+  "unchanged": true,
+  "self_contained": true,
+  "new_tracks_on_U1": true,
+  "new_objects_scoped": true,
+  "expected_modifiers": true,
+  "expected_motion": true,
+  "original_groups_preserved": true,
+  "verified_parent": true,
+  "original_eyes": true,
+  "original_timing": true,
+  "original_cameras": true,
+  "original_gaze": true,
+  "read_only": true
+ },
+ "camera_and_expression_match": true,
+ "framing": {
+  "face": {
+   "pixels": [
+    39.183,
+    8.998,
+    42.624,
+    322.638
+   ],
+   "frame": [
+    4824,
+    4489,
+    4877,
+    4810
+   ]
+  },
+  "full": {
+   "pixels": [
+    139.626,
+    76.081,
+    39.689,
+    40.221
+   ],
+   "frame": [
+    4554,
+    4549,
+    4676,
+    4561
+   ]
+  }
+ },
+ "standard_pairs": 307,
+ "anchors": 165,
+ "ribbon_pairs": 39,
+ "U1_ribbon_0949_0953_hits": 404,
+ "V2_ribbon_hits": 0,
+ "V2_rear_arc_hits": 0,
+ "wing_pair_changes": 0,
+ "wing_comparisons": 95,
+ "displacement_mm": {
+  "0612": {
+   "vertices": 218,
+   "maximum_mm": 13.36059700223271,
+   "peak": 4474,
+   "mean_tip_mm": 2.677151579494301,
+   "largest_step_mm": 7.401418431261137,
+   "largest_second_diff_mm": 3.919140812035431
+  },
+  "0635": {
+   "vertices": 219,
+   "maximum_mm": 22.5339736507012,
+   "peak": 4556,
+   "mean_tip_mm": 4.405652383519228,
+   "largest_step_mm": 10.672684614805906,
+   "largest_second_diff_mm": 4.7526067364677544
+  },
+  "0658": {
+   "vertices": 219,
+   "maximum_mm": 8.347562381101985,
+   "peak": 4521,
+   "mean_tip_mm": 1.4530346611018894,
+   "largest_step_mm": 3.835831543909876,
+   "largest_second_diff_mm": 2.037038811205572
+  },
+  "0681": {
+   "vertices": 221,
+   "maximum_mm": 13.58534740620849,
+   "peak": 4521,
+   "mean_tip_mm": 2.576261828284343,
+   "largest_step_mm": 7.015483377571726,
+   "largest_second_diff_mm": 3.7127667540070934
+  },
+  "0704": {
+   "vertices": 218,
+   "maximum_mm": 21.860861807320173,
+   "peak": 4556,
+   "mean_tip_mm": 4.304779844308551,
+   "largest_step_mm": 10.425738907115246,
+   "largest_second_diff_mm": 4.647743754509927
+  },
+  "0729": {
+   "vertices": 221,
+   "maximum_mm": 16.097076181251115,
+   "peak": 4513,
+   "mean_tip_mm": 2.506295834318019,
+   "largest_step_mm": 6.661972554065971,
+   "largest_second_diff_mm": 3.8414175946390814
+  },
+  "0752": {
+   "vertices": 222,
+   "maximum_mm": 23.05061208106669,
+   "peak": 4514,
+   "mean_tip_mm": 4.2483107055552445,
+   "largest_step_mm": 9.119163703366857,
+   "largest_second_diff_mm": 4.466421679255012
+  },
+  "0775": {
+   "vertices": 220,
+   "maximum_mm": 9.602679007234123,
+   "peak": 4513,
+   "mean_tip_mm": 1.4409409901272707,
+   "largest_step_mm": 3.72824530512923,
+   "largest_second_diff_mm": 2.1413951255933714
+  },
+  "0798": {
+   "vertices": 223,
+   "maximum_mm": 16.553143127624306,
+   "peak": 4513,
+   "mean_tip_mm": 2.5561621274811555,
+   "largest_step_mm": 6.752285665482828,
+   "largest_second_diff_mm": 3.8860988743440883
+  },
+  "0821": {
+   "vertices": 218,
+   "maximum_mm": 24.073304195635036,
+   "peak": 4514,
+   "mean_tip_mm": 4.354480432080767,
+   "largest_step_mm": 9.359660053522925,
+   "largest_second_diff_mm": 4.59318676468483
+  },
+  "0940": {
+   "vertices": 720,
+   "maximum_mm": 5.790104370955789,
+   "peak": 4528,
+   "mean_tip_mm": 0.878841461248563,
+   "largest_step_mm": 4.596578082512797,
+   "largest_second_diff_mm": 3.9852772638169562
+  },
+  "Dress": {
+   "vertices": 720,
+   "maximum_mm": 6.082637797273921,
+   "peak": 4528,
+   "mean_tip_mm": 0.9468716951303369,
+   "largest_step_mm": 4.87075681833768,
+   "largest_second_diff_mm": 4.375047252013252
+  },
+  "Cascade": {
+   "vertices": 720,
+   "maximum_mm": 5.017571409425384,
+   "peak": 4488,
+   "mean_tip_mm": 0.6488611201191762,
+   "largest_step_mm": 4.129840652015899,
+   "largest_second_diff_mm": 4.375315390390213
+  },
+  "Turn": {
+   "vertices": 720,
+   "maximum_mm": 0.5979926789540415,
+   "peak": 4488,
+   "mean_tip_mm": 0.077339480124257,
+   "largest_step_mm": 0.4923205685471828,
+   "largest_second_diff_mm": 0.5216613697918189
+  },
+  "Middle": {
+   "vertices": 720,
+   "maximum_mm": 3.0858081738014533,
+   "peak": 4488,
+   "mean_tip_mm": 0.39904605764369716,
+   "largest_step_mm": 2.539844124277848,
+   "largest_second_diff_mm": 2.690699615336551
+  },
+  "0948": {
+   "vertices": 225,
+   "maximum_mm": 9.683605288920981,
+   "peak": 4738,
+   "mean_tip_mm": 5.420517402593076,
+   "largest_step_mm": 1.9272270710336417,
+   "largest_second_diff_mm": 1.0545282929307016,
+   "ribbon_mount_max_mm": 0.0
+  },
+  "0949": {
+   "vertices": 198,
+   "maximum_mm": 20.10449101898739,
+   "peak": 4739,
+   "mean_tip_mm": 15.765681612055591,
+   "largest_step_mm": 2.1021341951671535,
+   "largest_second_diff_mm": 0.9889130540267523,
+   "ribbon_mount_max_mm": 0.0
+  },
+  "0950": {
+   "vertices": 264,
+   "maximum_mm": 8.179069152862946,
+   "peak": 4525,
+   "mean_tip_mm": 4.7336650073586775,
+   "largest_step_mm": 2.1528278883837517,
+   "largest_second_diff_mm": 0.9516204084962576,
+   "ribbon_mount_max_mm": 0.0
+  },
+  "0538": {
+   "vertices": 720,
+   "maximum_mm": 3.239880105472827,
+   "peak": 4502,
+   "mean_tip_mm": 1.1881982232900885,
+   "largest_step_mm": 1.1220840594057975,
+   "largest_second_diff_mm": 0.6144126579601371
+  },
+  "0539": {
+   "vertices": 720,
+   "maximum_mm": 0.0,
+   "peak": 4350,
+   "mean_tip_mm": 0.0,
+   "largest_step_mm": 0.0,
+   "largest_second_diff_mm": 0.0
+  },
+  "Locks": {
+   "vertices": 720,
+   "maximum_mm": 3.5973460718400165,
+   "peak": 4740,
+   "mean_tip_mm": 1.1107584841358047,
+   "largest_step_mm": 1.3561778705896632,
+   "largest_second_diff_mm": 0.7694596648426767
+  }
+ }
+}
