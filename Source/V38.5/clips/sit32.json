@@ -1,0 +1,257 @@
+{
+ "name": "sit32",
+ "bvh": "14_32.bvh",
+ "dataset": "cmu",
+ "sha256": "74ef74041dcde17d3ad622dc6be3a8701057e63e21ffc0367488501d168ad064",
+ "raw_dt": 0.0083333,
+ "native_fps": 120.00048000192001,
+ "native_frames": 2638,
+ "source_inclusive_start_zero_based": 190,
+ "source_inclusive_end_zero_based": 454,
+ "fps": 24,
+ "samples": 54,
+ "calibration": {
+  "axis_to_world": [
+   [
+    0.7867824042055267,
+    0.0,
+    0.6172304662219544
+   ],
+   [
+    0.6172304662219544,
+    0.0,
+    -0.7867824042055267
+   ],
+   [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "scene_origin": [
+   -0.9788406849902223,
+   2.0534501628657154,
+   -2.0530875687874044
+  ],
+  "m_per_source_unit": 0.04980231706951787,
+  "avg_leg_units": 15.016573135336275,
+  "target_leg_m": 0.7478601365836213,
+  "additional_scale_for_shoulder_width": 0.5797744081618479,
+  "additional_scale_for_arm": 1.0769654301075398,
+  "hip_width_scale": 0.9492547281337654,
+  "source_joints": {
+   "hipL": "LeftUpLeg",
+   "kneeL": "LeftLeg",
+   "ankleL": "LeftFoot",
+   "toeL": "LeftToeBase",
+   "clavL": "LeftShoulder",
+   "armL": "LeftArm",
+   "elbowL": "LeftForeArm",
+   "handL": "LeftHand",
+   "indexL": "LeftHandIndex1",
+   "midL": "LeftFingerBase",
+   "thumbL": "LThumb",
+   "hipR": "RightUpLeg",
+   "kneeR": "RightLeg",
+   "ankleR": "RightFoot",
+   "toeR": "RightToeBase",
+   "clavR": "RightShoulder",
+   "armR": "RightArm",
+   "elbowR": "RightForeArm",
+   "handR": "RightHand",
+   "indexR": "RightHandIndex1",
+   "midR": "RightFingerBase",
+   "thumbR": "RThumb",
+   "hips": "Hips",
+   "neck": "Neck",
+   "head": "Head",
+   "top": "Head:End"
+  },
+  "root_motion": [
+   "Hips/X,Y,Z"
+  ],
+  "cmu_frame_zero_for_calibration_only": true,
+  "T_width_units": 24.558314704663484
+ },
+ "rot_order": {
+  "Hips": "ZYX",
+  "LHipJoint": "ZYX",
+  "LeftUpLeg": "ZYX",
+  "LeftLeg": "ZYX",
+  "LeftFoot": "ZYX",
+  "LeftToeBase": "ZYX",
+  "RHipJoint": "ZYX",
+  "RightUpLeg": "ZYX",
+  "RightLeg": "ZYX",
+  "RightFoot": "ZYX",
+  "RightToeBase": "ZYX",
+  "LowerBack": "ZYX",
+  "Spine": "ZYX",
+  "Spine1": "ZYX",
+  "Neck": "ZYX",
+  "Neck1": "ZYX",
+  "Head": "ZYX",
+  "LeftShoulder": "ZYX",
+  "LeftArm": "ZYX",
+  "LeftForeArm": "ZYX",
+  "LeftHand": "ZYX",
+  "LeftFingerBase": "ZYX",
+  "LeftHandIndex1": "ZYX",
+  "LThumb": "ZYX",
+  "RightShoulder": "ZYX",
+  "RightArm": "ZYX",
+  "RightForeArm": "ZYX",
+  "RightHand": "ZYX",
+  "RightFingerBase": "ZYX",
+  "RightHandIndex1": "ZYX",
+  "RThumb": "ZYX"
+ },
+ "channels": {
+  "names": [
+   "FK-Chest",
+   "FK-Finger_Index1.L",
+   "FK-Finger_Index1.R",
+   "FK-Finger_Index2.L",
+   "FK-Finger_Index2.R",
+   "FK-Finger_Index3.L",
+   "FK-Finger_Index3.R",
+   "FK-Finger_Middle1.L",
+   "FK-Finger_Middle1.R",
+   "FK-Finger_Middle2.L",
+   "FK-Finger_Middle2.R",
+   "FK-Finger_Middle3.L",
+   "FK-Finger_Middle3.R",
+   "FK-Finger_Pinky1.L",
+   "FK-Finger_Pinky1.R",
+   "FK-Finger_Pinky2.L",
+   "FK-Finger_Pinky2.R",
+   "FK-Finger_Pinky3.L",
+   "FK-Finger_Pinky3.R",
+   "FK-Finger_Ring1.L",
+   "FK-Finger_Ring1.R",
+   "FK-Finger_Ring2.L",
+   "FK-Finger_Ring2.R",
+   "FK-Finger_Ring3.L",
+   "FK-Finger_Ring3.R",
+   "FK-Finger_Thumb1.L",
+   "FK-Finger_Thumb1.R",
+   "FK-Finger_Thumb2.L",
+   "FK-Finger_Thumb2.R",
+   "FK-Finger_Thumb3.L",
+   "FK-Finger_Thumb3.R",
+   "FK-Head",
+   "FK-Neck",
+   "FK-RibCage",
+   "FK-Spine",
+   "IK-Foot.L",
+   "IK-Foot.R",
+   "IK-Wrist.L",
+   "IK-Wrist.R",
+   "POLE-Thigh.L",
+   "POLE-Thigh.R",
+   "POLE-UpperArm.L",
+   "POLE-UpperArm.R",
+   "TORSO-Spine",
+   "FK-Shoulder.L",
+   "FK-Shoulder.R"
+  ],
+  "positions": "bone local metres",
+  "quaternions": "bone local WXYZ"
+ },
+ "A": "V38 joint regression (retained separately)",
+ "B": "proportional directional two-segment retarget, direct measured targets in the existing IK rig",
+ "C": "B with contact constraints, style, hand relaxation, reaches and garment clearances",
+ "B_metrics": {
+  "L": {
+   "heel_plane_min_mm": -6.055,
+   "peak_clearance_mm": 24.051,
+   "planted_steps": 16,
+   "mean_planted_drift_mm": 0.559,
+   "peak_planted_drift_mm": 1.067
+  },
+  "R": {
+   "heel_plane_min_mm": -10.769,
+   "peak_clearance_mm": 29.475,
+   "planted_steps": 5,
+   "mean_planted_drift_mm": 1.42,
+   "peak_planted_drift_mm": 2.056
+  },
+  "body_delta_min_max_m": [
+   [
+    0.0204,
+    -0.0072,
+    -0.4284
+   ],
+   [
+    0.0644,
+    0.245,
+    -0.0381
+   ]
+  ],
+  "largest_local_angle_step_deg": {
+   "FK-Chest": 0.38,
+   "FK-Head": 6.8,
+   "FK-Neck": 1.85,
+   "FK-RibCage": 1.08,
+   "FK-Spine": 1.46,
+   "IK-Foot.L": 14.08,
+   "IK-Foot.R": 7.42,
+   "IK-Wrist.L": 66.79,
+   "IK-Wrist.R": 5.06,
+   "POLE-Thigh.L": 0.0,
+   "POLE-Thigh.R": 0.0,
+   "POLE-UpperArm.L": 0.0,
+   "POLE-UpperArm.R": 0.0,
+   "TORSO-Spine": 4.79,
+   "FK-Shoulder.L": 0.15,
+   "FK-Shoulder.R": 0.15
+  }
+ },
+ "C_metrics": {
+  "L": {
+   "heel_plane_min_mm": 0.0,
+   "peak_clearance_mm": 0.0,
+   "planted_steps": 53,
+   "mean_planted_drift_mm": 0.0,
+   "peak_planted_drift_mm": 0.0
+  },
+  "R": {
+   "heel_plane_min_mm": 0.0,
+   "peak_clearance_mm": 0.0,
+   "planted_steps": 53,
+   "mean_planted_drift_mm": 0.0,
+   "peak_planted_drift_mm": 0.0
+  },
+  "pelvis_guard_peak_mm": 5.658,
+  "body_delta_min_max_m": [
+   [
+    0.0036,
+    -0.0075,
+    -0.336
+   ],
+   [
+    0.0275,
+    0.3411,
+    -0.0
+   ]
+  ],
+  "largest_local_angle_step_deg": {
+   "FK-Chest": 0.21,
+   "FK-Head": 4.3,
+   "FK-Neck": 1.5,
+   "FK-RibCage": 0.6,
+   "FK-Spine": 0.81,
+   "IK-Foot.L": 0.0,
+   "IK-Foot.R": 0.0,
+   "IK-Wrist.L": 14.44,
+   "IK-Wrist.R": 10.92,
+   "POLE-Thigh.L": 0.0,
+   "POLE-Thigh.R": 0.0,
+   "POLE-UpperArm.L": 0.0,
+   "POLE-UpperArm.R": 0.0,
+   "TORSO-Spine": 2.69,
+   "FK-Shoulder.L": 3.33,
+   "FK-Shoulder.R": 2.41
+  }
+ }
+}

@@ -1,0 +1,122 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>基石少女 · 真人动捕与二次运动</title><style>
+*{box-sizing:border-box}body{margin:0 auto 3rem;max-width:1480px;background:#0e1521;color:#dae4f0;font:16px/1.75 "Microsoft YaHei UI",system-ui;padding:clamp(12px,3.4vw,48px)}header{display:flex;justify-content:space-between;color:#7ce2c8;letter-spacing:1.3px;gap:1em;flex-wrap:wrap}h1,h2,h3{color:#f5f8fa;margin:.6em 0;font-weight:600;line-height:1.4}h1{font-size:clamp(28px,4vw,50px)}h2{margin-top:1.8em;padding-top:1.1em;border-top:1px solid #32475e}h3{font-size:17px;margin-top:1.5em}p{color:#bdccde;max-width:78em}b,a{color:#93ead5}video{display:block;width:100%;background:#101725;}nav,aside{display:flex;gap:.5em;align-items:center;flex-wrap:wrap;margin:1em auto}button,output{font:inherit;font-size:15px}button{cursor:pointer;border:1px solid #344558;padding:.42rem .82rem;border-radius:6px;background:#1d2939;color:#edf1f7}button[aria-pressed="true"],button:hover{background:#93ead5;color:#0b212a}output{font-variant-numeric:tabular-nums;color:#93ead5;margin-left:auto}.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.cols section{border-left:2px solid #80cfcd;padding:.2em 1em}.cols span{font-size:1.35rem;color:#fff;display:block}table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;border-bottom:1px solid #2a3851;padding:8px}th{color:#a0e4dd}summary{cursor:pointer;font-weight:bold;padding:12px 0}.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}figure{margin:0;text-align:center;font-size:13px;color:#afbdcf}img{display:block;width:100%;background:linear-gradient(#253348,#43536b)}small{color:#97aac5}a{margin-right:.8rem;text-underline-offset:.3em}article{overflow-x:auto}strong{color:#eef3ff}@media(max-width:740px){.cols{grid-template-columns:1fr}td,th{white-space:nowrap}body{font-size:15px}}:focus-visible{outline:3px solid #ffdf90}
+</style></head><body>
+<header><span>基石少女　/　动作研究</span><span>V38.5　→　V39　　24 FPS</span></header>
+<h1>从真人动作到发梢与衣摆</h1>
+<p>先看支撑脚和骨盆，再看手腕、袖口与头发的先后关系。左栏是原程序动作，中栏是动捕初转，右栏加入角色姿态、接触修正和物理烘焙。各章从同一时刻开始，保留各自的动作时长。左栏结束时会显示末帧提示。</p>
+<nav id="chapters"></nav>
+<video id="movie" controls muted playsinline preload="auto" src="ABC.mp4"></video>
+<aside><button id="prev">上一帧</button><button id="next">下一帧</button><button data-rate=".25">¼ 倍</button><button data-rate=".5">½ 倍</button><button data-rate="1" aria-pressed="true">原速</button><button id="loop" aria-pressed="false">循环本段</button><output id="info"></output></aside>
+<p id="tip"></p>
+<h2>逐帧检查</h2><div class="cols"><section>平踩时同点平均水平位移<span>左　1.30 → 0.38 mm</span>右　1.66 → 0.45 mm / 帧</section><section>两脚最低点相对地面<span>+0.04 / +0.05 mm</span>初转为 −26.37 / −25.31 mm</section><section>动捕物理复测<span>576 帧　·　24 秒</span>57 组发束　/　6 条三节裙链</section></div>
+<p>平踩使用两版同时有效的连续帧对。对应鞋底顶点在两帧都处于地面上下 3 mm 内，平面包围盒对角线至少 90 mm。先取顶点位移的中位数，再平均左脚 69 对、右脚 55 对。若包含脚跟、脚尖的窄接触区，右栏最大单点水平位移仍有 10.71 / 9.78 mm。转动和滑移都会影响这个数值。</p>
+<article><table><thead><tr><th>动作</th><th>数据来源</th><th>原始帧段 · 从 0 起</th><th>工程帧</th></tr></thead><tbody>
+<tr><td>起步、行走和停止</td><td>HOLD · S0_normal_walk_0</td><td>180–950 · 120 Hz</td><td>1092–1246</td></tr>
+<tr><td>左手挥手</td><td>Bandai Namco · wave-left-hand / normal</td><td>0–196 中保留两段 · 30 Hz</td><td>719–784</td></tr>
+<tr><td>鞠躬</td><td>Bandai Namco · bow / normal</td><td>24–112 · 30 Hz</td><td>813–883</td></tr>
+<tr><td>坐下</td><td>CMU · 14_31</td><td>136–424 · 120 Hz</td><td>900–958</td></tr>
+<tr><td>坐稳待机 · 仅工程</td><td>CMU · 14_31</td><td>427–709 · 120 Hz</td><td>965–1021</td></tr>
+<tr><td>起身</td><td>CMU · 14_31</td><td>714–946 · 120 Hz</td><td>1029–1075</td></tr>
+</tbody></table></article>
+<p>缓存重建抽查 19 帧、10 个部件，最大顶点差小于 0.000003 mm。原速对照选取五个完整测试段，段间有剪辑。挥手只保留开头和收尾两个同相位片段，中间有 7 个重采样点混合。完整挥手在独立 Action 的 wavefull 中。打开 motion.blend 从 701 帧播放可看连贯的转场、坐稳和步行后的惯性衰减。工程里的座椅是固定高度校验道具，跟拍时会移出画面。</p>
+<h2>风格与动作候选</h2>
+<p>以下是 studio.blend 里各条 C 动作的实际五点抽样。比较步宽、换重、摆臂与鞠躬幅度。不同原片起始相位不同，静帧用于选型。这些候选尚未逐条完成衣物接触与二次运动验收。</p><p>三种行走里，Normal 的步幅和摆臂较均衡，Feminine 的脚步收得更靠近中线，Youthful 手臂打开得更多。鞠躬时，Normal 的双手较稳，Happy 前倾更深、手肘回收更明显。当前主线采用 HOLD 的完整起停与 Normal 鞠躬，另两种走姿留作动作选择。后退和转身片段未针对固定座椅布景避障，脚部与座椅会在画面中重叠。</p><div id="grid"></div>
+<h2>工程复测与边界</h2>
+<p>角色主体使用 V36 绑定及 V37 表情控制，保留 PMX 服装、UV 与贴图。第 944 帧左袖口和钴蓝开襟原有 6 对三角面相交，在 941–947 帧局部抑制附加摆动，中央收回 23.5%。脚部二次修正取自原始足跟轨迹。重新打开工程逐帧检查，发束与受测内衬、面部、肩领，袖口、腿、裙片和座垫的指定组合未再检出交线。测试不覆盖全部内部裁片和两帧之间的运动。</p>
+<p>坐稳后手指与衣料仍有余隙。左手收势较快，腕部最大相邻帧旋转约 19.4°。右栏保留了手臂避让、脚底接触与关节调整，不适合单独量化物理。要隔离外加风和惯性，请看 V39 原卷同动作固定驱动对照。两个工程的帧号、动作和缓存不能互换。</p>
+<p><a href="README.txt">重算与工程入口</a><a href="ACTIONS.md">动作索引</a><a href="data/SOURCES.md">来源与使用限制</a><a href="validation.json">几何检查</a><a href="framecheck.json">视频逐帧核对</a><a href="parity.json">缓存回放一致性</a></p>
+<small>原 PMX 服装　宁嗲我叫那路多　/　Bandai Namco Research　·　CMU Graphics Lab　·　RAI Institute 与 Boston Dynamics　/　仅供个人非商业学习与本地研究</small>
+<script>
+const $=s=>document.querySelector(s), v=$('#movie'), ch=[0,155,221,292,351,398], src=[1092,719,813,900,1029],nameList=['起步与行走','挥手','鞠躬','坐下','起身'],notes=['留意左 F1152、右 F1165 附近落跟前的向前摆动，再对比足底平踩。','初转的抬手幅度大。右栏的举臂幅度较小，注意 F772 邻近的腕部速度。','观察髋部折叠和头颈滞后，再看双手收在身前的轨迹。','注意接触椅面前后肩、膝、左袖口与开襟的相对位置。','先看前倾与足底受力，再看身体站直后发束回落。']
+let active=0,repeat=false
+function go(i){v.currentTime=(Math.min(397,Math.max(0,i))+.15)/24}
+nameList.forEach((n,i)=>{const b=document.createElement('button');b.textContent=(i+1)+'　'+n;b.onclick=()=>{active=i;go(ch[i]);v.play()};$('#chapters').append(b)})
+function update(){let f=Math.min(397,Math.floor(v.currentTime*24+.0001));if(repeat&&f>=ch[active+1]){go(ch[active]);f=ch[active]}else if(!repeat)active=ch.filter(n=>n<=f).length-1
+$('#info').textContent='影片 '+(f+1)+' / 398　　动捕 F'+(f-ch[active]+src[active]);$('#tip').textContent=notes[active];[...$('#chapters').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===active));requestAnimationFrame(update)}
+v.addEventListener('ended',()=>{if(repeat){go(ch[active]);v.play()}})
+function step(n){v.pause();repeat=false;$('#loop').setAttribute('aria-pressed','false');go(Math.floor(v.currentTime*24+.0001)+n)}
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1)
+$('#loop').onclick=()=>{$('#loop').setAttribute('aria-pressed',repeat=!repeat)}
+const rates=[...document.querySelectorAll('[data-rate]')];rates.forEach(b=>b.onclick=()=>{v.playbackRate=+b.dataset.rate;rates.forEach(k=>k.setAttribute('aria-pressed',k===b))})
+const titles={walk:'行走 · Normal',walkfeminine:'行走 · Feminine',walkyouthful:'行走 · Youthful',bow:'鞠躬 · Normal',bowhappy:'鞠躬 · Happy',waveboth:'双手招呼',back:'后退',turnleft:'向左转',turnright:'向右转',sit32:'另一段坐下 · 14_32',rise32:'另一段起身 · 14_32'}
+const data={
+ "walk": [
+  701,
+  716,
+  731,
+  746,
+  761
+ ],
+ "walkfeminine": [
+  701,
+  716,
+  731,
+  746,
+  761
+ ],
+ "walkyouthful": [
+  701,
+  716,
+  731,
+  746,
+  761
+ ],
+ "bow": [
+  701,
+  718,
+  736,
+  753,
+  771
+ ],
+ "bowhappy": [
+  701,
+  719,
+  737,
+  755,
+  774
+ ],
+ "waveboth": [
+  701,
+  741,
+  781,
+  821,
+  861
+ ],
+ "back": [
+  701,
+  707,
+  713,
+  719,
+  725
+ ],
+ "turnleft": [
+  701,
+  721,
+  741,
+  761,
+  782
+ ],
+ "turnright": [
+  701,
+  720,
+  740,
+  760,
+  780
+ ],
+ "sit32": [
+  701,
+  714,
+  727,
+  740,
+  754
+ ],
+ "rise32": [
+  701,
+  713,
+  726,
+  738,
+  751
+ ]
+};
+for(const [k,ts] of Object.entries(data)){const card=document.createElement('section');card.innerHTML='<h3>'+titles[k]+'</h3><div class="strip">'+ts.map((t,i)=>'<figure><img loading="lazy" alt="'+titles[k]+' '+t+'" src="views/Styles/'+k+'-'+i+'.png"><figcaption>F'+t+'</figcaption></figure>').join('')+'</div>';$('#grid').append(card)}
+update()</script></body></html>

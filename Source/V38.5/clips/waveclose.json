@@ -1,0 +1,286 @@
+{
+ "name": "waveclose",
+ "bvh": "dataset-2_wave-left-hand_normal_001.bvh",
+ "dataset": "bandai",
+ "sha256": "8d0b36f131e7509e7cc107b082a048b0c5b3f65e3251342ec8c0501a5133f5f6",
+ "raw_dt": 0.0333333,
+ "native_fps": 30.000030000029998,
+ "native_frames": 197,
+ "source_inclusive_start_zero_based": 0,
+ "source_inclusive_end_zero_based": 196,
+ "fps": 24,
+ "samples": 66,
+ "calibration": {
+  "axis_to_world": [
+   [
+    0.9983403294866976,
+    0.0,
+    0.057589812644181844
+   ],
+   [
+    0.05758981264418185,
+    0.0,
+    -0.9983403294866977
+   ],
+   [
+    -0.0,
+    1.0,
+    0.0
+   ]
+  ],
+  "scene_origin": [
+   -0.02193783564199281,
+   11.739327100018382,
+   -7.4781749400537265
+  ],
+  "m_per_source_unit": 0.009340486813957941,
+  "avg_leg_units": 80.06650525602774,
+  "target_leg_m": 0.7478601365836213,
+  "additional_scale_for_shoulder_width": 1.0891996946718794,
+  "additional_scale_for_arm": 1.0856077483610347,
+  "hip_width_scale": 1.2141546426706973,
+  "source_joints": {
+   "hipL": "UpperLeg_L",
+   "kneeL": "LowerLeg_L",
+   "ankleL": "Foot_L",
+   "toeL": "Toes_L",
+   "clavL": "Shoulder_L",
+   "armL": "UpperArm_L",
+   "elbowL": "LowerArm_L",
+   "handL": "Hand_L",
+   "midL": "Hand_L:End",
+   "hipR": "UpperLeg_R",
+   "kneeR": "LowerLeg_R",
+   "ankleR": "Foot_R",
+   "toeR": "Toes_R",
+   "clavR": "Shoulder_R",
+   "armR": "UpperArm_R",
+   "elbowR": "LowerArm_R",
+   "handR": "Hand_R",
+   "midR": "Hand_R:End",
+   "hips": "Hips",
+   "neck": "Neck",
+   "head": "Head",
+   "top": "Head:End"
+  },
+  "root_motion": [
+   "joint_Root/X,Y,Z",
+   "Hips/X,Y,Z",
+   "Spine/X,Y,Z",
+   "Chest/X,Y,Z",
+   "Neck/X,Y,Z",
+   "Head/X,Y,Z",
+   "Shoulder_L/X,Y,Z",
+   "UpperArm_L/X,Y,Z",
+   "LowerArm_L/X,Y,Z",
+   "Hand_L/X,Y,Z",
+   "Shoulder_R/X,Y,Z",
+   "UpperArm_R/X,Y,Z",
+   "LowerArm_R/X,Y,Z",
+   "Hand_R/X,Y,Z",
+   "UpperLeg_L/X,Y,Z",
+   "LowerLeg_L/X,Y,Z",
+   "Foot_L/X,Y,Z",
+   "Toes_L/X,Y,Z",
+   "UpperLeg_R/X,Y,Z",
+   "LowerLeg_R/X,Y,Z",
+   "Foot_R/X,Y,Z",
+   "Toes_R/X,Y,Z"
+  ]
+ },
+ "rot_order": {
+  "joint_Root": "ZXY",
+  "Hips": "ZXY",
+  "Spine": "ZXY",
+  "Chest": "ZXY",
+  "Neck": "ZXY",
+  "Head": "ZXY",
+  "Shoulder_L": "ZXY",
+  "UpperArm_L": "ZXY",
+  "LowerArm_L": "ZXY",
+  "Hand_L": "ZXY",
+  "Shoulder_R": "ZXY",
+  "UpperArm_R": "ZXY",
+  "LowerArm_R": "ZXY",
+  "Hand_R": "ZXY",
+  "UpperLeg_L": "ZXY",
+  "LowerLeg_L": "ZXY",
+  "Foot_L": "ZXY",
+  "Toes_L": "ZXY",
+  "UpperLeg_R": "ZXY",
+  "LowerLeg_R": "ZXY",
+  "Foot_R": "ZXY",
+  "Toes_R": "ZXY"
+ },
+ "channels": {
+  "names": [
+   "FK-Chest",
+   "FK-Finger_Index1.L",
+   "FK-Finger_Index1.R",
+   "FK-Finger_Index2.L",
+   "FK-Finger_Index2.R",
+   "FK-Finger_Index3.L",
+   "FK-Finger_Index3.R",
+   "FK-Finger_Middle1.L",
+   "FK-Finger_Middle1.R",
+   "FK-Finger_Middle2.L",
+   "FK-Finger_Middle2.R",
+   "FK-Finger_Middle3.L",
+   "FK-Finger_Middle3.R",
+   "FK-Finger_Pinky1.L",
+   "FK-Finger_Pinky1.R",
+   "FK-Finger_Pinky2.L",
+   "FK-Finger_Pinky2.R",
+   "FK-Finger_Pinky3.L",
+   "FK-Finger_Pinky3.R",
+   "FK-Finger_Ring1.L",
+   "FK-Finger_Ring1.R",
+   "FK-Finger_Ring2.L",
+   "FK-Finger_Ring2.R",
+   "FK-Finger_Ring3.L",
+   "FK-Finger_Ring3.R",
+   "FK-Finger_Thumb1.L",
+   "FK-Finger_Thumb1.R",
+   "FK-Finger_Thumb2.L",
+   "FK-Finger_Thumb2.R",
+   "FK-Finger_Thumb3.L",
+   "FK-Finger_Thumb3.R",
+   "FK-Head",
+   "FK-Neck",
+   "FK-RibCage",
+   "FK-Spine",
+   "IK-Foot.L",
+   "IK-Foot.R",
+   "IK-Wrist.L",
+   "IK-Wrist.R",
+   "POLE-Thigh.L",
+   "POLE-Thigh.R",
+   "POLE-UpperArm.L",
+   "POLE-UpperArm.R",
+   "TORSO-Spine",
+   "FK-Shoulder.L",
+   "FK-Shoulder.R"
+  ],
+  "positions": "bone local metres",
+  "quaternions": "bone local WXYZ"
+ },
+ "A": "V38 joint regression (retained separately)",
+ "B": "proportional directional two-segment retarget, direct measured targets in the existing IK rig",
+ "C": "B with contact constraints, style, hand relaxation, reaches and garment clearances",
+ "B_metrics": {
+  "L": {
+   "heel_plane_min_mm": -0.0,
+   "peak_clearance_mm": 0.001,
+   "planted_steps": 157,
+   "mean_planted_drift_mm": 0.053,
+   "peak_planted_drift_mm": 0.156
+  },
+  "R": {
+   "heel_plane_min_mm": -1.085,
+   "peak_clearance_mm": 0.229,
+   "planted_steps": 157,
+   "mean_planted_drift_mm": 0.162,
+   "peak_planted_drift_mm": 0.902
+  },
+  "body_delta_min_max_m": [
+   [
+    -0.0135,
+    -0.0424,
+    -0.0098
+   ],
+   [
+    0.0023,
+    -0.0316,
+    -0.0066
+   ]
+  ],
+  "largest_local_angle_step_deg": {
+   "FK-Chest": 0.14,
+   "FK-Head": 1.37,
+   "FK-Neck": 0.67,
+   "FK-RibCage": 0.39,
+   "FK-Spine": 0.52,
+   "IK-Foot.L": 0.03,
+   "IK-Foot.R": 0.06,
+   "IK-Wrist.L": 76.11,
+   "IK-Wrist.R": 2.25,
+   "POLE-Thigh.L": 0.0,
+   "POLE-Thigh.R": 0.0,
+   "POLE-UpperArm.L": 0.0,
+   "POLE-UpperArm.R": 0.0,
+   "TORSO-Spine": 0.69,
+   "FK-Shoulder.L": 1.46,
+   "FK-Shoulder.R": 0.58
+  },
+  "foot_metrics_range": "Full take before same-phase splice"
+ },
+ "C_metrics": {
+  "L": {
+   "heel_plane_min_mm": 0.0,
+   "peak_clearance_mm": 0.0,
+   "planted_steps": 157,
+   "mean_planted_drift_mm": 0.0,
+   "peak_planted_drift_mm": 0.0
+  },
+  "R": {
+   "heel_plane_min_mm": 0.0,
+   "peak_clearance_mm": 0.0,
+   "planted_steps": 157,
+   "mean_planted_drift_mm": 0.0,
+   "peak_planted_drift_mm": 0.0
+  },
+  "pelvis_guard_peak_mm": 2.946,
+  "body_delta_min_max_m": [
+   [
+    -0.0133,
+    -0.0424,
+    -0.0033
+   ],
+   [
+    0.0022,
+    -0.0317,
+    -0.0025
+   ]
+  ],
+  "largest_local_angle_step_deg": {
+   "FK-Chest": 0.13,
+   "FK-Head": 1.28,
+   "FK-Neck": 0.64,
+   "FK-RibCage": 0.36,
+   "FK-Spine": 0.49,
+   "IK-Foot.L": 0.0,
+   "IK-Foot.R": 0.0,
+   "IK-Wrist.L": 19.4,
+   "IK-Wrist.R": 1.7,
+   "POLE-Thigh.L": 0.0,
+   "POLE-Thigh.R": 0.0,
+   "POLE-UpperArm.L": 0.0,
+   "POLE-UpperArm.R": 0.0,
+   "TORSO-Spine": 0.61,
+   "FK-Shoulder.L": 1.42,
+   "FK-Shoulder.R": 0.55
+  },
+  "foot_metrics_range": "Full take before same-phase splice"
+ },
+ "same_phase_splice_24fps": [
+  [
+   0,
+   30
+  ],
+  [
+   116,
+   157
+  ]
+ ],
+ "crossfade_samples": 7,
+ "source_ranges_zero_based": [
+  [
+   0,
+   37.5
+  ],
+  [
+   145,
+   196
+  ]
+ ]
+}
