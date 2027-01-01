@@ -1,0 +1,148 @@
+{
+ "file": "723c8b6de0183193340831956a106a845cddee58869e484ef20de10667e450b1",
+ "baseline": "8a1fc75bec0686391b36b19c415fd8a6dc62d4c72d62d02b809ef788c17ed49d",
+ "source": {
+  "start": 180,
+  "end": 354,
+  "sources": {
+   "wave": {
+    "filename": "dataset-2_wave-both-hands_normal_001.bvh",
+    "sha": "5f24d6bc676895fd6c679a280a4fc2ec111b35f5436dcfcbc712f21582fa811b",
+    "frames": 201,
+    "dt": 0.0333333
+   },
+   "bow": {
+    "filename": "dataset-1_bow_normal_001.bvh",
+    "sha": "4e390b9c92caf7bb92b49bb0b5df72cf6e9f48900656b55a100a77b6bab0946b",
+    "frames": 138,
+    "dt": 0.0333333
+   }
+  },
+  "wave": "right arm 0-50 x 160-200, overlap 43-50 onto 160-167",
+  "bow": "spine, head and shoulder line; restrained angle and timing"
+ },
+ "unchanged_meshes": {
+  "objects": 291,
+  "morphs": 1494,
+  "changed": []
+ },
+ "original_actions": {
+  "count": 80,
+  "curves": 10168,
+  "keys": 870652,
+  "sha256": "10b86f8c6ed56160be5a78a16f9ddef19c26b4f62dd5238a47b7d3ce6b031e20"
+ },
+ "added_actions": {
+  "count": 8,
+  "curves": 182,
+  "keys": 32542,
+  "sha256": "65f8db34ad524c549b93c35c136da025f142bb81961a8133f02269d4857cc41f"
+ },
+ "baseline_frames": 172,
+ "performance_frames": 175,
+ "wave_200_239_degrees": {
+  "elbow": [
+   87.5521,
+   92.734
+  ],
+  "upper": [
+   62.1735,
+   79.0646
+  ],
+  "palm": [
+   4.7931,
+   17.6817
+  ],
+  "wrist": [
+   21.6723,
+   25.8201
+  ]
+ },
+ "sole_delta_mm": 0.0,
+ "max_seam_mm": 0.00016862853954080492,
+ "tested_pairs_peak": {
+  "0938/0538": 0,
+  "0936/0538": 0,
+  "0942/F1.SideLocks": 0,
+  "0939/F1.SideLocks": 0,
+  "0942/0010": 0,
+  "0936/0010": 0,
+  "0941/0010": 0,
+  "0942/0009": 0,
+  "0942/0948": 0,
+  "0942/0949": 0,
+  "0942/0950": 0,
+  "0939/0948": 0,
+  "0942/0941": 0,
+  "0938/0939": 0,
+  "0941/0538": 0,
+  "0938/0972": 0,
+  "0939/0972": 0,
+  "0941/0972": 0,
+  "0942/0972": 0,
+  "0939/0538": 0,
+  "0942/0538": 0,
+  "0939/0940": 52,
+  "0936/0942": 0,
+  "0939/0937": 0,
+  "0939/0943": 32,
+  "0942/0940": 0,
+  "0942/0937": 0,
+  "0942/0943": 0,
+  "0939/0954": 0,
+  "0936/0956": 0,
+  "0941/0940": 0,
+  "0538/0937": 0,
+  "0538/0940": 0,
+  "0538/0943": 0
+ },
+ "main": {
+  "frames": 175,
+  "size": [
+   900,
+   1200
+  ],
+  "fps": 24,
+  "sha256": "0707702f6ed91e7b968d89fb3b2e8270267b34693fdd83f6624a770b07e4217e",
+  "maximum_reference_error": 2.3333382716049385
+ },
+ "comparison": {
+  "frames": 86,
+  "size": [
+   1124,
+   736
+  ],
+  "fps": 24,
+  "sha256": "1c66e5beb5ea54ce84a65958240035697d5c086e2f4ad1f495c6ee9a695b1a1f",
+  "maximum_reference_error": 1.9664355433493217
+ },
+ "review": {
+  "M1-bow.png": "374e676dc694902b33fe86298508e1de6860fff8cee61b05e2567a3ff8d6a4e7",
+  "M1-cover.png": "5fbd32a4d351c9bfd84b4392d08a27e0dadc1e447775f8d288be682a8bdb482d",
+  "M1-full.png": "70aa78de0746eec1d17c134509289ac21aa7d3111f9248f6ca3bfe8da95022df",
+  "M1-greet.png": "7a9624a65bdfb25c1004eac29d66d7987859cd10d52f09f6bc9ab2fb57743f95",
+  "M1-in.png": "9b81fd7ca74fdbee5c6e542e41c0629626ebb146bb0a1a81c44332f508b63ea5",
+  "M1-mid.png": "e0d640c9789ab8036acc66d69106fb81cb924797871359503ba661ff80a35d6c",
+  "M1-open.png": "d1b48f5bcffa4aedf451375505e77c794b99fe92f0b359c3f01fc856a44ed47f",
+  "M1-out.png": "12962269bea4db10dd1a4397a9722ef488a01b5ba886d8f037d4d4aed91d7122",
+  "M1-profile.png": "ca588b2d2485cdbec6cc9ce5c5770b75ec790f75944ab79eaf5c16b30dd7b64e",
+  "M1-rest.png": "faf33d9b503a3166da4c18cd8fd5fb2e969a35710b815f0ef669078d35b7c3ea",
+  "M1-sweep.png": "2493888d5e4d1f456c449860255cedd879411fa2140611b59cb7ca6bad780e19",
+  "M1-turn.png": "d2928998f9bdd06f5ce55388ef2de0565c550467b120a9fa11162e937aa8e642",
+  "M1-wave.png": "3902bd06081b95c631ba5645b9b0a5ef230dd96fea0bb2fc27932bbd9c57d057",
+  "基石少女-V55.4-全身对照.jpg": "feab84880b5935035fa29c4d6a9a64b0885332001a726fc20399e13d65715283",
+  "基石少女-V55.4-挥手与欠身.mp4": "0707702f6ed91e7b968d89fb3b2e8270267b34693fdd83f6624a770b07e4217e",
+  "基石少女-V55.4-挥手动态对照.mp4": "1c66e5beb5ea54ce84a65958240035697d5c086e2f4ad1f495c6ee9a695b1a1f",
+  "基石少女-V55.4-挥手对照.jpg": "5bea0ddb7dc5f16fcce6ea75cf7167f915a5530954600a1994a704385499d7db",
+  "基石少女-V55.4-看图.html": "ade0932c674bb952f6ebc58b82457e0456e8d6b2baa082c56207db158aec88ae",
+  "Sources/L1-full.png": "bae6e91281ddbec81a1bf1aceded8ddcd6e21cd5b642c1a4bef1fdb1e0ab7883",
+  "Sources/L1-mid.png": "f4f48cf262514fec307b57c65d3306784793bd5618833ff935048d471ce21dd4",
+  "Sources/L1-open.png": "a88367bcacea6dd346c1dacfb7e2160275836cff26a8ee72c23801dd91f90af9",
+  "Sources/L1-sweep.png": "ae490787b770b649d1be6ddcb6b1c5fd7aae2c535a65f72e4025dd705d43272f",
+  "Sources/L1-wave.png": "b597595b8b596e3d4fa6f5649a96910ea888296c9e4973b827d78a77f7e75665",
+  "Sources/ref-6_6.3.png": "7fa11dd6724571132623674bd818add39aa431461c4fc6dd55102ede11b5648d",
+  "Sources/ref-7_3.png": "7cdff77559f8d5d6fea0607f2cac7785a663fc75f038383a8000a3926e68f44b",
+  "Sources/ref-8_0.png": "b6288b8afbca98d4b671430aa2e30a058cf6f2453c4e7eb078aa03db45700523",
+  "Sources/ref-8_2.875.png": "887e3e87416b6c84a9ed415403fbad6c7b30163b32080b1cc6b29995f466566f"
+ }
+}
