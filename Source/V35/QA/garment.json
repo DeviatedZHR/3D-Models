@@ -1,0 +1,23 @@
+{
+ "self_pairs": 0,
+ "skin_pairs": 0,
+ "cloth_pairs": {
+  "31 \u00b7 \u94b4\u84dd\u5f00\u895f\u4e0e\u540e\u8170": 0,
+  "31 \u00b7 \u4fa7\u88d9\u4e0e\u6df1\u8272\u62fc\u63a5": 0,
+  "31 \u00b7 \u6302\u9888\u5185\u88d9\u4e0e\u88d9\u6446": 0
+ },
+ "nonmanifold_edges": 0,
+ "vertices": 3388,
+ "triangles": 6780,
+ "min_med_max_mm": [
+  1.1296095848083496,
+  1.8344552516937256,
+  2.4544684886932373
+ ],
+ "minmax_zmm": [
+  802.415283203125,
+  952.4837036132812
+ ],
+ "coverage_total": 1612,
+ "coverage_hits": 1612
+}
