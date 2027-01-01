@@ -1,0 +1,1690 @@
+{
+ "method": "world mm, X anatomical left, D = -Y anterior, Z up; planes cut each triangle using (min <= plane < max), ghost is A0 at same frame, except B1-B3 ring uses A3; waist_probe ray toward +X at D20 Z1070. Rail depth at X16 Z1341, no interpolation between disconnected contours. Low points on all vertices of corresponding layer. Joint and low point arrays in F001 then F160 order.",
+ "panels": {
+  "waist": "腰胯横剖",
+  "hem": "腰线与裙摆纵剖",
+  "chest": "胸扣与上身衣层",
+  "seat": "坐姿腰裙形变",
+  "ring": "上半环曲面剖切"
+ },
+ "layers": {
+  "body": [
+   "人体",
+   "#c34962",
+   [
+    "0972"
+   ]
+  ],
+  "under": [
+   "贴身层",
+   "#987c63",
+   [
+    "0973"
+   ]
+  ],
+  "dress": [
+   "白裙",
+   "#008577",
+   [
+    "Dress"
+   ]
+  ],
+  "coat": [
+   "蓝外衣",
+   "#2954ab",
+   [
+    "0940"
+   ]
+  ],
+  "side": [
+   "深色叠裙",
+   "#7648aa",
+   [
+    "Cascade",
+    "Middle",
+    "Turn"
+   ]
+  ],
+  "collar": [
+   "翻领及接条",
+   "#143073",
+   [
+    "0937",
+    "0943",
+    "0974"
+   ]
+  ],
+  "ribbon": [
+   "白丝带",
+   "#8e4fbb",
+   [
+    "0948",
+    "0949"
+   ]
+  ],
+  "sash": [
+   "浅蓝飘带",
+   "#078bbf",
+   [
+    "0950"
+   ]
+  ],
+  "brooch": [
+   "金属胸扣",
+   "#a85c15",
+   [
+    "Metal",
+    "Pin"
+   ]
+  ],
+  "mount": [
+   "支座",
+   "#669107",
+   [
+    "Seat"
+   ]
+  ],
+  "trim": [
+   "腰饰",
+   "#b97819",
+   [
+    "0952",
+    "0953"
+   ]
+  ],
+  "sleeve": [
+   "袖身袖口",
+   "#476dae",
+   [
+    "0935",
+    "0936",
+    "0938",
+    "0939",
+    "0941",
+    "0942"
+   ]
+  ]
+ },
+ "models": {
+  "A0": {
+   "waist_probe": {
+    "body": 103.5145079077814,
+    "dress": 120.85279018878211,
+    "clearance": 17.338282281000716
+   },
+   "rail": {
+    "width1341": 64.62160502758526,
+    "width1345": 50.23885165151426,
+    "rear": 107.1334368325,
+    "front": 117.73015085291031
+   },
+   "sha": "6f642dd25fc7bf433cd9f4085e030dd9ee040dd37850ed0e645d3613e98b3b56",
+   "hipL": [
+    [
+     73.3686,
+     8.5394,
+     895.0247
+    ],
+    [
+     73.3686,
+     -127.4606,
+     568.9941
+    ]
+   ],
+   "low_points": {
+    "dress": [
+     [
+      85.3906,
+      105.809,
+      772.3967
+     ],
+     [
+      -15.1196,
+      -168.801,
+      372.7145
+     ]
+    ],
+    "coat": [
+     [
+      -37.0081,
+      -170.1203,
+      817.877
+     ],
+     [
+      89.6625,
+      -211.0709,
+      395.3625
+     ]
+    ],
+    "side": [
+     [
+      192.1952,
+      111.827,
+      764.0001
+     ],
+     [
+      188.4486,
+      -120.628,
+      614.2986
+     ]
+    ]
+   },
+   "cross_widths": {
+    "950": {
+     "dress": 333.3538,
+     "coat": 407.1417
+    },
+    "1040": {
+     "dress": 286.9179,
+     "coat": 348.1765
+    },
+    "1070": {
+     "dress": 243.6078,
+     "coat": 299.0353
+    },
+    "1090": {
+     "dress": 225.482,
+     "coat": 271.8766
+    },
+    "1110": {
+     "dress": 209.8631,
+     "coat": 251.128
+    },
+    "1130": {
+     "dress": 196.9763,
+     "coat": 235.2799
+    }
+   },
+   "cut_counts": {
+    "1-Z-1090": {
+     "body": 268,
+     "under": 0,
+     "dress": 84,
+     "coat": 243,
+     "side": 360,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 95,
+     "sleeve": 81
+    },
+    "1-Z-1070": {
+     "body": 268,
+     "under": 0,
+     "dress": 97,
+     "coat": 269,
+     "side": 560,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 178,
+     "sleeve": 85
+    },
+    "1-Z-950": {
+     "body": 216,
+     "under": 128,
+     "dress": 392,
+     "coat": 266,
+     "side": 464,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 8,
+     "sleeve": 264
+    },
+    "1-X-0": {
+     "body": 252,
+     "under": 60,
+     "dress": 231,
+     "coat": 76,
+     "side": 0,
+     "collar": 82,
+     "ribbon": 50,
+     "sash": 43,
+     "brooch": 211,
+     "mount": 38,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-76": {
+     "body": 480,
+     "under": 70,
+     "dress": 211,
+     "coat": 126,
+     "side": 498,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 32,
+     "sleeve": 0
+    },
+    "1-D-0": {
+     "body": 1548,
+     "under": 104,
+     "dress": 182,
+     "coat": 174,
+     "side": 0,
+     "collar": 77,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 272,
+     "sleeve": 430
+    },
+    "1-Z-1323": {
+     "body": 170,
+     "under": 0,
+     "dress": 43,
+     "coat": 34,
+     "side": 0,
+     "collar": 213,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 596,
+     "mount": 328,
+     "trim": 0,
+     "sleeve": 42
+    },
+    "160-X-76": {
+     "body": 480,
+     "under": 70,
+     "dress": 210,
+     "coat": 126,
+     "side": 506,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 32,
+     "sleeve": 0
+    },
+    "160-Z-620": {
+     "body": 298,
+     "under": 206,
+     "dress": 275,
+     "coat": 238,
+     "side": 94,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 8,
+     "sleeve": 0
+    },
+    "1-Z-1341": {
+     "body": 150,
+     "under": 0,
+     "dress": 49,
+     "coat": 4,
+     "side": 0,
+     "collar": 255,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 420,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 40
+    },
+    "1-Z-1345": {
+     "body": 146,
+     "under": 0,
+     "dress": 47,
+     "coat": 2,
+     "side": 0,
+     "collar": 245,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 321,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 38
+    },
+    "1-X--16": {
+     "body": 309,
+     "under": 74,
+     "dress": 268,
+     "coat": 74,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 38,
+     "sash": 30,
+     "brooch": 434,
+     "mount": 16,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-16": {
+     "body": 307,
+     "under": 74,
+     "dress": 253,
+     "coat": 89,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 35,
+     "sash": 35,
+     "brooch": 435,
+     "mount": 16,
+     "trim": 12,
+     "sleeve": 0
+    },
+    "1-Z-1040": {
+     "body": 264,
+     "under": 0,
+     "dress": 198,
+     "coat": 285,
+     "side": 680,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 20,
+     "sleeve": 183
+    },
+    "1-Z-1110": {
+     "body": 268,
+     "under": 0,
+     "dress": 80,
+     "coat": 200,
+     "side": 220,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 89,
+     "sleeve": 82
+    },
+    "1-Z-1130": {
+     "body": 264,
+     "under": 0,
+     "dress": 70,
+     "coat": 142,
+     "side": 160,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 80,
+     "sleeve": 100
+    }
+   }
+  },
+  "A3": {
+   "waist_probe": {
+    "body": 125.6424543484282,
+    "dress": 148.75115541535652,
+    "clearance": 23.10870106692832
+   },
+   "rail": {
+    "width1341": 57.64247208464494,
+    "width1345": 44.813053713835195,
+    "rear": 107.55818898805525,
+    "front": 119.07135306109762
+   },
+   "sha": "161575cf30e28a0ecec28b0389a7e58a4962ee1e88cc4db4d68028436ff2830c",
+   "hipL": [
+    [
+     76.3286,
+     8.5394,
+     952.5316
+    ],
+    [
+     76.3286,
+     -127.4606,
+     574.1519
+    ]
+   ],
+   "low_points": {
+    "dress": [
+     [
+      87.4855,
+      105.809,
+      811.085
+     ],
+     [
+      -14.8029,
+      -158.8078,
+      368.9944
+     ]
+    ],
+    "coat": [
+     [
+      -38.5656,
+      -170.1203,
+      863.545
+     ],
+     [
+      -38.8701,
+      -186.4359,
+      394.3241
+     ]
+    ],
+    "side": [
+     [
+      194.1879,
+      111.827,
+      801.3996
+     ],
+     [
+      195.3215,
+      -110.7453,
+      617.6036
+     ]
+    ]
+   },
+   "cross_widths": {
+    "950": {
+     "dress": 381.182,
+     "coat": 469.18
+    },
+    "1040": {
+     "dress": 324.8693,
+     "coat": 393.7703
+    },
+    "1070": {
+     "dress": 305.8262,
+     "coat": 367.0262
+    },
+    "1090": {
+     "dress": 277.3038,
+     "coat": 338.2386
+    },
+    "1110": {
+     "dress": 234.8876,
+     "coat": 283.8425
+    },
+    "1130": {
+     "dress": 209.6267,
+     "coat": 250.7844
+    }
+   },
+   "cut_counts": {
+    "1-Z-1090": {
+     "body": 264,
+     "under": 0,
+     "dress": 158,
+     "coat": 261,
+     "side": 668,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 64,
+     "sleeve": 204
+    },
+    "1-Z-1070": {
+     "body": 264,
+     "under": 0,
+     "dress": 227,
+     "coat": 285,
+     "side": 684,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 16,
+     "sleeve": 174
+    },
+    "1-Z-950": {
+     "body": 244,
+     "under": 138,
+     "dress": 390,
+     "coat": 282,
+     "side": 318,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 221
+    },
+    "1-X-0": {
+     "body": 252,
+     "under": 60,
+     "dress": 231,
+     "coat": 76,
+     "side": 0,
+     "collar": 82,
+     "ribbon": 50,
+     "sash": 43,
+     "brooch": 211,
+     "mount": 38,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-76": {
+     "body": 480,
+     "under": 68,
+     "dress": 221,
+     "coat": 126,
+     "side": 456,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 35,
+     "sleeve": 0
+    },
+    "1-D-0": {
+     "body": 1443,
+     "under": 104,
+     "dress": 182,
+     "coat": 174,
+     "side": 0,
+     "collar": 77,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 272,
+     "sleeve": 436
+    },
+    "1-Z-1323": {
+     "body": 170,
+     "under": 0,
+     "dress": 43,
+     "coat": 34,
+     "side": 0,
+     "collar": 200,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 596,
+     "mount": 328,
+     "trim": 0,
+     "sleeve": 41
+    },
+    "160-X-76": {
+     "body": 480,
+     "under": 68,
+     "dress": 223,
+     "coat": 126,
+     "side": 456,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 35,
+     "sleeve": 0
+    },
+    "160-Z-620": {
+     "body": 262,
+     "under": 178,
+     "dress": 274,
+     "coat": 232,
+     "side": 50,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-Z-1341": {
+     "body": 150,
+     "under": 0,
+     "dress": 49,
+     "coat": 6,
+     "side": 0,
+     "collar": 249,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 415,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 41
+    },
+    "1-Z-1345": {
+     "body": 146,
+     "under": 0,
+     "dress": 47,
+     "coat": 2,
+     "side": 0,
+     "collar": 246,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 302,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 40
+    },
+    "1-X--16": {
+     "body": 309,
+     "under": 76,
+     "dress": 272,
+     "coat": 74,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 38,
+     "sash": 30,
+     "brooch": 432,
+     "mount": 16,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-16": {
+     "body": 307,
+     "under": 76,
+     "dress": 254,
+     "coat": 89,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 35,
+     "sash": 35,
+     "brooch": 435,
+     "mount": 16,
+     "trim": 12,
+     "sleeve": 0
+    },
+    "1-Z-1040": {
+     "body": 265,
+     "under": 128,
+     "dress": 395,
+     "coat": 270,
+     "side": 586,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 16,
+     "sleeve": 265
+    },
+    "1-Z-1110": {
+     "body": 264,
+     "under": 0,
+     "dress": 95,
+     "coat": 247,
+     "side": 448,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 153,
+     "sleeve": 80
+    },
+    "1-Z-1130": {
+     "body": 264,
+     "under": 0,
+     "dress": 80,
+     "coat": 201,
+     "side": 220,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 107,
+     "sleeve": 82
+    }
+   }
+  },
+  "B1": {
+   "waist_probe": {
+    "body": 125.6424543484282,
+    "dress": 120.85285521453957,
+    "clearance": -4.789599133888629
+   },
+   "rail": {
+    "width1341": 55.125407754384796,
+    "width1345": 44.68094035517025,
+    "rear": 106.87039248002323,
+    "front": 115.03356321250908
+   },
+   "sha": "66c901195b56708b6fbd0aaec8e3bba7ef605af2e02cd1f3528cc8447f531ccc",
+   "hipL": [
+    [
+     76.3286,
+     8.5394,
+     952.5316
+    ],
+    [
+     76.3286,
+     -127.4606,
+     574.1519
+    ]
+   ],
+   "low_points": {
+    "dress": [
+     [
+      85.3906,
+      105.809,
+      772.3965
+     ],
+     [
+      -14.5026,
+      -173.0296,
+      319.4556
+     ]
+    ],
+    "coat": [
+     [
+      -37.0081,
+      -170.1203,
+      817.877
+     ],
+     [
+      87.8677,
+      -215.0739,
+      341.7816
+     ]
+    ],
+    "side": [
+     [
+      192.1952,
+      111.827,
+      764.0
+     ],
+     [
+      176.594,
+      -143.2245,
+      567.7863
+     ]
+    ]
+   },
+   "cross_widths": {
+    "950": {
+     "dress": 333.3538,
+     "coat": 407.1416
+    },
+    "1040": {
+     "dress": 286.918,
+     "coat": 348.1767
+    },
+    "1070": {
+     "dress": 243.6079,
+     "coat": 299.0356
+    },
+    "1090": {
+     "dress": 225.4821,
+     "coat": 271.8767
+    },
+    "1110": {
+     "dress": 209.863,
+     "coat": 251.1279
+    },
+    "1130": {
+     "dress": 196.9763,
+     "coat": 235.2799
+    }
+   },
+   "cut_counts": {
+    "1-Z-1090": {
+     "body": 264,
+     "under": 0,
+     "dress": 84,
+     "coat": 243,
+     "side": 360,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 95,
+     "sleeve": 204
+    },
+    "1-Z-1070": {
+     "body": 264,
+     "under": 0,
+     "dress": 97,
+     "coat": 269,
+     "side": 560,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 178,
+     "sleeve": 174
+    },
+    "1-Z-950": {
+     "body": 244,
+     "under": 138,
+     "dress": 392,
+     "coat": 266,
+     "side": 464,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 8,
+     "sleeve": 221
+    },
+    "1-X-0": {
+     "body": 252,
+     "under": 60,
+     "dress": 231,
+     "coat": 76,
+     "side": 0,
+     "collar": 82,
+     "ribbon": 50,
+     "sash": 43,
+     "brooch": 211,
+     "mount": 38,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-76": {
+     "body": 480,
+     "under": 68,
+     "dress": 211,
+     "coat": 126,
+     "side": 498,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 32,
+     "sleeve": 0
+    },
+    "1-D-0": {
+     "body": 1443,
+     "under": 104,
+     "dress": 182,
+     "coat": 174,
+     "side": 0,
+     "collar": 77,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 272,
+     "sleeve": 436
+    },
+    "1-Z-1323": {
+     "body": 170,
+     "under": 0,
+     "dress": 43,
+     "coat": 34,
+     "side": 0,
+     "collar": 200,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 596,
+     "mount": 328,
+     "trim": 0,
+     "sleeve": 41
+    },
+    "160-X-76": {
+     "body": 480,
+     "under": 68,
+     "dress": 213,
+     "coat": 126,
+     "side": 490,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 32,
+     "sleeve": 0
+    },
+    "160-Z-620": {
+     "body": 262,
+     "under": 178,
+     "dress": 280,
+     "coat": 282,
+     "side": 586,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 16,
+     "sleeve": 0
+    },
+    "1-Z-1341": {
+     "body": 150,
+     "under": 0,
+     "dress": 49,
+     "coat": 6,
+     "side": 0,
+     "collar": 249,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 411,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 41
+    },
+    "1-Z-1345": {
+     "body": 146,
+     "under": 0,
+     "dress": 47,
+     "coat": 2,
+     "side": 0,
+     "collar": 246,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 320,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 40
+    },
+    "1-X--16": {
+     "body": 309,
+     "under": 76,
+     "dress": 268,
+     "coat": 74,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 38,
+     "sash": 30,
+     "brooch": 432,
+     "mount": 16,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-16": {
+     "body": 307,
+     "under": 76,
+     "dress": 253,
+     "coat": 89,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 35,
+     "sash": 35,
+     "brooch": 435,
+     "mount": 16,
+     "trim": 12,
+     "sleeve": 0
+    },
+    "1-Z-1040": {
+     "body": 265,
+     "under": 128,
+     "dress": 198,
+     "coat": 285,
+     "side": 675,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 20,
+     "sleeve": 265
+    },
+    "1-Z-1110": {
+     "body": 264,
+     "under": 0,
+     "dress": 80,
+     "coat": 200,
+     "side": 220,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 89,
+     "sleeve": 80
+    },
+    "1-Z-1130": {
+     "body": 264,
+     "under": 0,
+     "dress": 70,
+     "coat": 142,
+     "side": 160,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 80,
+     "sleeve": 82
+    }
+   }
+  },
+  "B2": {
+   "waist_probe": {
+    "body": 109.16744659921011,
+    "dress": 120.85285521453957,
+    "clearance": 11.685408615329465
+   },
+   "rail": {
+    "width1341": 55.125407754384796,
+    "width1345": 44.68094035517025,
+    "rear": 106.87039248002323,
+    "front": 115.03356321250908
+   },
+   "sha": "a70805f4d594ae52e4053375ea1c782515000098ada19f669ef19a9912f990eb",
+   "hipL": [
+    [
+     76.3286,
+     8.5394,
+     952.5316
+    ],
+    [
+     76.3286,
+     -127.4606,
+     574.1519
+    ]
+   ],
+   "low_points": {
+    "dress": [
+     [
+      85.3906,
+      105.809,
+      772.3965
+     ],
+     [
+      -14.5026,
+      -173.0296,
+      319.4556
+     ]
+    ],
+    "coat": [
+     [
+      -37.0081,
+      -170.1203,
+      817.877
+     ],
+     [
+      87.8677,
+      -215.0739,
+      341.7816
+     ]
+    ],
+    "side": [
+     [
+      192.1952,
+      111.827,
+      764.0
+     ],
+     [
+      176.594,
+      -143.2245,
+      567.7863
+     ]
+    ]
+   },
+   "cross_widths": {
+    "950": {
+     "dress": 333.3538,
+     "coat": 407.1416
+    },
+    "1040": {
+     "dress": 286.918,
+     "coat": 348.1767
+    },
+    "1070": {
+     "dress": 243.6079,
+     "coat": 299.0356
+    },
+    "1090": {
+     "dress": 225.4821,
+     "coat": 271.8767
+    },
+    "1110": {
+     "dress": 209.863,
+     "coat": 251.1279
+    },
+    "1130": {
+     "dress": 196.9763,
+     "coat": 235.2799
+    }
+   },
+   "cut_counts": {
+    "1-Z-1090": {
+     "body": 264,
+     "under": 0,
+     "dress": 84,
+     "coat": 243,
+     "side": 360,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 95,
+     "sleeve": 204
+    },
+    "1-Z-1070": {
+     "body": 264,
+     "under": 0,
+     "dress": 97,
+     "coat": 269,
+     "side": 560,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 178,
+     "sleeve": 174
+    },
+    "1-Z-950": {
+     "body": 244,
+     "under": 138,
+     "dress": 392,
+     "coat": 266,
+     "side": 464,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 8,
+     "sleeve": 221
+    },
+    "1-X-0": {
+     "body": 252,
+     "under": 60,
+     "dress": 231,
+     "coat": 76,
+     "side": 0,
+     "collar": 82,
+     "ribbon": 50,
+     "sash": 43,
+     "brooch": 211,
+     "mount": 38,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-76": {
+     "body": 480,
+     "under": 72,
+     "dress": 211,
+     "coat": 126,
+     "side": 498,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 32,
+     "sleeve": 0
+    },
+    "1-D-0": {
+     "body": 1443,
+     "under": 106,
+     "dress": 182,
+     "coat": 174,
+     "side": 0,
+     "collar": 77,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 272,
+     "sleeve": 436
+    },
+    "1-Z-1323": {
+     "body": 170,
+     "under": 0,
+     "dress": 43,
+     "coat": 34,
+     "side": 0,
+     "collar": 200,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 596,
+     "mount": 328,
+     "trim": 0,
+     "sleeve": 41
+    },
+    "160-X-76": {
+     "body": 480,
+     "under": 72,
+     "dress": 213,
+     "coat": 126,
+     "side": 490,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 32,
+     "sleeve": 0
+    },
+    "160-Z-620": {
+     "body": 260,
+     "under": 168,
+     "dress": 280,
+     "coat": 282,
+     "side": 586,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 16,
+     "sleeve": 0
+    },
+    "1-Z-1341": {
+     "body": 150,
+     "under": 0,
+     "dress": 49,
+     "coat": 6,
+     "side": 0,
+     "collar": 249,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 411,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 41
+    },
+    "1-Z-1345": {
+     "body": 146,
+     "under": 0,
+     "dress": 47,
+     "coat": 2,
+     "side": 0,
+     "collar": 246,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 320,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 40
+    },
+    "1-X--16": {
+     "body": 309,
+     "under": 76,
+     "dress": 268,
+     "coat": 74,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 38,
+     "sash": 30,
+     "brooch": 432,
+     "mount": 16,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-16": {
+     "body": 307,
+     "under": 76,
+     "dress": 253,
+     "coat": 89,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 35,
+     "sash": 35,
+     "brooch": 435,
+     "mount": 16,
+     "trim": 12,
+     "sleeve": 0
+    },
+    "1-Z-1040": {
+     "body": 265,
+     "under": 128,
+     "dress": 198,
+     "coat": 285,
+     "side": 675,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 20,
+     "sleeve": 265
+    },
+    "1-Z-1110": {
+     "body": 264,
+     "under": 0,
+     "dress": 80,
+     "coat": 200,
+     "side": 220,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 89,
+     "sleeve": 80
+    },
+    "1-Z-1130": {
+     "body": 264,
+     "under": 0,
+     "dress": 70,
+     "coat": 142,
+     "side": 160,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 80,
+     "sleeve": 82
+    }
+   }
+  },
+  "B3": {
+   "waist_probe": {
+    "body": 109.16740672319855,
+    "dress": 120.85285529298984,
+    "clearance": 11.68544856979129
+   },
+   "rail": {
+    "width1341": 55.12568555152071,
+    "width1345": 44.68131421864218,
+    "rear": 106.87052316748547,
+    "front": 115.03374651356069
+   },
+   "sha": "5df65f35d37feedc48a95af0bc3bbc3f35c9c3b23980b89de2696c15cb65e204",
+   "hipL": [
+    [
+     76.3288,
+     2.1733,
+     952.5261
+    ],
+    [
+     76.3288,
+     -133.8268,
+     573.2006
+    ]
+   ],
+   "low_points": {
+    "dress": [
+     [
+      85.3906,
+      105.809,
+      772.3966
+     ],
+     [
+      -25.5694,
+      -169.6374,
+      411.7214
+     ]
+    ],
+    "coat": [
+     [
+      -37.0081,
+      -170.1203,
+      817.877
+     ],
+     [
+      -64.3084,
+      -186.7686,
+      430.8907
+     ]
+    ],
+    "side": [
+     [
+      192.1952,
+      111.827,
+      764.0
+     ],
+     [
+      262.5641,
+      178.0822,
+      598.3161
+     ]
+    ]
+   },
+   "cross_widths": {
+    "950": {
+     "dress": 333.3538,
+     "coat": 407.1417
+    },
+    "1040": {
+     "dress": 286.918,
+     "coat": 348.1766
+    },
+    "1070": {
+     "dress": 243.6079,
+     "coat": 299.0355
+    },
+    "1090": {
+     "dress": 225.4821,
+     "coat": 271.8767
+    },
+    "1110": {
+     "dress": 209.8631,
+     "coat": 251.128
+    },
+    "1130": {
+     "dress": 196.9763,
+     "coat": 235.2799
+    }
+   },
+   "cut_counts": {
+    "1-Z-1090": {
+     "body": 264,
+     "under": 0,
+     "dress": 84,
+     "coat": 243,
+     "side": 360,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 95,
+     "sleeve": 181
+    },
+    "1-Z-1070": {
+     "body": 264,
+     "under": 0,
+     "dress": 97,
+     "coat": 269,
+     "side": 560,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 178,
+     "sleeve": 170
+    },
+    "1-Z-950": {
+     "body": 246,
+     "under": 138,
+     "dress": 392,
+     "coat": 266,
+     "side": 464,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 8,
+     "sleeve": 149
+    },
+    "1-X-0": {
+     "body": 249,
+     "under": 60,
+     "dress": 231,
+     "coat": 76,
+     "side": 0,
+     "collar": 82,
+     "ribbon": 50,
+     "sash": 43,
+     "brooch": 211,
+     "mount": 38,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-76": {
+     "body": 480,
+     "under": 72,
+     "dress": 211,
+     "coat": 126,
+     "side": 498,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 32,
+     "sleeve": 0
+    },
+    "1-D-0": {
+     "body": 1120,
+     "under": 106,
+     "dress": 180,
+     "coat": 159,
+     "side": 0,
+     "collar": 73,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 272,
+     "sleeve": 423
+    },
+    "1-Z-1323": {
+     "body": 186,
+     "under": 0,
+     "dress": 43,
+     "coat": 49,
+     "side": 0,
+     "collar": 178,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 596,
+     "mount": 328,
+     "trim": 0,
+     "sleeve": 46
+    },
+    "160-X-76": {
+     "body": 480,
+     "under": 72,
+     "dress": 213,
+     "coat": 129,
+     "side": 196,
+     "collar": 106,
+     "ribbon": 0,
+     "sash": 20,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 32,
+     "sleeve": 0
+    },
+    "160-Z-620": {
+     "body": 259,
+     "under": 167,
+     "dress": 274,
+     "coat": 255,
+     "side": 156,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 19,
+     "sleeve": 0
+    },
+    "1-Z-1341": {
+     "body": 158,
+     "under": 0,
+     "dress": 49,
+     "coat": 15,
+     "side": 0,
+     "collar": 224,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 411,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 43
+    },
+    "1-Z-1345": {
+     "body": 160,
+     "under": 0,
+     "dress": 47,
+     "coat": 12,
+     "side": 0,
+     "collar": 223,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 320,
+     "mount": 0,
+     "trim": 0,
+     "sleeve": 40
+    },
+    "1-X--16": {
+     "body": 309,
+     "under": 76,
+     "dress": 268,
+     "coat": 74,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 38,
+     "sash": 30,
+     "brooch": 432,
+     "mount": 16,
+     "trim": 0,
+     "sleeve": 0
+    },
+    "1-X-16": {
+     "body": 307,
+     "under": 76,
+     "dress": 253,
+     "coat": 89,
+     "side": 0,
+     "collar": 95,
+     "ribbon": 35,
+     "sash": 35,
+     "brooch": 435,
+     "mount": 16,
+     "trim": 12,
+     "sleeve": 0
+    },
+    "1-Z-1040": {
+     "body": 266,
+     "under": 128,
+     "dress": 198,
+     "coat": 285,
+     "side": 675,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 0,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 20,
+     "sleeve": 285
+    },
+    "1-Z-1110": {
+     "body": 264,
+     "under": 0,
+     "dress": 80,
+     "coat": 200,
+     "side": 220,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 89,
+     "sleeve": 142
+    },
+    "1-Z-1130": {
+     "body": 264,
+     "under": 0,
+     "dress": 70,
+     "coat": 142,
+     "side": 160,
+     "collar": 0,
+     "ribbon": 0,
+     "sash": 16,
+     "brooch": 0,
+     "mount": 0,
+     "trim": 80,
+     "sleeve": 79
+    }
+   }
+  }
+ }
+}
