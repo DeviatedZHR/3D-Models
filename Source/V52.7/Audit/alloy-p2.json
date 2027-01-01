@@ -1,0 +1,29 @@
+{
+ "source": "7a95e317038bc18f4c635e41ecfdce848d5ff452374f586a7428294c6f27675e",
+ "geometry": "6266454cae56ddd0f2f64ba5474def9be975b18b512687a551748b08ef6c4794",
+ "material": {
+  "tag": "RP2-material",
+  "uv": "PMX_UV",
+  "arch_faces": 564,
+  "arch_uv_equal": true,
+  "remapped_faces": 7640,
+  "strips": 18,
+  "caps": 22,
+  "triangle_count": 15396,
+  "new_uv_min_triangle_area": 7.845495981761985e-06,
+  "atlas_coverage_new": 0.7594482345655466,
+  "pmx_uv_sha256": "e763548d9f60b91e6cff222211cf135b1f1e6d449489a9b21e8c4c595d7e9525",
+  "corner_layer": "V527_Alloy",
+  "materials": [
+   "34 · 31 · 上装 / metal",
+   "524 · 金属 / 靛蓝釉",
+   "524 · 金属 / 浅金",
+   "524 · 金属 / 凹线",
+   "V527 Silver · 磨银与亮棱",
+   "V527 Blue · 藏蓝衬底",
+   "V527 Gold · 浅金挂钩",
+   "V527 Inlay · 凹线"
+  ]
+ },
+ "image": "43004a27c3854dbcf3e815fa88aa2822d71df8d964322b43a74b187aaa293586"
+}

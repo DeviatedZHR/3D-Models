@@ -1,0 +1,21 @@
+{
+ "source": "V52.7-\u57fa\u77f3\u5c11\u5973.blend",
+ "input": {
+  "uv_sha256": "cc258d73c24917aa4d6f87c300b047f34c9250f5b2cacde40efe2dbcbd74718e",
+  "arch_uv_hash": "56f16bc0dddadbeb745fa29cdaee4349f349b2f1574795d96a58dcf9923b62f4",
+  "non_arch_faces": 7640,
+  "non_arch_triangles": 15396,
+  "zero_area": 15396,
+  "area": 0.0,
+  "nuv": 8
+ },
+ "output": {
+  "uv_sha256": "e763548d9f60b91e6cff222211cf135b1f1e6d449489a9b21e8c4c595d7e9525",
+  "arch_uv_hash": "56f16bc0dddadbeb745fa29cdaee4349f349b2f1574795d96a58dcf9923b62f4",
+  "non_arch_faces": 7640,
+  "non_arch_triangles": 15396,
+  "zero_area": 0,
+  "area": 0.7594482345655466,
+  "nuv": 8849
+ }
+}
