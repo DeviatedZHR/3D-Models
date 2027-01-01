@@ -1,0 +1,336 @@
+{
+  "width": 404,
+  "height": 480,
+  "aa": false,
+  "tested": 26,
+  "images": 26,
+  "unequalPixels": 0,
+  "maxChannelDelta": 0,
+  "framesCompared": [
+    {
+      "id": "both",
+      "frame": 0,
+      "visible": 23659,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "both",
+      "frame": 80,
+      "visible": 27114,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "both",
+      "frame": 160,
+      "visible": 23410,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "seat",
+      "frame": 0,
+      "visible": 22870,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "seat",
+      "frame": 63,
+      "visible": 21025,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "seat",
+      "frame": 124,
+      "visible": 23410,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "overhead",
+      "frame": 0,
+      "visible": 17632,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "overhead",
+      "frame": 28,
+      "visible": 19821,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "overhead",
+      "frame": 56,
+      "visible": 17632,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "guide",
+      "frame": 0,
+      "visible": 23556,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "guide",
+      "frame": 28,
+      "visible": 23801,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "guide",
+      "frame": 56,
+      "visible": 23556,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 701,
+      "visible": 27404,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 765,
+      "visible": 26340,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 829,
+      "visible": 24863,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 844,
+      "visible": 24069,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 893,
+      "visible": 23954,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 957,
+      "visible": 20966,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1021,
+      "visible": 20695,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1085,
+      "visible": 24192,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1149,
+      "visible": 24030,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1213,
+      "visible": 24583,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1276,
+      "visible": 24471,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1301,
+      "visible": 24297,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1365,
+      "visible": 24399,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1397,
+      "visible": 24064,
+      "different": 0,
+      "maxChannel": 0
+    }
+  ],
+  "mismatches": [],
+  "rawBuffers": {
+    "matrix": 259584,
+    "delta": 37705512,
+    "response": 37705512,
+    "dnWorld": 9426378,
+    "body/position": 5715528,
+    "body/normal": 5715528,
+    "shorts/position": 401544,
+    "shorts/normal": 401544
+  },
+  "smoke": true,
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "catalog": [
+    [
+      "both",
+      161
+    ],
+    [
+      "happy",
+      111
+    ],
+    [
+      "soft",
+      84
+    ],
+    [
+      "left",
+      82
+    ],
+    [
+      "back",
+      25
+    ],
+    [
+      "speed",
+      93
+    ],
+    [
+      "seat",
+      125
+    ],
+    [
+      "young",
+      96
+    ],
+    [
+      "right",
+      80
+    ],
+    [
+      "rise",
+      181
+    ],
+    [
+      "bend",
+      111
+    ],
+    [
+      "chair",
+      97
+    ],
+    [
+      "lift",
+      65
+    ],
+    [
+      "reach",
+      97
+    ],
+    [
+      "squat",
+      73
+    ],
+    [
+      "twist",
+      97
+    ],
+    [
+      "pivot",
+      121
+    ],
+    [
+      "overhead",
+      57
+    ],
+    [
+      "wrist",
+      125
+    ],
+    [
+      "guide",
+      57
+    ]
+  ],
+  "totalPixels": 5041920,
+  "pass": true,
+  "requestedAssets": [
+    "/assets/FaceNeutral.png",
+    "/assets/FaceSDF.png",
+    "/assets/Iris.png",
+    "/assets/Material_lower_body.webp",
+    "/assets/Material_upper_body.webp",
+    "/assets/anatomy.gz",
+    "/assets/character.glb.gz",
+    "/assets/cross/clips.json",
+    "/assets/full-contact.gz",
+    "/assets/full.gz",
+    "/assets/full.json",
+    "/assets/lab/both-body.gz",
+    "/assets/lab/both-caps.gz",
+    "/assets/lab/both-collision.gz",
+    "/assets/lab/both-pose.gz",
+    "/assets/lab/both.gz",
+    "/assets/lab/clips.json",
+    "/assets/lab/seat-body.gz",
+    "/assets/lab/seat-caps.gz",
+    "/assets/lab/seat-collision.gz",
+    "/assets/lab/seat-pose.gz",
+    "/assets/lab/seat.gz",
+    "/assets/legacy-body.gz",
+    "/assets/legacy-overlay.gz",
+    "/assets/model.json",
+    "/assets/moves/clips.json",
+    "/assets/surface.gz",
+    "/assets/trial/clips.json",
+    "/assets/trial/guide-body.gz",
+    "/assets/trial/guide-caps.gz",
+    "/assets/trial/guide-collision.gz",
+    "/assets/trial/guide-pose.gz",
+    "/assets/trial/guide.gz",
+    "/assets/trial/overhead-body.gz",
+    "/assets/trial/overhead-caps.gz",
+    "/assets/trial/overhead-collision.gz",
+    "/assets/trial/overhead-pose.gz",
+    "/assets/trial/overhead.gz",
+    "/assets/turn-contact.gz",
+    "/assets/turn.gz",
+    "/assets/turn.json",
+    "/assets/wings.bin"
+  ],
+  "oldReferenceRequests": [],
+  "browser": "msedge.exe"
+}

@@ -1,0 +1,148 @@
+{
+ "role": "master",
+ "clip": "all",
+ "source": "12588391a024a6a0bbfcccdace020f6338291cce844767d9409b507b6c35053d",
+ "model": "e83a4d037aebe74788c8f7ecf15f50b2056dfbf11f9594661ff9b6e32e8f870f",
+ "motion": "5be09dc47ab3f85abec8feee90322e8e1bdd60b7d76b90a0ede5cbd0cefec43f",
+ "reopened": true,
+ "mesh_count": 33,
+ "vertices": 47493,
+ "tracks": {
+  "legacy": {
+   "frames": 673,
+   "different": 0
+  },
+  "both": {
+   "frames": 161,
+   "different": 0
+  },
+  "happy": {
+   "frames": 111,
+   "different": 0
+  },
+  "soft": {
+   "frames": 84,
+   "different": 0
+  },
+  "left": {
+   "frames": 82,
+   "different": 0
+  },
+  "back": {
+   "frames": 25,
+   "different": 0
+  },
+  "speed": {
+   "frames": 93,
+   "different": 0
+  },
+  "seat": {
+   "frames": 125,
+   "different": 0
+  },
+  "young": {
+   "frames": 96,
+   "different": 0
+  },
+  "right": {
+   "frames": 80,
+   "different": 0
+  },
+  "rise": {
+   "frames": 181,
+   "different": 0
+  },
+  "bend": {
+   "frames": 111,
+   "different": 0
+  },
+  "chair": {
+   "frames": 97,
+   "different": 0
+  },
+  "lift": {
+   "frames": 65,
+   "different": 0
+  },
+  "reach": {
+   "frames": 97,
+   "different": 0
+  },
+  "squat": {
+   "frames": 73,
+   "different": 0
+  },
+  "twist": {
+   "frames": 97,
+   "different": 0
+  },
+  "pivot": {
+   "frames": 121,
+   "different": 0
+  },
+  "overhead": {
+   "frames": 57,
+   "different": 0
+  },
+  "wrist": {
+   "frames": 125,
+   "different": 0
+  },
+  "guide": {
+   "frames": 57,
+   "different": 0
+  }
+ },
+ "examples": [],
+ "frames": 2611,
+ "seconds": 268.96,
+ "frame_differences": 0,
+ "item_differences": 0,
+ "mesh_shots": {
+  "1": {
+   "tested": 83,
+   "different": []
+  },
+  "701": {
+   "tested": 83,
+   "different": []
+  },
+  "844": {
+   "tested": 83,
+   "different": []
+  },
+  "1301": {
+   "tested": 83,
+   "different": []
+  },
+  "1501": {
+   "tested": 83,
+   "different": []
+  },
+  "2180": {
+   "tested": 83,
+   "different": []
+  },
+  "2241": {
+   "tested": 83,
+   "different": []
+  },
+  "2451": {
+   "tested": 83,
+   "different": []
+  },
+  "3375": {
+   "tested": 83,
+   "different": []
+  },
+  "3480": {
+   "tested": 83,
+   "different": []
+  },
+  "3633": {
+   "tested": 83,
+   "different": []
+  }
+ },
+ "all_match": true
+}

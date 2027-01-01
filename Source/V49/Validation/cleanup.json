@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-28",
+  "scope": "V43–V48",
+  "before_bytes": 31159339852,
+  "after_bytes": 22040706250,
+  "retained_files": 6790,
+  "removed_files": 9200,
+  "removed_bytes": 9118633602,
+  "free_C_before_bytes": 6566703104,
+  "free_C_after_bytes": 15701413888,
+  "scope_detail": "仅清理 V44–V47 选定的 Scratch 内文件及 V44/Drape 的四个 candidate*.npz。保留 V47/Scratch/pre.blend、V43 和 V48 全目录。六份独立归档的内置清单均已逐项核验，归档中的双版与落盘双版比对。其余 ZIP 完整保留。",
+  "inventory_algorithm": "SHA256 of UTF-8 ordinal sorted lines of slash relative path, size, LastWriteTimeUtc.Ticks with spaces and LF separator, no trailing newline",
+  "retained_inventory_before_and_after_sha256": "A2F07C5165C6F58DF61777807F734BA935B6CD7CB0183B5D8A63F7C12004FABF",
+  "removed_inventory_sha256": "14C5237D36430D1A2E6992507C4CB54FB548AD8581E64AF0AB6CE57688B3540A",
+  "v48_files": 2541,
+  "v48_bytes": 7024778993,
+  "versions": {
+    "V43": {
+      "archive": "V43/基石少女-V43-独立归档.zip",
+      "items_verified_during_cleanup": 328,
+      "manifest_sha256": "e48fcf829baa5c8e9738d1718afa99fe6472f9e07780a92b8cf4283ea9ae2ce6",
+      "protected_zips": {
+        "V43/基石少女-V43-ThreeJS工程.zip": 85913510,
+        "V43/基石少女-V43-独立归档.zip": 460397138
+      },
+      "retained": [
+        "V43/基石少女-V43-制作母版.blend",
+        "V43/基石少女-V43-游戏运行版.blend"
+      ]
+    },
+    "V44": {
+      "archive": "V44/基石少女-V44-独立归档.zip",
+      "items_verified_during_cleanup": 714,
+      "manifest_sha256": "25393e8bd72e3a33f0e1a87958fa72f85b434c5f5f376fe00e21e8d2ec25e853",
+      "protected_zips": {
+        "V44/基石少女-V44-ThreeJS工程.zip": 102770633,
+        "V44/基石少女-V44-工程与验收.zip": 527322776,
+        "V44/基石少女-V44-独立归档.zip": 576013989,
+        "V44/基石少女-V44-解压复测记录.zip": 2209
+      },
+      "retained": [
+        "V44/基石少女-V44-制作母版.blend",
+        "V44/基石少女-V44-游戏运行版.blend"
+      ]
+    },
+    "V45": {
+      "archive": "V45/基石少女-V45-完整独立归档.zip",
+      "items_verified_during_cleanup": 500,
+      "manifest_sha256": "c1084c39c5782edcd33851b4664b68305fb92701d2f1be7ab44ead30684b89fe",
+      "protected_zips": {
+        "V45/基石少女-V45-Blender双版.zip": 500575133,
+        "V45/基石少女-V45-完整独立归档.zip": 862883254,
+        "V45/基石少女-V45-网页与验收.zip": 362308143,
+        "V45/基石少女-V45-解压复测记录.zip": 21297
+      },
+      "retained": [
+        "V45/基石少女-V45-制作母版.blend",
+        "V45/基石少女-V45-游戏运行版.blend"
+      ]
+    },
+    "V46": {
+      "archive": "V46/基石少女-V46-完整独立归档.zip",
+      "items_verified_during_cleanup": 727,
+      "manifest_sha256": "b59d40ac0e1a89150e18113f7ac7aa3e354ff7840a0241c63cbaa9cef85e012c",
+      "protected_zips": {
+        "V46/基石少女-V46-完整独立归档.zip": 1103141084,
+        "V46/基石少女-V46-工程与验收.zip": 488068945,
+        "V46/基石少女-V46-解压复测记录.zip": 22132
+      },
+      "retained": [
+        "V46/基石少女-V46-制作母版.blend",
+        "V46/基石少女-V46-游戏运行版.blend"
+      ]
+    },
+    "V47": {
+      "archive": "V47/基石少女-V47-完整独立归档.zip",
+      "items_verified_during_cleanup": 1219,
+      "manifest_sha256": "f5dc3b6070a8e54fc0a4bbf85485d551687607f1ac3651adeb2ff36fa339035e",
+      "protected_zips": {
+        "V47/基石少女-V47-完整独立归档.zip": 1797188217,
+        "V47/基石少女-V47-工程与验收.zip": 267680258,
+        "V47/基石少女-V47-母版分卷1.zip": 288897626,
+        "V47/基石少女-V47-母版分卷2.zip": 288899417,
+        "V47/基石少女-V47-网页工程.zip": 438706024,
+        "V47/基石少女-V47-解压复测记录.zip": 86101
+      },
+      "retained": [
+        "V47/基石少女-V47-制作母版.blend",
+        "V47/基石少女-V47-游戏运行版.blend"
+      ]
+    },
+    "V48": {
+      "archive": "V48/基石少女-V48-完整独立归档.zip",
+      "items_verified_during_cleanup": 1886,
+      "manifest_sha256": "0789ed11f4c30ce73beb54a09be1c4de0de4e122212fc897dae2333ac561c2ad",
+      "protected_zips": {
+        "V48/基石少女-V48-动作与求解包.zip": 345430616,
+        "V48/基石少女-V48-完整独立归档.zip": 2544559804,
+        "V48/基石少女-V48-工程与重算.zip": 182160838,
+        "V48/基石少女-V48-网页工程.zip": 448693477,
+        "V48/基石少女-V48-解压复测记录.zip": 110931,
+        "V48/基石少女-V48-验收与实渲.zip": 297300543
+      },
+      "retained": [
+        "V48/基石少女-V48-制作母版.blend",
+        "V48/基石少女-V48-游戏运行版.blend"
+      ]
+    }
+  }
+}

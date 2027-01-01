@@ -1,0 +1,60 @@
+<iframe width="1140" height="810" title="V49"></iframe>
+<script>
+const panel=document.querySelector("iframe")
+const tested=[]
+function check(label,predicate){
+  if(!predicate)throw Error(label)
+  tested.push(label)
+}
+async function waitFor(predicate){
+ const until=performance.now()+45000
+ while(performance.now()<until){
+    if(panel.contentWindow.loadFailure)throw Error(panel.contentWindow.loadFailure)
+    if(predicate())return
+    await new Promise(r=>setTimeout(r,50))
+ }
+ throw Error('Screen timeout: '+panel.src)
+}
+async function page(route,ready){
+ const loaded=new Promise(resolve=>panel.onload=resolve)
+ panel.src=route
+ await loaded
+ await waitFor(()=>ready(panel.contentWindow))
+ return panel.contentWindow
+}
+(async()=>{
+ const r=await page('/lab.html?manual=1&clip=seat&frame=63',x=>x.lab)
+ const q=selector=>r.document.querySelector(selector)
+ const lab=r.lab
+ check('seat F064',lab.take.id==='seat'&&lab.frame===63)
+ check('twenty distinct options',q('#clip').options.length===20&&new Set(Array.from(q('#clip').options,x=>x.value)).size===20)
+ const loaded=r.performance.getEntriesByType('resource').map(x=>new URL(x.name).pathname).filter(n=>n.startsWith('/assets/'))
+ const requests=loaded.filter(p=>p.endsWith('.gz')&&/^\/assets\/(lab|cross|moves|trial)\//.test(p))
+ check('initial load only requests the seat clip',requests.length===5&&requests.every(n=>n.startsWith('/assets/lab/seat')))
+ check('base and skin',lab.stats().triangles===154269&&lab.stats().calls===59)
+ q('#wrist').click()
+ await waitFor(()=>lab.take.id==='wrist')
+ check('matched wrist at F064',lab.frame===63)
+ q('[data-mode="raw"]').click()
+ check('raw mode',!lab.flags.pose&&!lab.flags.collision)
+ q('[data-mode="auto"]').click()
+ check('auto mode',lab.flags.pose&&lab.flags.collision)
+ q('#clip').value='both';q('#clip').dispatchEvent(new r.Event('change'))
+ await waitFor(()=>lab.take.id==='both')
+ check('clip switch',lab.frame===0)
+ q('#side').click();check('side view',lab.cam.yaw===Math.PI/2)
+ q('#reset').click();check('reset view',lab.cam.yaw===0)
+ q('#next').click();check('frame seek',lab.frame===1)
+ const s=await page('/body.html?manual=1',x=>x.lab)
+ check('topology view',s.lab.flags.layer==='body'&&s.lab.frame===63)
+ s.document.querySelector('[data-state="full"]').click()
+ check('topology to full',s.lab.flags.layer==='full')
+ const gallery=await page('/index.html?probe=1',x=>x.document.body.classList.contains('ready'))
+ gallery.character.play('wave').step(.1);gallery.character.setExpression('smile').step(.1)
+ check('interaction',!!gallery.character.k&&gallery.character.k.stats().triangles>0)
+ const pet=await page('/mascot.html?probe=1',x=>x.document.body.classList.contains('ready'))
+ pet.document.querySelector('#dismiss').click();check('mascot hide',pet.document.querySelector('#buddy').hidden)
+ pet.document.querySelector('#restore').click();check('mascot restore',!pet.document.querySelector('#buddy').hidden)
+ finish({pass:true,tested,initialLabRequests:requests})
+})().catch(fail)
+</script></body>

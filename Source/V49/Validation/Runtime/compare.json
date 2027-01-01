@@ -1,0 +1,752 @@
+{
+  "width": 404,
+  "height": 480,
+  "aa": false,
+  "tested": 2611,
+  "images": 74,
+  "unequalPixels": 0,
+  "maxChannelDelta": 0,
+  "framesCompared": [
+    {
+      "id": "both",
+      "frame": 0,
+      "visible": 23659,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "both",
+      "frame": 80,
+      "visible": 27114,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "both",
+      "frame": 160,
+      "visible": 23362,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "happy",
+      "frame": 0,
+      "visible": 23346,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "happy",
+      "frame": 55,
+      "visible": 22364,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "happy",
+      "frame": 110,
+      "visible": 23428,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "soft",
+      "frame": 0,
+      "visible": 23579,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "soft",
+      "frame": 42,
+      "visible": 23521,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "soft",
+      "frame": 83,
+      "visible": 23628,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "left",
+      "frame": 0,
+      "visible": 23252,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "left",
+      "frame": 41,
+      "visible": 22089,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "left",
+      "frame": 81,
+      "visible": 19511,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "back",
+      "frame": 0,
+      "visible": 22493,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "back",
+      "frame": 12,
+      "visible": 22398,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "back",
+      "frame": 24,
+      "visible": 22497,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "speed",
+      "frame": 0,
+      "visible": 23320,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "speed",
+      "frame": 46,
+      "visible": 23395,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "speed",
+      "frame": 92,
+      "visible": 23475,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "seat",
+      "frame": 0,
+      "visible": 22827,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "seat",
+      "frame": 63,
+      "visible": 21013,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "seat",
+      "frame": 124,
+      "visible": 23362,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "young",
+      "frame": 0,
+      "visible": 24642,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "young",
+      "frame": 48,
+      "visible": 24581,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "young",
+      "frame": 95,
+      "visible": 24001,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "right",
+      "frame": 0,
+      "visible": 23041,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "right",
+      "frame": 40,
+      "visible": 19958,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "right",
+      "frame": 79,
+      "visible": 20051,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "rise",
+      "frame": 0,
+      "visible": 22630,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "rise",
+      "frame": 90,
+      "visible": 20754,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "rise",
+      "frame": 180,
+      "visible": 22223,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "bend",
+      "frame": 0,
+      "visible": 24101,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "bend",
+      "frame": 55,
+      "visible": 23668,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "bend",
+      "frame": 110,
+      "visible": 24076,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "chair",
+      "frame": 0,
+      "visible": 23626,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "chair",
+      "frame": 48,
+      "visible": 22700,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "chair",
+      "frame": 96,
+      "visible": 23626,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "lift",
+      "frame": 0,
+      "visible": 23626,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "lift",
+      "frame": 32,
+      "visible": 25049,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "lift",
+      "frame": 64,
+      "visible": 23626,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "reach",
+      "frame": 0,
+      "visible": 23589,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "reach",
+      "frame": 48,
+      "visible": 25508,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "reach",
+      "frame": 96,
+      "visible": 23589,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "squat",
+      "frame": 0,
+      "visible": 23626,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "squat",
+      "frame": 36,
+      "visible": 21790,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "squat",
+      "frame": 72,
+      "visible": 23668,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "twist",
+      "frame": 0,
+      "visible": 23631,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "twist",
+      "frame": 48,
+      "visible": 23631,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "twist",
+      "frame": 96,
+      "visible": 23631,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "pivot",
+      "frame": 0,
+      "visible": 24318,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "pivot",
+      "frame": 60,
+      "visible": 23901,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "pivot",
+      "frame": 120,
+      "visible": 23828,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "overhead",
+      "frame": 0,
+      "visible": 17621,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "overhead",
+      "frame": 28,
+      "visible": 19821,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "overhead",
+      "frame": 56,
+      "visible": 17615,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "wrist",
+      "frame": 0,
+      "visible": 22645,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "wrist",
+      "frame": 62,
+      "visible": 20171,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "wrist",
+      "frame": 124,
+      "visible": 22933,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "guide",
+      "frame": 0,
+      "visible": 23526,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "guide",
+      "frame": 28,
+      "visible": 23750,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "guide",
+      "frame": 56,
+      "visible": 23526,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 701,
+      "visible": 27404,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 765,
+      "visible": 26340,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 829,
+      "visible": 24863,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 844,
+      "visible": 24069,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 893,
+      "visible": 23954,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 957,
+      "visible": 20966,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1021,
+      "visible": 20695,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1085,
+      "visible": 24192,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1149,
+      "visible": 24030,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1213,
+      "visible": 24583,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1276,
+      "visible": 24471,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1301,
+      "visible": 24297,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1365,
+      "visible": 24399,
+      "different": 0,
+      "maxChannel": 0
+    },
+    {
+      "id": "history",
+      "frame": 1397,
+      "visible": 24064,
+      "different": 0,
+      "maxChannel": 0
+    }
+  ],
+  "mismatches": [],
+  "rawBuffers": {
+    "matrix": 26068224,
+    "delta": 3786503532,
+    "response": 3786503532,
+    "dnWorld": 946625883,
+    "body/position": 573970908,
+    "body/normal": 573970908,
+    "shorts/position": 40324284,
+    "shorts/normal": 40324284
+  },
+  "smoke": false,
+  "device": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "catalog": [
+    [
+      "both",
+      161
+    ],
+    [
+      "happy",
+      111
+    ],
+    [
+      "soft",
+      84
+    ],
+    [
+      "left",
+      82
+    ],
+    [
+      "back",
+      25
+    ],
+    [
+      "speed",
+      93
+    ],
+    [
+      "seat",
+      125
+    ],
+    [
+      "young",
+      96
+    ],
+    [
+      "right",
+      80
+    ],
+    [
+      "rise",
+      181
+    ],
+    [
+      "bend",
+      111
+    ],
+    [
+      "chair",
+      97
+    ],
+    [
+      "lift",
+      65
+    ],
+    [
+      "reach",
+      97
+    ],
+    [
+      "squat",
+      73
+    ],
+    [
+      "twist",
+      97
+    ],
+    [
+      "pivot",
+      121
+    ],
+    [
+      "overhead",
+      57
+    ],
+    [
+      "wrist",
+      125
+    ],
+    [
+      "guide",
+      57
+    ]
+  ],
+  "totalPixels": 14350080,
+  "pass": true,
+  "requestedAssets": [
+    "/assets/FaceNeutral.png",
+    "/assets/FaceSDF.png",
+    "/assets/Iris.png",
+    "/assets/Material_lower_body.webp",
+    "/assets/Material_upper_body.webp",
+    "/assets/anatomy.gz",
+    "/assets/character.glb.gz",
+    "/assets/cross/bend-body.gz",
+    "/assets/cross/bend-caps.gz",
+    "/assets/cross/bend-collision.gz",
+    "/assets/cross/bend-pose.gz",
+    "/assets/cross/bend.gz",
+    "/assets/cross/chair-body.gz",
+    "/assets/cross/chair-caps.gz",
+    "/assets/cross/chair-collision.gz",
+    "/assets/cross/chair-pose.gz",
+    "/assets/cross/chair.gz",
+    "/assets/cross/clips.json",
+    "/assets/cross/lift-body.gz",
+    "/assets/cross/lift-caps.gz",
+    "/assets/cross/lift-collision.gz",
+    "/assets/cross/lift-pose.gz",
+    "/assets/cross/lift.gz",
+    "/assets/cross/rise-body.gz",
+    "/assets/cross/rise-caps.gz",
+    "/assets/cross/rise-collision.gz",
+    "/assets/cross/rise-pose.gz",
+    "/assets/cross/rise.gz",
+    "/assets/full-contact.gz",
+    "/assets/full.gz",
+    "/assets/full.json",
+    "/assets/lab/back-body.gz",
+    "/assets/lab/back-caps.gz",
+    "/assets/lab/back-collision.gz",
+    "/assets/lab/back-pose.gz",
+    "/assets/lab/back.gz",
+    "/assets/lab/both-body.gz",
+    "/assets/lab/both-caps.gz",
+    "/assets/lab/both-collision.gz",
+    "/assets/lab/both-pose.gz",
+    "/assets/lab/both.gz",
+    "/assets/lab/clips.json",
+    "/assets/lab/happy-body.gz",
+    "/assets/lab/happy-caps.gz",
+    "/assets/lab/happy-collision.gz",
+    "/assets/lab/happy-pose.gz",
+    "/assets/lab/happy.gz",
+    "/assets/lab/left-body.gz",
+    "/assets/lab/left-caps.gz",
+    "/assets/lab/left-collision.gz",
+    "/assets/lab/left-pose.gz",
+    "/assets/lab/left.gz",
+    "/assets/lab/right-body.gz",
+    "/assets/lab/right-caps.gz",
+    "/assets/lab/right-collision.gz",
+    "/assets/lab/right-pose.gz",
+    "/assets/lab/right.gz",
+    "/assets/lab/seat-body.gz",
+    "/assets/lab/seat-caps.gz",
+    "/assets/lab/seat-collision.gz",
+    "/assets/lab/seat-pose.gz",
+    "/assets/lab/seat.gz",
+    "/assets/lab/soft-body.gz",
+    "/assets/lab/soft-caps.gz",
+    "/assets/lab/soft-collision.gz",
+    "/assets/lab/soft-pose.gz",
+    "/assets/lab/soft.gz",
+    "/assets/lab/speed-body.gz",
+    "/assets/lab/speed-caps.gz",
+    "/assets/lab/speed-collision.gz",
+    "/assets/lab/speed-pose.gz",
+    "/assets/lab/speed.gz",
+    "/assets/lab/young-body.gz",
+    "/assets/lab/young-caps.gz",
+    "/assets/lab/young-collision.gz",
+    "/assets/lab/young-pose.gz",
+    "/assets/lab/young.gz",
+    "/assets/legacy-body.gz",
+    "/assets/legacy-overlay.gz",
+    "/assets/model.json",
+    "/assets/moves/clips.json",
+    "/assets/moves/pivot-body.gz",
+    "/assets/moves/pivot-caps.gz",
+    "/assets/moves/pivot-collision.gz",
+    "/assets/moves/pivot-pose.gz",
+    "/assets/moves/pivot.gz",
+    "/assets/moves/reach-body.gz",
+    "/assets/moves/reach-caps.gz",
+    "/assets/moves/reach-collision.gz",
+    "/assets/moves/reach-pose.gz",
+    "/assets/moves/reach.gz",
+    "/assets/moves/squat-body.gz",
+    "/assets/moves/squat-caps.gz",
+    "/assets/moves/squat-collision.gz",
+    "/assets/moves/squat-pose.gz",
+    "/assets/moves/squat.gz",
+    "/assets/moves/twist-body.gz",
+    "/assets/moves/twist-caps.gz",
+    "/assets/moves/twist-collision.gz",
+    "/assets/moves/twist-pose.gz",
+    "/assets/moves/twist.gz",
+    "/assets/surface.gz",
+    "/assets/trial/clips.json",
+    "/assets/trial/guide-body.gz",
+    "/assets/trial/guide-caps.gz",
+    "/assets/trial/guide-collision.gz",
+    "/assets/trial/guide-pose.gz",
+    "/assets/trial/guide.gz",
+    "/assets/trial/overhead-body.gz",
+    "/assets/trial/overhead-caps.gz",
+    "/assets/trial/overhead-collision.gz",
+    "/assets/trial/overhead-pose.gz",
+    "/assets/trial/overhead.gz",
+    "/assets/trial/wrist-body.gz",
+    "/assets/trial/wrist-caps.gz",
+    "/assets/trial/wrist-collision.gz",
+    "/assets/trial/wrist-pose.gz",
+    "/assets/trial/wrist.gz",
+    "/assets/turn-contact.gz",
+    "/assets/turn.gz",
+    "/assets/turn.json",
+    "/assets/wings.bin"
+  ],
+  "oldReferenceRequests": [],
+  "browser": "msedge.exe"
+}

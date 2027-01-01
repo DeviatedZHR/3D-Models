@@ -1,0 +1,22 @@
+{
+  "receipt": {
+    "id": "verifyBack",
+    "label": "verifyBack",
+    "split": "extra",
+    "source": "bandai/dataset-1_walk-back_normal_001.bvh",
+    "inclusive": [
+      0,
+      30
+    ],
+    "sha256": "4c182559dbd28e4ba485f664dea49817a30fc0acde29b482f1baaeff4fa80397",
+    "credit": "Existing V48 / Bandai / back",
+    "output_frames": 25,
+    "output_sha256": "49748e3ec1d2743b34533c9f8964b7fe0ed3879c21eff8a7f64dcd734882a20c"
+  },
+  "reference": {
+    "frames": 25,
+    "max_quaternion_length_error": 1.1920928955078125e-07,
+    "sha256": "49748e3ec1d2743b34533c9f8964b7fe0ed3879c21eff8a7f64dcd734882a20c"
+  },
+  "equal": true
+}

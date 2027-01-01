@@ -1,0 +1,344 @@
+{
+ "role": "制作母版",
+ "inherited": "93a9ae7f16cd657e8d1e7ec245209b0e6472e3a7f679fc9415c59c6f235e6be4",
+ "frames": [
+  [
+   "both",
+   1501,
+   1661
+  ],
+  [
+   "happy",
+   1672,
+   1782
+  ],
+  [
+   "soft",
+   1793,
+   1876
+  ],
+  [
+   "left",
+   1887,
+   1968
+  ],
+  [
+   "back",
+   1979,
+   2003
+  ],
+  [
+   "speed",
+   2014,
+   2106
+  ],
+  [
+   "seat",
+   2117,
+   2241
+  ],
+  [
+   "young",
+   2252,
+   2347
+  ],
+  [
+   "right",
+   2358,
+   2437
+  ],
+  [
+   "rise",
+   2451,
+   2631
+  ],
+  [
+   "bend",
+   2642,
+   2752
+  ],
+  [
+   "chair",
+   2763,
+   2859
+  ],
+  [
+   "lift",
+   2870,
+   2934
+  ],
+  [
+   "reach",
+   2945,
+   3041
+  ],
+  [
+   "squat",
+   3052,
+   3124
+  ],
+  [
+   "twist",
+   3135,
+   3231
+  ],
+  [
+   "pivot",
+   3242,
+   3362
+  ],
+  [
+   "overhead",
+   3375,
+   3431
+  ],
+  [
+   "wrist",
+   3442,
+   3566
+  ],
+  [
+   "guide",
+   3577,
+   3633
+  ]
+ ],
+ "source": {
+  "47 · 连续基础身体": "cd368a4164226325cff75b316a347858bbffac3f5d547d16aca5045d122ab6a4",
+  "47 · 安全裤与翻边": "5c22b8b8ec427149c69145fc2ba8befe06b35fc7099c79c4d36b423378c7b99a"
+ },
+ "body": {
+  "body": {
+   "active_columns": 6207,
+   "rows": 2611,
+   "num_vectors": 16221797,
+   "n_vertices": 18319,
+   "n_polygons": 26826,
+   "source": "48 / 47 · 连续基础身体 / Δ"
+  },
+  "shorts": {
+   "active_columns": 1287,
+   "rows": 2611,
+   "num_vectors": 3370757,
+   "n_vertices": 1287,
+   "n_polygons": 1216,
+   "source": "48 / 47 · 安全裤与翻边 / Δ"
+  }
+ },
+ "layers": {
+  "pose": {
+   "Game_0938": {
+    "active_columns": 937,
+    "rows": 1938,
+    "num_vectors": 1825283,
+    "n_vertices": 937,
+    "n_polygons": 1587,
+    "source": "48 / Game_0938 / Δ"
+   },
+   "Game_0939": {
+    "active_columns": 924,
+    "rows": 1938,
+    "num_vectors": 1800076,
+    "n_vertices": 924,
+    "n_polygons": 1573,
+    "source": "48 / Game_0939 / Δ"
+   },
+   "Game_0940": {
+    "active_columns": 1784,
+    "rows": 1938,
+    "num_vectors": 3467616,
+    "n_vertices": 2530,
+    "n_polygons": 4366,
+    "source": "48 / Game_0940 / Δ"
+   },
+   "Game_0944": {
+    "active_columns": 1496,
+    "rows": 1938,
+    "num_vectors": 2909184,
+    "n_vertices": 1498,
+    "n_polygons": 2646,
+    "source": "48 / Game_0944 / Δ"
+   },
+   "Game_0946": {
+    "active_columns": 2448,
+    "rows": 1938,
+    "num_vectors": 4755112,
+    "n_vertices": 2492,
+    "n_polygons": 4446,
+    "source": "48 / Game_0946 / Δ"
+   },
+   "Game_0948": {
+    "active_columns": 184,
+    "rows": 1936,
+    "num_vectors": 364846,
+    "n_vertices": 225,
+    "n_polygons": 352,
+    "source": "48 / Game_0948 / Δ"
+   },
+   "Game_0949": {
+    "active_columns": 158,
+    "rows": 1936,
+    "num_vectors": 314484,
+    "n_vertices": 198,
+    "n_polygons": 300,
+    "source": "48 / Game_0949 / Δ"
+   },
+   "Game_0950": {
+    "active_columns": 179,
+    "rows": 1936,
+    "num_vectors": 355161,
+    "n_vertices": 264,
+    "n_polygons": 417,
+    "source": "48 / Game_0950 / Δ"
+   }
+  },
+  "collision": {
+   "Game_0937": {
+    "active_columns": 873,
+    "rows": 255,
+    "num_vectors": 230245,
+    "n_vertices": 1195,
+    "n_polygons": 2002,
+    "source": "48 / Game_0937 / Δ"
+   },
+   "Game_0938": {
+    "active_columns": 937,
+    "rows": 2611,
+    "num_vectors": 2456557,
+    "n_vertices": 937,
+    "n_polygons": 1587,
+    "source": "48 / Game_0938 / Δ.001"
+   },
+   "Game_0939": {
+    "active_columns": 924,
+    "rows": 2611,
+    "num_vectors": 2422601,
+    "n_vertices": 924,
+    "n_polygons": 1573,
+    "source": "48 / Game_0939 / Δ.001"
+   },
+   "Game_0940": {
+    "active_columns": 2368,
+    "rows": 1938,
+    "num_vectors": 4599992,
+    "n_vertices": 2530,
+    "n_polygons": 4366,
+    "source": "48 / Game_0940 / Δ.001"
+   },
+   "Game_0941": {
+    "active_columns": 297,
+    "rows": 1616,
+    "num_vectors": 488367,
+    "n_vertices": 297,
+    "n_polygons": 468,
+    "source": "48 / Game_0941 / Δ"
+   },
+   "Game_0942": {
+    "active_columns": 297,
+    "rows": 1602,
+    "num_vectors": 484195,
+    "n_vertices": 297,
+    "n_polygons": 468,
+    "source": "48 / Game_0942 / Δ"
+   },
+   "Game_0944": {
+    "active_columns": 1498,
+    "rows": 1938,
+    "num_vectors": 2913062,
+    "n_vertices": 1498,
+    "n_polygons": 2646,
+    "source": "48 / Game_0944 / Δ.001"
+   },
+   "Game_0946": {
+    "active_columns": 2492,
+    "rows": 1938,
+    "num_vectors": 4840428,
+    "n_vertices": 2492,
+    "n_polygons": 4446,
+    "source": "48 / Game_0946 / Δ.001"
+   },
+   "Game_0948": {
+    "active_columns": 208,
+    "rows": 344,
+    "num_vectors": 78606,
+    "n_vertices": 225,
+    "n_polygons": 352,
+    "source": "48 / Game_0948 / Δ.001"
+   },
+   "Game_0949": {
+    "active_columns": 177,
+    "rows": 716,
+    "num_vectors": 134127,
+    "n_vertices": 198,
+    "n_polygons": 300,
+    "source": "48 / Game_0949 / Δ.001"
+   },
+   "Game_0950": {
+    "active_columns": 264,
+    "rows": 893,
+    "num_vectors": 243411,
+    "n_vertices": 264,
+    "n_polygons": 417,
+    "source": "48 / Game_0950 / Δ.001"
+   },
+   "Game_0951": {
+    "active_columns": 210,
+    "rows": 1938,
+    "num_vectors": 415630,
+    "n_vertices": 210,
+    "n_polygons": 263,
+    "source": "48 / Game_0951 / Δ"
+   },
+   "Game_0952": {
+    "active_columns": 468,
+    "rows": 1938,
+    "num_vectors": 915892,
+    "n_vertices": 468,
+    "n_polygons": 664,
+    "source": "48 / Game_0952 / Δ"
+   },
+   "Game_0953": {
+    "active_columns": 5440,
+    "rows": 1614,
+    "num_vectors": 8793716,
+    "n_vertices": 5440,
+    "n_polygons": 7073,
+    "source": "48 / Game_0953 / Δ"
+   },
+   "Game_0955": {
+    "active_columns": 453,
+    "rows": 1905,
+    "num_vectors": 871825,
+    "n_vertices": 453,
+    "n_polygons": 720,
+    "source": "48 / Game_0955 / Δ"
+   },
+   "Game_0956": {
+    "active_columns": 1066,
+    "rows": 1861,
+    "num_vectors": 1993255,
+    "n_vertices": 1066,
+    "n_polygons": 1706,
+    "source": "48 / Game_0956 / Δ"
+   },
+   "Game_0959": {
+    "active_columns": 249,
+    "rows": 2611,
+    "num_vectors": 659501,
+    "n_vertices": 314,
+    "n_polygons": 551,
+    "source": "48 / Game_0959 / Δ"
+   },
+   "Game_0960": {
+    "active_columns": 242,
+    "rows": 2611,
+    "num_vectors": 641217,
+    "n_vertices": 313,
+    "n_polygons": 550,
+    "source": "48 / Game_0960 / Δ"
+   }
+  }
+ },
+ "sha256": "12588391a024a6a0bbfcccdace020f6338291cce844767d9409b507b6c35053d",
+ "bytes": 492332819
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>身体拓扑和关节蒙皮　/　基石少女 V49</title>
+<link rel="stylesheet" href="lab.css"><script defer src="start.js"></script></head>
+<body data-inspector>
+<header>
+ <a class="brand" href="index.html"><svg width="31" height="31" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M24 1Q24 23 47 24Q25 25 24 47Q23 25 1 24Q23 23 24 1Z"/><path d="M10 10L38 38M10 38L38 10" opacity=".42"/><circle cx="24" cy="24" r="11"/></svg>KEYSTONE <small>49</small></a>
+ <nav><a href="lab.html">动作验证</a><a href="index.html">角色展厅</a><a href="mascot.html">网页伙伴</a><button id="theme">浅色背景</button></nav>
+</header>
+<main>
+ <section class="viewer">
+  <div class="stage">
+   <canvas aria-label="基石少女动作预览，拖动旋转，滚轮缩放，按 Shift 拖动平移"></canvas>
+   <div class="title"><span class="code" id="group">MOTION LAB</span><h1 id="now">动作验证</h1><span id="state"></span></div>
+   <div id="presets" hidden></div>
+   <div class="lenses"><button id="front">正面</button><button id="side">侧面</button><button id="back">背面</button><button id="reset">复位</button></div>
+   <div class="hint">拖动旋转　·　滚轮缩放　·　Shift 拖动平移</div>
+   <div role="status" id="notice">正在载入模型…</div>
+  </div>
+  <div class="timeline">
+   <div class="rail"><output id="clock">F 001</output><input id="seek" aria-label="动作帧号，首帧显示为 001" type="range" min="0" max="1" value="0"><span id="end"></span></div>
+   <div class="buttons">
+    <button id="prev" title="上一帧（左方向键）">−1 帧</button>
+    <button id="play" title="播放或暂停（空格）">播放</button>
+    <button id="next" title="下一帧（右方向键）">+1 帧</button>
+    <label><input type="checkbox" id="loop" checked>循环</label>
+    <select id="speed" aria-label="播放速度"><option value=".125">0.125 ×</option><option value=".25">0.25 ×</option><option value=".5">0.5 ×</option><option value="1" selected>1.0 ×</option><option value="1.5">1.5 ×</option><option value="2">2.0 ×</option></select>
+    <span id="time"></span>
+   </div>
+  </div>
+ </section>
+ <aside>
+  <div class="block">
+   <div class="row"><h2>身体与骨骼</h2><span class="code" id="source">RIG / 49</span></div>
+   <select id="clip" aria-label="选择动作"></select>
+   <div class="row"><label><input id="follow" type="checkbox" checked>跟随根运动</label><label><input id="fade" type="checkbox" checked>切换过渡</label></div>
+  </div>
+  <div class="block">
+   <div class="row"><h3>同帧对照</h3><span class="code">2 · 3 · 6</span></div>
+   <div class="modes"><button data-mode="raw">基础蒙皮</button><button data-mode="auto">自动修正</button><button id="wrist" title="6 · 对比腕部 IK 和原动捕">腕部 IK</button></div>
+   <div class="row"><label><input data-layer="pose" type="checkbox" checked>姿态</label><label><input data-layer="collision" type="checkbox" checked>碰撞</label></div>
+   <p id="why"></p><div id="markers" hidden></div>
+  </div>
+  <div class="block">
+   <div class="row"><h3>检查图层</h3><span class="code" id="mesh-id">GEOMETRY</span></div>
+   <div id="layers"><button data-state="body">身体</button><button data-state="under">贴身衣物</button><button data-state="full">完整着装</button></div>
+   <div class="row"><label><input type="checkbox" data-layer="support">身体分区</label><label><input type="checkbox" data-layer="faceSide">面朝向</label></div>
+   <div class="row debug"><label><input type="checkbox" data-layer="wire">拓扑线框</label><label><input type="checkbox" data-layer="triangles">含三角切线</label></div>
+   <label class="joint"><span>骨骼权重</span><select id="joint" aria-label="骨骼权重"><option value="-1">不显示</option></select></label>
+   <div id="gradient" hidden><div></div><span>0.00</span><span>0.25</span><span>0.50</span><span>0.75</span><span>1.00</span></div>
+   <p id="viewInfo"></p>
+   <div class="row"><label><input type="checkbox" data-layer="bones"><i class="bone"></i>骨骼</label><label><input type="checkbox" data-layer="colliders"><i class="collider"></i>人体碰撞体</label></div>
+
+   <div id="regions" hidden></div>
+   <label class="light">主光角度 <input type="range" min="-180" max="180" value="-32" id="light"></label>
+  </div>
+  <div class="block">
+   <div class="row"><h3>实时性能</h3><strong id="fps">— FPS</strong></div>
+   <dl><dt>三角面 / 绘制次数</dt><dd id="tri"></dd><dt>CPU 提交</dt><dd id="cpu">—</dd><dt>GPU 绘制</dt><dd id="gpu">—</dd><dt>P95 / P99 帧间隔</dt><dd id="pct">—</dd><dt>画布像素</dt><dd id="size">—</dd></dl>
+   <p>播放中取最近 240 次渲染。暂停后保留上次读数。</p>
+  </div>
+  <div class="block history">
+   <h3>历史动作</h3>
+   <a href="index.html?full=1">主片 · 576 帧 ↗</a><a href="index.html?turn=1">转身 · 97 帧 ↗</a>
+  </div>
+ </aside>
+</main>
+<noscript>请启用 JavaScript 和 WebGL 2。</noscript>
+</body></html>
+

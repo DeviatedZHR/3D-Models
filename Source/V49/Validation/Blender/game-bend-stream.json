@@ -1,0 +1,23 @@
+{
+ "role": "game",
+ "clip": "bend",
+ "source": "f37315d2c7903fd71603775410fff1836ef4ff8240e9f4fc6ce8ccdc1c9761fd",
+ "model": "b20f166a55fc17569a1973e521b802e6f29e530c5a52d83b01934642c74acd6d",
+ "motion": "6bf5eb5a0a533c2157ca6b2027dd8b33bbda5820f4cf8ecb4718998ca70d3fd4",
+ "reopened": false,
+ "mesh_count": 33,
+ "vertices": 47493,
+ "tracks": {
+  "bend": {
+   "frames": 111,
+   "different": 0
+  }
+ },
+ "examples": [],
+ "frames": 111,
+ "seconds": 1.65,
+ "frame_differences": 0,
+ "item_differences": 0,
+ "mesh_shots": {},
+ "all_match": true
+}

@@ -1,0 +1,2242 @@
+{
+  "role": "game",
+  "sha256": "b20f166a55fc17569a1973e521b802e6f29e530c5a52d83b01934642c74acd6d",
+  "skeleton": "9c84e702bbc11e73621c81790df83c2d3c7262c7cc18c0a69630c20c447d231a",
+  "objects": {
+    "Game_0000": {
+      "vertices": 546,
+      "polygons": 704,
+      "topology": "7b5d55485d1ec4771e9f07b50af444c1bbb8c029fcdcbd260e4f6da76843e681",
+      "position": "9823f3751f1d852e21e5697e18424c9c0ca7131f2adf42b2e4ced9b99721b3a4",
+      "weights": "d35ba38da2fc2308d33852a161e655b7af1ffc2035519379497bbf23817e3b53",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "2465850d3f97f03a46c91f2d5b84b5c6263f94fcfd01a7642f403c840eb52fd7",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0001": {
+      "vertices": 216,
+      "polygons": 396,
+      "topology": "7d2ace8d2405032994a4e65dc956b9dc8310a88746aa7b61f8038cea5005eabe",
+      "position": "85ca36c11c5e79fa553758a1f5eb20dc53f3414dd8c577246f2bb66b699a9dc6",
+      "weights": "7acd8a22ed7693f5fe2ee6dc6fe9fb9791e7da5622b6d046e55a171807443f23",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "57b63894804dc404bc431ebc18502e96042ee6fa1680336ea298cb75379c8920",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0002": {
+      "vertices": 216,
+      "polygons": 396,
+      "topology": "aa1648fccaf354d8ab6dda34c6e6a861c63950680005487a4506067b2b8a3360",
+      "position": "81e7c49790bf62547a884cff557d0a8209defc880bf60a8b3ce7b0f9767f42d6",
+      "weights": "7acd8a22ed7693f5fe2ee6dc6fe9fb9791e7da5622b6d046e55a171807443f23",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "b499838f50e7fd4dbb579f152471043cd23d5ea67ec5b673d97533493f9b51a7",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0003": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "494307cc6c811054d40f37c6acb9096591af8ca0cff0fff0e839e90d075b8797",
+      "position": "67a8eab1b3ff42c0e26fc24c41c391bbf2ed6a0740e6316b118db2b1c0a82fe3",
+      "weights": "f7a580740098b386990a29e35823132cef64f3fb08da305140e2db2077469261",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3b5d08a3ba6521f83542769c0941c1f5562052ff21a36385e63e29051569c40d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0004": {
+      "vertices": 216,
+      "polygons": 396,
+      "topology": "6a7344134b442e61bc0d37700c618106b9735a90631e385ce0fccb36b249ed62",
+      "position": "201cb0319dcdb5eb6d5f4c2eabffadde320878beaa5c9a098552a4af02e5dca1",
+      "weights": "7acd8a22ed7693f5fe2ee6dc6fe9fb9791e7da5622b6d046e55a171807443f23",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "57b63894804dc404bc431ebc18502e96042ee6fa1680336ea298cb75379c8920",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0005": {
+      "vertices": 216,
+      "polygons": 396,
+      "topology": "eb64dc261c04d3dc6d5b8718cea29775175151eb3570cea12a99d588ae6bc4c3",
+      "position": "cc9bbb90acec40d2519a54e58d24ab6e116a26efbcad0ea7074df1273c0e5a9d",
+      "weights": "7acd8a22ed7693f5fe2ee6dc6fe9fb9791e7da5622b6d046e55a171807443f23",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "b499838f50e7fd4dbb579f152471043cd23d5ea67ec5b673d97533493f9b51a7",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0006": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "494307cc6c811054d40f37c6acb9096591af8ca0cff0fff0e839e90d075b8797",
+      "position": "4df67039b5b23a33fb5f6d6b75d162983eb112818708de4d2979e9c7f8e7dd08",
+      "weights": "f7a580740098b386990a29e35823132cef64f3fb08da305140e2db2077469261",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3b5d08a3ba6521f83542769c0941c1f5562052ff21a36385e63e29051569c40d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0007": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "494307cc6c811054d40f37c6acb9096591af8ca0cff0fff0e839e90d075b8797",
+      "position": "d11ec948c14938d7e70ce4354ff789904a97eec407d3514423852e6355bfb2cf",
+      "weights": "f7a580740098b386990a29e35823132cef64f3fb08da305140e2db2077469261",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3b5d08a3ba6521f83542769c0941c1f5562052ff21a36385e63e29051569c40d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0008": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "494307cc6c811054d40f37c6acb9096591af8ca0cff0fff0e839e90d075b8797",
+      "position": "1931c16c0ff2fd6ffcdd41fa7c36be2b74f441f104c2cbae6638547e38cb1f0e",
+      "weights": "f7a580740098b386990a29e35823132cef64f3fb08da305140e2db2077469261",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "c22755f90da88c6939521a12054acad8c0c46d53751b72169fae51cad854d1a3",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0009": {
+      "vertices": 182,
+      "polygons": 276,
+      "topology": "b6282152cf72efa4a4f048700beacea86d6a16d3159d78e66b3a3640791a6993",
+      "position": "25003d8682cdda1ad2bf6925c79d66e096f274037dbaefd7d1dc15e2e225cb77",
+      "weights": "511da602740399124673ac4cf0553235f9a27333c21f60a0607956ab288a83d4",
+      "uv": "caca967363d888331c6a1626f226245eb5a0ed460871168b83bac29f0131697a",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "377755b0e2e9b93603bb26cf21ac1ed8f793932ef843aef5cc3ccf7c98dcd299",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0010": {
+      "vertices": 10791,
+      "polygons": 19431,
+      "topology": "657d36138b754ee2dd7f9500cf89857bd011bbf1799210721ee13d7baa00cdfd",
+      "position": "8d7214f39a6e7348e5a3488befd394e1ccece1bb1d6f8288490c03c2ef175231",
+      "weights": "60d69d6138b8c148fbcf0bd9e194d7b63d37051b20258eda9f319ef6261b355a",
+      "uv": "d607e40a304b92419f3590ba10348ab7c2f273a69004019acc04731c3d252f80",
+      "shapes": "7a2168e149635e6d45ae476bd4914d1e1dd95db45fd1ff0014f4c07ef9b34677",
+      "material_slots": "5d0dcd8ee4bdf71c00000196776917c9d8f2688c0647112360ca283ff5ac9fe2",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0012": {
+      "vertices": 1584,
+      "polygons": 2752,
+      "topology": "da711dbe293219e413b7481cd1fdd6da337978228927c7820b3574bec506f85d",
+      "position": "17a7ca33a6168629437d6c61fd9c9064d39810f3d337e1d029fe72816963c009",
+      "weights": "c80cd13a8c0dd911f94632e4c838272ecf9082850d28769ad2410218089782e6",
+      "uv": "f6b21ae0980d4843d36953f00ebed0983d1a740b8fde525f4ffebd30503a9b22",
+      "shapes": "2e0aa89724847f8a87156657eef3772852a625e7c81e5b409df26b89b8cedde1",
+      "material_slots": "1cecd915c76dd1ce4cc665aa08ca165e4b38c6dc38f6e3071442835f9415efd0",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0422": {
+      "vertices": 1408,
+      "polygons": 686,
+      "topology": "b82b70bdfe7ab11cd2c84b13ce9c67b1af50ba6fa97c2d2e4264c14d6e02d0b2",
+      "position": "d3b25c9d52ac9ad20f669912f3d90d1e6e8d211eab724301b693868b9d6da098",
+      "weights": "1dc9151ad58f62ecc9b7ba492bc3d3959cf6306f6a20a9f1baf56089496ddc73",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "946319b2f718d90a2f6612721d78890886af53c6499c5d1ea9068bdcd8d8b3e7",
+      "material_slots": "41ed4b534f888f949065807d1fb8af5a593c0e52c28efe2709734317d5a95133",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0423": {
+      "vertices": 1408,
+      "polygons": 686,
+      "topology": "b82b70bdfe7ab11cd2c84b13ce9c67b1af50ba6fa97c2d2e4264c14d6e02d0b2",
+      "position": "7080c5655891898c98d43615f3675502e7f09ed26079ef25a3453f2e8394bc8a",
+      "weights": "1dc9151ad58f62ecc9b7ba492bc3d3959cf6306f6a20a9f1baf56089496ddc73",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "aa4167e816cf1453bd02154b89d8db5cb8023ec9794f2809924f69ff91809137",
+      "material_slots": "41ed4b534f888f949065807d1fb8af5a593c0e52c28efe2709734317d5a95133",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0538": {
+      "vertices": 15610,
+      "polygons": 27643,
+      "topology": "4fe7138edabadc9605841c2687b0f306278552523b7ff566f1833789b8a85af3",
+      "position": "34226f902bb4ee09be2ab3b9b9a59497dfc842dc7f2c483373715846fe3da75e",
+      "weights": "8d8c9deaf2267431355e6054b4a8249b9ca8baccd4bdda6139a0a8e9ec391dcc",
+      "uv": "55b9d63660480edfcb347b4169ad0f44c954dfaf94b7acc77134cb03acac38bf",
+      "shapes": "ea608dd581ac21fd5b0f7eb0560e58bcf8c9c2b773d4cb1b1b5cc1e7de6b2f20",
+      "material_slots": "7bb1597375e4d2d476c311702689afeacc5f474a309d91184b103d4f9c6e9802",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0539": {
+      "vertices": 1826,
+      "polygons": 3401,
+      "topology": "8295c756a447fd42b75ec10d7d3b60ddb217cf094db32a92b87bbdae22e35283",
+      "position": "22f7af77a3f842f1f3df7521ee041c9f4258f2fa929db9bb38879e9d5bb803ce",
+      "weights": "7980eb8afcc4531ac02376251ce482a7b52163eb59340cfd690cb69c1fe1a94b",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "aeb0c1c7619b17c8267b847ac6546594d7f2bdc36531f7d302feb4e6977b495b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0540": {
+      "vertices": 40,
+      "polygons": 20,
+      "topology": "8b19b95365fe95e8d25eada3ee5a4f1309cef26ce95871b83cf28bd34e008f97",
+      "position": "0553a88221cae8a71cb4133d2b6f0cc770a7971a6fc5a06574ae15530d522b35",
+      "weights": "765eb323f5d3c364c65c196db5d1dd72728f61c007e68ecdfd5039aa2703c25e",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "adf7fd3175b87b52c9dda84bc9f31ecbc80d8f56deb4954fae7c9281bcce8d04",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0543": {
+      "vertices": 36,
+      "polygons": 28,
+      "topology": "040f009fa0928c60cedbc242918f2f824cb5cbe7a442040ebba69f5030f72824",
+      "position": "06f4da415c1f53dba5e60d88c87f2e8a2f9de5ba88aea1d075c33e4b29d3aa96",
+      "weights": "73b43e9e33b19d714d165f0d3dae42b88fd880f6682bdb783b731922a6713c53",
+      "uv": "1175cadfb586b86a4d152e59a9360cdb33f873066a8751c64e31dd71d9f08434",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "994dce3513559606e361c3fef2d6aead8331620b8f082549203241bfea37ffc3",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0544": {
+      "vertices": 160,
+      "polygons": 160,
+      "topology": "22c35ce07af7250c17c5706ee50c4ec87cb90f513ad59e23c55625de99bd1fe1",
+      "position": "1b7f7c30cc7c47bff8c9a2b979b918e5cb474dc3e2811fe56140402793c169cc",
+      "weights": "83161c5062b3d18a56e7a23cef33aec05fe2ebd7873baf1332c7a71c57cc6df1",
+      "uv": "c0ff3bb4b973c48dec01468fa70c75f7cd24dec07a209287cb6bb674ce9d392c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "f3bddad547c41d0e89ff66abeefd7f3cb4670060accf9eb4e634bd85b04e4b1f",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0545": {
+      "vertices": 160,
+      "polygons": 160,
+      "topology": "22c35ce07af7250c17c5706ee50c4ec87cb90f513ad59e23c55625de99bd1fe1",
+      "position": "5aacfb3b66df2b2eadc73ed3c27afdb94700bc7cc94da2e15263b6fd36a01a29",
+      "weights": "83161c5062b3d18a56e7a23cef33aec05fe2ebd7873baf1332c7a71c57cc6df1",
+      "uv": "c0ff3bb4b973c48dec01468fa70c75f7cd24dec07a209287cb6bb674ce9d392c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "66d32e2ec88eff037b50b6941cf86f302788b46c551c90987e17ee53ebac7e9a",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0546": {
+      "vertices": 160,
+      "polygons": 160,
+      "topology": "22c35ce07af7250c17c5706ee50c4ec87cb90f513ad59e23c55625de99bd1fe1",
+      "position": "01d9a5d971a7a0f4df6e6f9caf830532c06e561a8d2863ad365986ffd29e9363",
+      "weights": "83161c5062b3d18a56e7a23cef33aec05fe2ebd7873baf1332c7a71c57cc6df1",
+      "uv": "c0ff3bb4b973c48dec01468fa70c75f7cd24dec07a209287cb6bb674ce9d392c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "f3bddad547c41d0e89ff66abeefd7f3cb4670060accf9eb4e634bd85b04e4b1f",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0547": {
+      "vertices": 160,
+      "polygons": 160,
+      "topology": "22c35ce07af7250c17c5706ee50c4ec87cb90f513ad59e23c55625de99bd1fe1",
+      "position": "f2e5952eb99b2af5b8f75d4b3bb77ffd17ddbd6f77089362176b6c2cd2f5752e",
+      "weights": "83161c5062b3d18a56e7a23cef33aec05fe2ebd7873baf1332c7a71c57cc6df1",
+      "uv": "c0ff3bb4b973c48dec01468fa70c75f7cd24dec07a209287cb6bb674ce9d392c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "66d32e2ec88eff037b50b6941cf86f302788b46c551c90987e17ee53ebac7e9a",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0548": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "7c8bca138a584c9f9d95f2f206296c65fd9392063bb8a41237e1409b70e71ec8",
+      "position": "c0905e401cb6a42f0706b7a5ceede8223136ed84b04f1e3f965ccf947a33b261",
+      "weights": "8ca3ac44059aa9792e24ec6a588305ea60f9f502471a87ed72b7fa75652554e1",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3b5d08a3ba6521f83542769c0941c1f5562052ff21a36385e63e29051569c40d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0549": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "7c8bca138a584c9f9d95f2f206296c65fd9392063bb8a41237e1409b70e71ec8",
+      "position": "3613b204d9679ef07060a454111bab7d4fc8f87b1e9fc45d2733f255f47d8900",
+      "weights": "8ca3ac44059aa9792e24ec6a588305ea60f9f502471a87ed72b7fa75652554e1",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3b5d08a3ba6521f83542769c0941c1f5562052ff21a36385e63e29051569c40d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0550": {
+      "vertices": 28,
+      "polygons": 20,
+      "topology": "473df94f7a982a6819a4462906c74dd7250ca9fba0437bdf01e90fffcee362e5",
+      "position": "7145a96abdce9c34dab1a68d77265e8692b8469cab52d36a9f21308b2b86cf4a",
+      "weights": "7acf6c2334397c6bedc98cddbc17e54d36abaccf948433cdcf5188a54e02bf1e",
+      "uv": "24e35e4b471e2176eef8cd386e7bf897ba0120512b2d909050867add8a73f6e4",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "adf7fd3175b87b52c9dda84bc9f31ecbc80d8f56deb4954fae7c9281bcce8d04",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0551": {
+      "vertices": 36,
+      "polygons": 28,
+      "topology": "040f009fa0928c60cedbc242918f2f824cb5cbe7a442040ebba69f5030f72824",
+      "position": "7060cfbabd9453dc0095124cad43afb0835f80dfb34675653bb1d383ebd4b07e",
+      "weights": "73b43e9e33b19d714d165f0d3dae42b88fd880f6682bdb783b731922a6713c53",
+      "uv": "1175cadfb586b86a4d152e59a9360cdb33f873066a8751c64e31dd71d9f08434",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "994dce3513559606e361c3fef2d6aead8331620b8f082549203241bfea37ffc3",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0552": {
+      "vertices": 160,
+      "polygons": 160,
+      "topology": "22c35ce07af7250c17c5706ee50c4ec87cb90f513ad59e23c55625de99bd1fe1",
+      "position": "3099b1475d57094588a2817c04c4560c05236193a3bd8edb061a92bc0918748e",
+      "weights": "83161c5062b3d18a56e7a23cef33aec05fe2ebd7873baf1332c7a71c57cc6df1",
+      "uv": "c0ff3bb4b973c48dec01468fa70c75f7cd24dec07a209287cb6bb674ce9d392c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "f3bddad547c41d0e89ff66abeefd7f3cb4670060accf9eb4e634bd85b04e4b1f",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0553": {
+      "vertices": 160,
+      "polygons": 160,
+      "topology": "22c35ce07af7250c17c5706ee50c4ec87cb90f513ad59e23c55625de99bd1fe1",
+      "position": "9df01310eaf464687443c151682822b117f51e557963b62d118b1a7faa5d1e02",
+      "weights": "83161c5062b3d18a56e7a23cef33aec05fe2ebd7873baf1332c7a71c57cc6df1",
+      "uv": "c0ff3bb4b973c48dec01468fa70c75f7cd24dec07a209287cb6bb674ce9d392c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "66d32e2ec88eff037b50b6941cf86f302788b46c551c90987e17ee53ebac7e9a",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0554": {
+      "vertices": 160,
+      "polygons": 160,
+      "topology": "22c35ce07af7250c17c5706ee50c4ec87cb90f513ad59e23c55625de99bd1fe1",
+      "position": "454050b1ef7c114941f61f89e56ff384677784e7ae0ad1174f6590a18fa132ac",
+      "weights": "83161c5062b3d18a56e7a23cef33aec05fe2ebd7873baf1332c7a71c57cc6df1",
+      "uv": "c0ff3bb4b973c48dec01468fa70c75f7cd24dec07a209287cb6bb674ce9d392c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "f3bddad547c41d0e89ff66abeefd7f3cb4670060accf9eb4e634bd85b04e4b1f",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0555": {
+      "vertices": 160,
+      "polygons": 160,
+      "topology": "22c35ce07af7250c17c5706ee50c4ec87cb90f513ad59e23c55625de99bd1fe1",
+      "position": "624eec4fe6f8ecfc55b394f33f7317c53f3284739dc9a9ab309e26854a78831d",
+      "weights": "83161c5062b3d18a56e7a23cef33aec05fe2ebd7873baf1332c7a71c57cc6df1",
+      "uv": "c0ff3bb4b973c48dec01468fa70c75f7cd24dec07a209287cb6bb674ce9d392c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "66d32e2ec88eff037b50b6941cf86f302788b46c551c90987e17ee53ebac7e9a",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0556": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "7c8bca138a584c9f9d95f2f206296c65fd9392063bb8a41237e1409b70e71ec8",
+      "position": "17250b2ab899bbe86f6f0ba4b8b4cc0d1013a70df5ae9f92b03e9ee1b3118bf9",
+      "weights": "8ca3ac44059aa9792e24ec6a588305ea60f9f502471a87ed72b7fa75652554e1",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3b5d08a3ba6521f83542769c0941c1f5562052ff21a36385e63e29051569c40d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0557": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "7c8bca138a584c9f9d95f2f206296c65fd9392063bb8a41237e1409b70e71ec8",
+      "position": "c6385934e851c5c5e07eb3b0b2cf6664f072a7b09a87fe08a7cf4949afa8878d",
+      "weights": "8ca3ac44059aa9792e24ec6a588305ea60f9f502471a87ed72b7fa75652554e1",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3b5d08a3ba6521f83542769c0941c1f5562052ff21a36385e63e29051569c40d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0558": {
+      "vertices": 28,
+      "polygons": 20,
+      "topology": "473df94f7a982a6819a4462906c74dd7250ca9fba0437bdf01e90fffcee362e5",
+      "position": "c6e595ed6d184e6aceb789041419420dad9f660eea593f1d74e8233758ec8833",
+      "weights": "7acf6c2334397c6bedc98cddbc17e54d36abaccf948433cdcf5188a54e02bf1e",
+      "uv": "24e35e4b471e2176eef8cd386e7bf897ba0120512b2d909050867add8a73f6e4",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "adf7fd3175b87b52c9dda84bc9f31ecbc80d8f56deb4954fae7c9281bcce8d04",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0610": {
+      "vertices": 312,
+      "polygons": 290,
+      "topology": "78a0128ac4ef00ed7e221b94b1384a323dffb5b84a58b2aba983fe4fd79cb5a2",
+      "position": "0c1aa1e21b1c8bf1cf8f02dc2b3bbb082bf8778da77bdace29ab1450a4f4c18f",
+      "weights": "e850178489326474b65d97ab19e8d792fe1f60c8c702b766d9ce9f50a225b2fe",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "2646d29cc7f87c9c1c83aad5c72019ecc87213aa5a40dbf6f894f69b75c685e6",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0611": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "7c8bca138a584c9f9d95f2f206296c65fd9392063bb8a41237e1409b70e71ec8",
+      "position": "48cd65e37a6f6bce660b327450a93ce3427cef2a3e39a042c0ccccc7ba70f631",
+      "weights": "79eee5b5fced16b061d86b74c3adb93820beaf2b1291a5cdaf64456fc03d0690",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3b5d08a3ba6521f83542769c0941c1f5562052ff21a36385e63e29051569c40d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0612": {
+      "vertices": 218,
+      "polygons": 358,
+      "topology": "9eda6bffe3f1fa1d21d7e915e7f53d200ff74085f6f22c34f0a77a3e7ce68b4d",
+      "position": "5b12313eccb3c8732c47ed043881277f8afd515e9cce7b042d0e0f693619f971",
+      "weights": "e3fed7a2fd279063b36bee92fbcb56b5c48a22a2cbc2b077cc7e8513ecc7e7b5",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "e59ee6e030b9080a4e2859f9eb37e595cdb3393c4f70d3553d75ea62a73b8d1f",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0613": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "88e946d07c0e7c3a8fccc590ad0be47bb707c4821d5c4d28414386309e17324e",
+      "position": "5c956ca5f89e44815a14cb3871d710abfab7fc11297e368b94c921947430430a",
+      "weights": "5822b8fcd36253d7f29af5eeb52b406b9715fabe91d4a94827e59f99ba184fca",
+      "uv": "98c77d1272118de6701892ee2bed4a444af4c97f3113130751ccf4299c3ced06",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0614": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "ef565436b293c3da0d8801e50baa42524af256489e193ba30cc0f4d4c9032a4c",
+      "position": "6523d636604d980ece5fff9c37cdaef0c47158d7ebe31eeb07d8e1a7dad66808",
+      "weights": "5822b8fcd36253d7f29af5eeb52b406b9715fabe91d4a94827e59f99ba184fca",
+      "uv": "43fa55c0e3cf565fe13c320d60d4f6c153f3a20a5e3d21374100adb06cce3b87",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0633": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "2eb08f4483f6c4e27ccb6f1ccd44acf3fa56c7ba8bf8dbcbbb6bc4c64167c9d4",
+      "position": "f27d9551ca1109beee231da826568e110e73550bbc1161151bf223bd26a29a72",
+      "weights": "aacb89f24b52961b1eb31e1b451d10d800f8392bd1d53bfef8eaf39e9e3eba70",
+      "uv": "7adbe3401d84d27059b0836bb6cbefd084bc032adbd39dd881490dc2fe0f6044",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0634": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "32790cb218607ac5237b0c0e5c1fa72b1a8483ff136e07938bb391a08a2e2bf6",
+      "position": "0969a776bbaaf443ae2f4874f8a9153b0b9dfaf0c5110fb198b1308f354fa0e9",
+      "weights": "aacb89f24b52961b1eb31e1b451d10d800f8392bd1d53bfef8eaf39e9e3eba70",
+      "uv": "357dd328b2b6961b7d0205f40f2192b89d42dd9f2499eaf8f1e7754ae4d321df",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0635": {
+      "vertices": 219,
+      "polygons": 359,
+      "topology": "df25dd673eb0a05d8ca0f679039ddefd3c395383469bfa4ece4efb7c98049248",
+      "position": "03127a01c629665a904a70192906013ba785f1f87d5a7bfb9fa50db1df8c4a31",
+      "weights": "b3df0f00b931ff4c2a7bb30c08239d058cdf6fed1d703998437f2abb53bbc6d3",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "586ea0b483a9f3a2a37976e08d9c4a2b18f03e987fbe81fcc7e57e78a708f72c",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0636": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "9a4e59ee95103fc2831b7514a11913034d2d303ed4a01e47f2067b97055d586b",
+      "position": "6894f4e59958fdd0474af6db4329d4b8dbc583ad8cd61b2dbf746cc064201fe5",
+      "weights": "b60019ce11c6d020e30a7973439bb2eefb29c816af330aa5094b8ab8c6570155",
+      "uv": "597194fbf18040946750d4ea489af3c380493697b3304b2804d0f681da212804",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0637": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "ff3ff39b018da5f77d7abfdee8075efdc2c049b01d7000a549e6d7519d4a20a1",
+      "position": "468045febe4be8a561d8baed55e9871e98522370240717ae556b532261e344c4",
+      "weights": "b60019ce11c6d020e30a7973439bb2eefb29c816af330aa5094b8ab8c6570155",
+      "uv": "d29abe2cad54f487837e859cb257b4684a189f5097cb587e02b85cb5abc18866",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0656": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "a6a17097b9759e97b504fecd867c4b7f3e5f474cde599addd2bdd3cad4d7b033",
+      "position": "690cc18091b5e73c94d5488636c3599b1072eaa62280e092b5ec08b2d88f44ab",
+      "weights": "d2af9c2f2c0e1f91fb61eabd687eb0c8edbd3d93a908f0b5312725c3091dccf2",
+      "uv": "4fd1f124bfc28f89c752523347d3e8a57b29dece488c20c89c048a3c4c4348ae",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0657": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "5b14053fb0dea0e96158367b4ae0092d257147f92b8903c5b5dac00399f5191b",
+      "position": "c2e610c1a38c7f2feca086f970a20505a5e0e1ed1c700adccc436fcbcd37e56c",
+      "weights": "d2af9c2f2c0e1f91fb61eabd687eb0c8edbd3d93a908f0b5312725c3091dccf2",
+      "uv": "1b180e5d58b22d636e977152dbaa9d875e20e63d53f0f33ae3480913b2c6bff4",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0658": {
+      "vertices": 219,
+      "polygons": 359,
+      "topology": "d5a85adb23a13ea8838ba6902d65efdffc2dac9a75ce476632317c888a7c1820",
+      "position": "63781dbf25fe59fd8aa677fc1802d7a870e3b3a5b2fefcaffddec5441972eaae",
+      "weights": "95be5de0673ee27d2cfc2afa19ac2c163c61d0b0a64d97eab3fe43a7e0f00a43",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "586ea0b483a9f3a2a37976e08d9c4a2b18f03e987fbe81fcc7e57e78a708f72c",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0659": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "646aa95efe1c38614fa9e8a36f4e209631243c56ff0d902cd6027c50f855f7a5",
+      "position": "4d4fd4176083564038e62b9c37b3a444d0e6673643c8e643427133a6baac2da2",
+      "weights": "5822b8fcd36253d7f29af5eeb52b406b9715fabe91d4a94827e59f99ba184fca",
+      "uv": "e33fed40713dcc17a872ea097fed66c696eb4090a081de86da43ab5935aa842a",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0660": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "889a31d5f1c3dd4519b5268a632e727fd73cb87bd93b2e3e92a019fb85f033e2",
+      "position": "2683024dc2e5d65f784e21bb59d21f8391551af38da62b43952a36afcd46410b",
+      "weights": "5822b8fcd36253d7f29af5eeb52b406b9715fabe91d4a94827e59f99ba184fca",
+      "uv": "eff8ebbab25e82dcc348bf83e061f18d88be0427b71db019038822e867ba2b78",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0679": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "38062bfe6ea867fc152b01e106ac5e0a52db3bf99f806bebaa7233c6da3c6d5f",
+      "position": "fd283d2324d87dc7cc1f00deb54184a9c760e862b5ac85096f9d5b7c2d52c6a2",
+      "weights": "aacb89f24b52961b1eb31e1b451d10d800f8392bd1d53bfef8eaf39e9e3eba70",
+      "uv": "3af2c365101a5258a8402d553199811f716af3a727e73e9d87417d2c2a79288e",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0680": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "f42c9e62792146124740b20c4a73a31a19fa9b063acfcec6284990ea904a573e",
+      "position": "507b4d53aee5b6d061cf12e90ee08a72807da755273a8eab78a4d508a21e5862",
+      "weights": "aacb89f24b52961b1eb31e1b451d10d800f8392bd1d53bfef8eaf39e9e3eba70",
+      "uv": "e1580f261d76c3197d236f29606d0127510e3641fe75a84947a313b77aa0746c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0681": {
+      "vertices": 221,
+      "polygons": 359,
+      "topology": "3745e96ae02a8c1fead11c9b21808cd443056b0edc3957b9faf3b7e4a0cf1582",
+      "position": "a6973654ab50937d25560c031e663d6f88d74f65bbd17f42aeb85e0f1d7f53ec",
+      "weights": "77ce1d1c43b71c15ee92b8c056ace75722ced44226e7a1ea0a8d8b6c09497c49",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "586ea0b483a9f3a2a37976e08d9c4a2b18f03e987fbe81fcc7e57e78a708f72c",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0682": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "1be27fafd1bcddbce97c281e044185f5bb9daa2a9f50ca526590f69553e31bbf",
+      "position": "cdd063141f3faa3f14c6b64a463a6c537157015c543a9a082d20f6af59b4035a",
+      "weights": "5822b8fcd36253d7f29af5eeb52b406b9715fabe91d4a94827e59f99ba184fca",
+      "uv": "6412807a35606458303e78e9862f36e65271a31fa6c0a778c08ff20ac5421662",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0683": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "5a478a04636b38d3ef24efc3e88f364066da2b47ba14ba8141c9142349e5703e",
+      "position": "a956544d9fa3222798faa7b832b5c936f57297222f42fadeb6d013528c41856f",
+      "weights": "5822b8fcd36253d7f29af5eeb52b406b9715fabe91d4a94827e59f99ba184fca",
+      "uv": "9505a073e91b89b7d2ef48c4919b6db9d9c0ebebf850b6505291bcf682e9a841",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0702": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "1da483693cfeee7fd6f830d1bcee3c4cbdf4c7892ccbec8a065d6844eb791d91",
+      "position": "cf2c7b78ea5b03c8e149d71c2c12b2ca01320919d23b104fe3d38aa1fefbbbd2",
+      "weights": "aacb89f24b52961b1eb31e1b451d10d800f8392bd1d53bfef8eaf39e9e3eba70",
+      "uv": "90e7f61e852e7e0f620a0228135c6b65a3a08aad0b7e6bd833f59e2dd4b61fa4",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0703": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "478a7cc3f1b4270b2db0e2222c0f79328dd4dbe9b1e560fca68ad5dde549aec5",
+      "position": "d8e67c24422b408e6ca3d6bb9f2974f08dbc54f6a5a76ecf279d703c9ec6de29",
+      "weights": "aacb89f24b52961b1eb31e1b451d10d800f8392bd1d53bfef8eaf39e9e3eba70",
+      "uv": "54b27388b5436f843898d7429bcfc18d541abefef26aa51a45b01dbfdb6e1da7",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0704": {
+      "vertices": 218,
+      "polygons": 359,
+      "topology": "e90a5c5ac190be091638c27f52c652ec0f939db238f5ad5fb6251c9c01435291",
+      "position": "78ab23f83d9153e1f810cbdc1e162cf4e1a88d7abbb5fdd535f259095704d684",
+      "weights": "f6cc9dc399dab22d2b7407a681d8ebf2985196e086cfd07cfd3e3cd8797198c5",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "586ea0b483a9f3a2a37976e08d9c4a2b18f03e987fbe81fcc7e57e78a708f72c",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0705": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "d9b7dfc60ab27916d5a5b65cb5730ed5d2f46fbeae53542f28b39c64c7d591f3",
+      "position": "a8dcaad1af9b2629e45f64a01e21e97061bc93d213f5cae965edf11c7d180570",
+      "weights": "b60019ce11c6d020e30a7973439bb2eefb29c816af330aa5094b8ab8c6570155",
+      "uv": "8559359e1b5ec61198d81e06f79bccf8905f9e8d7b6954d519d28bc37e9a213b",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0706": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "571e28c4171b7980af9429e8d6dc35260b94e5c5fef87956d426ca319e6d1283",
+      "position": "926507ecf1a55819f1d4aea397a560d47c30ddacb99cb8752029834d7277ff77",
+      "weights": "b60019ce11c6d020e30a7973439bb2eefb29c816af330aa5094b8ab8c6570155",
+      "uv": "f2eabdaf680a0f7023a253c6995cd001860757e1c20b371f8976bba809a1d5c6",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0725": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "d27980b1886876138d448cefd9b1d3b5cfbc6b568d8a9ace79da753cc4600bf7",
+      "position": "4979fa508612e54ac763f0d795b6e8a80eba5b7d2f4bfac518af479983f28cb6",
+      "weights": "d2af9c2f2c0e1f91fb61eabd687eb0c8edbd3d93a908f0b5312725c3091dccf2",
+      "uv": "3e57e1aed221245a1da33f53ca5d53e99757da0c144088798945314ec0236c05",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0726": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "1d1f194a3df9811c119f10306efd2273fde84aff88cd54f6923e0255b7ac8a32",
+      "position": "393d0507394e0c929a8d6b4e486eb07116be6eec8d0a26660ecf65a391e09274",
+      "weights": "d2af9c2f2c0e1f91fb61eabd687eb0c8edbd3d93a908f0b5312725c3091dccf2",
+      "uv": "8d993db7278f385368817a3d75bbe55cb225a5b2e912722cb43dada083fd1dd9",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0727": {
+      "vertices": 312,
+      "polygons": 290,
+      "topology": "78a0128ac4ef00ed7e221b94b1384a323dffb5b84a58b2aba983fe4fd79cb5a2",
+      "position": "11f6f0a009419dc4aad320ca234bc04cc3b25f0297fa844e4f4ee6f77ffbf37f",
+      "weights": "e850178489326474b65d97ab19e8d792fe1f60c8c702b766d9ce9f50a225b2fe",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "2646d29cc7f87c9c1c83aad5c72019ecc87213aa5a40dbf6f894f69b75c685e6",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0728": {
+      "vertices": 10,
+      "polygons": 16,
+      "topology": "7c8bca138a584c9f9d95f2f206296c65fd9392063bb8a41237e1409b70e71ec8",
+      "position": "94f363d1e33387f43fcfceab9c3f3f9721e0933442dc743feda86fe62de95e99",
+      "weights": "79eee5b5fced16b061d86b74c3adb93820beaf2b1291a5cdaf64456fc03d0690",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3b5d08a3ba6521f83542769c0941c1f5562052ff21a36385e63e29051569c40d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0729": {
+      "vertices": 221,
+      "polygons": 359,
+      "topology": "5e53e69c40dde7d1508480a15fe2b0872fa4fe0cfe90edd593e508bb1c7b869c",
+      "position": "d7a39bb792ad0064ed4bded0807f71d16bcf57d32c50ab8c8a361c2eeef660f4",
+      "weights": "f91ec046bf1ffa22c9ae482db792aff77dbe7c515d04cb00f6351a92eb0326ed",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "586ea0b483a9f3a2a37976e08d9c4a2b18f03e987fbe81fcc7e57e78a708f72c",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0730": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "90db8d4df15aa9713f42dd40e1ece6a8a17930a6ec02d8d7ba0cd79e1ba1a0eb",
+      "position": "299563a969ac08ba9a6a1089891c736aca5ab58ab3ef44b620bc0e592cb43ea8",
+      "weights": "cc9e9e013f28e0c7a54dce385ccdca20c5cdb794b5ef5b60ec885f13fa18108f",
+      "uv": "03b8c9407168fe3d2e1f9f0d557225e1f0b05b3bf1f211e085790af93cbf0d16",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0731": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "28309c59c8abe8f01ba46ad298a5642311e756bfb14d05fce7791508cf17e56e",
+      "position": "e55effad0a12a45a2c82bee470d066e836e9faab5a83f38ae78f3b8da10e4ac2",
+      "weights": "cc9e9e013f28e0c7a54dce385ccdca20c5cdb794b5ef5b60ec885f13fa18108f",
+      "uv": "31c1f9ea684d7ead2911228b246585ecc91cd6050c466c7776e78507879f4c7f",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0750": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "2522bfbd9f2486035e87b51b3b35fb24594b1d00674c13a0ba6556e8fc12f076",
+      "position": "b91a3d27b765265c1061872b6fed17d896905a08c85b64cb51aef503152842dc",
+      "weights": "c3b05c75ec2b95adf159159cca0cc509db48573cdda2a65a401dffa3715d9ad8",
+      "uv": "d52294340a3608d65252a61813c5c94f042ee6f8d9f0b94a4b8f37eed2b84150",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0751": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "931f6faedcfa4c178287092f1f40713b12ab78059ed67774215bfb412c3e50e5",
+      "position": "8fc3bac3076aac96664659f2425c64abe5578e5406e65e0dd2485eb24add53b1",
+      "weights": "c3b05c75ec2b95adf159159cca0cc509db48573cdda2a65a401dffa3715d9ad8",
+      "uv": "e2cd687e064b94eff59ba3a7994f4397885ec44dd1378f8bf73e250b7046b60f",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0752": {
+      "vertices": 222,
+      "polygons": 358,
+      "topology": "a6a8beb28c69c990558a40edaf21060a92bbf55b2cf6dc9c66f6d4680f6f34b5",
+      "position": "f36bd74c0a103a09dd9fdd837ddc0d80c079440d83e8be744b6a3c0caecf3d64",
+      "weights": "aad05f1f087b5b3fa80f748c01cfc7243fbe784dea50f46ec19488aa767b912b",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "e59ee6e030b9080a4e2859f9eb37e595cdb3393c4f70d3553d75ea62a73b8d1f",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0753": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "7856a18ed4f3550df125541acc943d3446361ce51f5aee5f86a24bfff9b51422",
+      "position": "21353979a34dce9c1207d9020e7d64320fbad4b6fe7e87c611f09c38f7abc23a",
+      "weights": "60f62f5ceefb51568b60ecf0cc17bf3b427dee057eca5223ce7dbf98ebe9dc6f",
+      "uv": "5f4d65df1720ba3a6c20a232014bc82728ec45d30cff3f7444824fab3dd4555b",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0754": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "abf1987f2b9c5c8a1a8af12273b12a78a49e6ce09b7335dd2de5cecf56317e5f",
+      "position": "4c838362e5d4cd1c4efe3d048e187602f51fa9e29fd440b2235a9a0b56f75bb5",
+      "weights": "60f62f5ceefb51568b60ecf0cc17bf3b427dee057eca5223ce7dbf98ebe9dc6f",
+      "uv": "733858683090453ad4b336c9a3b7a28eb8a37342364bfe8172da46d33b3a79ca",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0773": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "c83e5825b164ece697e72a1873c039ff4aae00083334142dbd4cd3a91f5f6f70",
+      "position": "3ee08c5f0018642f8c7f2687618991fd068ab2434466225b9c1d8e2d6abd535c",
+      "weights": "187c4d63ed1c5bd53d03d1f7fc2fe5e7ed6e42e9719feee53d45b9b3f798c056",
+      "uv": "e4fcf5a12596f76c9b8dabbaf388968c94ce0783320b10abc212a94a4e8c25ef",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0774": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "f4dbffceac86ef77f6c6ec2f29be8ca426ecb84819cff0111323676fd103191d",
+      "position": "739295b77f027dc4955b439e7f1d74a41283b99410edb01893cbd55f38d0dd1a",
+      "weights": "187c4d63ed1c5bd53d03d1f7fc2fe5e7ed6e42e9719feee53d45b9b3f798c056",
+      "uv": "69aba0d8890364b2981c1ed7682c6b6529c4f23b40d4bcd374c1282b97f4c564",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0775": {
+      "vertices": 220,
+      "polygons": 359,
+      "topology": "f450362d66ac695fc9619ad5e70c8b039a86b6ea1f91c2cb9978726f2ec37c0a",
+      "position": "0cfd2fb1a6778976e0ec833ef48e6da17a50ab351cdc7d889e8e666469ac1bef",
+      "weights": "080ea9e063bb28455ec80e03d2b1b4570a15de88d3c57191691b3130b323e38b",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "586ea0b483a9f3a2a37976e08d9c4a2b18f03e987fbe81fcc7e57e78a708f72c",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0776": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "ae8deda1ffeca5330d205e7736757399c4ab0356d28cb367f88cbffa7768ddbe",
+      "position": "dc630c3dc291fe0637a1efddbf90db5fbf6e6c3d1d9b56e87750d2401fb0fa4b",
+      "weights": "cc9e9e013f28e0c7a54dce385ccdca20c5cdb794b5ef5b60ec885f13fa18108f",
+      "uv": "1c9f3d9cfb165ddb000927493440142cec40842e853cde66b8a165b0c0890f39",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0777": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "8167f1bfc465a514d8ca0461f89db6326eaa5619d26683053b6e3f6ea21ea59f",
+      "position": "5c27638b66b1be45c5e72c69da846445e32c74b2e7aa273c0cc405b38043d17f",
+      "weights": "cc9e9e013f28e0c7a54dce385ccdca20c5cdb794b5ef5b60ec885f13fa18108f",
+      "uv": "3d64d6a0eee5db45cb127a08051c310edbe3916614592a8e5f94d2e7f80698b3",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0796": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "673a6415a88e3f63828e141930d12504c24c04c3dede83a09ca496885935d588",
+      "position": "9210273e1f1d535b0302ef687fdecf02dd554d769e62efbc2ed9038cd1f97013",
+      "weights": "c3b05c75ec2b95adf159159cca0cc509db48573cdda2a65a401dffa3715d9ad8",
+      "uv": "d8f151c7e94e431a42170510445bb578ad694efd873f4b86183988613f45a092",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0797": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "8fd5daa34f5d0a3286b7c9da45f27e8dcc5bfe59a34b441bc8ed418065e2ccdb",
+      "position": "cab8a88815bcf1eb8df9083c0a701254903ed5e3304cb42b4051a682e4b9bf05",
+      "weights": "c3b05c75ec2b95adf159159cca0cc509db48573cdda2a65a401dffa3715d9ad8",
+      "uv": "f9f8d71166c5bdd7bbd1c862bce94862a689d91b07b9216ff031eeb7e8bfb303",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0798": {
+      "vertices": 223,
+      "polygons": 359,
+      "topology": "8c8238dae7dd2d45c9ed90cf5637b170e3f71a90eaab51da96e455fdf973d1b5",
+      "position": "5c393321446363b749376132be0f4251385dd67ffc1ecdd48758437858659008",
+      "weights": "87163f779795722e01b3f8ae502de9a7c00b447e160246986650e3b3c65df0c8",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "586ea0b483a9f3a2a37976e08d9c4a2b18f03e987fbe81fcc7e57e78a708f72c",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0799": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "b08caa798870c9fcf613b16ec6bbf26d6f22dc3d6ed63fac430d08d978b249ea",
+      "position": "50b9b3d6e6244bd6fba8cbcba8d2782758f4a6b509671aa2f3e46e5b784b5d7e",
+      "weights": "cc9e9e013f28e0c7a54dce385ccdca20c5cdb794b5ef5b60ec885f13fa18108f",
+      "uv": "5601259d1dbd3b719015fca9f252f886111cdf19178b07096285db8be866e5c9",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0800": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "e8374c9c93d7f035440547674d149955844ba7ceb8fb10f0f1b24376faacd177",
+      "position": "b933ae0d66724b6b1e41f23ecab8cf5cef446e31b29e639025dcd0a0b41d4f94",
+      "weights": "cc9e9e013f28e0c7a54dce385ccdca20c5cdb794b5ef5b60ec885f13fa18108f",
+      "uv": "37e68afe7ed650cfe584e5b449510da0adbb26d670b2bd0f50d27618e6db9ba6",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0819": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "33444070574ff08b56655d7f207e4bddc5c1b29f96a0526dcaf328b362012434",
+      "position": "db91460ed6a4a19c3599614457a3bfddb9b5652b7319d86e9bb7bb10f73f8e93",
+      "weights": "c3b05c75ec2b95adf159159cca0cc509db48573cdda2a65a401dffa3715d9ad8",
+      "uv": "36bdd2867e90766615c24fd08a5a6cb444c91b1fa7b8d969ffa36c7ae730766d",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0820": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "1c35069b313532d7d3dd5a92159da5971961550ff84cb22afbfb7bb8999248d8",
+      "position": "669fbfb293b1f89ad5f264384f3a789540bdedce90ce34b78315c7540743ab8c",
+      "weights": "c3b05c75ec2b95adf159159cca0cc509db48573cdda2a65a401dffa3715d9ad8",
+      "uv": "1eaf5d0bcf40aaabcf237477644b0f6b3c5bd3256f86b49215f22c54418e5c01",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0821": {
+      "vertices": 218,
+      "polygons": 359,
+      "topology": "325ac75b062c18b0b830c0912d73a0ec2b83ad03be26c39a466344f1bbe5cee5",
+      "position": "b76ff4a8dd336b0f208a5b64b70deb694f48a2c9ffac981d1457d1f1e4b7a944",
+      "weights": "aa3c12a2f1e2a098ec54ad5d5bae2b25261f81c3e3a0cff291c822e4b8e1f75d",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "586ea0b483a9f3a2a37976e08d9c4a2b18f03e987fbe81fcc7e57e78a708f72c",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0822": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "39e8514da5ac6212a4482caba077d11d7a5c1d9fc4dc94d86d52d02879ba1de1",
+      "position": "907e06b2f74b8c945f075cb0c42835d2d2b7e9e9666c14cade6da38a2756ecdb",
+      "weights": "60f62f5ceefb51568b60ecf0cc17bf3b427dee057eca5223ce7dbf98ebe9dc6f",
+      "uv": "f6d96725a37ecffdee7aaf07ea025897a4ce7a1b0da37971bc10d5bdcdadb5b6",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "37707d9406f943c85bf195f6d8cc0d36d4f47bebdb7b92debe6228864600dadd",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0823": {
+      "vertices": 54,
+      "polygons": 94,
+      "topology": "79c29d3c6e927870f4abc6aebc02648b5270d12df5cd038e488e7ea813d86172",
+      "position": "3a689264cf1bca9311128d28fcaf932aa15593662c7a5204128fa81381d9817a",
+      "weights": "60f62f5ceefb51568b60ecf0cc17bf3b427dee057eca5223ce7dbf98ebe9dc6f",
+      "uv": "447474fba4da3db75cbab530be78a26a93e6002ab4b674793bba555feb7a6504",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3d59f4353cd1b495c59ba9c03ea43473ebc5000c4ad5789587720b5b4fcb176b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0842": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "477f9a67dbeb1c3f1a14980712ad35a9c182014f651b08ac337f1275c4bda226",
+      "position": "f07c757fc7d75f6f600842390029fb1c80d966a395aac7cb36dfa86951a6203a",
+      "weights": "187c4d63ed1c5bd53d03d1f7fc2fe5e7ed6e42e9719feee53d45b9b3f798c056",
+      "uv": "937e0438954ff87520c39fc2e7f90082d97220a8402afe040c7bdb2eb47ca57d",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0843": {
+      "vertices": 34,
+      "polygons": 54,
+      "topology": "f0e6a50d0261dff8f7a7ab0ffed05030e72ee33a4a1db3b51258990f2a8e6588",
+      "position": "1b0038b0d0284e8165cb62f6c23e494ff0dfa8c34472cd6632aa6596b02fede0",
+      "weights": "187c4d63ed1c5bd53d03d1f7fc2fe5e7ed6e42e9719feee53d45b9b3f798c056",
+      "uv": "ab702adecbc6136fc426ec392452ed461c2e6409589f3d79788092bc57c43177",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ce752512890e53d3b3b9743e9a3b06d397f665c0a1dfc795ec5e6f1962847e27",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0845": {
+      "vertices": 112,
+      "polygons": 163,
+      "topology": "21466dfdf91aef4f15139861c0b752f458033cabc2ef27bef09eefa44dc81d2b",
+      "position": "60bec5d2ca284573746777a58fcd484014241035ff861471c36a8f859c0ca8c5",
+      "weights": "e7166f84e84527b0c0323684986a10055633098909d6f6cb506c1d82d62ea79e",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "971826c034267f9977d6d6a2c6c4d8ff57531023cd5af0cad706f7b5515c581e",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0846": {
+      "vertices": 256,
+      "polygons": 256,
+      "topology": "8e54aab9182f5324c9112346a94ed35c931ec693a5ace4b5764c5c2334d9f3f8",
+      "position": "b685a18eb730442301cf24af834356f278399e9572fe2a2d8ad9ccd00d3e98f3",
+      "weights": "2f9b85b02c783760f2f2649b707ee9706a702a068b3b8d2ccb57afe42b16309f",
+      "uv": "fda22346a266ae4a11ea3013d2d98c6ae06169b87405bbf5d74ac0996c38bf44",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "91049c82b31b3a74b949cfc7f664e3a49e26dde5429ae30e38e0419f78d2b089",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0847": {
+      "vertices": 256,
+      "polygons": 256,
+      "topology": "8e54aab9182f5324c9112346a94ed35c931ec693a5ace4b5764c5c2334d9f3f8",
+      "position": "3070bc8725d0d02c74494a986f7bd814e01b6383fc0b5fb67e384173d6835bfb",
+      "weights": "2f9b85b02c783760f2f2649b707ee9706a702a068b3b8d2ccb57afe42b16309f",
+      "uv": "fda22346a266ae4a11ea3013d2d98c6ae06169b87405bbf5d74ac0996c38bf44",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "91049c82b31b3a74b949cfc7f664e3a49e26dde5429ae30e38e0419f78d2b089",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0935": {
+      "vertices": 270,
+      "polygons": 465,
+      "topology": "62f69dd4b42663ffdaf4e90d8e7ee46fe77d8e159f81f4ab5483ffa8acebe695",
+      "position": "2fea1a786ac59fb0a2e3165054546641d767bd897288381c0a24c336ad9a06b0",
+      "weights": "cfc219517c7a5ad3b57ffddbd282f99adedf52b2f877f281147f3cd306e2912f",
+      "uv": "005e2390d59da65ebea31c50d3de6deb7e43b29c26d11e3a9c75390db3b0b499",
+      "shapes": "f5b3eb96a99514a24d318883e8ba31d1db3002e94763f4930345c3bd20d5de16",
+      "material_slots": "97beddb3c014e9700d35fd6ec2aa9f0be9871b8714165141ae5c22e52ad1758f",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0936": {
+      "vertices": 270,
+      "polygons": 465,
+      "topology": "18e0f5df0e15d14151645a7a0a22618707d6df97c7cc62a4cede294538fe4a6c",
+      "position": "087d520dc0783910502cf1e6515770397aca52f2f75f6a49782a97da83d732a5",
+      "weights": "33b56e348eba68c8252573cf230efa03737715c0ff5563cd67b13f234cded364",
+      "uv": "a5b3ac69a444bcfeb6d12c88dfda88dafecae298305d4fb9e1e2e7cddf3c7987",
+      "shapes": "dae52d4f6d110fd28e81100ffad80753f2030d2a074f8dfe50f454b076b4c52d",
+      "material_slots": "97beddb3c014e9700d35fd6ec2aa9f0be9871b8714165141ae5c22e52ad1758f",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0937": {
+      "vertices": 1195,
+      "polygons": 2002,
+      "topology": "ae7fb4bf89d6cbd63490d3a78319c4fa16b0f21ee006b485811a711219dda485",
+      "position": "0634fc9285026e5e5ae6bc04892a56d7400e642ebe82ce24ef7115d24465764d",
+      "weights": "7733f475ce5ee8a04d3684e6aa60b9aab4194e85630fbadff974ccaf3d7426d5",
+      "uv": "d7084c782557cbdea37a88392d3d5c28646f54fd7359ab48c8d07a5d929978c2",
+      "shapes": "e78e25dd20a95ccdf2ccdc43aa9d87304ab536c1f871fab0ea5b67f57feb6308",
+      "material_slots": "e222170293df34b0e70597ca2c2601743138f299c76473344da80d60f78a64cc",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0938": {
+      "vertices": 937,
+      "polygons": 1587,
+      "topology": "50f16b15f07e9314f11e14782b8954d84cf190a090eba32baffe38726f9df394",
+      "position": "16d4e4451f7c1cb7aa1a021783d758f24b938acbc55ef0a428d55b2cde121211",
+      "weights": "f5ead209f5215bd6ce8f54c924d32359f3f60b74d31a487e06393984e16c5a80",
+      "uv": "3ca6712b6855b7bfec9602bc8726686791b4436699069d129c42e269ff443945",
+      "shapes": "396ffcfa22e26e5aaa6ef0ed110a01a229b89c9de5b84095f18efb041fd3e996",
+      "material_slots": "727a2cf020f62bcb52c6ef1e3ec7fe46c34591040b1a10dadd58996a2ffa97e0",
+      "modifiers": "b551aee5965a78de5953e8b804fe8386b831be8af280ef4f685aab29ba3c1117",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0939": {
+      "vertices": 924,
+      "polygons": 1573,
+      "topology": "8a945fc2cd403047235bb367314c060be9369e41d0d758fd062e4be7d81c7cb1",
+      "position": "732b368a2f0a21fa2adbea09fe9b5b6154d25fb33eb4ce2c2581a46d27c278ea",
+      "weights": "9322c306285b804817f388577b7f82628b402ed0358c0181e51e5594d1f8cd1a",
+      "uv": "6ac0658f055bbd13052157759780a191fb57eb499a3fd8d0ed379cc9bffb1cf4",
+      "shapes": "a1f157590d77131e80b75a1eca90fe9b00411db2ddd003f8eb366cb30807c0a7",
+      "material_slots": "e7b58eebd8890498941e324115b76cf708b14a28fa0c94ead884d3aa2c418117",
+      "modifiers": "15dd04aa07151b44f03fac58fd96b9a385e0dd93c3cc57ebaa5d8a209ba64e34",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0940": {
+      "vertices": 2530,
+      "polygons": 4366,
+      "topology": "22ca6aca1837490ea4fa725ffc2e20d39d9a37c6cc5e24f9b200d618e95e06f6",
+      "position": "30550ba2e0ae297155107b7c41ad38d9e226fc9381eb64fbc03afbcc55125f1e",
+      "weights": "8e23a207c13060b8535010406d96318eeaa65f6dd70e6e7db95e59b264f853da",
+      "uv": "e8fb06a802faf4ce3be26ffc2e545d7d4bee6eb70648225185280ea6729ebdd8",
+      "shapes": "06fc7371172b9e94b6231ecbd5b539bf71916a2a1e3521068ae6a4d2f84c7462",
+      "material_slots": "d1e113ecc75fc0f64f7b8ab1baeef768de60daef4cade41f1eb30efb41b3a9af",
+      "modifiers": "5477daf7bc6405276e244b65ae9dd8dfdab5e7b97ab0e336e45250e0458e8246",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0941": {
+      "vertices": 297,
+      "polygons": 468,
+      "topology": "58e205b748c304bd6a5949dd4c03d706a54ec64c9681222734a158e75e7970d7",
+      "position": "b76f2b435d8214cc900d059bfe9a80fe4017464e5c5b7ac59f7a90f9f8d20f12",
+      "weights": "214993dae2c292a896a892f624f47e0ddda846b3212c3e067328fd54e43fa37c",
+      "uv": "34300f324d1cfd9f46638e96cdc276558bc13d510b8b9ee52a56956417553898",
+      "shapes": "fcd9159f35eecbc9df2b63ad61ca5cc0c53562959ce50186553c4d2d15cfd76f",
+      "material_slots": "26d60c74d9b2b12ee7edf8b5daab65287434b82a71383a49eb878b0953f8bcc3",
+      "modifiers": "9da2814d14c2b5fb3e84a94173876eb67e62ba6d108543febb8e42b553015642",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0942": {
+      "vertices": 297,
+      "polygons": 468,
+      "topology": "af5c2ea7d2a7b8c22e88e0f177b1b421c5c0b390eb38d1032d4660629e9a2ac4",
+      "position": "6da82f8fa1d0c1dfb7e417b27c222d489585e611c515df05fb0abdc155b9bab9",
+      "weights": "ac2526572b457f76e21a20bb6486fbac60bbf26cfe8db2483968ef1143fd6552",
+      "uv": "55ea99e13b5e7752b4ef18a5583beb10443abb19dfdef727e03f89ef91d6bad2",
+      "shapes": "71b51ab43ec1d548a1f9be5a7934f1329c2fa0c08cdfdfffea4a2a8ce0885a24",
+      "material_slots": "26d60c74d9b2b12ee7edf8b5daab65287434b82a71383a49eb878b0953f8bcc3",
+      "modifiers": "f90e55349149bea5761d5ec71cc22b764f75fe85c4bedb7b8c7714bc638687f6",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0943": {
+      "vertices": 208,
+      "polygons": 199,
+      "topology": "e25d4a0e90e1d364d111c3d5af468b1c5691d5370d9b5ea471c6f055998bf528",
+      "position": "0cf715946a197bc20615d736745ba4074080ef3f48de71298b8eb4109d75bc24",
+      "weights": "67692ca1731a60e85ebaed055588c74167694595b2a8fd9be044a36f3fd7d7a7",
+      "uv": "5ae927c371fc8e53d3d4ef0d389e0cc20d486902afe704ab33a5bdcd28e6c33f",
+      "shapes": "c1ae124412ad62e033adbdfd9c4bea24f627c58d2c5b40f364b8a456af2d7bfd",
+      "material_slots": "f981140ed6eac55941b6aaa5e42334b5ee0c17394780392111d6ba3d9ea63944",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0944": {
+      "vertices": 1498,
+      "polygons": 2646,
+      "topology": "95b81339f5ab99ec14828e2a869c3b3b82e6af098ae8e509886d9108194be114",
+      "position": "b7cdfbfa83ad980ecc7e76b1dc414a54158c29b03a60d541d172e7b51791542d",
+      "weights": "17beb52e7c941df3b29bebbd8e65d5caea4fb6cd1b8731d0b6ecc4e6ad026a20",
+      "uv": "cdd75e792a6b964940bd77779abfdffd335f5fad2f8adfd97ce819964a36ec0d",
+      "shapes": "a92e17a109d656ce71832ffe625d57a6aee751d1171172ab20439b33dffc2404",
+      "material_slots": "9a70d507f15d44e5445239bfa9d9c34591145bdc1253fca158a484a5817eaf7e",
+      "modifiers": "09649c7c8edc0d2b804c015d473b7a32b1b73eba10c6c1cb64f4701a48c74c2f",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0945": {
+      "vertices": 634,
+      "polygons": 891,
+      "topology": "eef3797b0c36a1cfedc5c50c168cd506709cac9406999e594d798f50571b292b",
+      "position": "b68d44b1b038e41b7df500626d764846c6139153187b7e2a8bab0b88cb76074a",
+      "weights": "565427ea9f31592d2e9d4acb87270c85a2eaca4c7ad9fe864281becee4dc7187",
+      "uv": "00743583187370b37d25ec50c3b4b1ef309774fbbe0c8ede38c3e7325d782f03",
+      "shapes": "2048f266d722cc5eeacb0ff8cc46b447356469ba2f578616fe0492b4b30339f9",
+      "material_slots": "ba55a3591e8bbaa40ea9fa580e23c4f0a5bccd7c834a570c17a55d45c2cde405",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0946": {
+      "vertices": 2492,
+      "polygons": 4446,
+      "topology": "3c9ffce9ef6cfe0716cf019453779f355703857f5b46aebace3c097684570620",
+      "position": "051685ad7ab77f9b6067d0ae830da2457a4bfc521078aaeb41aa03870ec50635",
+      "weights": "63406b09e8cfad1c4bf6283cd02f1098cc5920c58f8a93a629d128d3e69d65c8",
+      "uv": "f8991798c83d6b04dc6d3b41c85bab5b18e7895acf99f381c8d223bf86d54e0c",
+      "shapes": "5554ffa22f6d826e98c2e1e404ee46644b277d608e9952efd2ddf611b508ae8e",
+      "material_slots": "3cb3eda2408ed34f8c1a819e36750e2ff18fd85c6748ab33c6198537c8814db9",
+      "modifiers": "50f16cf29b911a528aa08dedda592aa6c1bb424d0a9b82b69d4005af029a3eeb",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0947": {
+      "vertices": 441,
+      "polygons": 683,
+      "topology": "51814623897ac97b4edbbf6ba828dc07bfe5ebd25b0a3607ca44f63313bb99de",
+      "position": "61e845aa7276d37f5436119266889c7ae7b3e655c8b00ea2abb13e23b5c01ec1",
+      "weights": "58ffb7311bde70445b68d6cf130a764bbb649c12042affd6a28e72745dc0bbe6",
+      "uv": "b707116abec6ad141924f60ff0047adf07ebbeb5723106b1864e02e93a3d2b6f",
+      "shapes": "4e653692dc7218ac64218427ac5ebc2fc0c13703d6428735c41a1c1abf279ca6",
+      "material_slots": "279fc814d20b8e2049a091271e5a31c6aaeb551f7f3a5d7822192d714d064920",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0948": {
+      "vertices": 225,
+      "polygons": 352,
+      "topology": "b564ed284263a3cc3bbb9c610e837bce5abbee5af54f37ddcef06c62dc123d27",
+      "position": "08bf4f77c7b38fe79e880a9c4ea251902ddeca41233b3bbd07328bdac17d652c",
+      "weights": "e0fc9d5e7c657e1afc340de8e645c3c53f527cd37b5949571f148c337bda9fff",
+      "uv": "886cdb24462dbb230ac40a2210e1f9475cea25bda6c92d7947441e7ccbdade17",
+      "shapes": "aadb86884c3ce8bbd8ef9f59fdfb3452fca80ac96e5849e150ee3f6149fda7d5",
+      "material_slots": "e8f58f4591004dbd2a420f8994bd1b47d226dc84b695eafd0074922db216d014",
+      "modifiers": "45e3711c936d0bf7f2e6f3c19939f6f464403d948740c68fcb6dbcff5b0d2215",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0949": {
+      "vertices": 198,
+      "polygons": 300,
+      "topology": "ca0be50a0e2da2712c14273893d244f8548c667ddc68835a0fb7ece2c3810d8f",
+      "position": "05703c63f9238ac7a1ddcb9e402583291fda88ee5bf4a756eb71fa017c25aad4",
+      "weights": "85e6ed470c12dc66024aceb38a37855451c6ecc3c17bf043dd9b7aa58090c29b",
+      "uv": "f27df4322d6cd65b207627502a4ea9a384c15732c22bc5b4ddd98a180b4f6859",
+      "shapes": "b4abd5dd26e7a1df5f168cac36b9758b2a6eae70bf87c638366ccbfa6a9e788b",
+      "material_slots": "2cc5d773675dc177b12e2150c747aedbd42847735d36de8860e84b7c2402b80b",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0950": {
+      "vertices": 264,
+      "polygons": 417,
+      "topology": "f5c98c24bd722314a8a9e886f072adb455b866a57ec029d0f18138a3d5c6e644",
+      "position": "a5e0bbcbb3830e81027152c4374e35e977610370f6999e148736d88e1170fbe6",
+      "weights": "e2302da5bca91e169ecbfd07c09f4a8e9191ccd59f4badbcbc620dfec3fb467d",
+      "uv": "73869f23110034767ccd89f46a6e337e804336fed890dd5210c5e765840368d1",
+      "shapes": "4f1aadce80f7a599d2885a25ed0f9912ad7527151e459b79157da70671e45f57",
+      "material_slots": "b4edbad8955114c113dace197b282e3fbffd83fa5d080001b7b9eaef85c7357d",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0951": {
+      "vertices": 210,
+      "polygons": 263,
+      "topology": "26552166627555e3b5939f333a4e1edfbcf37258a2147ee172cc4013edf30779",
+      "position": "ea8c5b37d8bf9f70b47fc662599b3a93de0e17cd056082e33ca643a6daf928c3",
+      "weights": "7230e7ca7a3005e5f91ec9afdf932106fb3bc72c29bfd8555555cdd55f4e4cc1",
+      "uv": "2a5eb2ab20dfb955918ef860a33308e96d9f3dec217f6675e58ea6fefbc631d7",
+      "shapes": "5f92b10832a59042b1779f842d838a1f24923e9d2faf22218148dda6aa908475",
+      "material_slots": "b0c9056c8eff25e42782b420795902b85517c5edd3073998dc33e8b21a97fc93",
+      "modifiers": "9c7469750e2760ed48c73dcf901da841d445b467a04a2c3b407544dd0ee737e3",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0952": {
+      "vertices": 468,
+      "polygons": 664,
+      "topology": "79db52b787bdfd2fef35fbb97af4b4ca07ed7707223e9f29a0dea1e581bda7d4",
+      "position": "3c085f196569b2065b373492401778458a45c38ac641d7b176ad80b19cef5a0d",
+      "weights": "0a430fba4cd2b433fff39e1ebf98f5eaa5597a69b84af7d242ffdf2e96a0538b",
+      "uv": "0711440ed6e3a47535ce2b00c4b686fe35b9146461554ed21a6ea52aaddc3a1c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "4bd01c146ddc407bc4ed367581d270730c481413f64eff3496ca9cc42e46cf04",
+      "modifiers": "5e985cecf0e68e28bab91c01327d5c1102f4a96c3781e05dbb6b97736ed341de",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0953": {
+      "vertices": 5440,
+      "polygons": 7073,
+      "topology": "ee231c7d661be725b01a922b04a0e0b237532426c69f16db502412cd095e3136",
+      "position": "2b00433a4d02dcefebd735c95d05b656cad3d66146a0d9de447ce23ea104746c",
+      "weights": "24aedb5a541e0551060d815beb7974950c62ad16129c54f6ccc6fab159829ad9",
+      "uv": "8401f7265f05779ca9e0e1bda3490b053b4046c099b20c0d0ec58b126e3914cc",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "f6188efa00e39f9c8fd7515863d8fafbd13e913fc8164051037b3e6a22689fc5",
+      "modifiers": "7c4a196afe48c7788fd932d48f5bdc691fb6e831d041cae63ca88acbbcf58982",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0954": {
+      "vertices": 1189,
+      "polygons": 1874,
+      "topology": "5608867a237a6ce6f6cd478fe7df14920458f6bb071c3b85d246e1f5a283b63f",
+      "position": "8ff1ba3ec270e4c73dfbd8df4105d3467d70fe4854fca8d67680dfebbe9ab9e8",
+      "weights": "83b37817ee8a7a87afabc81a1c7e495d15f11efd720ef10d306ab5046e25f22d",
+      "uv": "4561b23a8db5ca453037ff1a41704b51d1eb2a704674fe36fe9e0aeaf4269bdd",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "be745c5177123edd74e0c0023e50bd42a5f7e46ef1e6e50ea47f26102206bb57",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0955": {
+      "vertices": 453,
+      "polygons": 720,
+      "topology": "c0a0f645d5445562a5ed308d0a06e41bf12e8d6e03ebfad3bf1198b6a46e0614",
+      "position": "e98560333ab6e30f24acc63a37d0b75b5a6db8f6bdc666440ea9c6ddfcc5c549",
+      "weights": "79fa08078311ae2eb397473da7c116ecbef23b1629823312246e654be6241bfc",
+      "uv": "297f35975af0cc8019c08b1b032b8c8fbda1a0cc393efa9ba0de2735ee84a7de",
+      "shapes": "215389e5b8f5e79fdcde468e50e91c0fa8a6f890c394fd182aca60596694c1d4",
+      "material_slots": "9d3788971c59f1f9cf7d1b697088b8c1d6212a376a632ee0e565ca2253749427",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0956": {
+      "vertices": 1066,
+      "polygons": 1706,
+      "topology": "c74260eb3c73aca1952d165064a84c799065d56cf758acb0080ab7b34eea0829",
+      "position": "6033632fb2a5fd74211dd63677f73e63b2bebc5df457f9900f18d150e2e4c995",
+      "weights": "54614dd3bf82528c9f468852070f819de3aa5a3e1d7c24faf545923e7a12a712",
+      "uv": "6e6c6c2068f9a6334e3e1d6b3eb8e0bb18f335b6c0680805ded804437e19eb00",
+      "shapes": "b6434eeebbba2abcdf9a3386bdd947aea5da6a5608b8ef35f2e43437328d08a6",
+      "material_slots": "b055d932027f4665dcd9b92f2d4fe8b24ce79bc747fff5712d743bccfa3a9730",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0957": {
+      "vertices": 3011,
+      "polygons": 4868,
+      "topology": "60c44d9923369d69249a273d9e333f9f84513d6c50ea1c0d8706e7363dc90be4",
+      "position": "7d1f93c61735a3bf53927e9d94fa3f5b2a23d87fce7fddda02eb1f12e4a6b517",
+      "weights": "149359ad3a83bc55554135ba4b2dd70a6cdc020eaf05f0bc2cd14cbe57897316",
+      "uv": "c6ffa33c715bc50a97c9e71becff9b909b559713f17269ca57fd835d4cc667b4",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "2fe7cee9869d513480c58a9a93ef9bb6c6d83043e90e19a88777af0c6a0ec3b2",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0958": {
+      "vertices": 613,
+      "polygons": 1066,
+      "topology": "fe0aecb9a4d265058edecdbe279388b27b2a1e40659ae8b25754081714c9251d",
+      "position": "75600bd4b8c6a76e31bd03386d6d4ab5e440d000f5b300b92dab516cecf7f5e6",
+      "weights": "9b78cb4afa498203c7d81835bfca444d13b98fa0d087150f0d6cb6da464b043c",
+      "uv": "c3ec93963b3dad45b46ca788eb494f773911c90d0e7c383c66d1cbacbf90b59c",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "f03aeaeccb106e48905e9f1e62c599f6982bfab29aac5de72d5dabdbf5dfe97f",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0959": {
+      "vertices": 314,
+      "polygons": 551,
+      "topology": "5278278946966012c18a4a7900eb7e64cfe2876bea8caf6fa18c6df619aa0048",
+      "position": "926dc2da2500254324ecb5b758d5608c7150c186a49a49b8e3d91065a0324c32",
+      "weights": "ff00ee591e48dd6222eaa4b0a0eb45efb40fbb1cb906824dc14862f53e5f9384",
+      "uv": "1f7bce9d07da5e2e111c2851bf0ccf819daf7b46c8babdf26c16c8cc7597fbf0",
+      "shapes": "d0a9b52059bdccb190a53d9a41170ada51824495799adbfa25a91dadfca51e67",
+      "material_slots": "e364f89d6532e8aee012414415c2bfcf272f53c6690eda768dfb1196e59b7f06",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0960": {
+      "vertices": 313,
+      "polygons": 550,
+      "topology": "9447f721ba6b6c2435f9eca505a45c2642072be165ab1d3d13dfacdd7ec899ab",
+      "position": "f59da924c12388ca5a2750891592e941762fc1cb0d59b974eb52659c117c0dca",
+      "weights": "70b56b3e36d39ff303648704c3c2d97c3599aea93dba9cd9c8e2529657d47373",
+      "uv": "8aa1878e34d874f747659041d35a692c0eb4926305fe0bbeafdbd8de580af351",
+      "shapes": "5274b4ba5a74d845b59dac35f3f8659c58ccd5284691c07a8fded38d2aacaf33",
+      "material_slots": "df42a955340eb30c5c9b227ef13466b55306810e8c642a19131e88b008aaeff8",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0961": {
+      "vertices": 862,
+      "polygons": 1502,
+      "topology": "d1a3c23b2306d22258a06db56354901e09c567b09cb3608cb3af26bdd0fceb82",
+      "position": "8c44c88d29290c06e13a2de700ffbb6935d1c21949a318d86321d53b6eddf7de",
+      "weights": "4248ff2a9c2626cf55052fb6efdc255779d96db390239b33037fb6d9fa61ff40",
+      "uv": "832b32d464c3c4a1e0f024ed5e02a542a934c6a21eaa10c4dbaa4af60ea7d2f6",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "71769223d2709cae680eec801bb1de572bb10233cf246e5828b6d510e868b159",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0962": {
+      "vertices": 252,
+      "polygons": 313,
+      "topology": "f282fae7847a7e9150180fe5fc6ce397f10c175023c657b4884eb184a2c3db60",
+      "position": "73eed2efa95851b859ff155142c797b4103ae83c5a061fa4848053a71369e9b5",
+      "weights": "c3c8f703a68031bbcc7d6065affb2783715f5a36abbe0281b9ebfc17b134e905",
+      "uv": "25400db75b70b01a8fbd7777029211afc615dcb3a9da7a613f25f7398b890227",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "27da4eb26c8ac89a37da898e5032f7eefc8c3a5e18f1485e5ac0022dc5e393db",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0963": {
+      "vertices": 909,
+      "polygons": 1506,
+      "topology": "6033ba0bfe5da061d044fe9dcee590ff0ca1a94e7f28a3263707f277076fc815",
+      "position": "b26f8edf300ec33ac1824bd8aa295ffc061f1310009142cdbd7cb223f6934998",
+      "weights": "e2260ae7cc66308f5dc63fc9dc1a01d3a738bfc23fc5a8cdc957fb9c64e3e1fd",
+      "uv": "dc4d81bbb245d710e96bf0c78c8bba97f0cc96ded79fcc5001b33b743f963423",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "87c1977a7dcb5c44c75bac0f8348916aa709fcd6cf23e95d1db10924825890d7",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0964": {
+      "vertices": 252,
+      "polygons": 313,
+      "topology": "55acc7bf881a04c822640c6e8f248249569630be455a0e2eb70c2e3477a09805",
+      "position": "ab59adf5c1851dd09eec3f50e3658a024e3a07e650b01e3aa56f48c9c63ad4fd",
+      "weights": "03a610c305fe4e35c39c0a0000796ccfc2b913013aab45ce81ffee1cc6c318ce",
+      "uv": "4ac592ebf67792fbc7aa001b7d2a7c792b75a4df572f46a8b9902a6f1a417bdc",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "27da4eb26c8ac89a37da898e5032f7eefc8c3a5e18f1485e5ac0022dc5e393db",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0965": {
+      "vertices": 42,
+      "polygons": 56,
+      "topology": "cfbc52296b874b610ad01d0e9f57093fe4acc5c8a6eb2d0127dff2d7b84aa9f0",
+      "position": "3a956495bd4d46b9a6da3496d193184ad6b97d44e598d6bf1aa6824a84bb7e96",
+      "weights": "a74608c021fef7dd723e301f2b2e5ba2e54f103176b88fb55ac787b6bc2f6418",
+      "uv": "8446b112e91b4f4078a93876b613c89a6bbe843115d541278dca8d82e2141fd6",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "30371f65d46336bab18320512fe96bd93520082972d175fd90ca7d3627aeca39",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0966": {
+      "vertices": 21,
+      "polygons": 28,
+      "topology": "67577fe4018804b6baa66c7c5cf2fc72a030faa2a58ad1134d3b68133020c6c8",
+      "position": "fe3bb84adb1142b8f66b2694b558b9d2ce392978f18c852ca215c27477a2e92c",
+      "weights": "a969c182c2914997f5aa0f7548f9805467e4aacdd634f294c7db347eb1e40c40",
+      "uv": "5472f445d5dffa0c7f91a1e76b1d413edf79b082dd1860008a0d73b4d6769616",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "26fa131412645036b23c4d053983f6d953fc82812d090630423e7d083a890dc6",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0969": {
+      "vertices": 120,
+      "polygons": 133,
+      "topology": "c1559be299acb2dac0fceef12b916cbadd99976f98c3b7899fb4b3df5fed877f",
+      "position": "269d81e972cb149bacd544226b36b60a67be6fd6bf151465f119207e04480d92",
+      "weights": "72a727165ee36b9fcd453535c6864986618ace994468fe15b3201dd0916cb404",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "9a6cbfc9c92cd37659b6f510cb8bc0987c4b600e57d8639d094439db6a5425a0",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0970": {
+      "vertices": 72,
+      "polygons": 74,
+      "topology": "44141d25891e181ff60ee87fb580cad9db061cc7571eab4107119159b66297a6",
+      "position": "da0bffbfb7f1966bd096b2d0bfb269cb5daf763af453ddf094756533837f76d3",
+      "weights": "5914e6dce3e1f43455e4e0f353987ef254abc0982f285b3ec82a137841768cd7",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "b294c2505cad253aed15b91097521e11f12150caab8f01d3661ebb43b105d32e",
+      "modifiers": "9927c2a2768f3bb2e7ad64c3f6d5968cee37218ec9b7433588d040254ea5bc0b",
+      "parent": [
+        "Keystone",
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 座垫": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "361688655955961c1b9fb1d37cdc90def1af2c8ad64c411c2c49bafb4e79fe65",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "e434394bcdecb05be07c8338c67bb0edce91dd71772fcd5fd7d60f98b10c3dc8",
+      "material_slots": "204497d7866ececd110de71866581a817b541403cb4105976fcc246d2aaa0d93",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 支座": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "7c74915814cf773e00dfe974fdff6901912fd51d822571b9a4f2e15d3caee35e",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3f392fbb32d75d0e16d8cb0a8d644550c4c9a6c4c0ad0c7711d414d4128ecec8",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 银边": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "8e32aa774b8c83ce920f3b54f55b3020447ec69f27ccfdf2744225e069b50efe",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ebee63b7ae5df78f885372ba2220ca1886fbf1fef9ceae5b4bd6e3154a97b11d",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 椅腿": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "74a7b72e561f6cd73184cc48bba67c234fef29f9090a06d24d25ceb7cc9f6a15",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3f392fbb32d75d0e16d8cb0a8d644550c4c9a6c4c0ad0c7711d414d4128ecec8",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 脚套": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "5cc8f3c6c78a9c88cc14cbd0ca5ee5dd1d3a7a894e801d3c05ea0e947681cd6e",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ebee63b7ae5df78f885372ba2220ca1886fbf1fef9ceae5b4bd6e3154a97b11d",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 椅腿.001": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "c3f34ab0c561f8d9412b837e1458e295f7d0a56b426314cd22aecc86df5a5c5b",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3f392fbb32d75d0e16d8cb0a8d644550c4c9a6c4c0ad0c7711d414d4128ecec8",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 脚套.001": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "c514bd83a00d13fa4fc89385f63d2b1635b24750c852f5f3214bba62cb6d1857",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ebee63b7ae5df78f885372ba2220ca1886fbf1fef9ceae5b4bd6e3154a97b11d",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 椅腿.002": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "37ff6086106fb9e92a37d7dac1f0d80a113a3e1f0f52da83381fd913a49c14fc",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3f392fbb32d75d0e16d8cb0a8d644550c4c9a6c4c0ad0c7711d414d4128ecec8",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 脚套.002": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "2b4b5f577c2a8a95a95d17c4c09b14a56fc9871fd42c8c0b4f954fbd935b9c35",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ebee63b7ae5df78f885372ba2220ca1886fbf1fef9ceae5b4bd6e3154a97b11d",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 椅腿.003": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "db94988deac94ab6d7018b5df844a9045152e8d91bfcfd421b9aa967f30f796f",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "3f392fbb32d75d0e16d8cb0a8d644550c4c9a6c4c0ad0c7711d414d4128ecec8",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "38 · 脚套.003": {
+      "vertices": 8,
+      "polygons": 6,
+      "topology": "e9261a7d508bc7c74840e27b7c926765bf6957578c1e8e426a780fcf23966c6d",
+      "position": "71cb53ecabc266f140c1aac4995f241b84983ea4e231659692e57af2429ea05e",
+      "weights": "eb34e81fb8e78ae52c765f8682650b719a104b5a03c1aa6e290ce61151272012",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "ebee63b7ae5df78f885372ba2220ca1886fbf1fef9ceae5b4bd6e3154a97b11d",
+      "modifiers": "9c713b842b5ccedd1c154c848721102268daf84ccaf01e196db2deb764635f13",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0972": {
+      "vertices": 18319,
+      "polygons": 36634,
+      "topology": "a7a3ec274e9119cbbe1c1ac1cba69d03ed14350d63d20cde9fa0f3e0d43554ad",
+      "position": "3f577c764b6a0e0d1e860973370dbec85c049902257397a9c122e46a756dc7d1",
+      "weights": "71bfc1a57295866a43c0936056cd70e71a02def9841e404c96ff20b1804a8313",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "5176236b75dbb12de8e9de1619fd1273a0fc3e58024af2608b18c509b5393099",
+      "modifiers": "b6c2ee375c201d8b5c9790665344b816783860730fcc664dc7250b4c99355a50",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    },
+    "Game_0973": {
+      "vertices": 1287,
+      "polygons": 2432,
+      "topology": "605ec0a77d1dcd1cf504c092e0fe8b1f18b6c05159bd5d818b6e5fe774be7fb5",
+      "position": "8deb2eecd1d02c33ea48739cf372a16b2c43faf988f709e6d4cef1361929f223",
+      "weights": "2395d994e773733020f01a172c56d5ec7a6df22f2e249f10a9ac8b0c1c2abbaa",
+      "uv": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "shapes": "ef3d7163ebe935281a84ad538362c3f1b2e89502b65bd1e836ff63b5678ae1da",
+      "material_slots": "b9c83105b6a186e100888a7b0a0a8f6c64b3357f4ef135880170e61655c56a6b",
+      "modifiers": "b6c2ee375c201d8b5c9790665344b816783860730fcc664dc7250b4c99355a50",
+      "parent": [
+        null,
+        "OBJECT",
+        ""
+      ]
+    }
+  },
+  "cached_meshes": [
+    "Game_0935",
+    "Game_0936",
+    "Game_0937",
+    "Game_0938",
+    "Game_0939",
+    "Game_0940",
+    "Game_0941",
+    "Game_0942",
+    "Game_0944",
+    "Game_0945",
+    "Game_0946",
+    "Game_0947",
+    "Game_0948",
+    "Game_0949",
+    "Game_0950",
+    "Game_0951",
+    "Game_0952",
+    "Game_0953",
+    "Game_0954",
+    "Game_0955",
+    "Game_0956",
+    "Game_0957",
+    "Game_0958",
+    "Game_0959",
+    "Game_0960",
+    "Game_0961",
+    "Game_0962",
+    "Game_0963",
+    "Game_0964",
+    "Game_0965",
+    "Game_0966",
+    "Game_0972",
+    "Game_0973"
+  ],
+  "missing_bindings": [],
+  "packed": {
+    "31 · Material_lower_body": "f5a9f72cc707a23dd79a17e1d1548e7a0e3e555baa01ff36f268f3429e3323ce",
+    "31 · Material_upper_body": "43f052a7d582ce135e0d3abfa6ec425f3d82c48ee663c3f3a985051d4deb2ed0",
+    "T_actor_endminf_face_01_D.png": "e2e5f9df88bd3c478d5b74bfe0261824660e5540afc945f151b0d66c93dccf9a",
+    "V42 · FaceNeutral · web base": "b1233420d1913a57b4a822d3b3924a724f4efea3ed75b7d12ee2be34a2bdf5a7"
+  },
+  "external_images": []
+}

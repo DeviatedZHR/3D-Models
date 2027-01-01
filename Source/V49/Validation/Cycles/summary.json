@@ -1,0 +1,58 @@
+[
+  {
+    "pair": "game-1578",
+    "pixels": 353160,
+    "rgba_sha256": "ce179edc61f702b63f34c76038c6c8cd68e506b74666cfc9e3a08e1efb20225c",
+    "different_pixels": 0,
+    "max_channel_delta": 0
+  },
+  {
+    "pair": "game-2180",
+    "pixels": 353160,
+    "rgba_sha256": "fb95f8179d265d27bd8e8cce488eed296783da84f6e45145e4fcc15e803b7cda",
+    "different_pixels": 0,
+    "max_channel_delta": 0
+  },
+  {
+    "pair": "game-2223",
+    "pixels": 353160,
+    "rgba_sha256": "12797d439cbbeaa08c8096657ce46b6eaa5969ef412362d14360a24c72cbfb5c",
+    "different_pixels": 0,
+    "max_channel_delta": 0
+  },
+  {
+    "pair": "game-2233",
+    "pixels": 353160,
+    "rgba_sha256": "6acb1bd40d40000406ce9590f48a7c3c5d2b319a5f4f79faf8c890e05cfa969c",
+    "different_pixels": 0,
+    "max_channel_delta": 0
+  },
+  {
+    "pair": "master-1578",
+    "pixels": 353160,
+    "rgba_sha256": "c821a68e074a60caf7e33dbeaa99258b0d50acc8651d91d71a522ca22f11ffdc",
+    "different_pixels": 0,
+    "max_channel_delta": 0
+  },
+  {
+    "pair": "master-2180",
+    "pixels": 353160,
+    "rgba_sha256": "9369a94604941e474a0e5e387613106bdd3c53c17e3159c14369e0acf1ab6dbd",
+    "different_pixels": 0,
+    "max_channel_delta": 0
+  },
+  {
+    "pair": "master-2223",
+    "pixels": 353160,
+    "rgba_sha256": "8192ecc1c11185c19b252912a239564ae9698e9f637d3ba716e84de44cfa163a",
+    "different_pixels": 0,
+    "max_channel_delta": 0
+  },
+  {
+    "pair": "master-2233",
+    "pixels": 353160,
+    "rgba_sha256": "d41eb8b23a30e8dc9e109052530412e002e723eeb0b510a677944b8d0371eb00",
+    "different_pixels": 0,
+    "max_channel_delta": 0
+  }
+]
