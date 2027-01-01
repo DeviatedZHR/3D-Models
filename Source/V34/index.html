@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>基石少女 · V34 材质与光照</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1580px;padding:24px 3.6vw 44px;background:#101828;color:#edf3ff;font:15px/1.65 "Microsoft YaHei UI",sans-serif}header,footer,.top,.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header,footer,.top{justify-content:space-between}
+h1{font-size:clamp(22px,3vw,36px);font-weight:600;letter-spacing:1.5px;margin:0}b,.a{color:#91e5d4}p,footer,.muted{color:#bac9dc}small{font-size:13px;color:#c6d5ea}nav{margin:22px 0 14px;border-bottom:1px solid #445369;display:flex;gap:4px;overflow:auto}button{cursor:pointer;background:#223149;color:#d5e1f5;border-radius:7px;border:1px solid transparent;padding:8px 14px;font:inherit;white-space:nowrap}button:hover{border-color:#a7bce0}button[aria-pressed=true]{background:#8fe2d2;color:#112631}nav button{background:none;border-radius:7px 7px 0 0;padding:9px 20px}#tools{margin-bottom:14px}#stage{display:grid;gap:12px;grid-template-columns:repeat(var(--cols),minmax(0,1fr));align-items:start}
+figure{margin:0;background:#35455d;border-radius:9px;overflow:hidden;position:relative;display:flex;flex-direction:column}figcaption{padding:8px 14px;font-size:14px;display:flex;justify-content:space-between;background:#1e2a40}img{display:block;width:100%;max-height:70vh;object-fit:contain;cursor:zoom-in;user-select:none}#orbit{touch-action:pan-y;cursor:grab}#orbit:active{cursor:grabbing}#stage.board img{max-height:none}input{width:clamp(140px,35vw,440px);accent-color:#83d8cd}h2{font-size:20px;margin:0 0 .4em}section{background:#19253a;border:1px solid #35455d;border-radius:9px;padding:18px 22px;margin:22px 0}section p{margin:6px 0}footer{font-size:12px}#zoom{position:fixed;inset:0;background:#0d1629f7;overflow:auto;z-index:99;padding:16px}#zoom img{cursor:zoom-out;width:max-content;max-width:none;max-height:none;background:#35455d;margin:auto}#zoom button{position:fixed;top:12px;right:18px}#caption{margin:11px 0 20px}summary{cursor:pointer;color:#a2ebdc}details{margin-top:10px}code{color:#c8dfef}
+@media(max-width:760px){body{padding:15px}#stage{grid-template-columns:1fr}nav button{padding:9px 13px}button{font-size:14px;padding:7px 10px}header>small{display:none}}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:.52em .7em;border-bottom:1px solid #384862}td:first-child,th:first-child{text-align:left}td:last-child{color:#90eadc}.scroll{overflow:auto}#orbit{max-height:73vh}summary{font-weight:bold}</style>
+<header><div><small class="a">KEYSTONE　/　V34　 ·　LIGHT & SURFACE</small><h1>基石少女　<span style="font-weight:300">材质与光照</span></h1></div><small>标准 A 站姿　·　Blender 5.3.1　/　Cycles　·　离线验收</small></header>
+<nav id="tabs"></nav><div id="tools" class="buttons"></div><div id="stage"></div><p id="caption"></p>
+<section><h2>观察建议</h2>
+<p><b>先看眼神和发束。</b>　选择面部或虹膜，比较上睑下方的蓝紫过渡、金色中心和新增的角膜反光。转到侧面，检查前发与后颈内层在暗部是否容易分辨。</p>
+<p><b>再看衣料和光羽。</b>　从白缎、胸针、袖口切换到皮鞋。切换到侧光，观察金属棱面、缎带和皮革的反射宽度。光羽薄膜的通透程度随视角改变。</p>
+<details><summary>光照控制与对照条件</summary><p>同角度的两版使用相同正交相机、灯光与 Standard 色彩管理。中性光关闭附加逆光，侧光将主光从左前上方移至右前方。灰模使用单独的柔光环境。没有添加背景光效、锐化或景深。</p>
+<p>在 Blender 中选择 13 · Studio，更改自定义属性 KeyX34、KeyY34、KeyZ34 与 StudioBacklight。面部在 A 站姿空间内计算柔化法线和明暗边界，观察时请移动相机。正式转头动画还需将坐标转换到头骨局部空间。</p></details>
+<details><summary>保留成果和本轮边界</summary><p>独立重开后，V33 与 V34 在 655 个网格的基础坐标、311 个形态键、998 根骨骼以及受测服饰的 UV、拓扑与权重上均未检出变化。保留 V29 上睑弧度，两套眨眼各九档通过眼周检查。</p>
+<p>站姿下头发与皮肤、服装与皮肤等受测组合未检出交叉。衣片内部、饰件装配处仍有 V33 已存在的交叠。极侧面发束仍有片感，视频 6 的逆光更强。网页实时版使用静态求值网格与近似材质，细小接触阴影、反射与透明叠层以 Blender 为准。</p></details></section>
+<footer><span>《白毛少女》PMX 原作者　宁嗲我叫那路多　　仅供个人学习及本地研究</span><span>禁止商用及二次配布，其他限制见原作使用说明</span></footer>
+<div id="zoom" hidden><button id="close">关闭　Esc</button><img id="large" alt="原尺寸查看"></div>
+<script>
+const files=/*FILES*/{}, $=s=>document.getElementById(s), stage=$('stage'), tools=$('tools');
+const modes=['新旧对照','面部与材质','光照与灰模','环绕观察','原片与高清图'];
+const sets=[
+{studio:'半身',front:'正面',L30:'左 30°',R30:'右 30°',L45:'左 45°',R45:'右 45°',L90:'左侧',R90:'右侧',back:'背面',over:'俯视',under:'仰视',fashion:'正面衣装',mirror:'斜侧衣装',torso:'肩颈',plume:'腰后光羽'},
+{face:'面部',eyes:'双眼',iris:'虹膜',Hfront:'全头',HL30:'左 30°',HR30:'右 30°',HL45:'左 45°',HR45:'右 45°',HL90:'左侧',HR90:'右侧',Hback:'后发',HbackL:'左后',HbackR:'右后',Hover:'俯看',Hunder:'仰看',nape:'耳侧',underhair:'后颈',chest:'前襟',bow:'胸饰',clasp:'领巾纹样',forearm:'袖口',ring:'指环',hip:'腰胯',wing:'光羽',knees:'膝部',socks:'长袜',shoes:'皮鞋'},
+{face:'面部',studio:'斜侧',iris:'虹膜',torso:'肩颈',wing:'光羽',front:'全身',bow:'领巾',hip:'腰胯',underhair:'发尾',knees:'膝部'},
+{},
+{'plates/video':'三视频原帧','plates/compare':'同光对照','plates/surface':'衣料与光羽','plates/silver':'银发细节','plates/light':'换光','plates/ortho':'三视图','plates/rotation':'环绕总览','views/beauty/front':'高清正面','views/beauty/oblique':'高清斜侧','views/beauty/portrait':'高清半身'}];
+let mode=0,selected=['studio','face','face','0','plates/video'],angle=0,timer,neutral=false,side=false;
+function path(n){return files[n]||n+'.png'}
+function btn(p,n,f,a=false){const x=document.createElement('button');x.textContent=n;x.onclick=f;x.setAttribute('aria-pressed',a);p.append(x);return x}
+function fig(t,n,id){const x=document.createElement('figure'),c=document.createElement('figcaption'),im=new Image();c.textContent=t;im.src=path(n);im.alt=t;im.draggable=false;if(id)im.id=id;else im.onclick=()=>{$('large').src=im.src;$('zoom').hidden=false;$('zoom').scrollTo(0,0)};x.append(c,im);stage.append(x);return im}
+function orbit(){
+ const pic=fig('V34　/　48 个固定角度','views/orbit/00','orbit'),slider=document.createElement('input'),read=document.createElement('b');
+ slider.type='range';slider.min=0;slider.max=47;slider.setAttribute('aria-label','环绕角度');
+ const set=i=>{angle=(i+48)%48;slider.value=angle;pic.src=path('views/orbit/'+('0'+angle).slice(-2));read.textContent=angle*7.5+'°'};
+ const auto=btn(tools,'播放',()=>{if(timer){clearInterval(timer);timer=null;auto.textContent='播放'}else{timer=setInterval(()=>set(angle+1),145);auto.textContent='暂停'}});
+ btn(tools,'上一个',()=>set(angle-1));tools.append(slider,read);btn(tools,'下一个',()=>set(angle+1));slider.oninput=()=>set(+slider.value);
+ let drag;pic.onpointerdown=e=>{pic.setPointerCapture(e.pointerId);drag=[angle,e.clientX]};pic.onpointermove=e=>{if(drag)set(drag[0]+Math.round((e.clientX-drag[1])/12))};pic.onlostpointercapture=()=>drag=null;set(angle)
+}
+function draw(){
+ clearInterval(timer);timer=null;tools.replaceChildren();stage.replaceChildren();$('tabs').replaceChildren();stage.className='';
+ modes.forEach((m,i)=>btn($('tabs'),m,()=>{mode=i;draw()},mode===i));
+ let k=selected[mode],name=sets[mode][k],note='';
+ Object.entries(sets[mode]).forEach(([i,t])=>btn(tools,t,()=>{selected[mode]=i;draw()},k===i));
+ if(mode<2){
+  const opt=['front','torso','bow','hip','underhair','knees'].includes(k),dir=['face','wing','torso','studio'].includes(k);
+  if(dir||opt)btn(tools,'默认光',()=>{neutral=side=false;draw()},!(side&&dir)&&!(neutral&&opt));
+  if(opt)btn(tools,'关闭逆光',()=>{neutral=true;side=false;draw()},neutral);
+  if(dir)btn(tools,'右前侧光',()=>{side=true;neutral=false;draw()},side);
+  const su=neutral&&opt?'_N':side&&dir?'_R':'',lit=su==='_N'?'关闭逆光':su==='_R'?'右前侧光':'默认光';
+  fig('V33　 / 　'+lit,'views/V33'+su+'/'+k);fig('V34　 / 　'+lit,'views/V34'+su+'/'+k);
+  note='两版同光同机位。点击图像查看原尺寸，按 Esc 退出。'
+ }else if(mode===2){
+  if(['front','hip','knees','underhair','torso','face'].includes(k))fig('V34　/　灰模','views/V34_C/'+k);
+  fig('V34　/　关闭逆光','views/V34_N/'+k);
+  fig('V34　/　默认光','views/V34/'+k);
+  if(['studio','face','torso','wing'].includes(k))fig('V34　/　右前侧光','views/V34_R/'+k);
+  note='灰模使用统一不透明材质和独立柔光。右前侧光只改变主光方向。'
+ }else if(mode===3){orbit();note='左右拖动或使用滑杆。48 张 Cycles 实渲以 7.5° 为间隔，镜头围绕静态模型旋转。'}
+ else{stage.className='board';fig(name,k);note='原片保留透视和动作。点击图版可按原尺寸查看，按 Esc 退出。'}
+ stage.style.setProperty('--cols',stage.childElementCount);$('caption').textContent=note
+}
+$('zoom').onclick=()=>{$('zoom').hidden=true};onkeydown=e=>{if(e.key==='Escape')$('zoom').hidden=true};draw()
+</script></html>
