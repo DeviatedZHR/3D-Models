@@ -1,0 +1,35 @@
+{
+  "project": "基石少女",
+  "version": "V50",
+  "type": "garment",
+  "baseline": "V49 / V48 frozen",
+  "date": "2026-12-28",
+  "joints": 156,
+  "fps": 24,
+  "tracks": 20,
+  "history": 673,
+  "frames": 1938,
+  "web": "Runtime/serve.py",
+  "garments": [
+    "0937",
+    "0938",
+    "0939",
+    "0940",
+    "0943",
+    "0946",
+    "0947",
+    "0974",
+    "0975"
+  ],
+  "archive": "Baseline.sha256",
+  "pins": {
+    "Rig/rig156.json": "9790aa283f8801adbf3b36c44af8ab06d6c1b6f95f8088d892a96366ac7dc1dc",
+    "Model/Blender/master.blend": "6383a1fcf09023379f5924f65ca348c94186fa173b2c5858b86b7148e0c510b1",
+    "Model/Blender/game.blend": "a94b106ef84e12f54412fdbc9e60b67ba67e7f9a0b7daacfa7f9d141056b5eef",
+    "Model/Web/character-static.glb.gz": "3f4339f2f109ed0f5c40943ea33dfd9838a501ff76560fc2796ca2c41088d000",
+    "Model/Web/garments50.json": "8125c3a39eb16a70b515ab664414b01cc56a79013547a7ab667b4ede3c2bd54a",
+    "Rig/seams50.json": "d8a03ef034e7278186c8410081beaf47c837901be49d6b3f36983f6a5ed07dca",
+    "Physics/reference.json": "e617aa6f986cce406e852c5801789c41360d576d5663e76eaae2ecfcfd0c6d29",
+    "Motion/catalog.json": "6b0f2c1016f5a65bcfc30dbfd096c2755167d4ac393cdf42e8d10320b37d5344"
+  }
+}

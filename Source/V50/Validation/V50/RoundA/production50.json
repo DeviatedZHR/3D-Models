@@ -1,0 +1,1092 @@
+{
+ "versions": {
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "scipy": "1.15.1",
+  "numba": "0.63.1"
+ },
+ "inputs_sha256": {
+  "Cache/Web/full-contact.gz": "ca4eae1ea99828a61d41ba24e0588e3f51f74e37d8738c090f83efd18c45d987",
+  "Cache/Web/turn-contact.gz": "76be2029ed5050af1503ad76279c62fc9ba8e25e4f16361f044515a993e22304",
+  "Model/Web/character-static.glb.gz": "3f4339f2f109ed0f5c40943ea33dfd9838a501ff76560fc2796ca2c41088d000",
+  "Model/Web/static-full.json": "12258bd24a47ffbedcb847adf2e9463a6f7a912ccda2eeb7a0351978e9498b50",
+  "Model/Web/turn.json": "e3adca5caf519fd6f1e86f69223701cd859de3c1cd9cf2596e2875b122103ce1",
+  "Motion/Clips/full.gz": "6134c5afedd9c92cf479af096981c9d810f40100bef15a61ab64bb497e6b65d3",
+  "Motion/Clips/turn.gz": "f3676da621786673611b7563e0c1b2429f3a60d8fd8961f6b99f3eaae9306477",
+  "Physics/Anatomy/body.npz": "cd368a4164226325cff75b316a347858bbffac3f5d547d16aca5045d122ab6a4",
+  "Physics/Anatomy/rings.npz": "b61ce42373e5909f14985900c98a4d7f5df057877c5de66183d8b5fa8df63ea5",
+  "Physics/Anatomy/shorts.npz": "5c22b8b8ec427149c69145fc2ba8befe06b35fc7099c79c4d36b423378c7b99a",
+  "Physics/props.json": "ffc730e2b868c1a717a9db63145228bae8bdd3c4f4ca57b4dc19b088341422a9",
+  "Rig/ease50.npz": "d3ee24b9962be2050e1afe677212e759d9f2541b01bcc1d018663a18e8eecbba",
+  "Rig/seams50.json": "d8a03ef034e7278186c8410081beaf47c837901be49d6b3f36983f6a5ed07dca"
+ },
+ "solver_sha256": {
+  "Physics/engine/__init__.py": "3d424395c08dd1cb20c67c7fb4d188bd94abb7a381553abd3cfc3f11a9f5a685",
+  "Physics/engine/build.py": "1273a020957cb4ec694e955502fe3eb38f50b317cdf4063b90313997ae0ae629",
+  "Physics/engine/contact.py": "16f2ece27b024550738b91159ad8170a5facf1ba7b18a0bd396dd297938834fc",
+  "Physics/engine/drive.py": "77c8debb2b321118a3096ead5c62b2e00b8403e652cc01258c959c502991f378",
+  "Physics/engine/guard50.py": "17bb201b4036d285d0103c82f74c80ff0cd0f86d0e94af224647920a4c62b2fd",
+  "Physics/engine/joint48.py": "1fe5a9945c0e29e636d59d0d5cecfbf3f6fe7462af882fcf78b5e4aeeaa333c3",
+  "Physics/engine/legacy48.py": "25f0b900920d764c93e2ad1c5c0b9b66435a3702f799c8a5a139cfec4d0c5c31",
+  "Physics/engine/legacy_input.py": "c05cce68f1fca7f8e60b27dfd22851e2b9ad9d33c1ce61aa0bb3a7cf5b000ae3",
+  "Physics/engine/membrane.py": "40a298a4709293fcce40699e43165e31408cb43d5e64517f7d8332b207576b6e",
+  "Physics/engine/pose.py": "c0f183528a701d1c19eb82bb78ed62d9c856416cdece38d02262988fac7f677d",
+  "Physics/engine/refit.py": "9c782ec6338a3da99939b1b83c59498817a8243fe65602172231b9114f8df267",
+  "Physics/engine/seam50.py": "fd5bedba2b35f7480a52031637cb47cb8e54238318c7b77116379db618d3002d",
+  "Physics/engine/seat.py": "c79e168a48e03aa05046ba38f167b18021672cf643c3d406c861215b3357123a",
+  "Physics/engine/skin.py": "7be492d0ffe19739174795a088d07d64608cffee80f282c2a0a97d63fbda4519",
+  "Physics/engine/stocking48.py": "8044bf7ab2fedf6bb97608a5f33814f009e5e2e6ada54d2caca2c664037a0da8",
+  "Physics/engine/surface47.py": "dff1c5658472e275971d10197d16c889bfd2a25d88eb4ca69b6f718e0359352c",
+  "Physics/engine/tissue.py": "cbd4347081e2f86a84b13d847c8ed3156949b02b53e6265a754467e9869a1adf",
+  "Physics/solve.py": "9bc4e7d39bbcf7b1043b1c8ba902277096551d5d820c7c594f77877da796268b"
+ },
+ "references_sha256": {},
+ "jobs": 4,
+ "expected": [
+  "legacy",
+  "overhead",
+  "seat",
+  "guide",
+  "squat",
+  "left",
+  "rise",
+  "right",
+  "both",
+  "soft",
+  "chair",
+  "reach",
+  "back",
+  "lift",
+  "twist",
+  "young",
+  "wrist",
+  "bend",
+  "speed",
+  "happy",
+  "pivot"
+ ],
+ "clips": {
+  "overhead": {
+   "clip": "overhead",
+   "frames": 57,
+   "fps": 24,
+   "motion_sha256": "d86d9dd1a050f168d0cbea977029787f8b1b8ebb856b80b40d117b150725f01f",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 12.66497519157051,
+     "Game_0938": 83.33439924819838,
+     "Game_0939": 84.51761875010334,
+     "Game_0940": 108.11359363802063,
+     "Game_0941": 96.40710995585486,
+     "Game_0942": 94.33430469511877,
+     "Game_0944": 81.44132138697981,
+     "Game_0946": 44.55455327422427,
+     "Game_0948": 0.459552756681053,
+     "Game_0949": 9.906553609588864,
+     "Game_0950": 87.28789317321277,
+     "Game_0951": 70.53872024461691,
+     "Game_0952": 6.500065503221853,
+     "Game_0953": 36.16426742362393,
+     "Game_0955": 9.866152250597795,
+     "Game_0956": 10.11929401812097,
+     "Game_0959": 2.20763769074279,
+     "Game_0960": 2.207132691167497
+    },
+    "ms_per_frame": {
+     "palm_pressure": 10.127784210469638,
+     "thigh_support": 32.45426140360028,
+     "layer_recovery": 20.043650877165707,
+     "membrane_and_support": 14.650077192958346,
+     "sleeve_support": 27.779398245528636,
+     "joint_support": 28.514038596512634,
+     "hair_hood": 3.5437087718858957,
+     "scarf": 2.8878561404366208,
+     "attachments": 1.4402614035868297,
+     "surface_refit": 1.1653035088736368,
+     "skin_features": 57.48302807006168,
+     "pose": 4.173778947452982
+    },
+    "support_plane_m": null
+   },
+   "seconds": 16.25,
+   "output_sha256": {
+    "Anatomy/Delta/overhead.npz": "0a551c3c627278283d33bbeac1f36015c3db34fa9af98ef4c3eab826ca301bf7",
+    "SolverOutput/overhead-pose.gz": "682fb43ca1f70abd52d8348199bdb86f40a8e710ec72bb233ac6ce46455e036f",
+    "SolverOutput/overhead-collision.gz": "38df61d5c514747a2e1e845a00c37a536ec43aee82f1f3f8b5bb723dd0ca91a1",
+    "SolverOutput/overhead-caps.gz": "e82273bf4c323c44029f98dc08f6a0be3b98343af1f5a6cb1df80634eccaaea5"
+   }
+  },
+  "guide": {
+   "clip": "guide",
+   "frames": 57,
+   "fps": 24,
+   "motion_sha256": "98dd91b43b18d09c1a8999e588701b85144c414b9705d700090f0de3ff8c81d7",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 83.25530405954377,
+     "Game_0939": 85.13662444236235,
+     "Game_0940": 108.29155249609568,
+     "Game_0941": 97.60940618894803,
+     "Game_0942": 94.3304398421422,
+     "Game_0944": 81.87490081439346,
+     "Game_0946": 44.57813022754466,
+     "Game_0948": 107.91976780721146,
+     "Game_0949": 101.9768929745519,
+     "Game_0950": 107.9326767642416,
+     "Game_0951": 73.55705164026222,
+     "Game_0952": 6.5000604425619795,
+     "Game_0953": 37.269552295917464,
+     "Game_0955": 10.185033021911645,
+     "Game_0956": 10.506251249689845,
+     "Game_0959": 2.207641650340811,
+     "Game_0960": 2.20713306950142
+    },
+    "ms_per_frame": {
+     "palm_pressure": 14.311729824393089,
+     "thigh_support": 35.0609859650783,
+     "layer_recovery": 24.229026315560187,
+     "membrane_and_support": 16.091749122878944,
+     "sleeve_support": 37.26121578942535,
+     "joint_support": 40.572866666735266,
+     "hair_hood": 2.468931579067813,
+     "scarf": 3.883971929705391,
+     "attachments": 1.7578473683291425,
+     "surface_refit": 1.383215789693375,
+     "skin_features": 57.027482455994594,
+     "pose": 4.405196491381758
+    },
+    "support_plane_m": null
+   },
+   "seconds": 18.47,
+   "output_sha256": {
+    "Anatomy/Delta/guide.npz": "9ae40e52b4fc2f9550bf81b95724f3974665349dfd01df2ba5266272a2e217fc",
+    "SolverOutput/guide-pose.gz": "318253230ed54c6e75ea11090056bb31361811763e7c01805564f395f882f7bf",
+    "SolverOutput/guide-collision.gz": "3a63cbfd32801bce2ff5be8566a6d42899cfa556473700a90c5a49a9702ef2fc",
+    "SolverOutput/guide-caps.gz": "0514015cf5972fe99151f56438eb62ead7a4928ea9206b1a5a57a35621c41d7b"
+   }
+  },
+  "left": {
+   "clip": "left",
+   "frames": 82,
+   "fps": 24,
+   "motion_sha256": "b7f4b2918e1419e2c1e6c0f9d9c3a46be947237348df1ebd0d14dd1170360fa4",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 115.5909849569268,
+     "Game_0939": 96.45686514583385,
+     "Game_0940": 110.57544891933613,
+     "Game_0941": 114.48071200165724,
+     "Game_0942": 96.92062075906625,
+     "Game_0944": 97.67738361236714,
+     "Game_0946": 79.1318787671224,
+     "Game_0948": 0.9933868302079039,
+     "Game_0949": 3.6981161143750287,
+     "Game_0950": 102.25084990791771,
+     "Game_0951": 87.04788201957454,
+     "Game_0952": 6.500055684552693,
+     "Game_0953": 34.61978450712231,
+     "Game_0955": 22.676942687296144,
+     "Game_0956": 13.718740209056856,
+     "Game_0959": 3.2608278392745977,
+     "Game_0960": 2.8766851744606985
+    },
+    "ms_per_frame": {
+     "palm_pressure": 11.60783170727394,
+     "thigh_support": 31.952580487818413,
+     "layer_recovery": 22.66035000005703,
+     "membrane_and_support": 14.4423609755638,
+     "sleeve_support": 35.454792682885014,
+     "joint_support": 37.74354268304106,
+     "hair_hood": 2.632189024219903,
+     "scarf": 3.0943048781099183,
+     "attachments": 1.646408536677283,
+     "surface_refit": 1.145098780398257,
+     "skin_features": 55.1402499999002,
+     "pose": 3.669592683031735
+    },
+    "support_plane_m": null
+   },
+   "seconds": 23.33,
+   "output_sha256": {
+    "Anatomy/Delta/left.npz": "b19e1d304020a522ed2f91ef643f37031101ee27b51c3ead126a02cd132226a5",
+    "SolverOutput/left-pose.gz": "7909dfcb3f9b76ad63a3c29a841bf5c597ed6fae29036ec516696b3eb991e7f4",
+    "SolverOutput/left-collision.gz": "cee93ef630059d11fb71cb5c530f95d47e0e8d1d397677f9b2f877b523b162e8",
+    "SolverOutput/left-caps.gz": "c1d15b9180091c1dcc4a6b48c98e4db2c721503b600678ab3dfbcb590ad784d7"
+   }
+  },
+  "squat": {
+   "clip": "squat",
+   "frames": 73,
+   "fps": 24,
+   "motion_sha256": "862fb2c641eae7fb3870b639f81e829c6f4e42e90eac5b4af1a6d981f09e394b",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 11.001253017620284,
+     "Game_0938": 83.34564696857146,
+     "Game_0939": 84.56360306480104,
+     "Game_0940": 230.73100433203757,
+     "Game_0941": 97.1321363498942,
+     "Game_0942": 95.3044126678565,
+     "Game_0944": 247.42316470383182,
+     "Game_0946": 244.36570424115962,
+     "Game_0948": 8.405144953319951,
+     "Game_0949": 22.93721595006871,
+     "Game_0950": 95.25917924830432,
+     "Game_0951": 222.41013250141916,
+     "Game_0952": 36.40221001621117,
+     "Game_0953": 36.17094970765609,
+     "Game_0955": 10.121512016144992,
+     "Game_0956": 10.708213162267475,
+     "Game_0959": 22.0,
+     "Game_0960": 22.0
+    },
+    "ms_per_frame": {
+     "palm_pressure": 9.463531506759727,
+     "thigh_support": 34.60439863018309,
+     "layer_recovery": 20.259134246559483,
+     "membrane_and_support": 214.61048219189502,
+     "sleeve_support": 28.769468493147254,
+     "joint_support": 30.2942054793127,
+     "hair_hood": 2.8919383561739394,
+     "scarf": 2.9264575343703445,
+     "attachments": 1.3654164382661629,
+     "surface_refit": 1.0270219177010864,
+     "skin_features": 54.09966301362745,
+     "pose": 3.951594520564357
+    },
+    "support_plane_m": -2.0
+   },
+   "seconds": 34.22,
+   "output_sha256": {
+    "Anatomy/Delta/squat.npz": "3ff1d50b56e052cf1bc2fb79207cee0a9316437199b127fe7ea305061dc6eabf",
+    "SolverOutput/squat-pose.gz": "c49a485872142048c37eef930d56e0f401c429fe619188f5dd977dba274a17e4",
+    "SolverOutput/squat-collision.gz": "45639cf8302985102afcb793585ed27d1eab87e73bf2a88b9f270a6877285a52",
+    "SolverOutput/squat-caps.gz": "6e6fa215237920216cd4e71ace3730d322ef1d2c2b195ee592faa2e86edcd696"
+   }
+  },
+  "seat": {
+   "clip": "seat",
+   "frames": 125,
+   "fps": 24,
+   "motion_sha256": "e6d62f643c033ed958a63d4a0b9abb994657b37681da69aa881e05f50ff36f09",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 207.71995558673066,
+     "Game_0939": 144.21232595480348,
+     "Game_0940": 240.8057295649216,
+     "Game_0941": 169.8935950635281,
+     "Game_0942": 155.6674188705404,
+     "Game_0944": 255.89118199116461,
+     "Game_0946": 260.4034681577254,
+     "Game_0948": 110.08369063711274,
+     "Game_0949": 110.42089409496586,
+     "Game_0950": 108.13478357179575,
+     "Game_0951": 230.35372902259502,
+     "Game_0952": 33.84804030544952,
+     "Game_0953": 38.15052589837045,
+     "Game_0955": 104.38610287775249,
+     "Game_0956": 58.567723590726345,
+     "Game_0959": 21.984614585982822,
+     "Game_0960": 20.937196526863005
+    },
+    "ms_per_frame": {
+     "palm_pressure": 17.610446400009096,
+     "thigh_support": 37.458830400020815,
+     "layer_recovery": 28.691776799969375,
+     "membrane_and_support": 219.30396400007885,
+     "sleeve_support": 37.367789599928074,
+     "joint_support": 37.243835199973546,
+     "hair_hood": 2.342332800035365,
+     "scarf": 4.390936800045893,
+     "attachments": 1.3503079999936745,
+     "surface_refit": 0.9483408000087366,
+     "skin_features": 54.18555360008031,
+     "pose": 4.46000640001148
+    },
+    "support_plane_m": null
+   },
+   "seconds": 65.08,
+   "output_sha256": {
+    "Anatomy/Delta/seat.npz": "d82f0a4931d16795e183029e08088b25df269ef50d957962f3161b1e13c6577e",
+    "SolverOutput/seat-pose.gz": "0dd5cc1788f973c9836c2e78e75d02ff5bccb191ef1d296a1d8be082c1cf5058",
+    "SolverOutput/seat-collision.gz": "5c37c882855cb4f8db0292376384064b5c087a286c22289aec6423b32767d573",
+    "SolverOutput/seat-caps.gz": "3bb92d5136acea5ca328489bb603531c507510e71717ba49142c4254f5b3f09e"
+   }
+  },
+  "right": {
+   "clip": "right",
+   "frames": 80,
+   "fps": 24,
+   "motion_sha256": "a5df4a1210de8295d47b3443c66fdeb2c262f335062cea2358e2792f0afa6fbd",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 114.05223958456773,
+     "Game_0939": 158.68553346819849,
+     "Game_0940": 100.63482388633462,
+     "Game_0941": 117.22195700787634,
+     "Game_0942": 142.09280103008894,
+     "Game_0944": 91.58500552836287,
+     "Game_0946": 78.28685103929925,
+     "Game_0948": 1.3678134602356058,
+     "Game_0949": 59.338858854225265,
+     "Game_0950": 105.62458319894621,
+     "Game_0951": 90.5089484199823,
+     "Game_0952": 6.500063858229108,
+     "Game_0953": 39.82580503573148,
+     "Game_0955": 25.640193861350532,
+     "Game_0956": 45.76949725752997,
+     "Game_0959": 3.111799794543241,
+     "Game_0960": 3.946119141004903
+    },
+    "ms_per_frame": {
+     "palm_pressure": 11.37656250011787,
+     "thigh_support": 31.47868500000186,
+     "layer_recovery": 21.594957500019518,
+     "membrane_and_support": 13.502933749987278,
+     "sleeve_support": 35.275882499990985,
+     "joint_support": 36.46167624992813,
+     "hair_hood": 2.2188212500623195,
+     "scarf": 3.1360537499494967,
+     "attachments": 1.735154999914812,
+     "surface_refit": 1.0946137499558972,
+     "skin_features": 49.66202374998829,
+     "pose": 3.664914999899338
+    },
+    "support_plane_m": null
+   },
+   "seconds": 21.91,
+   "output_sha256": {
+    "Anatomy/Delta/right.npz": "8641d43b00249fb8df9173f7aee8238a8eed01cddd24b9998850d4d5a722fc5e",
+    "SolverOutput/right-pose.gz": "21ec5bc5e7a387fc41b196751d848578177071804de59be695b936fadfe13b1b",
+    "SolverOutput/right-collision.gz": "a84848087741c38ee45786995ace495087d0a7c02c4a7f997efe35346b4bef6f",
+    "SolverOutput/right-caps.gz": "e19c480b7c58412aa86ae018720af7b6b4d09f7ae2ee87dec834af2cd23294de"
+   }
+  },
+  "soft": {
+   "clip": "soft",
+   "frames": 84,
+   "fps": 24,
+   "motion_sha256": "40dd9d13deeb1927478f3856fc4355d111b7ff2ac0a3424bb996b6a2f34009a2",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 87.15856766978705,
+     "Game_0939": 87.32977726098792,
+     "Game_0940": 81.22266125319125,
+     "Game_0941": 95.22351449281862,
+     "Game_0942": 92.5826694772892,
+     "Game_0944": 75.21895744621956,
+     "Game_0946": 62.468809039138,
+     "Game_0948": 1.3946117357330934,
+     "Game_0949": 1.3946117357330905,
+     "Game_0950": 32.05250830021797,
+     "Game_0951": 60.42324144065919,
+     "Game_0952": 6.500333034283459,
+     "Game_0953": 37.84629212607712,
+     "Game_0955": 9.95960403628651,
+     "Game_0956": 9.145625967872956,
+     "Game_0959": 3.1688883940537615,
+     "Game_0960": 3.292106929312198
+    },
+    "ms_per_frame": {
+     "palm_pressure": 14.462591666718557,
+     "thigh_support": 41.82784761897416,
+     "layer_recovery": 27.808777380934252,
+     "membrane_and_support": 21.764166666668775,
+     "sleeve_support": 38.89199523819982,
+     "joint_support": 41.47445833327116,
+     "hair_hood": 3.411850000009595,
+     "scarf": 3.4379166666310215,
+     "attachments": 2.2977845238485664,
+     "surface_refit": 1.809299999877112,
+     "skin_features": 71.36202142854538,
+     "pose": 4.678338095150788
+    },
+    "support_plane_m": null
+   },
+   "seconds": 28.61,
+   "output_sha256": {
+    "Anatomy/Delta/soft.npz": "6aaea8d8182b0a5c39f2e25e4fab7961ddc7ac5f9aee968c7425b1a1ac3d2822",
+    "SolverOutput/soft-pose.gz": "08c19cde66480ac6faca009a2eea818b784249bf33d8f836f1de1a2257d67412",
+    "SolverOutput/soft-collision.gz": "4f75e98889097cc320a0b0cb7d33ffb32bbbd3fdb341f855bd41394d437476d1",
+    "SolverOutput/soft-caps.gz": "f610d058e684f173065d0d4740a81505afb1ad16a483680123042dc0833f5641"
+   }
+  },
+  "legacy": {
+   "clip": "legacy",
+   "frames": 673,
+   "fps": 24,
+   "motion_sha256": "253242183226640b93bc3d7deddb9fbc73560471a918d03ca2ae5ab7574f8482",
+   "solve": {
+    "peak_displacement_mm": {
+     "938": 72.48341447028545,
+     "939": 48.61720615065744,
+     "959": 17.022131776197796,
+     "960": 40.20333871351153
+    }
+   },
+   "seconds": 102.52,
+   "output_sha256": {
+    "Anatomy/Delta/legacy.npz": "907a12cb5a77d3bc1bb3e3cad277df7e78d3a654bafeebb1899808459674c2cd",
+    "SolverOutput/legacy-overlay.gz": "fef40d0d0b9ea25298c97e5f0594dfaa4ecae99ae5acc9d8159befbc317a20df"
+   }
+  },
+  "both": {
+   "clip": "both",
+   "frames": 161,
+   "fps": 24,
+   "motion_sha256": "3447f9a052ea1d08c330018394070669de96b3995c36ad1f9612d59f1ab7f331",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 12.399010455074395,
+     "Game_0938": 92.00766436696557,
+     "Game_0939": 97.4663826021288,
+     "Game_0940": 119.49351159253013,
+     "Game_0941": 98.06527079564462,
+     "Game_0942": 103.54351727379043,
+     "Game_0944": 91.51088336357664,
+     "Game_0946": 56.15167584778202,
+     "Game_0948": 0.8054738269844445,
+     "Game_0949": 10.705924905202492,
+     "Game_0950": 45.53228300291545,
+     "Game_0951": 90.4220563099939,
+     "Game_0952": 6.500066700834771,
+     "Game_0953": 37.349969280687276,
+     "Game_0955": 13.31241579576872,
+     "Game_0956": 10.790447268959682,
+     "Game_0959": 2.2076415005262056,
+     "Game_0960": 2.2071337558276003
+    },
+    "ms_per_frame": {
+     "palm_pressure": 8.400522360270148,
+     "thigh_support": 38.72997142856808,
+     "layer_recovery": 24.294304968941066,
+     "membrane_and_support": 16.628462732849087,
+     "sleeve_support": 35.19462546583494,
+     "joint_support": 36.581595652170556,
+     "hair_hood": 3.394386335474913,
+     "scarf": 3.27144099371609,
+     "attachments": 1.8726192547264364,
+     "surface_refit": 1.4543602484754166,
+     "skin_features": 60.711037888197424,
+     "pose": 5.27290807451593
+    },
+    "support_plane_m": null
+   },
+   "seconds": 47.22,
+   "output_sha256": {
+    "Anatomy/Delta/both.npz": "b98924614df6f0c56cc4e1c71a20180c75c25bba1f962f44087264ec0118b244",
+    "SolverOutput/both-pose.gz": "7d27ad8deaaeb6b800db07aa4b181bbdfe0dee3497a2cc9923ca1f224bee6d29",
+    "SolverOutput/both-collision.gz": "f2854cced618f38ca6e3b9ef6cf8cefd910da6c52dc115d43b077b01ee5d881f",
+    "SolverOutput/both-caps.gz": "8440da5fcba81596ed0b0a13c26d46688fe02057dbb2e4939760dc91040db2ae"
+   }
+  },
+  "back": {
+   "clip": "back",
+   "frames": 25,
+   "fps": 24,
+   "motion_sha256": "49748e3ec1d2743b34533c9f8964b7fe0ed3879c21eff8a7f64dcd734882a20c",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 50.44976881853183,
+     "Game_0939": 40.00477891228677,
+     "Game_0940": 32.390331383871946,
+     "Game_0941": 20.934495744382193,
+     "Game_0942": 16.75901392997417,
+     "Game_0944": 22.752768062069986,
+     "Game_0946": 63.971089445770204,
+     "Game_0948": 1.0945955315854698,
+     "Game_0949": 1.0945955315854698,
+     "Game_0950": 1.0945955315854698,
+     "Game_0951": 46.005891203041564,
+     "Game_0952": 6.500064755406213,
+     "Game_0953": 0.001660756130626283,
+     "Game_0955": 5.848922760196266,
+     "Game_0956": 2.507071366009365,
+     "Game_0959": 2.2076060352418194,
+     "Game_0960": 2.2070740121420447
+    },
+    "ms_per_frame": {
+     "palm_pressure": 15.816192000056617,
+     "thigh_support": 36.07527599961031,
+     "layer_recovery": 28.046048000105657,
+     "membrane_and_support": 15.884667999926023,
+     "sleeve_support": 40.88389200042002,
+     "joint_support": 40.0058039999567,
+     "hair_hood": 2.0232039998518303,
+     "scarf": 2.6914719998603687,
+     "attachments": 2.002072000177577,
+     "surface_refit": 1.2442639999790117,
+     "skin_features": 67.55763599998318,
+     "pose": 2.7041120000649244
+    },
+    "support_plane_m": null
+   },
+   "seconds": 8.3,
+   "output_sha256": {
+    "Anatomy/Delta/back.npz": "5b8edcd287a265a3fc3cbb9f6935c51dc0ee27224df7f68ea226117085ffe429",
+    "SolverOutput/back-pose.gz": "50f33b0b9d98a86e84c8c1807774f4eed3fb99decae65d51a2441cddda13f506",
+    "SolverOutput/back-collision.gz": "ae4306f9490c443f65851b6e935b0ec9179c5482f1973b724eb75348c9563d2c",
+    "SolverOutput/back-caps.gz": "be50dc01b09c8915c87efc894cfaad462108e96c1f02cbf38e2a36e5f09cdb91"
+   }
+  },
+  "reach": {
+   "clip": "reach",
+   "frames": 97,
+   "fps": 24,
+   "motion_sha256": "dbca7ed59dad376bc46a774f1e125870f154485ce8e0e00c4b3ec1f509591d0c",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 83.25019088022069,
+     "Game_0939": 84.50781853380228,
+     "Game_0940": 108.30327190093212,
+     "Game_0941": 97.0300303726388,
+     "Game_0942": 94.44903933231978,
+     "Game_0944": 81.89721609162073,
+     "Game_0946": 44.58466674310788,
+     "Game_0948": 11.806270735519565,
+     "Game_0949": 102.44915773633141,
+     "Game_0950": 106.61648390517891,
+     "Game_0951": 72.73814777984683,
+     "Game_0952": 6.500065503221853,
+     "Game_0953": 36.17093694845577,
+     "Game_0955": 9.946735520467017,
+     "Game_0956": 10.149648432557042,
+     "Game_0959": 2.20763769074279,
+     "Game_0960": 2.207132691167497
+    },
+    "ms_per_frame": {
+     "palm_pressure": 12.852757731866639,
+     "thigh_support": 35.647149484595,
+     "layer_recovery": 22.600626804147,
+     "membrane_and_support": 15.465987628876693,
+     "sleeve_support": 32.346151546381904,
+     "joint_support": 37.63735154643655,
+     "hair_hood": 3.546662886534606,
+     "scarf": 4.566919587680965,
+     "attachments": 1.9887515462841359,
+     "surface_refit": 1.7215443298595083,
+     "skin_features": 61.38653195863374,
+     "pose": 5.0664814433608605
+    },
+    "support_plane_m": null
+   },
+   "seconds": 29.59,
+   "output_sha256": {
+    "Anatomy/Delta/reach.npz": "e61d2274105a634fc872943fa3a9fc0a817a44b57c4e2e37d7058682df555ace",
+    "SolverOutput/reach-pose.gz": "56455095451949b0070b2ebbd66cba82e6492eff4141fcd2a07166311c2ec17c",
+    "SolverOutput/reach-collision.gz": "fcba9f98ee45458fa544c39a78b6f8ccc7f447e6b3436560b389498cfb25e41a",
+    "SolverOutput/reach-caps.gz": "6f353bbcd877004834753213c8c093fbfb392fbc51fba79cb4a61e9b90405b28"
+   }
+  },
+  "rise": {
+   "clip": "rise",
+   "frames": 181,
+   "fps": 24,
+   "motion_sha256": "0ace783aab7349ffba77c766b13e832241912f252e19980a76b32d1bb689c739",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 190.27615365335998,
+     "Game_0939": 117.94948382768237,
+     "Game_0940": 249.89060039669545,
+     "Game_0941": 176.1584113827978,
+     "Game_0942": 156.50735271520526,
+     "Game_0944": 259.2163185766815,
+     "Game_0946": 274.0451578349083,
+     "Game_0948": 63.409744144710416,
+     "Game_0949": 68.21286437831026,
+     "Game_0950": 74.1406537103293,
+     "Game_0951": 234.85757421962714,
+     "Game_0952": 39.624713055807206,
+     "Game_0953": 40.10541285252911,
+     "Game_0955": 132.5154854989511,
+     "Game_0956": 60.57311668649395,
+     "Game_0959": 20.770421897816703,
+     "Game_0960": 21.019444393198544
+    },
+    "ms_per_frame": {
+     "palm_pressure": 16.61522154701431,
+     "thigh_support": 35.07185359114012,
+     "layer_recovery": 31.45588839777812,
+     "membrane_and_support": 260.354864640912,
+     "sleeve_support": 44.30547127071176,
+     "joint_support": 48.66380386740466,
+     "hair_hood": 2.8805464088244013,
+     "scarf": 4.550930939245588,
+     "attachments": 1.7717215469723198,
+     "surface_refit": 1.487166850888093,
+     "skin_features": 51.14794364647659,
+     "pose": 3.9454679557499195
+    },
+    "support_plane_m": null
+   },
+   "seconds": 102.5,
+   "output_sha256": {
+    "Anatomy/Delta/rise.npz": "36de147bce1159c75c4d6918b015432e9e84ca58d68f8428f977bd45ea69c228",
+    "SolverOutput/rise-pose.gz": "1f0b63aa1a8df51a8b81cb07b0aa8c74f7b4f503c3406bca0d48d8d194b9b16a",
+    "SolverOutput/rise-collision.gz": "d019182515e2c181efe58e52735bc76c59420d24c94fe8618aa067a4ae4bf8c0",
+    "SolverOutput/rise-caps.gz": "409b1bc35125cb0dbc95904c80ebe7849e905e362ea7c0ce574c260ce7f9c78c"
+   }
+  },
+  "chair": {
+   "clip": "chair",
+   "frames": 97,
+   "fps": 24,
+   "motion_sha256": "39bc99bd63fd3daf51c3cfddc2e3bc5ef51f4d111992dcc0c34a66b3df473247",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 83.24414778226489,
+     "Game_0939": 84.50704150805204,
+     "Game_0940": 152.73530115913186,
+     "Game_0941": 96.60933945729423,
+     "Game_0942": 94.33835838512655,
+     "Game_0944": 167.0751962322018,
+     "Game_0946": 192.06606784757903,
+     "Game_0948": 5.391776412788908,
+     "Game_0949": 51.0266765407176,
+     "Game_0950": 105.95589997550073,
+     "Game_0951": 155.8881621328265,
+     "Game_0952": 13.232633354633583,
+     "Game_0953": 36.170939112026595,
+     "Game_0955": 9.940682306458172,
+     "Game_0956": 10.188456639140552,
+     "Game_0959": 14.344622082963582,
+     "Game_0960": 13.964741965175755
+    },
+    "ms_per_frame": {
+     "palm_pressure": 14.653509278414464,
+     "thigh_support": 37.99888659787686,
+     "layer_recovery": 23.556751546512366,
+     "membrane_and_support": 219.97942886592523,
+     "sleeve_support": 36.663013402091764,
+     "joint_support": 38.54698969063843,
+     "hair_hood": 2.471182474202822,
+     "scarf": 3.6907814433810198,
+     "attachments": 1.5037865979541765,
+     "surface_refit": 1.063441237063896,
+     "skin_features": 58.577011340116535,
+     "pose": 5.180297938197103
+    },
+    "support_plane_m": null
+   },
+   "seconds": 50.5,
+   "output_sha256": {
+    "Anatomy/Delta/chair.npz": "45bb06a5ad47a00f70916b7d0581c0c91400976eaf189e5507ef6c547f9c1355",
+    "SolverOutput/chair-pose.gz": "359c99e8af643fbd627beb8791c4187b2d04b70443a40ac91a270c7c2cf977e4",
+    "SolverOutput/chair-collision.gz": "e3e290398e6859ad42f6eaf8d73509cc76ab746f0a1dd7428ef445d5f80a5abc",
+    "SolverOutput/chair-caps.gz": "6dd179bda2f91fcaa6b24d8c62249179730fedbec1a3f78a01b5ddf89db95cb8"
+   }
+  },
+  "lift": {
+   "clip": "lift",
+   "frames": 65,
+   "fps": 24,
+   "motion_sha256": "5441aa37636ab27e67cf07bab73223e95ed3d8ebab2fc05f1c1f69d26d26f9cb",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 85.05432825354613,
+     "Game_0939": 84.49957234911254,
+     "Game_0940": 136.3638832160363,
+     "Game_0941": 97.19501877420842,
+     "Game_0942": 94.33186762720425,
+     "Game_0944": 157.8772147955477,
+     "Game_0946": 178.3010249507165,
+     "Game_0948": 0.4595551851745077,
+     "Game_0949": 0.4595551851745077,
+     "Game_0950": 0.4595551851745077,
+     "Game_0951": 158.57946652075609,
+     "Game_0952": 11.09784155289687,
+     "Game_0953": 36.16846171308687,
+     "Game_0955": 10.22118816768832,
+     "Game_0956": 9.841208222204509,
+     "Game_0959": 14.47081653866091,
+     "Game_0960": 2.2071331076130742
+    },
+    "ms_per_frame": {
+     "palm_pressure": 14.60946461526104,
+     "thigh_support": 44.4338000001153,
+     "layer_recovery": 30.517795384422733,
+     "membrane_and_support": 221.54104000006694,
+     "sleeve_support": 32.51944307703525,
+     "joint_support": 33.59933230766239,
+     "hair_hood": 2.458923076763033,
+     "scarf": 2.5037400001355516,
+     "attachments": 1.6033523075748235,
+     "surface_refit": 1.0201369230904116,
+     "skin_features": 54.22854461559417,
+     "pose": 4.044984615309379
+    },
+    "support_plane_m": null
+   },
+   "seconds": 32.8,
+   "output_sha256": {
+    "Anatomy/Delta/lift.npz": "aa49f3a431fb27ce1ae3e7caf3979fb0527bf39ed8276a899d2d5f176f75833f",
+    "SolverOutput/lift-pose.gz": "7c8a62d2e6b948cd44aca632b39409e1198ee15934cb81645acac671c24df515",
+    "SolverOutput/lift-collision.gz": "829abbdc69043bcdf9e837d7267f3cdab9bbdae70b82580bd1df87ef22b4fd17",
+    "SolverOutput/lift-caps.gz": "b1ea8c6843d02d0f66f0592f6bc6e04146ed92e48a8a5dcc1561c8cbcdcb7b5f"
+   }
+  },
+  "twist": {
+   "clip": "twist",
+   "frames": 97,
+   "fps": 24,
+   "motion_sha256": "b94c11c51619d84e4534d04ae112d8ed85119d5a4cbc68ea815427af628699aa",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 83.46398578206312,
+     "Game_0939": 86.59724465049231,
+     "Game_0940": 110.79966856397672,
+     "Game_0941": 96.89841435156173,
+     "Game_0942": 94.36034193549177,
+     "Game_0944": 90.21222368319573,
+     "Game_0946": 58.89587154248866,
+     "Game_0948": 0.5089593401533934,
+     "Game_0949": 0.5089593401533933,
+     "Game_0950": 61.34776134095424,
+     "Game_0951": 76.50742766096737,
+     "Game_0952": 6.500900085257183,
+     "Game_0953": 36.19275155789513,
+     "Game_0955": 10.430092817950248,
+     "Game_0956": 10.715302091948027,
+     "Game_0959": 2.20763769074279,
+     "Game_0960": 2.207132691167497
+    },
+    "ms_per_frame": {
+     "palm_pressure": 15.658182474261285,
+     "thigh_support": 36.842005154521196,
+     "layer_recovery": 24.30463814432853,
+     "membrane_and_support": 14.549817525830898,
+     "sleeve_support": 31.54710515464666,
+     "joint_support": 34.28307525767374,
+     "hair_hood": 2.0813948454421745,
+     "scarf": 2.7211020618422705,
+     "attachments": 1.4729391753171888,
+     "surface_refit": 0.9549494845355794,
+     "skin_features": 60.142338144342105,
+     "pose": 4.914672164961734
+    },
+    "support_plane_m": null
+   },
+   "seconds": 28.73,
+   "output_sha256": {
+    "Anatomy/Delta/twist.npz": "b0a9ec2c21212a663133227534faa6885758381f565e897a0d58b5692f81dad2",
+    "SolverOutput/twist-pose.gz": "f243bb3fe020ac55abb755e4750d445b958b50b14a2308645620d52dab1c9845",
+    "SolverOutput/twist-collision.gz": "919e42cfe3fbd902520f724bbe4ca960a0297fb239950f750d2b2cdb22e5239a",
+    "SolverOutput/twist-caps.gz": "e50cdd247aa63cd558c6e28e95b13cb9fd1ba0c206f37b0ebafc2a4acdaaeab0"
+   }
+  },
+  "young": {
+   "clip": "young",
+   "frames": 96,
+   "fps": 24,
+   "motion_sha256": "101caba88e4a3b182d1123e82ef760d5e27dc16e6afc3b4073162f700761f030",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 95.67749158287874,
+     "Game_0939": 65.62856799377121,
+     "Game_0940": 56.875320895446855,
+     "Game_0941": 103.7840912750683,
+     "Game_0942": 74.44068948028365,
+     "Game_0944": 59.28346790193343,
+     "Game_0946": 63.275327783474566,
+     "Game_0948": 24.856668689560845,
+     "Game_0949": 14.271048452713947,
+     "Game_0950": 97.39623160014006,
+     "Game_0951": 53.827645527624554,
+     "Game_0952": 6.500066708379574,
+     "Game_0953": 22.18538641353718,
+     "Game_0955": 13.521552810187755,
+     "Game_0956": 2.6872777418874634,
+     "Game_0959": 2.9575385373467387,
+     "Game_0960": 3.103062703167915
+    },
+    "ms_per_frame": {
+     "palm_pressure": 8.874595833428126,
+     "thigh_support": 30.10519166658317,
+     "layer_recovery": 19.806873958411114,
+     "membrane_and_support": 13.903788541635246,
+     "sleeve_support": 28.626955208286137,
+     "joint_support": 29.38899583341481,
+     "hair_hood": 2.418382291580201,
+     "scarf": 2.5696510416916376,
+     "attachments": 1.2309354166670043,
+     "surface_refit": 0.9377802083084438,
+     "skin_features": 48.89452187505109,
+     "pose": 3.9341437498781793
+    },
+    "support_plane_m": null
+   },
+   "seconds": 24.53,
+   "output_sha256": {
+    "Anatomy/Delta/young.npz": "6b7da1e8b669dc641e3734e7a884735c5ba647e8fcb3e87a1d87cf2d596f6f1b",
+    "SolverOutput/young-pose.gz": "ad617c3b27d9ac9c65d5e3e533b80d0286362a783489431f89d9d7ae91b373d2",
+    "SolverOutput/young-collision.gz": "d9c65c8e875978b4e84d2d077f4d3ba08c7de75597c636412e44f6e2bc094097",
+    "SolverOutput/young-caps.gz": "091a273af0c39555a82352dd6ae0b7b6eb2a5ad7ef932f399f02002fdc748f8e"
+   }
+  },
+  "bend": {
+   "clip": "bend",
+   "frames": 111,
+   "fps": 24,
+   "motion_sha256": "00c4105c61f09e10ca2c3a6afbca5fc5772e1089dc5ce767abc6d7bafccd02e3",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 97.3605383174976,
+     "Game_0939": 83.47081210592722,
+     "Game_0940": 78.23662192709662,
+     "Game_0941": 108.23800937035233,
+     "Game_0942": 98.09002750519211,
+     "Game_0944": 51.073247360316664,
+     "Game_0946": 71.52361396963315,
+     "Game_0948": 4.709772273851223,
+     "Game_0949": 32.49251934443983,
+     "Game_0950": 85.06865563404514,
+     "Game_0951": 44.056641756496326,
+     "Game_0952": 45.68696531877852,
+     "Game_0953": 35.840328622343854,
+     "Game_0955": 24.98536091344522,
+     "Game_0956": 38.12495886782227,
+     "Game_0959": 2.207640852906446,
+     "Game_0960": 2.2071329017081833
+    },
+    "ms_per_frame": {
+     "palm_pressure": 17.02451171169397,
+     "thigh_support": 30.246803603609102,
+     "layer_recovery": 29.14870180177024,
+     "membrane_and_support": 14.164564864938608,
+     "sleeve_support": 31.495845044946282,
+     "joint_support": 32.08951081090548,
+     "hair_hood": 2.204745045002038,
+     "scarf": 3.6289081081531958,
+     "attachments": 1.1896909909901787,
+     "surface_refit": 0.9119027027564526,
+     "skin_features": 48.6086027026554,
+     "pose": 3.802655855857616
+    },
+    "support_plane_m": null
+   },
+   "seconds": 29.69,
+   "output_sha256": {
+    "Anatomy/Delta/bend.npz": "57d529f744a86f7ea47323fcf637fa246ad0f40cbb6389aecd77c36bee419155",
+    "SolverOutput/bend-pose.gz": "789c75d75073e3f19a4d383389e4966b994d17134bf009dbf541a88ad152697f",
+    "SolverOutput/bend-collision.gz": "a4fa98091c883caf3424c939822ea46d7693eb4e83e7ae50faf8b1c42180088f",
+    "SolverOutput/bend-caps.gz": "0a703c5ca1c30303ebdcf2304391ba56451def87bd5dbc71b8363b7ae39854ea"
+   }
+  },
+  "speed": {
+   "clip": "speed",
+   "frames": 93,
+   "fps": 24,
+   "motion_sha256": "3f01d31367f060e87d7d37dd946fad91a4efdcea6e8f3b91c6731ba05392d2d7",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 73.09323378687627,
+     "Game_0939": 73.74896174482583,
+     "Game_0940": 109.1211560415839,
+     "Game_0941": 99.44078225361147,
+     "Game_0942": 88.2950391874741,
+     "Game_0944": 93.26477881681274,
+     "Game_0946": 74.42886450404032,
+     "Game_0948": 0.6332056763092229,
+     "Game_0949": 0.6332056763092274,
+     "Game_0950": 46.84670805483453,
+     "Game_0951": 97.03494338121631,
+     "Game_0952": 6.507352894473803,
+     "Game_0953": 32.23031898508147,
+     "Game_0955": 10.146712506835218,
+     "Game_0956": 7.853796645568506,
+     "Game_0959": 2.5469281551648977,
+     "Game_0960": 2.474273486589546
+    },
+    "ms_per_frame": {
+     "palm_pressure": 12.943683870910336,
+     "thigh_support": 31.654907526919036,
+     "layer_recovery": 24.19775591393988,
+     "membrane_and_support": 13.64216666671157,
+     "sleeve_support": 29.631523655944065,
+     "joint_support": 32.41191505374993,
+     "hair_hood": 2.5077924731322714,
+     "scarf": 2.7492634408483885,
+     "attachments": 1.3724559139127352,
+     "surface_refit": 0.9061032258379724,
+     "skin_features": 44.193962365463975,
+     "pose": 3.807144086045634
+    },
+    "support_plane_m": null
+   },
+   "seconds": 23.78,
+   "output_sha256": {
+    "Anatomy/Delta/speed.npz": "942a7fbc8920793b136e6f0bd8e07569ebb30a6441a53d774eb66348d45db7de",
+    "SolverOutput/speed-pose.gz": "d88d2fe790ba2b24beac613e385b45cb7356e44b592cb0d7091ed193a22f359b",
+    "SolverOutput/speed-collision.gz": "5cf430a66305a4aec3e7bda1e9cdcadd8bbe7c2b6bf78508d2a0f860888d887c",
+    "SolverOutput/speed-caps.gz": "5eadaad7b5612b3546bbfc554878001c4c4b7d80217938084c2314ff66928a7d"
+   }
+  },
+  "happy": {
+   "clip": "happy",
+   "frames": 111,
+   "fps": 24,
+   "motion_sha256": "f3d2b772a21cbf803e230bf9a21bebfc94db61e9bc38073d6d94e93bcb5843ab",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 9.617673473024464,
+     "Game_0938": 108.01299652435596,
+     "Game_0939": 113.37082437656753,
+     "Game_0940": 95.19400120790749,
+     "Game_0941": 119.58400498831254,
+     "Game_0942": 135.37225975175608,
+     "Game_0944": 80.51289137807014,
+     "Game_0946": 99.05382872880342,
+     "Game_0948": 101.07122000878189,
+     "Game_0949": 107.22595772833596,
+     "Game_0950": 106.7087047173137,
+     "Game_0951": 74.16563320738128,
+     "Game_0952": 70.37592877723044,
+     "Game_0953": 36.60664948543861,
+     "Game_0955": 64.4862564637179,
+     "Game_0956": 83.48858027891653,
+     "Game_0959": 2.207641053326052,
+     "Game_0960": 2.2216329003351145
+    },
+    "ms_per_frame": {
+     "palm_pressure": 13.802249549477999,
+     "thigh_support": 29.260509008980097,
+     "layer_recovery": 24.042616216287538,
+     "membrane_and_support": 13.823907207126041,
+     "sleeve_support": 35.13893153154509,
+     "joint_support": 33.53318918917458,
+     "hair_hood": 2.17208378386646,
+     "scarf": 4.462294594509536,
+     "attachments": 1.0882261262153619,
+     "surface_refit": 0.9242315314655604,
+     "skin_features": 44.1545657657542,
+     "pose": 3.5815117117709705
+    },
+    "support_plane_m": null
+   },
+   "seconds": 28.72,
+   "output_sha256": {
+    "Anatomy/Delta/happy.npz": "bf26759408843782cea0bed36a44f5e4aacb7556a797e7aed4ab8e4e82d3ab4a",
+    "SolverOutput/happy-pose.gz": "9d9de7f2561a881d043826f010b7fb8210472cba6c9de41b3d7d39b2ba1a3ca8",
+    "SolverOutput/happy-collision.gz": "f5d38c62baec9f77b9ea7f18d07d3dd98558c7bfc55a97f564fa1024c4037263",
+    "SolverOutput/happy-caps.gz": "a4b2e61903ecc62fc9605de6351427c6459eeacda1c7abbfd749a85247c060e4"
+   }
+  },
+  "wrist": {
+   "clip": "wrist",
+   "frames": 125,
+   "fps": 24,
+   "motion_sha256": "035bd2b2196bd4c7e6d110c733d4ace5482b732cd9325fe7e318370d6971843e",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 207.719955608625,
+     "Game_0939": 138.5314825101483,
+     "Game_0940": 240.83585503261327,
+     "Game_0941": 172.09581080722907,
+     "Game_0942": 135.63873951968665,
+     "Game_0944": 255.89118292304363,
+     "Game_0946": 260.40346854503167,
+     "Game_0948": 110.08383203498526,
+     "Game_0949": 110.7538470021856,
+     "Game_0950": 108.13478278741009,
+     "Game_0951": 230.3537290234249,
+     "Game_0952": 33.84799369312462,
+     "Game_0953": 37.72141134525316,
+     "Game_0955": 104.3861029346568,
+     "Game_0956": 44.275556237357144,
+     "Game_0959": 21.984614585982822,
+     "Game_0960": 20.937196526863005
+    },
+    "ms_per_frame": {
+     "palm_pressure": 14.282588799949735,
+     "thigh_support": 33.167736000032164,
+     "layer_recovery": 25.991179200005718,
+     "membrane_and_support": 194.0913040000014,
+     "sleeve_support": 33.59675039991271,
+     "joint_support": 35.21687280002516,
+     "hair_hood": 2.1193328000372276,
+     "scarf": 4.1291271999944,
+     "attachments": 1.1509640000294894,
+     "surface_refit": 0.9371175999986008,
+     "skin_features": 47.737134400056675,
+     "pose": 3.7977591999806464
+    },
+    "support_plane_m": null
+   },
+   "seconds": 56.64,
+   "output_sha256": {
+    "Anatomy/Delta/wrist.npz": "2cf18c3a5dae4267df111afa79d6cd1e413960d7facd18f56fa832e335080361",
+    "SolverOutput/wrist-pose.gz": "7956d16f5bcdeb640e6a16b3295ca904cefe739e7ee7cbf2e75d9af8c47f4913",
+    "SolverOutput/wrist-collision.gz": "276ef901e989b938f36adc5b8cc6cad56e5f6645f798e4e7b6ff64c126bf1d37",
+    "SolverOutput/wrist-caps.gz": "8408ce8348cf9a6a342a70fa6a90e7cc88a015cefdfc5092e7b054499d8908d0"
+   }
+  },
+  "pivot": {
+   "clip": "pivot",
+   "frames": 121,
+   "fps": 24,
+   "motion_sha256": "ed01d1288043dbb84f9b91fae6cf8adf36ff5761233dd33d02772958a161ce68",
+   "solve": {
+    "peak_displacement_mm": {
+     "Game_0937": 1.0000000000000002e-06,
+     "Game_0938": 75.80454224242385,
+     "Game_0939": 63.59437418902403,
+     "Game_0940": 117.77584832613317,
+     "Game_0941": 97.86884742674395,
+     "Game_0942": 83.76523623140689,
+     "Game_0944": 93.17248926760688,
+     "Game_0946": 50.01021924652442,
+     "Game_0948": 0.282033394268387,
+     "Game_0949": 0.282033394268387,
+     "Game_0950": 0.282033394268387,
+     "Game_0951": 73.19660943616124,
+     "Game_0952": 6.499589256491528,
+     "Game_0953": 28.63733865563332,
+     "Game_0955": 12.181467312833755,
+     "Game_0956": 3.3927580721660364,
+     "Game_0959": 2.207641465117126,
+     "Game_0960": 2.2071328239862407
+    },
+    "ms_per_frame": {
+     "palm_pressure": 12.174862809888133,
+     "thigh_support": 29.617942148802246,
+     "layer_recovery": 21.513211570222175,
+     "membrane_and_support": 12.71684380168334,
+     "sleeve_support": 27.95652561981716,
+     "joint_support": 31.998353719005117,
+     "hair_hood": 2.197550413196845,
+     "scarf": 3.1262677686514087,
+     "attachments": 1.6758157025006684,
+     "surface_refit": 0.9511603305379914,
+     "skin_features": 43.81444710746989,
+     "pose": 3.5455578512152317
+    },
+    "support_plane_m": null
+   },
+   "seconds": 29.14,
+   "output_sha256": {
+    "Anatomy/Delta/pivot.npz": "67c07304a16d71d793df78b1637c893b4e4b8a1bdd242d3a81af5f5b26646e21",
+    "SolverOutput/pivot-pose.gz": "58dd970db4717c012c0bb35d34c38782d5358616bb2e388f261c6e8ac65b5787",
+    "SolverOutput/pivot-collision.gz": "608f22ca73e45dd822cd75bca0b8b3b5b0b6215cc31586b089ef28a1a98d8b13",
+    "SolverOutput/pivot-caps.gz": "08325d3aec164e5b811a8fa9ad17052714bd9eea0d38320e92dc5ecf82d4c261"
+   }
+  }
+ },
+ "complete": true,
+ "frames": 2611,
+ "seconds": 212.7
+}
